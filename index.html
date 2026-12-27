@@ -8,14 +8,13 @@
   <style>
     :root { --navy:#0A3D7A; --bg:#0B1220; --card:#111B2E; --ink:#F1F5F9; --muted:#94A3B8; --line:#1E2E4A; --gold:#E3A024; --green:#2E7D32; }
     * { box-sizing:border-box; min-width:0; }
-    html,body { margin:0; max-width:100%; overflow-x:hidden; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; padding-bottom:84px; }
+    html,body { margin:0; max-width:100%; overflow-x:hidden; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; padding-bottom:86px; }
 
-    /* Ortada soldan sağa yaz -> yukarı çık */
-    .splash { position:fixed; inset:0; z-index:90; background:#070C16; display:flex; align-items:center; justify-content:center; pointer-events:none; animation:splashFade .35s ease 1.15s forwards; }
-    .splash-text { font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.2rem,9vw,3.4rem); letter-spacing:.08em; white-space:nowrap; overflow:hidden; max-width:0; animation:typeRight .45s ease-out forwards, slideUp .55s cubic-bezier(.22,1,.36,1) .55s forwards; }
+    .splash { position:fixed; inset:0; z-index:90; background:#070C16; display:flex; align-items:center; justify-content:center; pointer-events:none; animation:splashOut .32s ease 1.82s forwards; }
+    .splash-text { font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.1rem,8.8vw,3.3rem); letter-spacing:.08em; white-space:nowrap; overflow:hidden; max-width:0; animation:typeRight .65s cubic-bezier(.22,1,.36,1) forwards, glideCorner .58s cubic-bezier(.2,0,.2,1) 1.22s forwards; }
     @keyframes typeRight { from{max-width:0} to{max-width:95vw} }
-    @keyframes slideUp { from{transform:translateY(0);opacity:1} to{transform:translateY(-48vh) scale(.55);opacity:0} }
-    @keyframes splashFade { to{opacity:0;visibility:hidden} }
+    @keyframes glideCorner { from{transform:translate(0,0) scale(1);opacity:1} to{transform:translate(-28vw,-44vh) scale(.32);opacity:.15} }
+    @keyframes splashOut { to{opacity:0;visibility:hidden} }
 
     .app-header { position:sticky; top:0; z-index:20; background:var(--navy); padding:12px 14px; border-bottom:1px solid rgba(255,255,255,.14); }
     .header-row { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
@@ -24,7 +23,8 @@
     .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid rgba(255,255,255,.7); background:rgba(255,255,255,.08); color:#fff; font-weight:700; cursor:pointer; }
     .fee-strip { background:#10213A; border-bottom:1px solid #1E3558; padding:8px 14px; font-size:.8rem; color:#CBD5E1; }
     .toolbar-wrap { background:#0E1728; border-bottom:1px solid var(--line); padding:10px 14px; }
-    .toolbar { max-width:780px; margin:0 auto; display:flex; gap:8px; overflow-x:auto; }
+    .toolbar { max-width:780px; margin:0 auto; display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; }
+    .toolbar::-webkit-scrollbar { display:none; }
     .chip { flex:0 0 auto; border:1.5px solid #3B82F6; color:#E2E8F0; background:var(--card); border-radius:999px; padding:7px 14px; font-size:.84rem; font-weight:600; cursor:pointer; white-space:nowrap; }
     .chip.active { background:#2563EB; color:#fff; }
     .list-wrap { max-width:780px; margin:0 auto; }
@@ -112,37 +112,98 @@
   </div>
 
   <script>
-    const lots=[
-      {id:1,type:'owner',badge:'Bireysel satıcı',plate:'35 CAR 01',title:'Honda City 1.5 i-VTEC Executive',year:2024,km:'22.429 KM',fuel:'Benzin',gear:'Otomatik',city:'İzmir',end:'28 Aralık, 14:15',price:1234000,img:'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=70'},
-      {id:2,type:'owner',badge:'Bireysel satıcı',plate:'34 CAR 02',title:'TOGG T10X V2 RWD Uzun Menzil',year:2024,km:'22.027 KM',fuel:'Elektrik',gear:'Otomatik',city:'İstanbul',end:'28 Aralık, 14:15',price:1919000,img:'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=70'},
-      {id:3,type:'corp',badge:'Firmaya kayıtlı',plate:'34 CAR 03',title:'Volkswagen Passat 1.5 TSI ACT',year:2021,km:'52.466 KM',fuel:'Benzin',gear:'Otomatik',city:'İstanbul',end:'28 Aralık, 14:16',price:1664000,img:'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=70'},
-      {id:4,type:'corp',badge:'Firmaya kayıtlı',plate:'06 CAR 04',title:'Cupra Formentor 1.5 eTSI Mhev',year:2025,km:'25.600 KM',fuel:'Benzin',gear:'Otomatik',city:'Ankara',end:'28 Aralık, 14:17',price:2469000,img:'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=70'}
-    ];
-    let favs=new Set([1]),filter='all',sortAsc=false,query='',verified=false;
-    const $=id=>document.getElementById(id);
-    const toast=m=>{const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(toast._t);toast._t=setTimeout(()=>t.style.display='none',2000);};
-    function render(){
-      const q=query.trim().toLowerCase();
-      const rows=lots.filter(l=>(filter==='all'||(filter==='fav'?favs.has(l.id):l.type===filter))&&(!q||`${l.title} ${l.city} ${l.plate}`.toLowerCase().includes(q))).sort((a,b)=>sortAsc?a.price-b.price:b.price-a.price);
-      $('lotCountText').textContent=`${rows.length} araç • Sabah 10:00`;
-      $('lotList').innerHTML=rows.map((l,i)=>`<article class="lot-card" data-id="${l.id}"><div class="thumb-box"><img src="${l.img}" alt="${l.title}" loading="lazy"><span class="badge ${l.type==='corp'?'corp':''}">${l.badge}</span><span class="plate-tag">${l.plate}</span></div><div><h3 class="lot-title">${l.title}</h3><div class="specs"><span>• ${l.year}</span><span>• ${l.km}</span><span>• ${l.fuel}</span><span>• ${l.gear}</span></div><div class="loc-row"><span>📍 ${l.city}</span><span>${i+1}. sırada ${favs.has(l.id)?'★':'☆'}</span></div></div><div class="lot-bottom"><div class="end-pill">Bitiş: <strong>${l.end}</strong></div><div class="price-val">${l.price.toLocaleString('tr-TR')} TL</div></div></article>`).join('')||'<div style="padding:24px;text-align:center;color:#94A3B8;">Araç bulunamadı.</div>';
-      document.querySelectorAll('.lot-card').forEach(c=>c.onclick=()=>{const id=+c.dataset.id;favs.has(id)?favs.delete(id):favs.add(id);render();});
-    }
-    function setLock(ok,text,color){verified=ok;$('addLotBtn').disabled=!ok;$('mVerifyBtn').classList.toggle('ok',ok);$('mVerifyBtn').textContent=ok?'✓ EİDS Doğrulandı (Kilit Açık)':'EİDS ile Doğrula (Kilit Aç)';$('mVerifyMsg').style.color=color||'#94A3B8';$('mVerifyMsg').textContent=text;}
-    function openModal(){setLock(false,'Doğrulama yapılmadan ilan eklenemez.');$('sellModal').classList.add('open');}
-    function closeModal(){$('sellModal').classList.remove('open');}
-    $('openSellBtn').onclick=openModal;$('openSellBottom').onclick=openModal;$('closeSellBtn').onclick=closeModal;
-    $('sellModal').onclick=e=>{if(e.target===$('sellModal'))closeModal();};
-    $('searchToggle').onclick=()=>{const s=$('searchBar');s.style.display=s.style.display==='none'?'block':'none';};
-    $('qInput').oninput=e=>{query=e.target.value;render();};
-    $('sortBtn').onclick=()=>{sortAsc=!sortAsc;render();toast(sortAsc?'Fiyat: Artan':'Fiyat: Azalan');};
-    document.querySelectorAll('.chip[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;render();});
-    ['mTckn','mPlate'].forEach(id=>$(id).oninput=()=>{if(verified)setLock(false,'Bilgi değişti, yeniden doğrula.');});
-    $('calcAutoBtn').onclick=()=>{const y=+$('mYear').value||2020,km=+$('mKm').value||90000;const sug=Math.max(350000,Math.round(((1350000-(2026-y)*65000-km*1.4)*.9)/1000)*1000);$('mPrice').value=sug;$('autoHint').textContent=`Önerilen Hemen Al: ${sug.toLocaleString('tr-TR')} TL`;};
-    $('mVerifyBtn').onclick=()=>{const tckn=$('mTckn').value.replace(/\D/g,''),plate=$('mPlate').value.replace(/\s+/g,'').toUpperCase();if(tckn.length!==11||plate.length<5)return setLock(false,'11 haneli TCKN ve geçerli plaka gir.','#F87171');setLock(true,'Onaylandı. Şimdi listeye ekleyebilirsin.','#4ADE80');};
-    $('addLotBtn').onclick=()=>{if(!verified)return;const title=$('mTitle').value.trim();if(!title)return setLock(true,'Araç adını yaz.','#F87171');const type=$('mType').value;lots.unshift({id:Date.now(),type,badge:type==='owner'?'Bireysel satıcı':'Firmaya kayıtlı',plate:($('mPlate').value||'06 CAR 99').toUpperCase(),title,year:+$('mYear').value||2022,km:`${(+$('mKm').value||65000).toLocaleString('tr-TR')} KM`,fuel:'Benzin',gear:'Otomatik',city:$('mCity').value.trim()||'Ankara',end:'Yarın, 10:00',price:+$('mPrice').value||950000,img:'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=70'});closeModal();render();toast('İlan eklendi');};
-    document.querySelectorAll('.b-btn[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.b-btn[data-tab]').forEach(x=>x.classList.remove('active'));b.classList.add('active');if(b.dataset.tab==='favs'){filter='fav';render();}else if(b.dataset.tab==='sessions'){filter='all';render();}else toast('Carmezat • EİDS Yetkili Üye');});
-    render();
+    (function () {
+      const lots = [
+        { id: 1, type: 'owner', badge: 'Bireysel satıcı', plate: '35 CAR 01', title: 'Honda City 1.5 i-VTEC Executive', year: 2024, km: '22.429 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'İzmir', end: '28 Aralık, 14:15', price: 1234000, img: 'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=70' },
+        { id: 2, type: 'owner', badge: 'Bireysel satıcı', plate: '34 CAR 02', title: 'TOGG T10X V2 RWD Uzun Menzil', year: 2024, km: '22.027 KM', fuel: 'Elektrik', gear: 'Otomatik', city: 'İstanbul', end: '28 Aralık, 14:15', price: 1919000, img: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=70' },
+        { id: 3, type: 'corp', badge: 'Firmaya kayıtlı', plate: '34 CAR 03', title: 'Volkswagen Passat 1.5 TSI ACT', year: 2021, km: '52.466 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'İstanbul', end: '28 Aralık, 14:16', price: 1664000, img: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=70' },
+        { id: 4, type: 'corp', badge: 'Firmaya kayıtlı', plate: '06 CAR 04', title: 'Cupra Formentor 1.5 eTSI Mhev', year: 2025, km: '25.600 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'Ankara', end: '28 Aralık, 14:17', price: 2469000, img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=70' }
+      ];
+      let favs = new Set([1]), filter = 'all', sortAsc = false, query = '', verified = false;
+      const $ = id => document.getElementById(id);
+      let toastTimer = null;
+      const toast = m => { const t = $('toast'); t.textContent = m; t.style.display = 'block'; clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2000); };
+
+      function render() {
+        const q = query.trim().toLowerCase();
+        const rows = lots
+          .filter(l => (filter === 'all' || (filter === 'fav' ? favs.has(l.id) : l.type === filter)))
+          .filter(l => !q || `${l.title} ${l.city} ${l.plate}`.toLowerCase().includes(q))
+          .sort((a, b) => sortAsc ? a.price - b.price : b.price - a.price);
+
+        $('lotCountText').textContent = `${rows.length} araç • Sabah 10:00`;
+        $('lotList').innerHTML = rows.map((l, i) => `
+          <article class="lot-card" data-id="${l.id}">
+            <div class="thumb-box"><img src="${l.img}" alt="${l.title}" loading="lazy"><span class="badge ${l.type === 'corp' ? 'corp' : ''}">${l.badge}</span><span class="plate-tag">${l.plate}</span></div>
+            <div><h3 class="lot-title">${l.title}</h3><div class="specs"><span>• ${l.year}</span><span>• ${l.km}</span><span>• ${l.fuel}</span><span>• ${l.gear}</span></div><div class="loc-row"><span>📍 ${l.city}</span><span>${i + 1}. sırada ${favs.has(l.id) ? '★' : '☆'}</span></div></div>
+            <div class="lot-bottom"><div class="end-pill">Bitiş: <strong>${l.end}</strong></div><div class="price-val">${l.price.toLocaleString('tr-TR')} TL</div></div>
+          </article>
+        `).join('') || '<div style="padding:24px;text-align:center;color:#94A3B8;">Araç bulunamadı.</div>';
+
+        document.querySelectorAll('.lot-card').forEach(c => c.onclick = () => { const id = +c.dataset.id; favs.has(id) ? favs.delete(id) : favs.add(id); render(); });
+      }
+
+      function setLock(ok, text, color) {
+        verified = ok;
+        $('addLotBtn').disabled = !ok;
+        $('mVerifyBtn').classList.toggle('ok', ok);
+        $('mVerifyBtn').textContent = ok ? '✓ EİDS Doğrulandı (Kilit Açık)' : 'EİDS ile Doğrula (Kilit Aç)';
+        $('mVerifyMsg').style.color = color || '#94A3B8';
+        $('mVerifyMsg').textContent = text;
+      }
+
+      function openModal() { setLock(false, 'Doğrulama yapılmadan ilan eklenemez.'); $('sellModal').classList.add('open'); }
+      function closeModal() { $('sellModal').classList.remove('open'); }
+
+      $('openSellBtn').onclick = openModal;
+      $('openSellBottom').onclick = openModal;
+      $('closeSellBtn').onclick = closeModal;
+      $('sellModal').onclick = e => { if (e.target === $('sellModal')) closeModal(); };
+      $('searchToggle').onclick = () => { const s = $('searchBar'); s.style.display = s.style.display === 'none' ? 'block' : 'none'; };
+      $('qInput').oninput = e => { query = e.target.value; render(); };
+      $('sortBtn').onclick = () => { sortAsc = !sortAsc; render(); toast(sortAsc ? 'Fiyat: Artan' : 'Fiyat: Azalan'); };
+      document.querySelectorAll('.chip[data-filter]').forEach(b => b.onclick = () => { document.querySelectorAll('.chip[data-filter]').forEach(x => x.classList.remove('active')); b.classList.add('active'); filter = b.dataset.filter; render(); });
+      ['mTckn', 'mPlate'].forEach(id => $(id).oninput = () => { if (verified) setLock(false, 'Bilgi değişti, yeniden doğrula.'); });
+
+      $('calcAutoBtn').onclick = () => {
+        const y = +$('mYear').value || 2020, km = +$('mKm').value || 90000;
+        const sug = Math.max(350000, Math.round(((1350000 - (2026 - y) * 65000 - km * 1.4) * .9) / 1000) * 1000);
+        $('mPrice').value = sug;
+        $('autoHint').textContent = `Önerilen Hemen Al: ${sug.toLocaleString('tr-TR')} TL`;
+      };
+
+      $('mVerifyBtn').onclick = () => {
+        const tckn = $('mTckn').value.replace(/\D/g, ''), plate = $('mPlate').value.replace(/\s+/g, '').toUpperCase();
+        if (tckn.length !== 11 || plate.length < 5) return setLock(false, '11 haneli TCKN ve geçerli plaka gir.', '#F87171');
+        setLock(true, 'Onaylandı. Şimdi listeye ekleyebilirsin.', '#4ADE80');
+      };
+
+      $('addLotBtn').onclick = () => {
+        if (!verified) return;
+        const title = $('mTitle').value.trim();
+        if (!title) return setLock(true, 'Araç adını yaz.', '#F87171');
+        const type = $('mType').value;
+        lots.unshift({
+          id: Date.now(), type, badge: type === 'owner' ? 'Bireysel satıcı' : 'Firmaya kayıtlı',
+          plate: ($('mPlate').value || '06 CAR 99').replace(/\s+/g, '').toUpperCase(), title,
+          year: +$('mYear').value || 2022, km: `${(+$('mKm').value || 65000).toLocaleString('tr-TR')} KM`,
+          fuel: 'Benzin', gear: 'Otomatik', city: $('mCity').value.trim() || 'Ankara',
+          end: 'Yarın, 10:00', price: +$('mPrice').value || 950000,
+          img: 'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=70'
+        });
+        closeModal(); render(); toast('İlan eklendi');
+      };
+
+      document.querySelectorAll('.b-btn[data-tab]').forEach(b => b.onclick = () => {
+        document.querySelectorAll('.b-btn[data-tab]').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        if (b.dataset.tab === 'favs') { filter = 'fav'; render(); }
+        else if (b.dataset.tab === 'sessions') { filter = 'all'; render(); }
+        else toast('Carmezat • EİDS Yetkili Üye');
+      });
+
+      render();
+    })();
   </script>
 </body>
 </html>
