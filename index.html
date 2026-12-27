@@ -6,112 +6,34 @@
   <title>CARMEZAT — Bireysel &amp; İhale</title>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --navy: #0A3D7A;
-      --bg: #0B1220;
-      --card: #111B2E;
-      --ink: #F1F5F9;
-      --muted: #94A3B8;
-      --line: #1E2E4A;
-      --gold: #E3A024;
-      --green: #2E7D32;
-    }
-    * { box-sizing: border-box; min-width: 0; }
-    html, body {
-      margin: 0;
-      max-width: 100%;
-      overflow-x: hidden;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: 'Inter', sans-serif;
-      padding-bottom: 86px;
-    }
+    :root { --navy:#0A3D7A; --bg:#0B1220; --card:#111B2E; --ink:#F1F5F9; --muted:#94A3B8; --line:#1E2E4A; --gold:#E3A024; --green:#2E7D32; }
+    * { box-sizing:border-box; min-width:0; }
+    html,body { margin:0; max-width:100%; overflow-x:hidden; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; padding-bottom:84px; }
 
-    /* Açılış Perdesi (Splash -> Sol Üst Logo) */
-    .splash-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: radial-gradient(circle at 50% 45%, #13284A 0%, #070C16 75%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: opacity 0.35s ease, visibility 0.35s ease;
-    }
-    .splash-overlay.done {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
-    .splash-word {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
-      font-size: clamp(2rem, 8.5vw, 3.4rem);
-      letter-spacing: 0.08em;
-      white-space: nowrap;
-      overflow: hidden;
-      max-width: 0;
-      transform: translate(0, 0) scale(1);
-      transform-origin: left center;
-      animation:
-        wipeRight 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards,
-        flyTopLeft 0.52s cubic-bezier(0.2, 0.85, 0.25, 1) 1.05s forwards;
-    }
-    .splash-word .c-gold { color: var(--gold); }
-    .splash-word .c-red { color: #FF6B6B; }
+    /* Ortada soldan sağa yaz -> yukarı çık */
+    .splash { position:fixed; inset:0; z-index:90; background:#070C16; display:flex; align-items:center; justify-content:center; pointer-events:none; animation:splashFade .35s ease 1.15s forwards; }
+    .splash-text { font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.2rem,9vw,3.4rem); letter-spacing:.08em; white-space:nowrap; overflow:hidden; max-width:0; animation:typeRight .45s ease-out forwards, slideUp .55s cubic-bezier(.22,1,.36,1) .55s forwards; }
+    @keyframes typeRight { from{max-width:0} to{max-width:95vw} }
+    @keyframes slideUp { from{transform:translateY(0);opacity:1} to{transform:translateY(-48vh) scale(.55);opacity:0} }
+    @keyframes splashFade { to{opacity:0;visibility:hidden} }
 
-    @keyframes wipeRight {
-      from { max-width: 0; opacity: 0.3; }
-      to { max-width: 92vw; opacity: 1; }
-    }
-    @keyframes flyTopLeft {
-      from { transform: translate(0, 0) scale(1); opacity: 1; }
-      to { transform: translate(-34vw, -43vh) scale(0.34); opacity: 0.15; }
-    }
-
-    .app-shell {
-      opacity: 0;
-      transform: translateY(8px);
-      transition: opacity 0.4s ease, transform 0.4s ease;
-    }
-    .app-shell.ready {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .app-header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: var(--navy);
-      padding: 12px 14px;
-      border-bottom: 1px solid rgba(255,255,255,0.14);
-    }
-    .header-row {
-      max-width: 780px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-    .header-left {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .corner-brand {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
-      font-size: 0.92rem;
-      letter-spacing: 0.04em;
-      white-space: nowrap;
-    }
-    .brand-title { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.96rem; text-align: center; }
-    .brand-sub { font-size: 0.73rem; opacity: 0.92; text-align: center; margin-top: 2px; }
-    .icon-btn {
-      width: 34px;
-      height: 34px;
-      border-radius: 999px;
-      border: 1.5px solid rgba(255,255,255,0.7);
-      background: rgba(255,255,
+    .app-header { position:sticky; top:0; z-index:20; background:var(--navy); padding:12px 14px; border-bottom:1px solid rgba(255,255,255,.14); }
+    .header-row { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
+    .brand { font-family:'Montserrat',sans-serif; font-weight:800; font-size:.98rem; text-align:center; }
+    .sub { font-size:.74rem; opacity:.9; text-align:center; margin-top:2px; }
+    .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid rgba(255,255,255,.7); background:rgba(255,255,255,.08); color:#fff; font-weight:700; cursor:pointer; }
+    .fee-strip { background:#10213A; border-bottom:1px solid #1E3558; padding:8px 14px; font-size:.8rem; color:#CBD5E1; }
+    .toolbar-wrap { background:#0E1728; border-bottom:1px solid var(--line); padding:10px 14px; }
+    .toolbar { max-width:780px; margin:0 auto; display:flex; gap:8px; overflow-x:auto; }
+    .chip { flex:0 0 auto; border:1.5px solid #3B82F6; color:#E2E8F0; background:var(--card); border-radius:999px; padding:7px 14px; font-size:.84rem; font-weight:600; cursor:pointer; white-space:nowrap; }
+    .chip.active { background:#2563EB; color:#fff; }
+    .list-wrap { max-width:780px; margin:0 auto; }
+    .lot-card { background:var(--card); border-bottom:1px solid var(--line); padding:12px 14px; display:grid; grid-template-columns:120px 1fr; gap:12px; cursor:pointer; }
+    .thumb-box { position:relative; border-radius:6px; overflow:hidden; height:92px; background:#1E293B; }
+    .thumb-box img { width:100%; height:100%; object-fit:cover; display:block; }
+    .badge { position:absolute; top:6px; left:6px; color:#fff; font-size:.68rem; font-weight:700; padding:2px 6px; border-radius:4px; background:var(--green); }
+    .badge.corp { background:#2563EB; }
+    .plate-tag { position:absolute; bottom:5px; left:50%; transform:translateX(-50%); background:rgba(11,18,32,.92); color:#FACC15; font-size:.64rem; font-weight:800; padding:1px 6px; border-radius:3px; white-space:nowrap; }
+    .lot-title { margin:0 0 4px; font-size:.95rem; font-weight:700; color:#F8FAFC; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .specs { font-size:.8rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:4px 10px; }
+    .loc-row { margin-top:6px; display:flex; justify-
