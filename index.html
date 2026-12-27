@@ -1,363 +1,286 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CARMEZAT — Vasıta İlan &amp; Sabah 10 İhalesi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-      :root {
-        --bg: #F1F5F9; --surface: #FFFFFF; --ink: #0F172A; --muted: #64748B;
-        --line: #E2E8F0; --gold: #E3A024; --red: #CF3B36; --dark: #1E293B;
-      }
-      html, body { max-width: 100%; overflow-x: hidden; box-sizing: border-box; margin: 0; background: var(--bg); font-family: 'Inter', sans-serif; color: var(--ink); padding-bottom: 5.5rem; }
-      *, *::before, *::after { box-sizing: inherit; min-width: 0; }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CARMEZAT — Bireysel &amp; Kurumsal İhale</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0B4F9C;
+      --navy-dark: #083B76;
+      --bg: #F3F5F8;
+      --card: #FFFFFF;
+      --ink: #1E293B;
+      --muted: #64748B;
+      --line: #E2E8F0;
+      --gold: #E3A024;
+      --red: #CF3B36;
+      --green: #3E8E3E;
+      --soft-orange: #FFF2E8;
+    }
+    html, body { max-width: 100%; overflow-x: hidden; box-sizing: border-box; margin: 0; background: var(--bg); font-family: 'Inter', sans-serif; color: var(--ink); padding-bottom: 74px; }
+    *, *::before, *::after { box-sizing: inherit; min-width: 0; }
 
-      .top-ticker { background: var(--ink); color: #E2E8F0; font-size: 0.78rem; padding: 0.5rem 0.9rem; display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; justify-content: space-between; align-items: center; }
-      .badge-live { background: rgba(207,59,54,0.22); border: 1px solid rgba(207,59,54,0.55); color: #FCA5A5; padding: 0.1rem 0.45rem; border-radius: 999px; font-weight: 700; font-size: 0.7rem; }
+    /* Üst Lacivert Bant */
+    .app-header { background: var(--navy); color: #FFF; padding: 12px 14px; position: sticky; top: 0; z-index: 30; }
+    .header-row { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .brand-title { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.05rem; letter-spacing: 0.02em; display: flex; align-items: center; gap: 8px; }
+    .brand-sub { font-size: 0.76rem; opacity: 0.9; margin-top: 2px; }
+    .icon-btn { width: 34px; height: 34px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.65); background: transparent; color: #FFF; font-weight: 700; cursor: pointer; display: grid; place-items: center; flex: 0 0 auto; }
 
-      .site-header { background: var(--surface); border-bottom: 1px solid var(--line); padding: 0.7rem 0.9rem; display: flex; flex-direction: column; gap: 0.55rem; }
-      .header-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
-      .logo { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; letter-spacing: 0.04em; }
-      .site-nav { display: flex; gap: 0.45rem; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
-      .site-nav::-webkit-scrollbar { display: none; }
-      .nav-btn { flex: 0 0 auto; white-space: nowrap; border: 1px solid var(--line); background: #F8FAFC; color: var(--dark); padding: 0.45rem 0.75rem; border-radius: 8px; font-weight: 600; font-size: 0.82rem; cursor: pointer; }
-      .nav-btn.active { background: var(--ink); color: #FFF; border-color: var(--ink); }
+    /* Hizmet Bedeli Bilgi Şeridi */
+    .fee-strip { background: #EBF2FA; border-bottom: 1px solid #D5E3F3; padding: 8px 14px; font-size: 0.8rem; color: #1E3A5F; }
+    .fee-inner { max-width: 780px; margin: 0 auto; display: flex; align-items: center; gap: 8px; }
+    .info-q { width: 18px; height: 18px; border-radius: 999px; border: 1.5px solid var(--navy); color: var(--navy); font-size: 0.72rem; font-weight: 800; display: grid; place-items: center; flex: 0 0 auto; }
 
-      .shell { max-width: 1120px; margin: 0.9rem auto 1.5rem; padding: 0 0.75rem; display: grid; grid-template-columns: 1.65fr 0.95fr; gap: 1rem; }
-      .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+    /* Filtre Hapları */
+    .toolbar-wrap { background: #FFF; border-bottom: 1px solid var(--line); padding: 10px 14px; }
+    .toolbar { max-width: 780px; margin: 0 auto; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+    .toolbar::-webkit-scrollbar { display: none; }
+    .chip { flex: 0 0 auto; border: 1.5px solid var(--navy); color: var(--navy); background: #FFF; border-radius: 999px; padding: 7px 14px; font-size: 0.86rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+    .chip.active { background: var(--navy); color: #FFF; }
 
-      .step-bar { display: flex; gap: 0.4rem; margin-bottom: 0.9rem; font-size: 0.76rem; }
-      .step-pill { flex: 1; text-align: center; padding: 0.45rem 0.35rem; border-radius: 8px; border: 1px solid var(--line); background: #F8FAFC; color: var(--muted); font-weight: 600; }
-      .step-pill.done { background: #ECFDF5; border-color: #10B981; color: #065F46; }
+    /* Liste & Kartlar */
+    .list-wrap { max-width: 780px; margin: 0 auto; }
+    .lot-card { background: #FFF; border-bottom: 1px solid var(--line); padding: 12px 14px; display: grid; grid-template-columns: 124px 1fr; gap: 12px; cursor: pointer; }
+    .lot-card:hover { background: #FAFBFD; }
+    .thumb-box { position: relative; border-radius: 6px; overflow: hidden; height: 96px; background: #E2E8F0; }
+    .thumb-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .badge-owner { position: absolute; top: 6px; left: 6px; background: var(--green); color: #FFF; font-size: 0.68rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; }
+    .badge-corp { position: absolute; top: 6px; left: 6px; background: #3B82F6; color: #FFF; font-size: 0.68rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; }
+    .plate-tag { position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); background: rgba(15,23,42,0.88); color: #FACC15; font-size: 0.65rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; letter-spacing: 0.04em; white-space: nowrap; }
 
-      .section-box { background: #F8FAFC; border: 1px solid var(--line); border-radius: 10px; padding: 0.95rem; margin-bottom: 0.9rem; }
-      .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.65rem; }
-      .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.65rem; }
-      label { display: block; font-size: 0.76rem; font-weight: 600; color: #334155; margin-bottom: 0.3rem; }
-      input, select { width: 100%; padding: 0.65rem 0.72rem; border: 1px solid #CBD5E1; border-radius: 8px; background: #FFF; font-size: 0.9rem; color: var(--ink); }
+    .lot-title { font-size: 0.98rem; font-weight: 700; color: #1E293B; margin: 0 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .specs { font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 10px; }
+    .dot::before { content: "• "; color: var(--gold); font-weight: 700; }
+    .loc-row { margin-top: 6px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; color: #475569; }
+    .lot-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 2px; }
+    .end-pill { background: var(--soft-orange); color: #64748B; font-size: 0.8rem; padding: 5px 9px; border-radius: 6px; }
+    .end-pill strong { color: #EA580C; font-weight: 600; }
+    .price-val { color: var(--navy); font-weight: 800; font-size: 1.06rem; }
 
-      .btn-dark { background: var(--dark); color: #FFF; border: none; border-radius: 8px; padding: 0.68rem 1rem; font-weight: 700; cursor: pointer; font-size: 0.88rem; }
-      .btn-gold { background: var(--gold); color: #FFF; border: none; border-radius: 8px; padding: 0.72rem 1rem; font-weight: 700; cursor: pointer; font-size: 0.88rem; }
-      .btn-red { width: 100%; background: var(--red); color: #FFF; border: none; border-radius: 10px; padding: 0.9rem 1rem; font-weight: 800; font-size: 0.96rem; cursor: pointer; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; }
+    /* Alt Sabit Menü */
+    .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: #FFF; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, 1fr); padding: 6px 0 8px; z-index: 30; }
+    .b-btn { border: none; background: transparent; color: #64748B; font-size: 0.72rem; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; }
+    .b-btn.active { color: var(--navy); }
+    .b-ico { font-size: 1.15rem; line-height: 1; }
 
-      .parts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.45rem; }
-      .part-row { display: flex; justify-content: space-between; align-items: center; gap: 0.4rem; background: #FFF; border: 1px solid var(--line); border-radius: 8px; padding: 0.42rem 0.55rem; font-size: 0.78rem; }
-      .part-row select { width: auto; padding: 0.25rem 0.35rem; font-size: 0.75rem; }
-
-      .photo-thumbs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.45rem; margin-top: 0.6rem; }
-      .photo-thumbs img { width: 100%; height: 68px; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); }
-
-      .summary-sticky { position: sticky; top: 0.9rem; display: flex; flex-direction: column; gap: 0.85rem; }
-      .price-big { font-family: 'Montserrat', sans-serif; font-size: 1.65rem; font-weight: 800; color: var(--red); }
-      .meta-row { display: flex; justify-content: space-between; font-size: 0.84rem; padding: 0.48rem 0; border-bottom: 1px dashed var(--line); }
-      .meta-row:last-child { border-bottom: none; }
-      .sample-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
-      .car-tile { border: 1px solid var(--line); border-radius: 10px; padding: 0.85rem; background: #F8FAFC; }
-
-      @media (max-width: 860px) {
-        .shell { grid-template-columns: 1fr; }
-        .summary-sticky { position: static; }
-      }
-      @media (max-width: 640px) {
-        .grid-2, .grid-3, .parts-grid, .sample-grid { grid-template-columns: 1fr; }
-      }
-    </style>
+    /* Modal (İlan Ver / EİDS) */
+    .modal-bg { position: fixed; inset: 0; background: rgba(15,23,42,0.55); display: none; align-items: flex-end; justify-content: center; z-index: 50; }
+    .modal-bg.open { display: flex; }
+    .modal-sheet { background: #FFF; width: 100%; max-width: 640px; border-radius: 16px 16px 0 0; padding: 16px; max-height: 88vh; overflow-y: auto; }
+    .m-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+    input, select { width: 100%; padding: 9px 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 0.9rem; }
+    .btn-primary { width: 100%; background: var(--navy); color: #FFF; border: none; border-radius: 10px; padding: 11px; font-weight: 700; cursor: pointer; }
+    .btn-gold { width: 100%; background: var(--gold); color: #FFF; border: none; border-radius: 10px; padding: 10px; font-weight: 700; cursor: pointer; margin-top: 8px; }
+  </style>
 </head>
 <body>
-    <div class="top-ticker">
-        <div><span class="badge-live">GÜNLÜK İHALE</span> 10:00 seansı: <strong id="countdown">--:--:--</strong></div>
-        <div>Sabit Yayın: <strong>2.000 TL + KDV (2.400 TL)</strong></div>
+  <header class="app-header">
+    <div class="header-row">
+      <button type="button" class="icon-btn" id="openSellBtn" title="İlan Ver">+</button>
+      <div style="text-align:center;">
+        <div class="brand-title"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span> • Bireysel &amp; İhale</div>
+        <div class="brand-sub" id="lotCountText">4 araç • Sabah 10:00 seansı</div>
+      </div>
+      <button type="button" class="icon-btn" id="searchToggle" title="Ara">🔍</button>
     </div>
-
-    <header class="site-header">
-        <div class="header-top">
-            <div class="logo"><span style="color: var(--gold);">CAR</span><span style="color: var(--red);">MEZAT</span></div>
-            <span style="font-size:0.74rem; color:var(--muted); font-weight:600;">EİDS Doğrulamalı</span>
-        </div>
-        <nav class="site-nav">
-            <button type="button" class="nav-btn active" data-view="formView">İlan &amp; Fiyatlama</button>
-            <button type="button" class="nav-btn" data-view="auctionView">Canlı İhaleler (2)</button>
-            <button type="button" class="nav-btn" data-view="buyNowView">Hemen Al (2)</button>
-        </nav>
-    </header>
-
-    <div class="shell">
-        <main id="formView" class="card">
-            <div class="step-bar">
-                <div class="step-pill" id="step1">1 · EİDS</div>
-                <div class="step-pill" id="step2">2 · Teknik &amp; 13 Parça</div>
-                <div class="step-pill" id="step3">3 · Ödeme</div>
-            </div>
-
-            <section class="section-box">
-                <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.65rem;">
-                    <strong style="font-size:0.92rem;">EİDS Yetki &amp; Sahiplik Doğrulama</strong>
-                    <span id="eidsPill" style="font-size:0.72rem; padding:0.15rem 0.55rem; border-radius:999px; background:#FEF3C7; color:#92400E; font-weight:700;">Bekliyor</span>
-                </div>
-                <div class="grid-2">
-                    <div>
-                        <label for="tcknInput">T.C. Kimlik No</label>
-                        <input type="text" id="tcknInput" maxlength="11" inputmode="numeric" placeholder="11 haneli TCKN">
-                    </div>
-                    <div>
-                        <label for="plateInput">Araç Plakası</label>
-                        <input type="text" id="plateInput" placeholder="Örn: 06ABC123">
-                    </div>
-                </div>
-                <button type="button" id="verifyBtn" class="btn-dark" style="margin-top:0.7rem;">EİDS ile Doğrula</button>
-                <p id="verifyStatus" style="font-size:0.82rem; margin:0.45rem 0 0; display:none;"></p>
-            </section>
-
-            <form id="carForm">
-                <section class="section-box">
-                    <strong style="display:block; font-size:0.92rem; margin-bottom:0.65rem;">Vasıta Teknik Bilgileri</strong>
-                    <div class="grid-2" style="margin-bottom:0.65rem;">
-                        <div>
-                            <label for="brandInput">Marka</label>
-                            <select id="brandInput">
-                                <option value="">Seçiniz</option>
-                                <option value="Hyundai">Hyundai</option>
-                                <option value="Fiat">Fiat</option>
-                                <option value="Renault">Renault</option>
-                                <option value="Opel">Opel</option>
-                                <option value="Kia">Kia</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label for="modelInput">Model / Paket</label>
-                            <select id="modelInput">
-                                <option value="">Seçiniz</option>
-                                <option value="Getz 1.4">Getz 1.4</option>
-                                <option value="Egea 1.6">Egea 1.6</option>
-                                <option value="Clio 1.0 TCe">Clio 1.0 TCe</option>
-                                <option value="Corsa 1.2">Corsa 1.2</option>
-                                <option value="Picanto 1.25">Picanto 1.25</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="grid-3">
-                        <div>
-                            <label for="yearInput">Model Yılı</label>
-                            <input type="number" id="yearInput" placeholder="2018">
-                        </div>
-                        <div>
-                            <label for="kmInput">Kilometre</label>
-                            <input type="number" id="kmInput" placeholder="115000">
-                        </div>
-                        <div>
-                            <label for="damageInput">Genel Beyan</label>
-                            <select id="damageInput">
-                                <option value="hatasız">Hatasız / Boyasız</option>
-                                <option value="boyalı">Lokal / Parça Boyalı</option>
-                                <option value="değişenli">Değişenli / Tramerli</option>
-                            </select>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="section-box">
-                    <strong style="display:block; font-size:0.92rem; margin-bottom:0.65rem;">13-Parça Ekspertiz Beyanı</strong>
-                    <div class="parts-grid" id="partsGrid"></div>
-                </section>
-
-                <section class="section-box">
-                    <label for="photoInput">Araç Fotoğrafları (En fazla 8 adet, önizlemeli)</label>
-                    <input type="file" id="photoInput" accept="image/*" multiple>
-                    <div class="photo-thumbs" id="photoThumbs"></div>
-                </section>
-
-                <div id="smartPricingBox" class="section-box" style="background:#FFFBEB; border-color:#F59E0B; display:none;">
-                    <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:0.5rem;">
-                        <div>
-                            <strong style="color:#92400E;">Akıllı “Hemen Al” Önerisi</strong>
-                            <div style="font-size:0.8rem; color:#B45309;">Sabah 10:00 ihalesi için nakit hedefi</div>
-                        </div>
-                        <div id="suggestedPrice" class="price-big">--- TL</div>
-                    </div>
-                    <div class="grid-2" style="margin-top:0.75rem;">
-                        <button type="button" id="acceptSuggested" class="btn-gold">Önerilen Fiyatı Onayla</button>
-                        <button type="button" id="manualPriceToggle" class="nav-btn" style="background:#FFF;">Manuel Fiyat Gir</button>
-                    </div>
-                    <div id="manualPriceBox" style="display:none; margin-top:0.65rem;">
-                        <label for="manualPrice">Kendi Hemen Al Fiyatın (TL)</label>
-                        <input type="number" id="manualPrice" placeholder="Örn: 790000">
-                    </div>
-                </div>
-
-                <button type="submit" class="btn-red">
-                    <span>2.000 TL + KDV Öde ve İlanı Yayına Al</span>
-                    <span style="font-size:0.8rem; font-weight:500;">(KDV Dahil 2.400 TL)</span>
-                </button>
-            </form>
-        </main>
-
-        <section id="auctionView" class="card" style="display:none;">
-            <h2 style="margin-top:0; font-family:'Montserrat',sans-serif;">Sabah 10:00 Canlı İhale Havuzu</h2>
-            <div class="sample-grid">
-                <div class="car-tile"><strong>2019 Fiat Egea 1.6</strong><div style="color:var(--muted);font-size:0.84rem;">108.000 km • Ankara</div><div style="color:var(--red);font-weight:800;margin-top:0.4rem;">715.000 TL</div></div>
-                <div class="car-tile"><strong>2021 Renault Clio 1.0</strong><div style="color:var(--muted);font-size:0.84rem;">64.000 km • İstanbul</div><div style="color:var(--red);font-weight:800;margin-top:0.4rem;">840.000 TL</div></div>
-            </div>
-        </section>
-
-        <section id="buyNowView" class="card" style="display:none;">
-            <h2 style="margin-top:0; font-family:'Montserrat',sans-serif;">Hemen Al İlanları</h2>
-            <div class="sample-grid">
-                <div class="car-tile"><strong>2015 Opel Corsa 1.2</strong><div style="color:var(--muted);font-size:0.84rem;">132.000 km • Sincan</div><div style="color:var(--gold);font-weight:800;margin-top:0.4rem;">560.000 TL</div></div>
-                <div class="car-tile"><strong>2018 Kia Picanto 1.25</strong><div style="color:var(--muted);font-size:0.84rem;">79.000 km • Çankaya</div><div style="color:var(--gold);font-weight:800;margin-top:0.4rem;">645.000 TL</div></div>
-            </div>
-        </section>
-
-        <aside class="summary-sticky">
-            <div class="card">
-                <strong style="display:block; margin-bottom:0.45rem;">İlan Özeti</strong>
-                <div class="meta-row"><span>Plaka</span><strong id="sumPlate">—</strong></div>
-                <div class="meta-row"><span>Araç</span><strong id="sumCar">—</strong></div>
-                <div class="meta-row"><span>Boyalı/Değişen</span><strong id="sumParts">0 / 13</strong></div>
-                <div class="meta-row"><span>Hedef Fiyat</span><strong id="sumPrice" style="color:var(--red);">—</strong></div>
-                <div class="meta-row"><span>Yayın Bedeli</span><strong>2.400 TL (KDV Dahil)</strong></div>
-            </div>
-        </aside>
+    <div id="searchBar" style="display:none; max-width:780px; margin:8px auto 0;">
+      <input type="text" id="qInput" placeholder="Marka, model veya şehir ara...">
     </div>
+  </header>
 
-    <script>
-      document.addEventListener('DOMContentLoaded', () => {
-        const parts = [
-          'Ön Kaput', 'Tavan', 'Sol Ön Çamurluk', 'Sol Ön Kapı', 'Sol Arka Kapı',
-          'Sol Arka Çamurluk', 'Sağ Ön Çamurluk', 'Sağ Ön Kapı', 'Sağ Arka Kapı',
-          'Sağ Arka Çamurluk', 'Bagaj Kapağı', 'Ön Tampon', 'Arka Tampon'
-        ];
-        const partsGrid = document.getElementById('partsGrid');
-        parts.forEach((name, idx) => {
-          const row = document.createElement('div');
-          row.className = 'part-row';
-          row.innerHTML = `<span>${name}</span><select data-part="${idx}"><option value="ok">Orijinal</option><option value="boyali">Boyalı</option><option value="lokal">Lokal</option><option value="degisen">Değişen</option></select>`;
-          partsGrid.appendChild(row);
-        });
+  <div class="fee-strip">
+    <div class="fee-inner">
+      <span class="info-q">?</span>
+      <span>Satış ve yayın işlemlerinde <strong>2.000 TL + KDV (2.400 TL)</strong> sabit ilan bedeli ve EİDS doğrulaması uygulanır.</span>
+    </div>
+  </div>
 
-        const navBtns = document.querySelectorAll('.nav-btn[data-view]');
-        const views = ['formView', 'auctionView', 'buyNowView'];
-        navBtns.forEach(btn => {
-          btn.addEventListener('click', () => {
-            navBtns.forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            views.forEach(v => { document.getElementById(v).style.display = (v === btn.dataset.view) ? 'block' : 'none'; });
-          });
-        });
+  <div class="toolbar-wrap">
+    <div class="toolbar">
+      <button type="button" class="chip active" data-filter="all">☰ Tümü</button>
+      <button type="button" class="chip" data-filter="owner">Bireysel</button>
+      <button type="button" class="chip" data-filter="corp">Firmaya Kayıtlı</button>
+      <button type="button" class="chip" id="sortBtn">⇅ Fiyat</button>
+      <button type="button" class="chip" data-filter="fav">Favorilerim</button>
+    </div>
+  </div>
 
-        function updateCountdown() {
-          const now = new Date();
-          const target = new Date(now);
-          target.setHours(10, 0, 0, 0);
-          if (now >= target) target.setDate(target.getDate() + 1);
-          const diff = Math.max(0, target - now);
-          const h = String(Math.floor(diff / 3600000)).padStart(2, '0');
-          const m = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
-          const s = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
-          document.getElementById('countdown').textContent = `${h}:${m}:${s}`;
-        }
-        updateCountdown();
-        setInterval(updateCountdown, 1000);
+  <main class="list-wrap" id="lotList"></main>
 
-        const verifyBtn = document.getElementById('verifyBtn');
-        const verifyStatus = document.getElementById('verifyStatus');
-        const eidsPill = document.getElementById('eidsPill');
-        const step1 = document.getElementById('step1');
-        let eidsOk = false;
+  <nav class="bottom-nav">
+    <button type="button" class="b-btn active" data-tab="sessions"><span class="b-ico">🔨</span>Oturumlar</button>
+    <button type="button" class="b-btn" data-tab="favs"><span class="b-ico">★</span>Favorilerim</button>
+    <button type="button" class="b-btn" id="openSellBottom"><span class="b-ico">🚗</span>İlan Ver</button>
+    <button type="button" class="b-btn" data-tab="account"><span class="b-ico">👤</span>Hesabım</button>
+  </nav>
 
-        verifyBtn.addEventListener('click', () => {
-          const tckn = document.getElementById('tcknInput').value.replace(/\D/g, '');
-          const plate = document.getElementById('plateInput').value.trim().toUpperCase();
-          document.getElementById('sumPlate').textContent = plate || '—';
-          if (tckn.length !== 11 || !/^(0[1-9]|[1-7][0-9]|8[01])[A-Z]{1,3}\d{2,4}$/.test(plate)) {
-            eidsOk = false;
-            verifyStatus.style.display = 'block'; verifyStatus.style.color = '#DC2626';
-            verifyStatus.textContent = '11 haneli TCKN ve geçerli TR plaka girin.';
-            return;
-          }
-          eidsOk = true; step1.classList.add('done');
-          eidsPill.textContent = 'Onaylı'; eidsPill.style.background = '#DCFCE7'; eidsPill.style.color = '#166534';
-          verifyStatus.style.display = 'block'; verifyStatus.style.color = '#15803D';
-          verifyStatus.textContent = '✓ EİDS doğrulandı.';
-        });
+  <div class="modal-bg" id="sellModal">
+    <div class="modal-sheet">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <strong style="font-size:1rem;">EİDS İlan Girişi &amp; Hemen Al</strong>
+        <button type="button" id="closeSellBtn" style="border:none;background:none;font-size:1.2rem;cursor:pointer;">✕</button>
+      </div>
+      <div class="m-grid">
+        <input type="text" id="mTckn" maxlength="11" placeholder="TCKN (11 hane)">
+        <input type="text" id="mPlate" placeholder="Plaka (06ABC123)">
+      </div>
+      <div class="m-grid">
+        <input type="text" id="mTitle" placeholder="Araç (Örn: Hyundai Getz 1.4)">
+        <input type="text" id="mCity" placeholder="Şehir (Ankara)">
+      </div>
+      <div class="m-grid">
+        <input type="number" id="mYear" placeholder="Yıl (2019)">
+        <input type="number" id="mKm" placeholder="KM (110000)">
+      </div>
+      <div class="m-grid">
+        <select id="mType">
+          <option value="owner">Bireysel satıcı</option>
+          <option value="corp">Firmaya kayıtlı</option>
+        </select>
+        <input type="number" id="mPrice" placeholder="Fiyat (TL)">
+      </div>
+      <button type="button" class="btn-gold" id="calcAutoBtn">Akıllı Hemen Al Hesapla</button>
+      <div id="autoHint" style="font-size:0.82rem; color:#B45309; margin:6px 0;"></div>
+      <button type="button" class="btn-primary" id="addLotBtn">2.400 TL (KDV Dahil) Onayla &amp; Listeye Ekle</button>
+    </div>
+  </div>
 
-        const photoInput = document.getElementById('photoInput');
-        const photoThumbs = document.getElementById('photoThumbs');
-        photoInput.addEventListener('change', () => {
-          photoThumbs.innerHTML = '';
-          Array.from(photoInput.files).slice(0, 8).forEach(file => {
-            const img = document.createElement('img');
-            img.src = URL.createObjectURL(file);
-            photoThumbs.appendChild(img);
-          });
-        });
+  <script>
+    const initialLots = [
+      { id: 1, type: 'owner', badge: 'Bireysel satıcı', plate: '35 CAR 01', title: 'Honda City 1.5 i-VTEC Executive', year: 2024, km: '22.429 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'İzmir', rank: '1. sırada', end: '28 Aralık, 14:15', price: 1234000, img: 'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=70' },
+      { id: 2, type: 'owner', badge: 'Bireysel satıcı', plate: '34 CAR 02', title: 'TOGG T10X V2 RWD Uzun Menzil', year: 2024, km: '22.027 KM', fuel: 'Elektrik', gear: 'Otomatik', city: 'İstanbul', rank: '2. sırada', end: '28 Aralık, 14:15', price: 1919000, img: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=70' },
+      { id: 3, type: 'corp', badge: 'Firmaya kayıtlı', plate: '34 CAR 03', title: 'Volkswagen Passat 1.5 TSI ACT', year: 2021, km: '52.466 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'İstanbul', rank: '3. sırada', end: '28 Aralık, 14:16', price: 1664000, img: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=70' },
+      { id: 4, type: 'corp', badge: 'Firmaya kayıtlı', plate: '06 CAR 04', title: 'Cupra Formentor 1.5 eTSI Mhev', year: 2025, km: '25.600 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'Ankara', rank: '4. sırada', end: '28 Aralık, 14:17', price: 2469000, img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=70' }
+    ];
 
-        const brandInput = document.getElementById('brandInput');
-        const modelInput = document.getElementById('modelInput');
-        const yearInput = document.getElementById('yearInput');
-        const kmInput = document.getElementById('kmInput');
-        const damageInput = document.getElementById('damageInput');
-        const smartBox = document.getElementById('smartPricingBox');
-        const suggestedEl = document.getElementById('suggestedPrice');
-        const manualBox = document.getElementById('manualPriceBox');
-        const manualInput = document.getElementById('manualPrice');
-        const step2 = document.getElementById('step2');
-        let useSmart = true, currentSmart = 0;
+    let lots = [...initialLots];
+    let favs = new Set([1]);
+    let filter = 'all';
+    let sortAsc = false;
+    let query = '';
 
-        function countChangedParts() {
-          let changed = 0, penalty = 0;
-          partsGrid.querySelectorAll('select').forEach(sel => {
-            if (sel.value === 'lokal') { changed++; penalty += 8000; }
-            if (sel.value === 'boyali') { changed++; penalty += 15000; }
-            if (sel.value === 'degisen') { changed++; penalty += 28000; }
-          });
-          document.getElementById('sumParts').textContent = `${changed} / 13`;
-          return penalty;
-        }
+    const listEl = document.getElementById('lotList');
+    const countEl = document.getElementById('lotCountText');
 
-        function refreshSummary() {
-          document.getElementById('sumCar').textContent = [yearInput.value, brandInput.value, modelInput.value].filter(Boolean).join(' ') || '—';
-          document.getElementById('sumPrice').textContent = useSmart
-            ? (currentSmart ? currentSmart.toLocaleString('tr-TR') + ' TL' : '—')
-            : (manualInput.value ? Number(manualInput.value).toLocaleString('tr-TR') + ' TL' : '—');
-        }
+    function render() {
+      let rows = lots.filter(l => {
+        if (filter === 'owner' && l.type !== 'owner') return false;
+        if (filter === 'corp' && l.type !== 'corp') return false;
+        if (filter === 'fav' && !favs.has(l.id)) return false;
+        if (query && !`${l.title} ${l.city}`.toLowerCase().includes(query.toLowerCase())) return false;
+        return true;
+      });
+      rows.sort((a, b) => sortAsc ? a.price - b.price : b.price - a.price);
+      countEl.textContent = `${rows.length} araç • Sabah 10:00 seansı`;
 
-        function calc() {
-          const partPenalty = countChangedParts();
-          const year = parseInt(yearInput.value, 10);
-          const km = parseInt(kmInput.value, 10);
-          const dmg = damageInput.value;
-          if (year > 1990 && !Number.isNaN(km) && km >= 0) {
-            let base = 850000 - ((2026 - year) * 35000) - (km * 1.2) - partPenalty;
-            if (dmg === 'boyalı') base -= 25000;
-            if (dmg === 'değişenli') base -= 55000;
-            currentSmart = Math.max(350000, Math.round((base * 0.88) / 1000) * 1000);
-            suggestedEl.textContent = currentSmart.toLocaleString('tr-TR') + ' TL';
-            smartBox.style.display = 'block';
-            step2.classList.add('done');
-          } else {
-            smartBox.style.display = 'none'; currentSmart = 0;
-          }
-          refreshSummary();
-        }
+      listEl.innerHTML = rows.map((l, i) => `
+        <article class="lot-card" data-id="${l.id}">
+          <div class="thumb-box">
+            <img src="${l.img}" alt="${l.title}">
+            <span class="${l.type === 'owner' ? 'badge-owner' : 'badge-corp'}">${l.badge}</span>
+            <span class="plate-tag">${l.plate}</span>
+          </div>
+          <div>
+            <h3 class="lot-title">${l.title}</h3>
+            <div class="specs">
+              <span class="dot">${l.year}</span>
+              <span class="dot">${l.km}</span>
+              <span class="dot">${l.fuel}</span>
+              <span class="dot">${l.gear}</span>
+            </div>
+            <div class="loc-row">
+              <span>📍 ${l.city}</span>
+              <span>${i + 1}. sırada ${favs.has(l.id) ? '★' : '☆'}</span>
+            </div>
+          </div>
+          <div class="lot-bottom">
+            <div class="end-pill">Bitiş zamanı: <strong>${l.end}</strong></div>
+            <div class="price-val">${l.price.toLocaleString('tr-TR')} TL</div>
+          </div>
+        </article>
+      `).join('') || '<div style="padding:24px;text-align:center;color:#64748B;">Filtreye uygun araç bulunamadı.</div>';
 
-        [brandInput, modelInput, yearInput, kmInput, damageInput, manualInput, partsGrid].forEach(el => {
-          el.addEventListener('input', calc); el.addEventListener('change', calc);
-        });
-        document.getElementById('plateInput').addEventListener('input', (e) => {
-          document.getElementById('sumPlate').textContent = e.target.value.toUpperCase() || '—';
-        });
-        document.getElementById('acceptSuggested').addEventListener('click', () => { useSmart = true; manualBox.style.display = 'none'; refreshSummary(); });
-        document.getElementById('manualPriceToggle').addEventListener('click', () => { useSmart = false; manualBox.style.display = 'block'; refreshSummary(); });
-
-        document.getElementById('carForm').addEventListener('submit', (e) => {
-          e.preventDefault();
-          if (!eidsOk) { alert('Önce EİDS doğrulamasını tamamlayın.'); return; }
-          if (!brandInput.value || !yearInput.value) { alert('Marka ve model yılı zorunludur.'); return; }
-          document.getElementById('step3').classList.add('done');
-          alert(`Ödeme Özeti\nAraç: ${document.getElementById('sumCar').textContent}\nEkspertiz: ${document.getElementById('sumParts').textContent}\nHedef Fiyat: ${document.getElementById('sumPrice').textContent}\nYayın Bedeli: 2.000 TL + KDV (2.400 TL)`);
+      listEl.querySelectorAll('.lot-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const id = Number(card.dataset.id);
+          if (favs.has(id)) favs.delete(id); else favs.add(id);
+          render();
         });
       });
-    </script>
+    }
+
+    document.querySelectorAll('.chip[data-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.chip[data-filter]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        filter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    document.getElementById('sortBtn').addEventListener('click', () => { sortAsc = !sortAsc; render(); });
+    document.getElementById('searchToggle').addEventListener('click', () => {
+      const sb = document.getElementById('searchBar');
+      sb.style.display = sb.style.display === 'none' ? 'block' : 'none';
+    });
+    document.getElementById('qInput').addEventListener('input', e => { query = e.target.value; render(); });
+
+    const modal = document.getElementById('sellModal');
+    const openModal = () => modal.classList.add('open');
+    const closeModal = () => modal.classList.remove('open');
+    document.getElementById('openSellBtn').addEventListener('click', openModal);
+    document.getElementById('openSellBottom').addEventListener('click', openModal);
+    document.getElementById('closeSellBtn').addEventListener('click', closeModal);
+
+    document.getElementById('calcAutoBtn').addEventListener('click', () => {
+      const y = parseInt(document.getElementById('mYear').value, 10) || 2020;
+      const km = parseInt(document.getElementById('mKm').value, 10) || 90000;
+      const sug = Math.max(350000, Math.round(((1350000 - (2026 - y) * 65000 - km * 1.4) * 0.9) / 1000) * 1000);
+      document.getElementById('mPrice').value = sug;
+      document.getElementById('autoHint').textContent = `Önerilen Hemen Al: ${sug.toLocaleString('tr-TR')} TL`;
+    });
+
+    document.getElementById('addLotBtn').addEventListener('click', () => {
+      const tckn = document.getElementById('mTckn').value.replace(/\D/g, '');
+      const title = document.getElementById('mTitle').value.trim();
+      const price = parseInt(document.getElementById('mPrice').value, 10) || 950000;
+      if (tckn.length !== 11 || !title) { alert('11 haneli TCKN ve araç adı girin.'); return; }
+      const type = document.getElementById('mType').value;
+      lots.unshift({
+        id: Date.now(),
+        type,
+        badge: type === 'owner' ? 'Bireysel satıcı' : 'Firmaya kayıtlı',
+        plate: (document.getElementById('mPlate').value || '06 CAR 99').toUpperCase(),
+        title,
+        year: parseInt(document.getElementById('mYear').value, 10) || 2022,
+        km: `${(parseInt(document.getElementById('mKm').value, 10) || 65000).toLocaleString('tr-TR')} KM`,
+        fuel: 'Benzin',
+        gear: 'Otomatik',
+        city: document.getElementById('mCity').value.trim() || 'Ankara',
+        rank: 'Yeni',
+        end: 'Yarın, 10:00',
+        price,
+        img: 'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=70'
+      });
+      closeModal();
+      render();
+    });
+
+    document.querySelectorAll('.b-btn[data-tab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.b-btn[data-tab]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        if (btn.dataset.tab === 'favs') { filter = 'fav'; }
+        else if (btn.dataset.tab === 'sessions') { filter = 'all'; }
+        else { alert('Carmezat Hesap: EİDS Yetkili Üye'); return; }
+        render();
+      });
+    });
+
+    render();
+  </script>
 </body>
 </html>
