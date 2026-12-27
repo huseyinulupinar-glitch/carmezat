@@ -7,50 +7,223 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --navy: #0A3D7A; --bg: #0B1220; --card: #111B2E; --ink: #F1F5F9;
-      --muted: #94A3B8; --line: #1E2E4A; --gold: #E3A024; --green: #2E7D32;
+      --navy: #0A3D7A;
+      --bg: #0B1220;
+      --card: #111B2E;
+      --ink: #F1F5F9;
+      --muted: #94A3B8;
+      --line: #1E2E4A;
+      --gold: #E3A024;
+      --green: #2E7D32;
     }
     * { box-sizing: border-box; min-width: 0; }
-    html, body { margin: 0; max-width: 100%; overflow-x: hidden; background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif; padding-bottom: 84px; }
+    html, body {
+      margin: 0;
+      max-width: 100%;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', sans-serif;
+      padding-bottom: 86px;
+    }
 
-    .app-header { position: sticky; top: 0; z-index: 20; background: var(--navy); padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,0.12); }
-    .header-row { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--navy);
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+    }
+    .header-row {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
     .brand-title { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1rem; text-align: center; }
-    .brand-sub { font-size: 0.75rem; opacity: 0.9; text-align: center; margin-top: 2px; }
-    .icon-btn { width: 36px; height: 36px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.65); background: rgba(255,255,255,0.08); color: #FFF; font-weight: 700; cursor: pointer; }
+    .brand-sub { font-size: 0.75rem; opacity: 0.92; text-align: center; margin-top: 2px; }
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(255,255,255,0.7);
+      background: rgba(255,255,255,0.08);
+      color: #FFF;
+      font-weight: 700;
+      cursor: pointer;
+    }
 
-    .fee-strip { background: #10213A; border-bottom: 1px solid #1E3558; padding: 8px 14px; font-size: 0.8rem; color: #CBD5E1; }
-    .toolbar-wrap { background: #0E1728; border-bottom: 1px solid var(--line); padding: 10px 14px; }
-    .toolbar { max-width: 780px; margin: 0 auto; display: flex; gap: 8px; overflow-x: auto; }
-    .chip { flex: 0 0 auto; border: 1.5px solid #3B82F6; color: #E2E8F0; background: var(--card); border-radius: 999px; padding: 7px 14px; font-size: 0.84rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+    .fee-strip {
+      background: #10213A;
+      border-bottom: 1px solid #1E3558;
+      padding: 8px 14px;
+      font-size: 0.8rem;
+      color: #CBD5E1;
+    }
+    .toolbar-wrap {
+      background: #0E1728;
+      border-bottom: 1px solid var(--line);
+      padding: 10px 14px;
+    }
+    .toolbar {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .toolbar::-webkit-scrollbar { display: none; }
+    .chip {
+      flex: 0 0 auto;
+      border: 1.5px solid #3B82F6;
+      color: #E2E8F0;
+      background: var(--card);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
     .chip.active { background: #2563EB; color: #FFF; }
 
     .list-wrap { max-width: 780px; margin: 0 auto; }
-    .lot-card { background: var(--card); border-bottom: 1px solid var(--line); padding: 12px 14px; display: grid; grid-template-columns: 120px 1fr; gap: 12px; cursor: pointer; }
-    .thumb-box { position: relative; border-radius: 6px; overflow: hidden; height: 92px; background: #1E293B; }
+    .lot-card {
+      background: var(--card);
+      border-bottom: 1px solid var(--line);
+      padding: 12px 14px;
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 12px;
+      cursor: pointer;
+    }
+    .thumb-box {
+      position: relative;
+      border-radius: 6px;
+      overflow: hidden;
+      height: 92px;
+      background: #1E293B;
+    }
     .thumb-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .badge { position: absolute; top: 6px; left: 6px; color: #FFF; font-size: 0.68rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; background: var(--green); }
+    .badge {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      color: #FFF;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: var(--green);
+    }
     .badge.corp { background: #2563EB; }
-    .plate-tag { position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); background: rgba(11,18,32,0.9); color: #FACC15; font-size: 0.64rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; white-space: nowrap; }
-    .lot-title { margin: 0 0 4px; font-size: 0.95rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .plate-tag {
+      position: absolute;
+      bottom: 5px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(11,18,32,0.92);
+      color: #FACC15;
+      font-size: 0.64rem;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .lot-title {
+      margin: 0 0 4px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #F8FAFC;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
     .specs { font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 10px; }
     .loc-row { margin-top: 6px; display: flex; justify-content: space-between; font-size: 0.82rem; color: #CBD5E1; }
     .lot-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .end-pill { background: #2A1D17; color: #FDBA74; font-size: 0.8rem; padding: 5px 9px; border-radius: 6px; }
     .price-val { color: #FACC15; font-weight: 800; font-size: 1.03rem; }
 
-    .bottom-nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: #0D1626; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, 1fr); padding: 6px 0 10px; }
-    .b-btn { border: none; background: none; color: var(--muted); font-size: 0.72rem; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; }
+    .bottom-nav {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 20;
+      background: #0D1626;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 6px 0 10px;
+    }
+    .b-btn {
+      border: none;
+      background: none;
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      cursor: pointer;
+    }
     .b-btn.active { color: #FACC15; }
 
-    .modal-bg { position: fixed; inset: 0; z-index: 50; background: rgba(2,6,23,0.78); display: none; align-items: flex-end; justify-content: center; }
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(2,6,23,0.78);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
     .modal-bg.open { display: flex; }
-    .modal-sheet { width: 100%; max-width: 640px; max-height: 90vh; overflow-y: auto; background: var(--card); border: 1px solid var(--line); border-radius: 16px 16px 0 0; padding: 16px 16px 26px; }
-    .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
-    .modal-title { font-weight: 700; color: #F8FAFC; }
-    .close-btn { border: none; background: rgba(255,255,255,0.1); color: #FFF; width: 32px; height: 32px; border-radius: 8px; cursor: pointer; }
+    .modal-sheet {
+      width: 100%;
+      max-width: 640px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--card);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 16px 16px 0 0;
+      padding: 16px 16px 26px;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+    .modal-title { font-weight: 700; color: #F8FAFC; font-size: 1rem; }
+    .close-btn {
+      border: none;
+      background: rgba(255,255,255,0.12);
+      color: #FFF;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
     .m-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
-    input, select { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #2A3F63; background: var(--bg); color: #F8FAFC; font-size: 0.9rem; }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #2A3F63;
+      background: var(--bg);
+      color: #F8FAFC;
+      font-size: 0.9rem;
+    }
     .btn { width: 100%; border: none; border-radius: 10px; padding: 11px; font-weight: 700; cursor: pointer; margin-bottom: 8px; }
     .btn-gold { background: var(--gold); color: #0B1220; }
     .btn-verify { background: #334155; color: #FFF; }
@@ -58,7 +231,20 @@
     .btn-primary { background: #2563EB; color: #FFF; }
     .btn-primary:disabled { opacity: 0.45; cursor: not-allowed; }
     .msg { font-size: 0.82rem; color: var(--muted); margin-bottom: 10px; }
-    .toast { position: fixed; top: 72px; left: 50%; transform: translateX(-50%); z-index: 60; background: #16A34A; color: #FFF; padding: 8px 14px; border-radius: 8px; font-size: 0.84rem; font-weight: 700; display: none; }
+    .toast {
+      position: fixed;
+      top: 72px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 60;
+      background: #16A34A;
+      color: #FFF;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      display: none;
+    }
   </style>
 </head>
 <body>
@@ -112,3 +298,32 @@
         <input type="text" id="mPlate" placeholder="Plaka (06ADA66)">
       </div>
       <div class="m-grid">
+        <input type="text" id="mTitle" placeholder="Araç (Örn: Hyundai Getz 1.4)">
+        <input type="text" id="mCity" placeholder="Şehir (Ankara)">
+      </div>
+      <div class="m-grid">
+        <input type="number" id="mYear" placeholder="Yıl (2019)">
+        <input type="number" id="mKm" placeholder="KM (110000)">
+      </div>
+      <div class="m-grid">
+        <select id="mType">
+          <option value="owner">Bireysel satıcı</option>
+          <option value="corp">Firmaya kayıtlı</option>
+        </select>
+        <input type="number" id="mPrice" placeholder="Fiyat (TL)">
+      </div>
+      <button type="button" class="btn btn-gold" id="calcAutoBtn">Akıllı Hemen Al Hesapla</button>
+      <div id="autoHint" class="msg" style="color:#FACC15;"></div>
+      <button type="button" class="btn btn-verify" id="mVerifyBtn">EİDS ile Doğrula (Kilit Aç)</button>
+      <div id="mVerifyMsg" class="msg">Doğrulama yapılmadan ilan eklenemez.</div>
+      <button type="button" class="btn btn-primary" id="addLotBtn" disabled>2.400 TL (KDV Dahil) Onayla &amp; Listeye Ekle</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const lots = [
+        { id: 1, type: 'owner', badge: 'Bireysel satıcı', plate: '35 CAR 01', title: 'Honda City 1.5 i-VTEC Executive', year: 2024, km: '22.429 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'İzmir', end: '28 Aralık, 14:15', price: 1234000, img: 'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=70' },
+        { id: 2, type: 'owner', badge: 'Bireysel satıcı', plate: '34 CAR 02', title: 'TOGG T10X V2 RWD Uzun Menzil', year: 2024, km: '22.027 KM', fuel: 'Elektrik', gear: 'Otomatik', city: 'İstanbul', end: '28 Aralık, 14:15', price: 1919000, img: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=70' },
+        { id: 3, type: 'corp', badge: 'Firmaya kayıtlı', plate: '34 CAR 03', title: 'Volkswagen Passat 1.5 TSI ACT', year: 2021, km: '52.466 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'İstanbul', end: '28 Aralık, 14:16', price: 1664000, img: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=70' },
+        { id: 4, type: 'corp', badge: 'Firmaya kayıtlı', plate: '06 CAR 04', title: 'Cupra Formentor 1.5 eTSI Mhev', year: 2025, km: '25.600 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'Ankara', end: '28 Aralık, 14:17', price: 2469000, img: '
