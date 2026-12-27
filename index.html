@@ -3,79 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CARMEZAT — Bireysel &amp; Kurumsal İhale</title>
+  <title>CARMEZAT — Bireysel &amp; İhale</title>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --navy: #0A3D7A;
-      --navy-dark: #072A54;
-      --bg: #0B1220;
-      --card: #111B2E;
-      --ink: #F1F5F9;
-      --muted: #94A3B8;
-      --line: #1E2E4A;
-      --gold: #E3A024;
-      --red: #CF3B36;
-      --green: #2E7D32;
-      --soft-orange: #2A1D17;
+      --navy: #0A3D7A; --bg: #0B1220; --card: #111B2E; --ink: #F1F5F9;
+      --muted: #94A3B8; --line: #1E2E4A; --gold: #E3A024; --green: #2E7D32;
     }
-    html, body { max-width: 100%; overflow-x: hidden; box-sizing: border-box; margin: 0; background: var(--bg); font-family: 'Inter', sans-serif; color: var(--ink); padding-bottom: 82px; }
-    *, *::before, *::after { box-sizing: inherit; min-width: 0; }
+    * { box-sizing: border-box; min-width: 0; }
+    html, body { margin: 0; max-width: 100%; overflow-x: hidden; background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif; padding-bottom: 84px; }
 
-    .app-header { background: var(--navy); color: #FFF; padding: 12px 14px; position: sticky; top: 0; z-index: 30; border-bottom: 1px solid rgba(255,255,255,0.12); }
+    .app-header { position: sticky; top: 0; z-index: 20; background: var(--navy); padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,0.12); }
     .header-row { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-    .brand-title { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.02rem; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center; }
-    .brand-sub { font-size: 0.75rem; opacity: 0.9; margin-top: 2px; }
-    .icon-btn { width: 36px; height: 36px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.65); background: rgba(255,255,255,0.06); color: #FFF; font-weight: 700; cursor: pointer; display: grid; place-items: center; flex: 0 0 auto; }
+    .brand-title { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1rem; text-align: center; }
+    .brand-sub { font-size: 0.75rem; opacity: 0.9; text-align: center; margin-top: 2px; }
+    .icon-btn { width: 36px; height: 36px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.65); background: rgba(255,255,255,0.08); color: #FFF; font-weight: 700; cursor: pointer; }
 
     .fee-strip { background: #10213A; border-bottom: 1px solid #1E3558; padding: 8px 14px; font-size: 0.8rem; color: #CBD5E1; }
-    .fee-inner { max-width: 780px; margin: 0 auto; display: flex; align-items: center; gap: 8px; }
-    .info-q { width: 18px; height: 18px; border-radius: 999px; border: 1.5px solid #60A5FA; color: #60A5FA; font-size: 0.72rem; font-weight: 800; display: grid; place-items: center; flex: 0 0 auto; }
-
     .toolbar-wrap { background: #0E1728; border-bottom: 1px solid var(--line); padding: 10px 14px; }
-    .toolbar { max-width: 780px; margin: 0 auto; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
-    .toolbar::-webkit-scrollbar { display: none; }
-    .chip { flex: 0 0 auto; border: 1.5px solid #3B82F6; color: #E2E8F0; background: var(--card); border-radius: 999px; padding: 7px 14px; font-size: 0.85rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
-    .chip.active { background: #2563EB; border-color: #2563EB; color: #FFF; }
+    .toolbar { max-width: 780px; margin: 0 auto; display: flex; gap: 8px; overflow-x: auto; }
+    .chip { flex: 0 0 auto; border: 1.5px solid #3B82F6; color: #E2E8F0; background: var(--card); border-radius: 999px; padding: 7px 14px; font-size: 0.84rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+    .chip.active { background: #2563EB; color: #FFF; }
 
     .list-wrap { max-width: 780px; margin: 0 auto; }
-    .lot-card { background: var(--card); border-bottom: 1px solid var(--line); padding: 12px 14px; display: grid; grid-template-columns: 124px 1fr; gap: 12px; cursor: pointer; }
-    .lot-card:hover { background: #16233B; }
-    .thumb-box { position: relative; border-radius: 6px; overflow: hidden; height: 96px; background: #1E293B; }
+    .lot-card { background: var(--card); border-bottom: 1px solid var(--line); padding: 12px 14px; display: grid; grid-template-columns: 120px 1fr; gap: 12px; cursor: pointer; }
+    .thumb-box { position: relative; border-radius: 6px; overflow: hidden; height: 92px; background: #1E293B; }
     .thumb-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .badge-owner { position: absolute; top: 6px; left: 6px; background: var(--green); color: #FFF; font-size: 0.68rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; }
-    .badge-corp { position: absolute; top: 6px; left: 6px; background: #2563EB; color: #FFF; font-size: 0.68rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; }
-    .plate-tag { position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); background: rgba(11,18,32,0.9); color: #FACC15; font-size: 0.65rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; letter-spacing: 0.04em; white-space: nowrap; }
-
-    .lot-title { font-size: 0.96rem; font-weight: 700; color: #F8FAFC; margin: 0 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .badge { position: absolute; top: 6px; left: 6px; color: #FFF; font-size: 0.68rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; background: var(--green); }
+    .badge.corp { background: #2563EB; }
+    .plate-tag { position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); background: rgba(11,18,32,0.9); color: #FACC15; font-size: 0.64rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; white-space: nowrap; }
+    .lot-title { margin: 0 0 4px; font-size: 0.95rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .specs { font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 10px; }
-    .dot::before { content: "• "; color: var(--gold); font-weight: 700; }
-    .loc-row { margin-top: 6px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; color: #CBD5E1; }
-    .lot-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 2px; }
-    .end-pill { background: var(--soft-orange); color: #CBD5E1; font-size: 0.8rem; padding: 5px 9px; border-radius: 6px; }
-    .end-pill strong { color: #FDBA74; font-weight: 600; }
-    .price-val { color: #FACC15; font-weight: 800; font-size: 1.04rem; }
+    .loc-row { margin-top: 6px; display: flex; justify-content: space-between; font-size: 0.82rem; color: #CBD5E1; }
+    .lot-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .end-pill { background: #2A1D17; color: #FDBA74; font-size: 0.8rem; padding: 5px 9px; border-radius: 6px; }
+    .price-val { color: #FACC15; font-weight: 800; font-size: 1.03rem; }
 
-    .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: #0D1626; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, 1fr); padding: 6px 0 10px; z-index: 30; }
-    .b-btn { border: none; background: transparent; color: var(--muted); font-size: 0.72rem; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; }
+    .bottom-nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: #0D1626; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, 1fr); padding: 6px 0 10px; }
+    .b-btn { border: none; background: none; color: var(--muted); font-size: 0.72rem; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; }
     .b-btn.active { color: #FACC15; }
-    .b-ico { font-size: 1.15rem; line-height: 1; }
 
-    .modal-bg { position: fixed; inset: 0; background: rgba(2,6,23,0.75); display: none; align-items: flex-end; justify-content: center; z-index: 50; }
+    .modal-bg { position: fixed; inset: 0; z-index: 50; background: rgba(2,6,23,0.78); display: none; align-items: flex-end; justify-content: center; }
     .modal-bg.open { display: flex; }
-    .modal-sheet { background: var(--card); color: var(--ink); border: 1px solid var(--line); width: 100%; max-width: 640px; border-radius: 16px 16px 0 0; padding: 16px 16px 26px; max-height: 90vh; overflow-y: auto; }
+    .modal-sheet { width: 100%; max-width: 640px; max-height: 90vh; overflow-y: auto; background: var(--card); border: 1px solid var(--line); border-radius: 16px 16px 0 0; padding: 16px 16px 26px; }
     .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
-    .modal-title { font-size: 1rem; font-weight: 700; color: #F8FAFC; }
-    .close-btn { border: none; background: rgba(255,255,255,0.08); color: #F8FAFC; width: 32px; height: 32px; border-radius: 8px; font-size: 1.05rem; cursor: pointer; }
-
+    .modal-title { font-weight: 700; color: #F8FAFC; }
+    .close-btn { border: none; background: rgba(255,255,255,0.1); color: #FFF; width: 32px; height: 32px; border-radius: 8px; cursor: pointer; }
     .m-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
-    input, select { width: 100%; padding: 10px; border: 1px solid #2A3F63; border-radius: 8px; font-size: 0.9rem; background: var(--bg); color: #F8FAFC; }
-    .btn-primary { width: 100%; background: #2563EB; color: #FFF; border: none; border-radius: 10px; padding: 12px; font-weight: 700; cursor: pointer; }
-    .btn-verify { width: 100%; background: #334155; color: #FFF; border: none; border-radius: 10px; padding: 11px; font-weight: 700; cursor: pointer; margin-bottom: 8px; }
+    input, select { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #2A3F63; background: var(--bg); color: #F8FAFC; font-size: 0.9rem; }
+    .btn { width: 100%; border: none; border-radius: 10px; padding: 11px; font-weight: 700; cursor: pointer; margin-bottom: 8px; }
+    .btn-gold { background: var(--gold); color: #0B1220; }
+    .btn-verify { background: #334155; color: #FFF; }
     .btn-verify.ok { background: #16A34A; }
-    .btn-gold { width: 100%; background: var(--gold); color: #0B1220; border: none; border-radius: 10px; padding: 11px; font-weight: 800; cursor: pointer; margin-bottom: 8px; }
-    .msg-box { font-size: 0.82rem; margin-bottom: 10px; color: var(--muted); }
-    .toast { position: fixed; top: 72px; left: 50%; transform: translateX(-50%); background: #16A34A; color: #FFF; padding: 8px 14px; border-radius: 8px; font-size: 0.85rem; font-weight: 700; z-index: 60; display: none; }
+    .btn-primary { background: #2563EB; color: #FFF; }
+    .btn-primary:disabled { opacity: 0.45; cursor: not-allowed; }
+    .msg { font-size: 0.82rem; color: var(--muted); margin-bottom: 10px; }
+    .toast { position: fixed; top: 72px; left: 50%; transform: translateX(-50%); z-index: 60; background: #16A34A; color: #FFF; padding: 8px 14px; border-radius: 8px; font-size: 0.84rem; font-weight: 700; display: none; }
   </style>
 </head>
 <body>
@@ -83,12 +66,12 @@
 
   <header class="app-header">
     <div class="header-row">
-      <button type="button" class="icon-btn" id="openSellBtn" title="İlan Ver">+</button>
-      <div style="text-align:center;">
-        <div class="brand-title"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span> • Bireysel &amp; İhale</div>
-        <div class="brand-sub" id="lotCountText">4 araç • Sabah 10:00 seansı</div>
+      <button type="button" class="icon-btn" id="openSellBtn">+</button>
+      <div>
+        <div class="brand-title"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span> • İhale</div>
+        <div class="brand-sub" id="lotCountText">4 araç • Sabah 10:00</div>
       </div>
-      <button type="button" class="icon-btn" id="searchToggle" title="Ara">🔍</button>
+      <button type="button" class="icon-btn" id="searchToggle">🔍</button>
     </div>
     <div id="searchBar" style="display:none; max-width:780px; margin:8px auto 0;">
       <input type="text" id="qInput" placeholder="Marka, model veya şehir ara...">
@@ -96,15 +79,12 @@
   </header>
 
   <div class="fee-strip">
-    <div class="fee-inner">
-      <span class="info-q">?</span>
-      <span>Satış ve yayın işlemlerinde <strong>2.000 TL + KDV (2.400 TL)</strong> sabit ilan bedeli ve EİDS doğrulaması uygulanır.</span>
-    </div>
+    <div style="max-width:780px; margin:0 auto;">EİDS doğrulamalı • Sabit ilan bedeli: <strong>2.000 TL + KDV (2.400 TL)</strong></div>
   </div>
 
   <div class="toolbar-wrap">
     <div class="toolbar">
-      <button type="button" class="chip active" data-filter="all">☰ Tümü</button>
+      <button type="button" class="chip active" data-filter="all">Tümü</button>
       <button type="button" class="chip" data-filter="owner">Bireysel</button>
       <button type="button" class="chip" data-filter="corp">Firmaya Kayıtlı</button>
       <button type="button" class="chip" id="sortBtn">⇅ Fiyat</button>
@@ -115,244 +95,20 @@
   <main class="list-wrap" id="lotList"></main>
 
   <nav class="bottom-nav">
-    <button type="button" class="b-btn active" data-tab="sessions"><span class="b-ico">🔨</span>Oturumlar</button>
-    <button type="button" class="b-btn" data-tab="favs"><span class="b-ico">★</span>Favorilerim</button>
-    <button type="button" class="b-btn" id="openSellBottom"><span class="b-ico">🚗</span>İlan Ver</button>
-    <button type="button" class="b-btn" data-tab="account"><span class="b-ico">👤</span>Hesabım</button>
+    <button type="button" class="b-btn active" data-tab="sessions">🔨<span>Oturumlar</span></button>
+    <button type="button" class="b-btn" data-tab="favs">★<span>Favorilerim</span></button>
+    <button type="button" class="b-btn" id="openSellBottom">🚗<span>İlan Ver</span></button>
+    <button type="button" class="b-btn" data-tab="account">👤<span>Hesabım</span></button>
   </nav>
 
   <div class="modal-bg" id="sellModal">
     <div class="modal-sheet">
       <div class="modal-head">
-        <strong class="modal-title">EİDS İlan Girişi &amp; Hemen Al</strong>
+        <span class="modal-title">EİDS İlan Girişi &amp; Hemen Al</span>
         <button type="button" class="close-btn" id="closeSellBtn">✕</button>
       </div>
       <div class="m-grid">
         <input type="text" id="mTckn" maxlength="11" inputmode="numeric" placeholder="TCKN (11 hane)">
-        <input type="text" id="mPlate" placeholder="Plaka (06ABC123)">
+        <input type="text" id="mPlate" placeholder="Plaka (06ADA66)">
       </div>
       <div class="m-grid">
-        <input type="text" id="mTitle" placeholder="Araç (Örn: Hyundai Getz 1.4)">
-        <input type="text" id="mCity" placeholder="Şehir (Ankara)">
-      </div>
-      <div class="m-grid">
-        <input type="number" id="mYear" placeholder="Yıl (2019)">
-        <input type="number" id="mKm" placeholder="KM (110000)">
-      </div>
-      <div class="m-grid">
-        <select id="mType">
-          <option value="owner">Bireysel satıcı</option>
-          <option value="corp">Firmaya kayıtlı</option>
-        </select>
-        <input type="number" id="mPrice" placeholder="Fiyat (TL)">
-      </div>
-      <button type="button" class="btn-gold" id="calcAutoBtn">Akıllı Hemen Al Hesapla</button>
-      <div id="autoHint" class="msg-box" style="color:#FACC15;"></div>
-
-      <button type="button" class="btn-verify" id="mVerifyBtn">EİDS ile Doğrula (Kilit Aç)</button>
-      <div id="mVerifyMsg" class="msg-box">Doğrulama yapılmadan ilan eklenemez.</div>
-
-      <button type="button" class="btn-primary" id="addLotBtn" disabled style="opacity:0.5;">2.400 TL (KDV Dahil) Onayla &amp; Listeye Ekle</button>
-    </div>
-  </div>
-
-  <script>
-    const initialLots = [
-      { id: 1, type: 'owner', badge: 'Bireysel satıcı', plate: '35 CAR 01', title: 'Honda City 1.5 i-VTEC Executive', year: 2024, km: '22.429 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'İzmir', end: '28 Aralık, 14:15', price: 1234000, img: 'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=70' },
-      { id: 2, type: 'owner', badge: 'Bireysel satıcı', plate: '34 CAR 02', title: 'TOGG T10X V2 RWD Uzun Menzil', year: 2024, km: '22.027 KM', fuel: 'Elektrik', gear: 'Otomatik', city: 'İstanbul', end: '28 Aralık, 14:15', price: 1919000, img: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=70' },
-      { id: 3, type: 'corp', badge: 'Firmaya kayıtlı', plate: '34 CAR 03', title: 'Volkswagen Passat 1.5 TSI ACT', year: 2021, km: '52.466 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'İstanbul', end: '28 Aralık, 14:16', price: 1664000, img: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=70' },
-      { id: 4, type: 'corp', badge: 'Firmaya kayıtlı', plate: '06 CAR 04', title: 'Cupra Formentor 1.5 eTSI Mhev', year: 2025, km: '25.600 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'Ankara', end: '28 Aralık, 14:17', price: 2469000, img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=70' }
-    ];
-
-    let lots = [...initialLots];
-    let favs = new Set([1]);
-    let filter = 'all';
-    let sortAsc = false;
-    let query = '';
-    let eidsVerified = false;
-
-    const listEl = document.getElementById('lotList');
-    const countEl = document.getElementById('lotCountText');
-    const toastEl = document.getElementById('toast');
-
-    function showToast(text) {
-      toastEl.textContent = text;
-      toastEl.style.display = 'block';
-      clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => { toastEl.style.display = 'none'; }, 2200);
-    }
-
-    function render() {
-      const rows = lots
-        .filter(l => {
-          if (filter === 'owner' && l.type !== 'owner') return false;
-          if (filter === 'corp' && l.type !== 'corp') return false;
-          if (filter === 'fav' && !favs.has(l.id)) return false;
-          if (query && !`${l.title} ${l.city} ${l.plate}`.toLowerCase().includes(query.toLowerCase())) return false;
-          return true;
-        })
-        .sort((a, b) => sortAsc ? a.price - b.price : b.price - a.price);
-
-      countEl.textContent = `${rows.length} araç • Sabah 10:00 seansı`;
-
-      listEl.innerHTML = rows.map((l, i) => `
-        <article class="lot-card" data-id="${l.id}">
-          <div class="thumb-box">
-            <img src="${l.img}" alt="${l.title}">
-            <span class="${l.type === 'owner' ? 'badge-owner' : 'badge-corp'}">${l.badge}</span>
-            <span class="plate-tag">${l.plate}</span>
-          </div>
-          <div>
-            <h3 class="lot-title">${l.title}</h3>
-            <div class="specs">
-              <span class="dot">${l.year}</span>
-              <span class="dot">${l.km}</span>
-              <span class="dot">${l.fuel}</span>
-              <span class="dot">${l.gear}</span>
-            </div>
-            <div class="loc-row">
-              <span>📍 ${l.city}</span>
-              <span>${i + 1}. sırada ${favs.has(l.id) ? '★' : '☆'}</span>
-            </div>
-          </div>
-          <div class="lot-bottom">
-            <div class="end-pill">Bitiş zamanı: <strong>${l.end}</strong></div>
-            <div class="price-val">${l.price.toLocaleString('tr-TR')} TL</div>
-          </div>
-        </article>
-      `).join('') || '<div style="padding:28px;text-align:center;color:#94A3B8;">Filtreye uygun araç bulunamadı.</div>';
-
-      listEl.querySelectorAll('.lot-card').forEach(card => {
-        card.addEventListener('click', () => {
-          const id = Number(card.dataset.id);
-          if (favs.has(id)) favs.delete(id); else favs.add(id);
-          render();
-        });
-      });
-    }
-
-    document.querySelectorAll('.chip[data-filter]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.chip[data-filter]').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        filter = btn.dataset.filter;
-        render();
-      });
-    });
-
-    document.getElementById('sortBtn').addEventListener('click', () => {
-      sortAsc = !sortAsc;
-      render();
-      showToast(sortAsc ? 'Fiyat: Düşükten yükseğe' : 'Fiyat: Yüksekten düşüğe');
-    });
-
-    document.getElementById('searchToggle').addEventListener('click', () => {
-      const sb = document.getElementById('searchBar');
-      sb.style.display = sb.style.display === 'none' ? 'block' : 'none';
-    });
-    document.getElementById('qInput').addEventListener('input', e => { query = e.target.value; render(); });
-
-    const modal = document.getElementById('sellModal');
-    const verifyBtn = document.getElementById('mVerifyBtn');
-    const verifyMsg = document.getElementById('mVerifyMsg');
-    const addBtn = document.getElementById('addLotBtn');
-
-    function resetModalLock() {
-      eidsVerified = false;
-      addBtn.disabled = true;
-      addBtn.style.opacity = '0.5';
-      verifyBtn.classList.remove('ok');
-      verifyBtn.textContent = 'EİDS ile Doğrula (Kilit Aç)';
-      verifyMsg.style.color = '#94A3B8';
-      verifyMsg.textContent = 'Doğrulama yapılmadan ilan eklenemez.';
-    }
-
-    function openModal() {
-      resetModalLock();
-      modal.classList.add('open');
-    }
-    function closeModal() {
-      modal.classList.remove('open');
-    }
-
-    document.getElementById('openSellBtn').addEventListener('click', openModal);
-    document.getElementById('openSellBottom').addEventListener('click', openModal);
-    document.getElementById('closeSellBtn').addEventListener('click', closeModal);
-    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
-
-    ['mTckn', 'mPlate'].forEach(id => {
-      document.getElementById(id).addEventListener('input', () => {
-        if (eidsVerified) resetModalLock();
-      });
-    });
-
-    document.getElementById('calcAutoBtn').addEventListener('click', () => {
-      const y = parseInt(document.getElementById('mYear').value, 10) || 2020;
-      const km = parseInt(document.getElementById('mKm').value, 10) || 90000;
-      const sug = Math.max(350000, Math.round(((1350000 - (2026 - y) * 65000 - km * 1.4) * 0.9) / 1000) * 1000);
-      document.getElementById('mPrice').value = sug;
-      document.getElementById('autoHint').textContent = `Önerilen Hemen Al: ${sug.toLocaleString('tr-TR')} TL`;
-    });
-
-    verifyBtn.addEventListener('click', () => {
-      const tckn = document.getElementById('mTckn').value.replace(/\D/g, '');
-      const plate = document.getElementById('mPlate').value.replace(/\s+/g, '').toUpperCase();
-      if (tckn.length !== 11 || !/^(0[1-9]|[1-7][0-9]|8[01])[A-Z]{1,3}\d{2,4}$/.test(plate)) {
-        resetModalLock();
-        verifyMsg.style.color = '#F87171';
-        verifyMsg.textContent = '11 haneli TCKN ve geçerli TR plaka (ör. 06ADA66) girin.';
-        return;
-      }
-      eidsVerified = true;
-      addBtn.disabled = false;
-      addBtn.style.opacity = '1';
-      verifyBtn.classList.add('ok');
-      verifyBtn.textContent = '✓ EİDS Doğrulandı (Kilit Açık)';
-      verifyMsg.style.color = '#4ADE80';
-      verifyMsg.textContent = 'Yetki onaylandı. Şimdi 2.400 TL ile listeye ekleyebilirsin.';
-    });
-
-    addBtn.addEventListener('click', () => {
-      if (!eidsVerified) return;
-      const title = document.getElementById('mTitle').value.trim();
-      if (!title) {
-        verifyMsg.style.color = '#F87171';
-        verifyMsg.textContent = 'Lütfen araç adını girin.';
-        return;
-      }
-      const price = parseInt(document.getElementById('mPrice').value, 10) || 950000;
-      const type = document.getElementById('mType').value;
-      const plate = document.getElementById('mPlate').value.replace(/\s+/g, '').toUpperCase();
-      const year = parseInt(document.getElementById('mYear').value, 10) || 2022;
-      const kmNum = parseInt(document.getElementById('mKm').value, 10) || 65000;
-
-      lots.unshift({
-        id: Date.now(),
-        type,
-        badge: type === 'owner' ? 'Bireysel satıcı' : 'Firmaya kayıtlı',
-        plate,
-        title,
-        year,
-        km: `${kmNum.toLocaleString('tr-TR')} KM`,
-        fuel: 'Benzin',
-        gear: 'Otomatik',
-        city: document.getElementById('mCity').value.trim() || 'Ankara',
-        end: 'Yarın, 10:00',
-        price,
-        img: 'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=70'
-      });
-
-      ['mTckn', 'mPlate', 'mTitle', 'mCity', 'mYear', 'mKm', 'mPrice'].forEach(id => {
-        document.getElementById(id).value = '';
-      });
-      document.getElementById('autoHint').textContent = '';
-      closeModal();
-      render();
-      showToast('İlan EİDS onayıyla listeye eklendi');
-    });
-
-    document.querySelectorAll('.b-btn[data-tab]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.b-btn[data-tab]').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        if (btn.dataset.tab === 'favs') { filter = 'fav'; render(); }
