@@ -10,23 +10,46 @@
     * { box-sizing:border-box; min-width:0; }
     html,body { margin:0; max-width:100%; overflow-x:hidden; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; padding-bottom:86px; }
 
-    .splash { position:fixed; inset:0; z-index:90; background:#070C16; display:flex; align-items:center; justify-content:center; pointer-events:none; animation:splashOut .32s ease 1.82s forwards; }
-    .splash-text { font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.1rem,8.8vw,3.3rem); letter-spacing:.08em; white-space:nowrap; overflow:hidden; max-width:0; animation:typeRight .65s cubic-bezier(.22,1,.36,1) forwards, glideCorner .58s cubic-bezier(.2,0,.2,1) 1.22s forwards; }
-    @keyframes typeRight { from{max-width:0} to{max-width:95vw} }
-    @keyframes glideCorner { from{transform:translate(0,0) scale(1);opacity:1} to{transform:translate(-28vw,-44vh) scale(.32);opacity:.15} }
-    @keyframes splashOut { to{opacity:0;visibility:hidden} }
+    /* Açılış Perdesi & FLIP Logo */
+    .splash-backdrop {
+      position:fixed; inset:0; z-index:85; background:#070C16;
+      transition:opacity .45s cubic-bezier(.22,1,.36,1), visibility .45s ease;
+    }
+    .splash-backdrop.hide { opacity:0; visibility:hidden; pointer-events:none; }
+    .splash-logo {
+      position:fixed; left:50%; top:50%; z-index:95;
+      transform:translate(-50%,-50%) scale(1);
+      transform-origin:top left;
+      font-family:'Montserrat',sans-serif; font-weight:800;
+      font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em;
+      white-space:nowrap; pointer-events:none;
+      clip-path:inset(0 100% 0 0);
+      animation:revealLogo .78s cubic-bezier(.22,1,.36,1) forwards;
+    }
+    @keyframes revealLogo {
+      from { clip-path:inset(0 100% 0 0); opacity:.4; }
+      to { clip-path:inset(0 0 0 0); opacity:1; }
+    }
+    .splash-logo.fly {
+      animation:none;
+      clip-path:inset(0 0 0 0);
+      transition:transform .62s cubic-bezier(.22,1,.36,1), opacity .35s ease .35s;
+    }
 
     .app-header { position:sticky; top:0; z-index:20; background:var(--navy); padding:12px 14px; border-bottom:1px solid rgba(255,255,255,.14); }
     .header-row { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
-    .brand { font-family:'Montserrat',sans-serif; font-weight:800; font-size:.98rem; text-align:center; }
-    .sub { font-size:.74rem; opacity:.9; text-align:center; margin-top:2px; }
+    .header-left { display:flex; align-items:center; gap:8px; }
+    .header-brand { font-family:'Montserrat',sans-serif; font-weight:800; font-size:.98rem; letter-spacing:.04em; white-space:nowrap; }
+    .sub { font-size:.73rem; opacity:.9; text-align:right; }
     .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid rgba(255,255,255,.7); background:rgba(255,255,255,.08); color:#fff; font-weight:700; cursor:pointer; }
+
     .fee-strip { background:#10213A; border-bottom:1px solid #1E3558; padding:8px 14px; font-size:.8rem; color:#CBD5E1; }
     .toolbar-wrap { background:#0E1728; border-bottom:1px solid var(--line); padding:10px 14px; }
     .toolbar { max-width:780px; margin:0 auto; display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; }
     .toolbar::-webkit-scrollbar { display:none; }
     .chip { flex:0 0 auto; border:1.5px solid #3B82F6; color:#E2E8F0; background:var(--card); border-radius:999px; padding:7px 14px; font-size:.84rem; font-weight:600; cursor:pointer; white-space:nowrap; }
     .chip.active { background:#2563EB; color:#fff; }
+
     .list-wrap { max-width:780px; margin:0 auto; }
     .lot-card { background:var(--card); border-bottom:1px solid var(--line); padding:12px 14px; display:grid; grid-template-columns:120px 1fr; gap:12px; cursor:pointer; }
     .thumb-box { position:relative; border-radius:6px; overflow:hidden; height:92px; background:#1E293B; }
@@ -40,9 +63,11 @@
     .lot-bottom { grid-column:1/-1; display:flex; justify-content:space-between; align-items:center; gap:8px; }
     .end-pill { background:#2A1D17; color:#FDBA74; font-size:.8rem; padding:5px 9px; border-radius:6px; }
     .price-val { color:#FACC15; font-weight:800; font-size:1.03rem; }
+
     .bottom-nav { position:fixed; left:0; right:0; bottom:0; z-index:20; background:#0D1626; border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(4,1fr); padding:6px 0 10px; }
     .b-btn { border:none; background:none; color:var(--muted); font-size:.72rem; font-weight:600; display:flex; flex-direction:column; align-items:center; gap:3px; cursor:pointer; }
     .b-btn.active { color:#FACC15; }
+
     .modal-bg { position:fixed; inset:0; z-index:50; background:rgba(2,6,23,.78); display:none; align-items:flex-end; justify-content:center; }
     .modal-bg.open { display:flex; }
     .modal-sheet { width:100%; max-width:640px; max-height:90vh; overflow-y:auto; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:16px 16px 0 0; padding:16px 16px 26px; }
@@ -62,14 +87,17 @@
   </style>
 </head>
 <body>
-  <div class="splash"><div class="splash-text"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span></div></div>
+  <div class="splash-backdrop" id="splashBackdrop"></div>
+  <div class="splash-logo" id="splashLogo"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span></div>
 
   <div class="toast" id="toast"></div>
   <header class="app-header">
     <div class="header-row">
-      <button type="button" class="icon-btn" id="openSellBtn">+</button>
+      <div class="header-left">
+        <button type="button" class="icon-btn" id="openSellBtn">+</button>
+        <span class="header-brand" id="headerBrand"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span></span>
+      </div>
       <div>
-        <div class="brand"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span> • İhale</div>
         <div class="sub" id="lotCountText">4 araç • Sabah 10:00</div>
       </div>
       <button type="button" class="icon-btn" id="searchToggle">🔍</button>
@@ -203,6 +231,30 @@
       });
 
       render();
+
+      // Videodaki gibi: ortada aç -> ~1.1sn dur -> üst bardaki logoya kay
+      const splashLogo = $('splashLogo');
+      const splashBackdrop = $('splashBackdrop');
+      const headerBrand = $('headerBrand');
+      setTimeout(() => {
+        if (!splashLogo || !headerBrand) return;
+        const fromRect = splashLogo.getBoundingClientRect();
+        const toRect = headerBrand.getBoundingClientRect();
+        const scale = toRect.height / Math.max(fromRect.height, 1);
+        const dx = toRect.left - fromRect.left;
+        const dy = toRect.top - fromRect.top;
+
+        splashLogo.classList.add('fly');
+        requestAnimationFrame(() => {
+          splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
+          splashLogo.style.opacity = '0';
+          splashBackdrop.classList.add('hide');
+        });
+        setTimeout(() => {
+          splashLogo.remove();
+          splashBackdrop.remove();
+        }, 720);
+      }, 1450);
     })();
   </script>
 </body>
