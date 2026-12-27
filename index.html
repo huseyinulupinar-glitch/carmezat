@@ -24,7 +24,7 @@
       font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em;
       white-space:nowrap; pointer-events:none;
       clip-path:inset(0 100% 0 0);
-      animation:revealLogo .78s cubic-bezier(.22,1,.36,1) forwards;
+      animation:revealLogo .5s cubic-bezier(.22,1,.36,1) forwards;
     }
     @keyframes revealLogo {
       from { clip-path:inset(0 100% 0 0); opacity:.4; }
@@ -33,7 +33,7 @@
     .splash-logo.fly {
       animation:none;
       clip-path:inset(0 0 0 0);
-      transition:transform .62s cubic-bezier(.22,1,.36,1), opacity .35s ease .35s;
+      transition:transform .5s cubic-bezier(.22,1,.36,1), opacity .35s ease .35s;
     }
 
     .app-header { position:sticky; top:0; z-index:20; background:var(--navy); padding:12px 14px; border-bottom:1px solid rgba(255,255,255,.14); }
@@ -232,7 +232,8 @@
 
       render();
 
-      // Videodaki gibi: ortada aç -> ~1.1sn dur -> üst bardaki logoya kay
+      // Dengi'ye benzer açılış: ortada aç -> 1.8 sn dur -> üst bardaki logoya kay
+      // Perde, logo uçmaya başladıktan 300 ms sonra kalkar.
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
       const headerBrand = $('headerBrand');
@@ -248,13 +249,13 @@
         requestAnimationFrame(() => {
           splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
           splashLogo.style.opacity = '0';
-          splashBackdrop.classList.add('hide');
         });
+        setTimeout(() => splashBackdrop.classList.add('hide'), 300);
         setTimeout(() => {
           splashLogo.remove();
           splashBackdrop.remove();
-        }, 720);
-      }, 1450);
+        }, 800);
+      }, 1800);
     })();
   </script>
 </body>
