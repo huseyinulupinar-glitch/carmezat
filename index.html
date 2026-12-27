@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carmezat — Hemen Al &amp; İhale Pilot</title>
+  <style>
+    :root {
+      --bg: #0f1217;
+      --card: #171c24;
+      --muted: #9aa6b8;
+      --text: #f3f6fa;
+      --accent: #e11d48;
+      --accent2: #16a34a;
+      --border: #283141;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      background: rgba(15, 18, 23, 0.92);
+      backdrop-filter: blur(8px);
+    }
+    .brand { font-size: 20px; font-weight: 800; letter-spacing: 0.4px; }
+    .brand span { color: var(--accent); }
+    .badge {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #232b3a;
+      color: #cbd5e1;
+      border: 1px solid var(--border);
+    }
+    main { max-width: 1020px; margin: 28px auto; padding: 0 18px 60px; }
+    .hero {
+      background: linear-gradient(135deg, #1b2230, #12161d);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 24px; }
+    .hero p { margin: 0 0 16px; color: var(--muted); }
+    .controls { display: flex; gap: 10px; flex-wrap: wrap; }
+    button {
+      border: 0;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-weight: 700;
+      cursor: pointer;
+      color: #fff;
+      background: #2b3548;
+    }
+    button.primary { background: var(--accent); }
+    button.green { background: var(--accent2); }
+    button.active { outline: 2px solid #fff; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: #263145;
+      color: #e2e8f0;
+    }
+    .tag.live { background: rgba(225, 29, 72, 0.2); color: #fda4af; }
+    .prices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .box {
+      background: #11151c;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .box small { display: block; color: var(--muted); font-size: 11px; }
+    .box strong { font-size: 16px; }
+    .note { font-size: 12px; color: var(--muted); }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+    .modal {
+      width: 100%;
+      max-width: 460px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .modal h3 { margin: 0 0 8px; }
+    .modal p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">CAR<span>MEZAT</span></div>
+    <div class="badge">Ankara Pilot • e-Devlet Doğrulamalı • İletişim Gizli</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Hemen Al ya da İhale Tarihini Bekle</h1>
+      <p>
+        Ücretsiz ilan, satıcı beyanı veya opsiyonel ekspertiz raporu. Satıcıya piyasa rayici gösterilir;
+        satılmazsa belirlenen tarihte açılış fiyatıyla ihaleye düşer.
+      </p>
+      <div class="controls">
+        <button class="active" onclick="filterCars('all', this)">Tümü</button>
+        <button onclick="filterCars('buy', this)">Hemen Al Açık</button>
+        <button onclick="filterCars('auction', this)">İhalede / Yaklaşan</button>
+      </div>
+    </section>
+
+    <section class="grid" id="carGrid"></section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <h3 id="modalTitle">İşlem Özeti</h3>
+      <p id="modalDesc"></p>
+      <div class="note" style="margin-bottom:14px;">
+        • Satış sonrası komisyon: <strong>%1 + KDV</strong> (alıcı + satıcı)<br />
+        • İşlem güvencesi / operasyon bedeli: <strong>5.000 TL</strong><br />
+        • Satıcı bilgisi ve plaka noter aşamasına kadar gizlidir.
+      </div>
+      <div class="modal-actions">
+        <button onclick="closeModal()">Kapat</button>
+        <button class="primary" onclick="closeModal()">Onayla (Test)</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const cars = [
+      {
+        id: "CRZ-101",
+        title: "2020 Renault Clio 1.0 TCe Touch",
+        meta: "68.000 km • Otomatik • Ankara (Sözlü Beyan)",
+        market: "800.000 TL",
+        buyNow: "800.000 TL",
+        auctionStart: "700.000 TL",
+        auctionDate: "05.01.2027 20:00",
+        mode: "buy"
+      },
+      {
+        id: "CRZ-102",
+        title: "2019 Hyundai i20 1.4 MPI Style",
+        meta: "92.000 km • Manuel • Ankara (Ekspertiz PDF Var)",
+        market: "740.000 TL",
+        buyNow: "735.000 TL",
+        auctionStart: "650.000 TL",
+        auctionDate: "02.01.2027 21:00",
+        mode: "auction"
+      },
+      {
+        id: "CRZ-103",
+        title: "2021 Fiat Egea 1.6 M.Jet Urban",
+        meta: "54.000 km • DCT • Sincan / Ankara (Sözlü Beyan)",
+        market: "960.000 TL",
+        buyNow: "950.000 TL",
+        auctionStart: "860.000 TL",
+        auctionDate: "08.01.2027 20:30",
+        mode: "buy"
+      }
+    ];
+
+    function render(list) {
+      const grid = document.getElementById("carGrid");
+      grid.innerHTML = list.map(c => `
+        <article class="card">
+          <div class="top">
+            <span class="tag">${c.id}</span>
+            <span class="tag live">İhale: ${c.auctionDate}</span>
+          </div>
+          <div>
+            <div style="font-weight:800;font-size:17px;">${c.title}</div>
+            <div class="note">${c.meta}</div>
+          </div>
+          <div class="prices">
+            <div class="box">
+              <small>Hemen Al (Rayiç: ${c.market})</small>
+              <strong>${c.buyNow}</strong>
+            </div>
+            <div class="box">
+              <small>İhale Açılışı</small>
+              <strong>${c.auctionStart}</strong>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:auto;">
+            <button class="green" style="flex:1;" onclick="openModal('Hemen Al — ${c.title}', 'Fiyat: ${c.buyNow}. Devam ederseniz 5.000 TL operasyon/provizyon ve %1 + KDV komisyon ekranına geçilir.')">Hemen Al</button>
+            <button class="primary" style="flex:1;" onclick="openModal('İhale Kaydı — ${c.title}', 'Açılış: ${c.auctionStart} (${c.auctionDate}). Teklif verebilmek için e-Devlet doğrulaması ve 5.000 TL teminat gerekir.')">İhaleye Gir</button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function filterCars(type, btn) {
+      document.querySelectorAll(".controls button").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      if (type === "all") return render(cars);
+      render(cars.filter(c => c.mode === type));
+    }
+
+    function openModal(title, desc) {
+      document.getElementById("modalTitle").textContent = title;
+      document.getElementById("modalDesc").textContent = desc;
+      document.getElementById("modalBackdrop").style.display = "flex";
+    }
+
+    function closeModal() {
+      document.getElementById("modalBackdrop").style.display = "none";
+    }
+
+    render(cars);
+  </script>
+</body>
+</html>
