@@ -24,7 +24,7 @@
       font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em;
       white-space:nowrap; pointer-events:none;
       clip-path:inset(0 100% 0 0);
-      animation:revealLogo .5s cubic-bezier(.22,1,.36,1) forwards;
+      animation:revealLogo 1s cubic-bezier(.22,1,.36,1) forwards;
     }
     @keyframes revealLogo {
       from { clip-path:inset(0 100% 0 0); opacity:.4; }
@@ -94,7 +94,6 @@
   <header class="app-header">
     <div class="header-row">
       <div class="header-left">
-        <button type="button" class="icon-btn" id="openSellBtn">+</button>
         <span class="header-brand" id="headerBrand"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span></span>
       </div>
       <div>
@@ -183,7 +182,6 @@
       function openModal() { setLock(false, 'Doğrulama yapılmadan ilan eklenemez.'); $('sellModal').classList.add('open'); }
       function closeModal() { $('sellModal').classList.remove('open'); }
 
-      $('openSellBtn').onclick = openModal;
       $('openSellBottom').onclick = openModal;
       $('closeSellBtn').onclick = closeModal;
       $('sellModal').onclick = e => { if (e.target === $('sellModal')) closeModal(); };
@@ -232,7 +230,7 @@
 
       render();
 
-      // Açılış: ortada aç -> 1.8 sn dur -> logo header'daki markanın sol üst köşesine uçar.
+      // Açılış: logo ortada 1 sn'de yazılır -> kısa süre durur -> header'daki markanın sol üst köşesine uçar.
       // Perde, uçuş başladıktan 300 ms sonra kalkar.
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
@@ -249,9 +247,9 @@
         splashLogo.style.left = fromRect.left + 'px';
         splashLogo.style.top = fromRect.top + 'px';
         splashLogo.style.transform = 'none';
-        void splashLogo.offsetWidth; // yeni konumun uygulanmasını zorla
+        void splashLogo.offsetWidth;
 
-        // 3) Şimdi sol üst köşeden header'daki markanın sol üst köşesine git
+        // 3) Sol üst köşeden header'daki markanın sol üst köşesine git
         const dx = toRect.left - fromRect.left;
         const dy = toRect.top - fromRect.top;
 
