@@ -232,16 +232,26 @@
 
       render();
 
-      // Dengi'ye benzer açılış: ortada aç -> 1.8 sn dur -> üst bardaki logoya kay
-      // Perde, logo uçmaya başladıktan 300 ms sonra kalkar.
+      // Açılış: ortada aç -> 1.8 sn dur -> logo header'daki markanın sol üst köşesine uçar.
+      // Perde, uçuş başladıktan 300 ms sonra kalkar.
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
       const headerBrand = $('headerBrand');
       setTimeout(() => {
         if (!splashLogo || !headerBrand) return;
+
+        // 1) Logonun o anki görsel konumunu ölç (ortalama transform'u dahil)
         const fromRect = splashLogo.getBoundingClientRect();
         const toRect = headerBrand.getBoundingClientRect();
         const scale = toRect.height / Math.max(fromRect.height, 1);
+
+        // 2) Logonun sol üst köşesini ölçülen noktaya sabitle, ortalama transform'unu kaldır
+        splashLogo.style.left = fromRect.left + 'px';
+        splashLogo.style.top = fromRect.top + 'px';
+        splashLogo.style.transform = 'none';
+        void splashLogo.offsetWidth; // yeni konumun uygulanmasını zorla
+
+        // 3) Şimdi sol üst köşeden header'daki markanın sol üst köşesine git
         const dx = toRect.left - fromRect.left;
         const dy = toRect.top - fromRect.top;
 
