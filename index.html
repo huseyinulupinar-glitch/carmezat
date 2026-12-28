@@ -10,9 +10,8 @@
     * { box-sizing:border-box; margin:0; padding:0; }
     html,body { min-height:101%; background:#070C16; color:var(--ink); font-family:'Inter',sans-serif; }
 
-    /* ===== Tokmak (T harfi) ve sehpa — harf yüksekliğiyle aynı boyut, beyaz ===== */
-    .gavel { width:.72em; height:.72em; fill:var(--white); vertical-align:-.02em; overflow:visible; }
-    .sehpa { width:.62em; height:.72em; fill:var(--white); vertical-align:-.02em; overflow:visible; margin-left:.14em; }
+    /* ===== Tokmak + sehpa simgesi — harf yüksekliğinde, beyaz ===== */
+    .gavel { width:1.2em; height:.72em; color:var(--white); vertical-align:-.02em; overflow:visible; }
 
     /* ===== Açılış Perdesi & Harf Harf Logo ===== */
     .splash-backdrop {
@@ -90,43 +89,42 @@
   </style>
 </head>
 <body>
-  <!-- Tokmak ve sehpa simgeleri: tek tanım, her yerde yeniden kullanılır -->
+  <!-- Tokmak ve sehpa simgesi: tek tanım, her yerde yeniden kullanılır -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
-      <!-- Kafadaki iki halka çizgisi: bandın iki kenarını belirler -->
-      <mask id="gavelHeadMask" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
-        <rect x="0" y="0" width="48" height="48" fill="#fff"/>
-        <rect x="18.2" y="0" width="1.8" height="14" fill="#000"/>
-        <rect x="28" y="0" width="1.8" height="14" fill="#000"/>
+      <!-- Kafadaki iki halka çizgisi -->
+      <mask id="headGroove" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="60">
+        <rect x="0" y="0" width="100" height="60" fill="#fff"/>
+        <rect x="63" y="22" width="26" height="1.6" fill="#000"/>
+        <rect x="63" y="32" width="26" height="1.6" fill="#000"/>
       </mask>
-      <!-- Sap üzerindeki halkalı oluklar -->
-      <mask id="gavelHandleMask" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
-        <rect x="0" y="0" width="48" height="48" fill="#fff"/>
-        <rect x="0" y="22" width="48" height="1.6" fill="#000"/>
-        <rect x="0" y="26" width="48" height="1.6" fill="#000"/>
+      <!-- Sapın kafaya bağlandığı yerdeki halka -->
+      <mask id="handleGroove" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="60">
+        <rect x="0" y="0" width="100" height="60" fill="#fff"/>
+        <rect x="58" y="0" width="1.6" height="60" fill="#000"/>
       </mask>
-      <symbol id="gavel" viewBox="0 0 48 48">
-        <!-- Kafa: yatay silindir, ortada bant -->
-        <rect x="3" y="1" width="42" height="13" rx="6.5" fill="currentColor" mask="url(#gavelHeadMask)"/>
-        <!-- Sap: harf gövdesiyle aynı kalınlıkta, halkalı -->
-        <path d="M18.5 14 H29.5 V44 H18.5 Z" fill="currentColor" mask="url(#gavelHandleMask)"/>
-      </symbol>
-      <!-- Sehpa: üstte vuruş yüzeyi, altta ayak ve taban -->
-      <symbol id="sehpa" viewBox="0 0 48 48">
-        <rect x="2" y="22" width="36" height="7" rx="3" fill="currentColor"/>
-        <path d="M8 29 H32 L29 44 H11 Z" fill="currentColor"/>
-        <rect x="3" y="44" width="34" height="4" rx="2" fill="currentColor"/>
+      <symbol id="gavel" viewBox="0 0 100 60">
+        <!-- Tokmak kafası: yuvarlak üst yüzey, silindir gövde -->
+        <g mask="url(#headGroove)">
+          <rect x="66" y="13" width="22" height="30" rx="3" fill="currentColor"/>
+          <ellipse cx="77" cy="13" rx="11" ry="4" fill="currentColor"/>
+        </g>
+        <!-- Sap: kafadan sola doğru incelen, sonunda yuvarlak uç -->
+        <path d="M66 26 L66 36 L10 50 C5 51.5 2 49 2 46 C2 43 4 41.5 8 42.5 Z" fill="currentColor" mask="url(#handleGroove)"/>
+        <!-- Sehpa: yuvarlak disk, kafa üstüne oturur -->
+        <path d="M54 44 H98 V52 A22 5 0 0 1 54 52 Z" fill="currentColor"/>
+        <ellipse cx="76" cy="44" rx="22" ry="5" fill="currentColor"/>
       </symbol>
     </defs>
   </svg>
 
   <!-- Açılış perdesi ve harf harf logo -->
   <div class="splash-backdrop" id="splashBackdrop"></div>
-  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--accent);">C</span><span class="ch" style="--i:1;color:var(--accent);">A</span><span class="ch" style="--i:2;color:var(--accent);">R</span><span class="ch" style="--i:3;color:var(--white);">M</span><span class="ch" style="--i:4;color:var(--white);">E</span><span class="ch" style="--i:5;color:var(--white);">Z</span><span class="ch" style="--i:6;color:var(--white);">A</span><span class="ch" style="--i:7;color:var(--white);"><svg class="gavel" viewBox="0 0 48 48" role="img" aria-label="T"><use href="#gavel"/></svg></span><span class="ch" style="--i:8;color:var(--white);"><svg class="sehpa" viewBox="0 0 48 48" role="img" aria-label="sehpa"><use href="#sehpa"/></svg></span></div>
+  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--accent);">C</span><span class="ch" style="--i:1;color:var(--accent);">A</span><span class="ch" style="--i:2;color:var(--accent);">R</span><span class="ch" style="--i:3;color:var(--white);">M</span><span class="ch" style="--i:4;color:var(--white);">E</span><span class="ch" style="--i:5;color:var(--white);">Z</span><span class="ch" style="--i:6;color:var(--white);">A</span><span class="ch" style="--i:7;color:var(--white);"><svg class="gavel" viewBox="0 0 100 60" role="img" aria-label="T"><use href="#gavel"/></svg></span></div>
 
   <!-- Sabit üst marka ve ilerleme çubuğu -->
   <div class="top-progress" id="progress"></div>
-  <div class="top-brand pending" id="topBrand"><span class="accent">CAR</span><span style="color:var(--white);">MEZA</span><svg class="gavel" viewBox="0 0 48 48" role="img" aria-label="T"><use href="#gavel"/></svg><svg class="sehpa" viewBox="0 0 48 48" role="img" aria-label="sehpa"><use href="#sehpa"/></svg></div>
+  <div class="top-brand pending" id="topBrand"><span class="accent">CAR</span><span style="color:var(--white);">MEZA</span><svg class="gavel" viewBox="0 0 100 60" role="img" aria-label="T"><use href="#gavel"/></svg></div>
 
   <div class="deck" id="deck">
 
