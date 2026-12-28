@@ -24,33 +24,34 @@
     html,body { background:var(--bg); color:#111827; font-family:'Inter',sans-serif; max-width:100%; overflow-x:hidden; }
     body { padding-bottom:64px; }
 
-    /* Ortak kurumsal logo (CAR yeşil zemin/beyaz yazı, MEZAT beyaz zemin/yeşil yazı) */
-    .brand-lockup { display:inline-flex; align-items:center; font-family:'Montserrat',sans-serif; font-weight:800; letter-spacing:.05em; white-space:nowrap; line-height:1; }
-    .brand-lockup .b-car { background:var(--brand); color:var(--white); padding:4px 7px; border-radius:6px 0 0 6px; border:1.5px solid var(--brand); }
-    .brand-lockup .b-mezat { background:var(--white); color:var(--deep); padding:4px 7px; border-radius:0 6px 6px 0; border:1.5px solid var(--brand); border-left:none; display:inline-flex; align-items:center; }
+    /* Ortak marka yazımı (ölçü ve harf aralığı sabit: CAR yeşil/beyaz, MEZAT beyaz/yeşil) */
+    .brand-word { display:inline-flex; align-items:center; font-family:'Montserrat',sans-serif; font-weight:800; letter-spacing:.06em; white-space:nowrap; line-height:1; }
+    .brand-word .seg-car { background:var(--brand); color:var(--white); padding:.08em .14em .08em .16em; border-radius:4px 0 0 4px; }
+    .brand-word .seg-mezat { background:var(--white); color:var(--deep); padding:.08em .16em .08em .06em; border-radius:0 4px 4px 0; display:inline-flex; align-items:center; }
 
     /* Tokmak */
-    .gavel-wrap { position:relative; display:inline-block; width:.7em; height:.7em; vertical-align:0; margin-left:1px; }
+    .gavel-wrap { position:relative; display:inline-block; width:.7em; height:.7em; vertical-align:0; }
     .gavel { width:100%; height:100%; color:var(--deep); overflow:visible; display:block; transform-origin:50% 100%; }
     .splash-logo .gavel { color:var(--deep); }
     .gavel.strike { transform:rotate(80deg); transition:transform .3s cubic-bezier(.5,0,1,1); }
-    .gavel.fly-back { transform:rotate(0deg); transition:transform .7s linear; }
+    .gavel.fly-back { transform:rotate(0deg); transition:transform .9s linear; }
 
     /* Açılış */
-    .splash-backdrop { position:fixed; inset:0; z-index:85; background:var(--brand); transition:opacity .28s ease, visibility 0s linear .3s; }
+    .splash-backdrop { position:fixed; inset:0; z-index:85; background:var(--brand); transition:opacity .3s linear .6s, visibility 0s linear .9s; }
     .splash-backdrop.hide { opacity:0; visibility:hidden; pointer-events:none; }
-    .splash-logo { position:fixed; left:50%; top:50%; z-index:95; transform:translate(-50%,-50%); font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.9rem,8vw,2.9rem); letter-spacing:.05em; white-space:nowrap; pointer-events:none; display:inline-flex; align-items:center; transition:opacity .28s ease; }
-    .splash-logo .b-car { background:var(--brand); color:var(--white); border:2px solid var(--white); border-radius:8px 0 0 8px; padding:6px 12px; }
-    .splash-logo .b-mezat { background:var(--white); color:var(--deep); border:2px solid var(--white); border-left:none; border-radius:0 8px 8px 0; padding:6px 12px; display:inline-flex; align-items:center; }
-    .splash-logo .ch { display:inline-block; opacity:0; animation:letterUp .35s ease-out forwards; animation-delay:calc(var(--i) * .08s); }
-    @keyframes letterUp { from { opacity:0; transform:translateY(.5em); } to { opacity:1; transform:translateY(0); } }
-    .splash-logo.done { opacity:0; pointer-events:none; }
+    .splash-logo { position:fixed; left:50%; top:50%; z-index:95; transform:translate(-50%,-50%) scale(1); transform-origin:top left; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em; white-space:nowrap; pointer-events:none; display:inline-flex; align-items:center; }
+    .splash-logo .seg-car { background:var(--brand); color:var(--white); padding:.08em .14em .08em .16em; border-radius:6px 0 0 6px; }
+    .splash-logo .seg-mezat { background:var(--white); color:var(--deep); padding:.08em .16em .08em .06em; border-radius:0 6px 6px 0; display:inline-flex; align-items:center; }
+    .splash-logo .ch { display:inline-block; opacity:0; animation:letterUp .4s ease-out forwards; animation-delay:calc(var(--i) * .12s); }
+    @keyframes letterUp { from { opacity:0; transform:translateY(.8em); } to { opacity:1; transform:translateY(0); } }
+    .splash-logo.fly { transition:transform .9s linear; }
 
     /* Üst bar */
-    .app-header { position:sticky; top:0; z-index:20; background:var(--bg); padding:10px 14px; border-bottom:1px solid var(--line); }
+    .app-header { position:sticky; top:0; z-index:20; background:var(--bg); padding:12px 14px; border-bottom:1px solid var(--line); }
     .header-row { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
     .header-left { display:flex; align-items:center; gap:8px; min-width:0; }
-    .header-brand { font-size:.98rem; }
+    .header-brand { font-size:1.25rem; }
+    .header-brand.pending { visibility:hidden; }
     .sub { flex:1; text-align:center; font-size:.95rem; font-weight:700; color:var(--deep); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
     .header-actions { display:flex; align-items:center; gap:8px; }
     .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid var(--deep); background:transparent; color:var(--deep); font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-size:1rem; flex:0 0 auto; }
@@ -80,21 +81,6 @@
     .home-actions { width:100%; max-width:420px; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
     .hbox { background:var(--brand); color:var(--white); border:none; border-radius:14px; padding:13px 10px; font-family:'Montserrat',sans-serif; font-weight:800; font-size:.9rem; line-height:1.25; cursor:pointer; box-shadow:0 4px 12px rgba(5,150,105,.18); }
     .hbox small { display:block; margin-top:4px; font-family:'Inter',sans-serif; font-weight:600; font-size:.72rem; color:var(--soft); }
-    .hbox-wide { width:100%; max-width:260px; background:var(--brand); color:var(--white); border:none; border-radius:14px; padding:11px 12px; font-family:'Montserrat',sans-serif; font-weight:800; font-size:.9rem; cursor:pointer; box-shadow:0 4px 12px rgba(5,150,105,.18); }
-    .hbox-wide small { display:block; margin-top:4px; font-family:'Inter',sans-serif; font-weight:600; font-size:.72rem; color:var(--soft); }
-
-    /* Nasıl Çalışır & İşleyiş ve Süreç bandı */
-    .process-band { width:100%; max-width:740px; margin-top:6px; display:grid; grid-template-columns:1.18fr .82fr; gap:12px; text-align:left; }
-    @media (max-width:680px) { .process-band { grid-template-columns:1fr; } }
-    .pbox { background:var(--brand); color:var(--white); border-radius:16px; padding:18px 18px 20px; box-shadow:0 8px 22px rgba(5,150,105,.18); display:flex; flex-direction:column; gap:10px; }
-    .pbox-title { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.02rem; letter-spacing:.02em; color:var(--white); display:flex; align-items:center; gap:8px; }
-    .pbox-text { font-size:.87rem; line-height:1.58; color:var(--white); font-weight:500; }
-    .flow-steps { display:grid; gap:10px; }
-    .flow-step { display:grid; grid-template-columns:34px 1fr; gap:10px; align-items:start; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22); border-radius:12px; padding:10px 11px; }
-    .flow-ic { width:34px; height:34px; border-radius:10px; background:var(--white); color:var(--deep); display:flex; align-items:center; justify-content:center; flex:0 0 34px; }
-    .flow-ic svg { width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
-    .flow-h { font-size:.83rem; font-weight:800; color:var(--white); line-height:1.25; }
-    .flow-d { font-size:.77rem; line-height:1.45; color:var(--soft); margin-top:2px; }
 
     /* Alt bilgi */
     .site-foot { width:100%; margin-top:18px; background:#F9FAFB; border-top:1px solid var(--line); text-align:left; padding:26px 22px 30px; border-radius:18px 18px 0 0; }
@@ -143,7 +129,7 @@
     .auth-bg.open { display:flex; }
     .auth-sheet { width:100%; max-width:520px; max-height:94vh; overflow-y:auto; background:var(--bg); color:#111827; border-radius:20px 20px 0 0; padding:18px 18px 28px; box-shadow:0 -12px 32px rgba(0,0,0,.18); }
     .auth-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; }
-    .auth-brand { font-size:1rem; }
+    .auth-brand { font-size:1.05rem; }
     .auth-tabs { display:grid; grid-template-columns:1fr 1fr; border-bottom:1px solid var(--line); margin-bottom:16px; }
     .auth-tab { border:none; background:none; padding:12px 8px; font-size:.98rem; font-weight:700; color:#6B7280; cursor:pointer; position:relative; }
     .auth-tab.on { color:var(--deep); }
@@ -319,8 +305,7 @@
 
   <div class="splash-backdrop" id="splashBackdrop"></div>
   <div class="splash-logo" id="splashLogo">
-    <span class="b-car"><span class="ch" style="--i:0">C</span><span class="ch" style="--i:1">A</span><span class="ch" style="--i:2">R</span></span>
-    <span class="b-mezat"><span class="ch" style="--i:3">M</span><span class="ch" style="--i:4">E</span><span class="ch" style="--i:5">Z</span><span class="ch" style="--i:6">A</span><span class="ch" style="--i:7"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
+    <span class="seg-car"><span class="ch" style="--i:0">C</span><span class="ch" style="--i:1">A</span><span class="ch" style="--i:2">R</span></span><span class="seg-mezat"><span class="ch" style="--i:3">M</span><span class="ch" style="--i:4">E</span><span class="ch" style="--i:5">Z</span><span class="ch" style="--i:6">A</span><span class="ch" style="--i:7"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
   </div>
 
   <div class="toast" id="toast"></div>
@@ -329,7 +314,7 @@
     <div class="header-row">
       <div class="header-left">
         <button type="button" class="icon-btn back-btn" id="backBtn" aria-label="Back">‹</button>
-        <span class="brand-lockup header-brand" id="headerBrand"><span class="b-car">CAR</span><span class="b-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
+        <span class="brand-word header-brand pending" id="headerBrand"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
       </div>
       <div class="sub" id="sub"></div>
       <div class="header-actions">
@@ -374,7 +359,7 @@
   <div class="auth-bg" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
     <div class="auth-sheet">
       <div class="auth-top">
-        <div class="brand-lockup auth-brand" id="authTitle"><span class="b-car">CAR</span><span class="b-mezat">MEZAT</span></div>
+        <div class="brand-word auth-brand" id="authTitle"><span class="seg-car">CAR</span><span class="seg-mezat">MEZAT</span></div>
         <button type="button" class="close-btn" id="closeAuthBtn" aria-label="Close">✕</button>
       </div>
 
@@ -455,11 +440,12 @@
 
   <div class="menu" id="menu" role="dialog" aria-modal="true">
     <div class="menu-top">
-      <span class="brand-lockup header-brand"><span class="b-car">CAR</span><span class="b-mezat">MEZAT</span></span>
+      <span class="brand-word header-brand"><span class="seg-car">CAR</span><span class="seg-mezat">MEZAT</span></span>
       <button type="button" class="close-btn" id="menuClose" aria-label="Close">✕</button>
     </div>
     <div class="menu-list">
       <button type="button" class="menu-item" data-info="how"><span data-i18n="menu_how">Nasıl çalışır?</span> <span class="ic">›</span></button>
+      <button type="button" class="menu-item" data-info="process"><span data-i18n="menu_process">İşleyiş ve süreç</span> <span class="ic">›</span></button>
       <button type="button" class="menu-item" data-info="about"><span data-i18n="menu_about">Hakkımızda</span> <span class="ic">›</span></button>
       <button type="button" class="menu-cta" id="menuTrack"><span data-i18n="menu_track">Aracımın ilanını takip et</span><span>›</span></button>
       <button type="button" class="menu-outline" id="menuSeller"><span data-i18n="menu_sell">Satıcı ol / İlan ver</span><span>›</span></button>
@@ -544,16 +530,8 @@
           c5:'Ya da belirlediğin rakamdan <em>hemen sat</em>.',
           h_list:'İlan gir', h_list_s:'Aracını hemen ekle',
           h_auc:'Güncel ihaleler', h_auc_s:'Açık teklifleri gör',
-          h_buy:'Avantajlı hemen al', h_buy_s:'Belirlenen fiyatla satın al',
-          how_box_title:'Nasıl Çalışır?',
-          how_box_text:'Carmezat’ta aracınız şeffaf ihale kurgusuyla satışa çıkar; kendi belirlediğiniz fiyattan hemen satılır. Süre sonunda satış gerçekleşmezse aracınız, tamamen sizin onayınız ve isteğiniz doğrultusunda bir haftalık periyotlarla yeniden ihaleye dahil edilir.',
-          proc_box_title:'İşleyiş ve Süreç',
-          proc_1_h:'Beyan ve İlan Girişi',
-          proc_1_d:'İlan aşamasında paylaştığınız araç bilgileri, açıklamalar ve beyanlar esas alınır.',
-          proc_2_h:'Anlık Teklif Takibi',
-          proc_2_d:'Aracınıza alıcı çıktığında Carmezat üzerinden gelen anlık teklifleri tek ekranda görürsünüz.',
-          proc_3_h:'Mezat Öncesi ve Sonrası Mesaj',
-          proc_3_d:'Taraflar mezat öncesi ve sonrası mesajlaşma altyapısıyla doğrudan, şeffaf iletişim kurar.',
+          h_how:'Nasıl çalışır?', h_how_s:'İhale ve hemen sat',
+          h_proc:'İşleyiş ve süreç', h_proc_s:'Adım adım takip',
           auth_login:'Giriş yap', auth_register:'Üye ol',
           auth_apple:'Apple ile giriş yap', auth_google:'Google ile giriş yap', auth_fb:'Facebook ile giriş yap',
           auth_legal_1:'Devam ederek', auth_terms:'Üyelik Sözleşmesi', auth_and:'ve', auth_privacy:'Gizlilik Politikası',
@@ -584,7 +562,7 @@
           mode_hemen:'Hemen sat', mode_ihale:'İhale', mode_ikisi:'Hemen sat + ihale',
           sort_asc:'Fiyat: Artan', sort_desc:'Fiyat: Azalan',
           toast_track:'Talep takibi yakında', toast_published:'İlan yayına alındı',
-          menu_how:'Nasıl çalışır?', menu_about:'Hakkımızda', menu_track:'Aracımın ilanını takip et',
+          menu_how:'Nasıl çalışır?', menu_process:'İşleyiş ve süreç', menu_about:'Hakkımızda', menu_track:'Aracımın ilanını takip et',
           menu_sell:'Satıcı ol / İlan ver', menu_wa:'WhatsApp hattı', menu_contact:'İletişim',
           menu_footer:'Carmezat © 2026 · Tüm hakları saklıdır.', menu_kvkk:'KVKK Aydınlatma',
           menu_privacy:'Gizlilik', menu_terms:'Kullanım Koşulları', menu_service:'Hizmet Koşulları', menu_cookies:'Çerez Politikası',
@@ -640,16 +618,8 @@
           c5:'Or sell instantly at your price with <em>buy now</em>.',
           h_list:'List a vehicle', h_list_s:'Add your vehicle now',
           h_auc:'Live auctions', h_auc_s:'See open bids',
-          h_buy:'Special buy now', h_buy_s:'Buy at the set price',
-          how_box_title:'How It Works?',
-          how_box_text:'On Carmezat, your vehicle enters a transparent auction and sells immediately at your set price. If it is not sold in time, it can re-enter auction in one-week cycles upon your request.',
-          proc_box_title:'Process & Workflow',
-          proc_1_h:'Declarations & Listing',
-          proc_1_d:'Built on the vehicle details, notes and declarations you provide at listing.',
-          proc_2_h:'Live Offer Visibility',
-          proc_2_d:'Once buyers emerge, Carmezat lets you view incoming live offers in one place.',
-          proc_3_h:'Pre & Post-Auction Messaging',
-          proc_3_d:'A transparent environment to message before and after the auction.',
+          h_how:'How it works?', h_how_s:'Auction & buy now',
+          h_proc:'Process & flow', h_proc_s:'Step-by-step guide',
           auth_login:'Sign in', auth_register:'Sign up',
           auth_apple:'Sign in with Apple', auth_google:'Sign in with Google', auth_fb:'Sign in with Facebook',
           auth_legal_1:'By continuing, you agree to the', auth_terms:'Membership Agreement', auth_and:'and', auth_privacy:'Privacy Policy',
@@ -680,7 +650,7 @@
           mode_hemen:'Buy now', mode_ihale:'Auction', mode_ikisi:'Buy now + auction',
           sort_asc:'Price: low to high', sort_desc:'Price: high to low',
           toast_track:'Request tracking coming soon', toast_published:'Listing published',
-          menu_how:'How it works', menu_about:'About us', menu_track:'Track my listing',
+          menu_how:'How it works', menu_process:'Process & flow', menu_about:'About us', menu_track:'Track my listing',
           menu_sell:'Become a seller / List', menu_wa:'WhatsApp line', menu_contact:'Contact',
           menu_footer:'Carmezat © 2026 · All rights reserved.', menu_kvkk:'KVKK Notice',
           menu_privacy:'Privacy', menu_terms:'Terms of Use', menu_service:'Service Terms', menu_cookies:'Cookie Policy',
@@ -872,7 +842,8 @@
       /* ================= Aydınlatıcı metinler ================= */
       const INFO = {
         tr: {
-          how:{title:'Nasıl çalışır?', body:['Aracını ilana koyarsın. İhale seçersen belirlediğin süre boyunca Türkiye genelinden EİDS onaylı esnaf ve şahıslar teklif verir.','Hemen sat seçersen belirlediğin fiyattan alıcı çıktığında araç satılır.','Her iki durumda da satış, EİDS doğrulaması yapılmış taraflar arasında gerçekleşir.']},
+          how:{title:'Nasıl çalışır?', body:['Carmezat’ta aracınız şeffaf ihale kurgusuyla satışa çıkar; kendi belirlediğiniz fiyattan hemen satılır. Süre sonunda satış gerçekleşmezse aracınız, tamamen sizin onayınız ve isteğiniz doğrultusunda bir haftalık periyotlarla yeniden ihaleye dahil edilir.','İhale seçersen belirlediğin süre boyunca Türkiye genelinden EİDS onaylı esnaf ve şahıslar teklif verir.','Hemen sat seçersen belirlediğin fiyattan alıcı çıktığında araç satılır; her iki durumda da satış EİDS doğrulaması yapılmış taraflar arasında gerçekleşir.']},
+          process:{title:'İşleyiş ve süreç', body:['1. Beyan ve İlan Girişi: İlan aşamasında paylaştığınız araç bilgileri, açıklamalar ve beyanlar esas alınır.','2. Anlık Teklif Takibi: Aracınıza alıcı çıktığında Carmezat üzerinden gelen anlık teklifleri tek ekranda görürsünüz.','3. Mezat Öncesi ve Sonrası Mesaj: Taraflar mezat öncesi ve sonrası mesajlaşma altyapısıyla doğrudan, şeffaf iletişim kurar.']},
           about:{title:'Hakkımızda', body:['Carmezat, araç sahiplerinin aracını ihale ya da hemen satış yoluyla satabildiği bir platformdur.','Amacımız, ilanlarda uzun süre satılmayan araçlar için şeffaf ve hızlı bir alternatif sunmaktır.']},
           kvkk:{title:'KVKK Aydınlatma Metni', body:['Veri sorumlusu: [Şirket unvanı]. Ad, soyad, TCKN, iletişim ve araç bilgileriniz; EİDS doğrulaması, ilan yayını, teklif yönetimi ve yasal yükümlülüklerin yerine getirilmesi amacıyla işlenir.','Verileriniz 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, ilgili mevzuatta öngörülen süreler boyunca saklanır.','Haklarınız için info@carmezat.com adresine yazabilirsiniz.']},
           privacy:{title:'Gizlilik Politikası', body:['Platform üzerinde toplanan bilgiler yalnızca hizmetin sunulması, güvenlik ve destek amacıyla kullanılır.','Bilgileriniz yasal zorunluluklar dışında üçüncü kişilerle paylaşılmaz.']},
@@ -881,7 +852,8 @@
           cookies:{title:'Çerez Politikası', body:['Sitenin düzgün çalışması ve tercihlerinizi hatırlaması için zorunlu çerezler kullanılır.','Ziyaret istatistikleri için kullanılan çerezler yalnızca onayınızla çalışır.']}
         },
         en: {
-          how:{title:'How it works', body:['You list your vehicle. With an auction, EİDS-verified dealers and individuals from across Turkey bid for the period you choose.','With buy now, the vehicle is sold as soon as a buyer accepts your price.','In both cases, the sale takes place between parties verified through EİDS.']},
+          how:{title:'How it works', body:['On Carmezat, your vehicle enters a transparent auction and sells immediately at your set price. If it is not sold in time, it can re-enter auction in one-week cycles upon your request.','With an auction, EİDS-verified dealers and individuals from across Turkey bid for the period you choose.','With buy now, the vehicle is sold as soon as a buyer accepts your price; in both cases, verification runs through EİDS.']},
+          process:{title:'Process & flow', body:['1. Declarations & Listing: Built on the vehicle details, notes and declarations you provide at listing.','2. Live Offer Visibility: Once buyers emerge, Carmezat lets you view incoming live offers in one place.','3. Pre & Post-Auction Messaging: A transparent environment to message before and after the auction.']},
           about:{title:'About us', body:['Carmezat is a platform where vehicle owners can sell through an auction or a buy-now price.','Our goal is to offer a transparent and fast alternative for vehicles that remain unsold in listings for a long time.']},
           kvkk:{title:'KVKK Privacy Notice', body:['Data controller: [Company name]. Your name, ID number, contact and vehicle details are processed for EİDS verification, listing publication, bid management and compliance with legal obligations.','Your data is retained for the periods required by Law No. 6698 on the Protection of Personal Data.','For your rights, write to info@carmezat.com.']},
           privacy:{title:'Privacy Policy', body:['Information collected on the platform is used only to provide the service, for security and for support.','Your information is not shared with third parties except where legally required.']},
@@ -1021,31 +993,8 @@
             <div class="home-actions">
               <button type="button" class="hbox" data-act="list">${t('h_list')}<small>${t('h_list_s')}</small></button>
               <button type="button" class="hbox" data-act="auction">${t('h_auc')}<small>${t('h_auc_s')}</small></button>
-            </div>
-            <button type="button" class="hbox-wide" data-act="buy">${t('h_buy')}<small>${t('h_buy_s')}</small></button>
-
-            <div class="process-band" aria-label="Nasıl çalışır ve işleyiş">
-              <div class="pbox">
-                <div class="pbox-title">${t('how_box_title')}</div>
-                <p class="pbox-text">${esc(t('how_box_text'))}</p>
-              </div>
-              <div class="pbox">
-                <div class="pbox-title">${t('proc_box_title')}</div>
-                <div class="flow-steps">
-                  <div class="flow-step">
-                    <div class="flow-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 12h6M9 16h6M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></div>
-                    <div><div class="flow-h">${esc(t('proc_1_h'))}</div><div class="flow-d">${esc(t('proc_1_d'))}</div></div>
-                  </div>
-                  <div class="flow-step">
-                    <div class="flow-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></div>
-                    <div><div class="flow-h">${esc(t('proc_2_h'))}</div><div class="flow-d">${esc(t('proc_2_d'))}</div></div>
-                  </div>
-                  <div class="flow-step">
-                    <div class="flow-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-                    <div><div class="flow-h">${esc(t('proc_3_h'))}</div><div class="flow-d">${esc(t('proc_3_d'))}</div></div>
-                  </div>
-                </div>
-              </div>
+              <button type="button" class="hbox" data-info="how">${t('h_how')}<small>${t('h_how_s')}</small></button>
+              <button type="button" class="hbox" data-info="process">${t('h_proc')}<small>${t('h_proc_s')}</small></button>
             </div>
           </section>
           ${footHtml()}`;
@@ -1162,7 +1111,6 @@
           if (a === 'list' || a === 'sell') { handleListTrigger(); return; }
           if (a === 'track') { toast(t('toast_track')); return; }
           if (a === 'auction') { state.view = 'browse'; state.path = []; state.fav = false; state.auctionOnly = true; setTab('browse'); render(); return; }
-          if (a === 'buy') { state.view = 'browse'; state.path = []; state.fav = false; state.auctionOnly = false; setTab('browse'); render(); return; }
           return;
         }
         const row = e.target.closest('[data-name]');
@@ -1660,25 +1608,53 @@
         render(); toast(t('toast_published'));
       };
 
-      /* ================= Stabil açılış animasyonu ================= */
+      /* ================= Açılış animasyonu (sol üste uçma) ================= */
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
       const splashGavel = $('splashGavel');
+      const headerBrand = $('headerBrand');
 
       function finishSplash() {
         if (splashDone) return;
         splashDone = true;
-        if (splashLogo) { splashLogo.classList.add('done'); setTimeout(() => splashLogo.remove(), 320); }
-        if (splashBackdrop) { splashBackdrop.classList.add('hide'); setTimeout(() => splashBackdrop.remove(), 350); }
+        headerBrand.classList.remove('pending');
+        if (splashLogo && splashLogo.parentNode) splashLogo.remove();
+        if (splashBackdrop && splashBackdrop.parentNode) splashBackdrop.remove();
         if (state.view === 'home' && !state.fav) runCycle();
       }
 
-      setTimeout(() => splashGavel && splashGavel.classList.add('strike'), 800);
+      setTimeout(() => splashGavel && splashGavel.classList.add('strike'), 1300);
+
       setTimeout(() => {
-        if (splashGavel) { splashGavel.classList.remove('strike'); splashGavel.classList.add('fly-back'); }
-        finishSplash();
-      }, 1350);
-      setTimeout(finishSplash, 2200);
+        try {
+          const fromRect = splashLogo.getBoundingClientRect();
+          const toRect = headerBrand.getBoundingClientRect();
+          const scale = toRect.width / Math.max(fromRect.width, 1);
+
+          splashLogo.style.left = fromRect.left + 'px';
+          splashLogo.style.top = fromRect.top + 'px';
+          splashLogo.style.transform = 'none';
+          void splashLogo.offsetWidth;
+
+          const dx = toRect.left - fromRect.left;
+          const dy = toRect.top - fromRect.top;
+
+          splashGavel.classList.remove('strike');
+          splashGavel.classList.add('fly-back');
+
+          splashLogo.classList.add('fly');
+          requestAnimationFrame(() => {
+            splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
+          });
+          splashBackdrop.classList.add('hide');
+
+          setTimeout(finishSplash, 900);
+        } catch (_) {
+          finishSplash();
+        }
+      }, 1600);
+
+      setTimeout(finishSplash, 3200);
 
       applyStatic();
       render();
