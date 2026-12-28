@@ -159,7 +159,7 @@
   </style>
 </head>
 <body>
-  <!-- Tokmak simgesi: tek tanım -->
+  <!-- Tokmak simgesi: düz kafa, sap, tek tanım -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <mask id="gavelHeadMask" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
@@ -174,9 +174,7 @@
       </mask>
       <symbol id="gavel" viewBox="0 0 48 48">
         <g mask="url(#gavelHeadMask)" fill="currentColor">
-          <rect x="6" y="0" width="36" height="13" rx="3"/>
-          <rect x="2" y="2.5" width="6" height="8" rx="3.5"/>
-          <rect x="40" y="2.5" width="6" height="8" rx="3.5"/>
+          <rect x="4" y="0" width="40" height="13" rx="2"/>
         </g>
         <path d="M18.5 12 H29.5 V48 H18.5 Z" fill="currentColor" mask="url(#gavelHandleMask)"/>
       </symbol>
@@ -478,7 +476,6 @@
             setTimeout(step, 700);
           }, 2600);
         };
-        // İlk cümle, açılış tamamen bittikten ve yazı yerine oturduktan sonra başlar
         setTimeout(step, 600);
       }
 
@@ -742,7 +739,6 @@
           splashLogo.remove();
           splashBackdrop.remove();
           splashDone = true;
-          // Açılış bitince, ana sayfada ilk cümle bir tık sonra başlasın
           if (state.view === 'home' && !state.fav) runCycle();
         }, 900);
       }, 1600);
