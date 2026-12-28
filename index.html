@@ -10,23 +10,23 @@
     * { box-sizing:border-box; margin:0; padding:0; }
     html,body { min-height:101%; background:#070C16; color:var(--ink); font-family:'Inter',sans-serif; }
 
-    /* ===== Tokmak (dik, T harfi olarak) ===== */
-    .gavel-wrap { position:relative; display:inline-block; width:.62em; height:.62em; vertical-align:-.02em; }
+    /* ===== Tokmak: harf yüksekliğiyle aynı boyut, beyaz ===== */
+    .gavel-wrap { position:relative; display:inline-block; width:.72em; height:.72em; vertical-align:0; }
     .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; transform-origin:50% 100%; }
 
-    /* Vuruş: tokmak sağa savrulur ve sehpanın üstüne iner */
-    .gavel.strike { transform:rotate(42deg); transition:transform .5s cubic-bezier(.5,0,1,1); }
-    /* Dikleşme: logonun uçuşuyla aynı süre ve aynı hız eğrisi */
+    /* Vuruş: tokmak yatay bir şekilde savrulur ve ince sehpaya iner */
+    .gavel.strike { transform:rotate(80deg); transition:transform .3s cubic-bezier(.5,0,1,1); }
+    /* Dikleşme: logonun uçuşuyla aynı süre ve hız */
     .gavel.fly-back { transform:rotate(0deg); transition:transform .9s linear; }
 
-    /* Sehpa: tokmağın vuracağı küçük blok */
+    /* İnce sehpa: tokmağın vuracağı thin plaka */
     .sehpa-blok {
-      position:absolute; left:.8em; bottom:0; width:.22em; height:.14em;
-      background:var(--white); border-radius:.03em .03em 0 0;
-      opacity:0; transition:opacity .3s ease;
+      position:absolute; left:1.1em; bottom:0; width:.3em; height:.05em;
+      background:var(--white); border-radius:.02em;
+      opacity:0; transition:opacity .2s ease;
     }
     .sehpa-blok.show { opacity:1; }
-    .sehpa-blok.hide { opacity:0; }
+    .sehpa-blok.hide { opacity:0; transition:opacity .3s ease; }
 
     /* ===== Açılış Perdesi & Harf Harf Logo ===== */
     .splash-backdrop {
@@ -104,7 +104,7 @@
   </style>
 </head>
 <body>
-  <!-- Dik tokmak simgesi: tek tanım, üst markada ve açılışta kullanılır -->
+  <!-- Tokmak simgesi: tek tanım, üst markada ve açılışta kullanılır -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <mask id="gavelHeadMask" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
@@ -234,13 +234,14 @@
       const splashBlock = document.getElementById('splashBlock');
       const topBrand = document.getElementById('topBrand');
 
-      // 1,2 sn: harfler tamam, sehpa belirir
-      // 1,4 sn: tokmak sağa savrulur
-      // 1,9 sn: tokmak sehpaya değer; logo uçmaya ve tokmak dikleşmeye aynı anda başlar
-      setTimeout(() => splashBlock.classList.add('show'), 1200);
-      setTimeout(() => splashGavel.classList.add('strike'), 1400);
+      // ~1,0 sn: harfler tamam olmak üzere, ince sehpa belirir
+      // ~1,3 sn: tokmak yatay bir şekilde savrulur
+      // ~1,6 sn: tokmak sehpaya vurur; logo sol üst köşeye uçmaya ve tokmak dikleşmeye aynı anda başlar
+      setTimeout(() => splashBlock.classList.add('show'), 1000);
+      setTimeout(() => splashGavel.classList.add('strike'), 1300);
 
       setTimeout(() => {
+        splashBlock.classList.remove('show');
         splashBlock.classList.add('hide');
 
         const fromRect = splashLogo.getBoundingClientRect();
@@ -255,7 +256,6 @@
         const dx = toRect.left - fromRect.left;
         const dy = toRect.top - fromRect.top;
 
-        // Dikleşme ve uçuş aynı anda başlar, ikisi de .9 sn linear
         splashGavel.classList.remove('strike');
         splashGavel.classList.add('fly-back');
 
@@ -270,7 +270,7 @@
           splashLogo.remove();
           splashBackdrop.remove();
         }, 900);
-      }, 1900);
+      }, 1600);
 
       /* ---------- Sunum gezintisi ---------- */
       const slides = Array.from(document.querySelectorAll('.slide'));
