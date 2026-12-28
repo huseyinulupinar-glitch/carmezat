@@ -7,7 +7,7 @@
   <title>CARMEZAT — Araç İhale ve Hemen Sat</title>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root { --bg:#059669; --deep:#065F46; --card:#047857; --line:rgba(255,255,255,.22); --white:#FFFFFF; --muted:#D1FAE5; --green-ink:#065F46; --soft:#ECFDF5; }
+    :root { --bg:#059669; --deep:#065F46; --card:#047857; --line:rgba(255,255,255,.22); --white:#FFFFFF; --muted:#D1FAE5; --green-ink:#065F46; --soft:#ECFDF5; --accent-link:#FDBA74; }
     * { box-sizing:border-box; margin:0; padding:0; min-width:0; }
     [hidden] { display:none !important; }
     html,body { background:var(--bg); color:var(--white); font-family:'Inter',sans-serif; max-width:100%; overflow-x:hidden; }
@@ -53,12 +53,28 @@
     .chip.active { background:var(--white); color:var(--green-ink); }
 
     /* Ana sayfa */
-    .home { max-width:780px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:28px; padding:34px 20px 24px; text-align:center; }
+    .home { max-width:780px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:24px; padding:34px 20px 20px; text-align:center; }
     .cycle { position:relative; width:100%; max-width:620px; height:220px; }
     .ln { position:absolute; left:0; right:0; top:50%; margin:0; transform:translateY(-50%) translateY(12px); opacity:0; transition:opacity .6s ease, transform .6s ease; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.7rem,7vw,2.4rem); line-height:1.25; color:var(--white); }
     .ln.show { opacity:1; transform:translateY(-50%); }
     .ln em { font-style:normal; color:var(--soft); text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:6px; }
-    .home-cta { width:100%; max-width:340px; }
+
+    .home-actions { width:100%; max-width:560px; display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .hbox { background:var(--white); color:var(--green-ink); border:none; border-radius:16px; padding:22px 14px; font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.02rem; line-height:1.25; cursor:pointer; box-shadow:0 6px 18px rgba(0,0,0,.12); }
+    .hbox small { display:block; margin-top:6px; font-family:'Inter',sans-serif; font-weight:600; font-size:.8rem; color:#047857; }
+    .hbox-wide { width:100%; max-width:360px; background:var(--white); color:var(--green-ink); border:none; border-radius:16px; padding:20px 14px; font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.02rem; cursor:pointer; box-shadow:0 6px 18px rgba(0,0,0,.12); }
+    .hbox-wide small { display:block; margin-top:6px; font-family:'Inter',sans-serif; font-weight:600; font-size:.8rem; color:#047857; }
+
+    /* Alt bilgi bölümü (ana sayfa) */
+    .site-foot { width:100%; margin-top:18px; background:var(--deep); text-align:left; padding:26px 22px 30px; border-radius:18px 18px 0 0; }
+    .foot-h { font-size:.74rem; font-weight:700; letter-spacing:.18em; color:var(--soft); margin-bottom:12px; }
+    .foot-list { display:grid; gap:14px; margin-bottom:18px; }
+    .foot-list button, .foot-list a { border:none; background:none; color:var(--muted); font-size:.95rem; text-align:left; cursor:pointer; text-decoration:none; padding:0; }
+    .foot-line { height:1px; background:var(--line); margin:4px 0 16px; }
+    .foot-links { display:grid; grid-template-columns:1fr 1fr; gap:14px 12px; }
+    .foot-links button { border:none; background:none; color:var(--muted); font-size:.85rem; text-align:left; cursor:pointer; padding:0; }
+    .foot-links .hot { color:var(--accent-link); font-weight:700; }
+    .foot-copy { margin-top:22px; font-size:.82rem; color:var(--muted); }
 
     /* Browse */
     .list-wrap { max-width:780px; margin:0 auto; }
@@ -83,7 +99,7 @@
     .end-pill { background:var(--deep); color:var(--soft); font-size:.8rem; padding:5px 9px; border-radius:6px; }
     .price-val { color:var(--white); font-weight:800; font-size:1.03rem; }
 
-    /* Alt menü: yazısız */
+    /* Alt menü (yazısız) */
     .bottom-nav { position:fixed; left:0; right:0; bottom:0; z-index:20; background:var(--deep); border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(4,1fr); height:56px; }
     .b-btn { border:none; background:none; cursor:pointer; }
 
@@ -142,7 +158,6 @@
     .wiz-prog > i { display:block; height:100%; width:0; background:var(--white); transition:width .3s ease; }
     .wiz-stage { position:relative; flex:1 1 auto; min-height:0; overflow:hidden; }
 
-    /* Kategori panelleri (sağdan açılır) */
     .pane { position:absolute; inset:0; display:flex; flex-direction:column; background:var(--bg); transition:transform .28s ease; }
     .pane.enter { transform:translateX(100%); }
     .pane-head { flex:0 0 auto; display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 14px; border-bottom:1px solid var(--line); }
@@ -155,7 +170,6 @@
     .cat-row .cnt { color:#047857; font-size:.85rem; font-weight:600; }
     .cat-row .chev { color:var(--green-ink); font-size:1.2rem; }
 
-    /* Adım içerikleri */
     .step-body { flex:1 1 auto; min-height:0; overflow-y:auto; padding:16px; width:100%; max-width:560px; margin:0 auto; display:grid; gap:12px; align-content:start; }
     .wiz-title { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.3rem; color:var(--white); }
     .wiz-crumb { font-size:.82rem; color:var(--muted); min-height:1em; }
@@ -255,7 +269,7 @@
       <button type="button" class="menu-outline" id="menuSeller"><span data-i18n="menu_sell">Satıcı ol / İlan ver</span><span>›</span></button>
       <div class="menu-sep"></div>
       <a class="menu-item" href="https://wa.me/905000000000" target="_blank" rel="noopener"><span data-i18n="menu_wa">WhatsApp hattı</span> <span class="ic">💬</span></a>
-      <a class="menu-item" href="mailto:info@carmezat.com"><span data-i18n="menu_contact">İletişim</span> <span class="ic">✉</span></a>
+      <a class="menu-item" href="mailto:[mail adresi]"><span data-i18n="menu_contact">İletişim</span> <span class="ic">✉</span></a>
     </div>
     <div class="menu-foot">
       <p data-i18n="menu_footer">Carmezat © 2026 · Tüm hakları saklıdır.</p>
@@ -279,7 +293,6 @@
     </div>
   </div>
 
-  <!-- İlan verme sihirbazı -->
   <div class="wiz" id="wiz" role="dialog" aria-modal="true">
     <div class="wiz-top">
       <button type="button" class="icon-btn" id="wizBack" aria-label="Back">‹</button>
@@ -295,7 +308,6 @@
     </div>
   </div>
 
-  <!-- EİDS ve ilan penceresi -->
   <div class="modal-bg" id="sellModal">
     <div class="modal-sheet">
       <div class="modal-head"><span class="modal-title" data-i18n="modal_title">EİDS Doğrulama &amp; İlan</span><button type="button" class="close-btn" id="closeSellBtn">✕</button></div>
@@ -326,7 +338,14 @@
           c3:'Türkiye’nin her noktasından <em>EİDS onaylı</em> esnaf veya şahıs aracına teklif versin.',
           c4:'En yüksek teklife <em>aracını sat</em>.',
           c5:'Ya da belirlediğin rakamdan <em>hemen sat</em>.',
-          hero:'Hadi başlayalım',
+          h_list:'İlan gir', h_list_s:'Aracını hemen ekle',
+          h_auc:'Güncel ihaleler', h_auc_s:'Açık teklifleri gör',
+          h_buy:'Avantajlı hemen al', h_buy_s:'Belirlenen fiyatla satın al',
+          f_contact:'İLETİŞİM', f_city:'Ankara, Türkiye', f_become:'Hizmet veren ol ↗',
+          f_mail:'[mail adresi]', f_wa:'WhatsApp hattı',
+          f_track:'Talep Takibi', f_kvkk:'KVKK Aydınlatma Metni', f_privacy:'Gizlilik Politikası',
+          f_terms:'Kullanım Koşulları', f_service:'Hizmet ve Aracılık Koşulları', f_cookies:'Çerez Politikası',
+          f_copy:'Carmezat © 2026 · Tüm hakları saklıdır.',
           sub_vasita:'Vasıta', sub_favs:'Favorilerim',
           empty_cat:'Bu kategoride kayıt yok.', empty_lots:'Araç bulunamadı.',
           count:'{n} araç • Sabah 10:00', fav_mark:'★ Favori', fav_no:'☆',
@@ -376,7 +395,14 @@
           c3:'From every corner of Turkey, <em>EİDS-verified</em> dealers and individuals bid on your vehicle.',
           c4:'Sell your vehicle to the <em>highest bid</em>.',
           c5:'Or sell instantly at your price with <em>buy now</em>.',
-          hero:'Let’s start',
+          h_list:'List a vehicle', h_list_s:'Add your vehicle now',
+          h_auc:'Live auctions', h_auc_s:'See open bids',
+          h_buy:'Special buy now', h_buy_s:'Buy at the set price',
+          f_contact:'CONTACT', f_city:'Ankara, Turkey', f_become:'Become a provider ↗',
+          f_mail:'[email address]', f_wa:'WhatsApp line',
+          f_track:'Track Request', f_kvkk:'KVKK Privacy Notice', f_privacy:'Privacy Policy',
+          f_terms:'Terms of Use', f_service:'Service & Brokerage Terms', f_cookies:'Cookie Policy',
+          f_copy:'Carmezat © 2026 · All rights reserved.',
           sub_vasita:'Vehicles', sub_favs:'Favorites',
           empty_cat:'No listings in this category.', empty_lots:'No vehicles found.',
           count:'{n} vehicles • 10:00 AM', fav_mark:'★ Favorite', fav_no:'☆',
@@ -450,7 +476,7 @@
         ['Bagaj kapağı','Trunk lid'],['Çamurluk','Fender']];
       const partName = i => PARTS[i][LANG === 'en' ? 1 : 0];
 
-      const END_EN = { '28 Aralık, 14:15':'Dec 28, 14:15', '28 Aralık, 14:16':'Dec 28, 14:16', '28 Aralık, 14:17':'Dec 28, 14:17', 'Yarın, 10:00':'Tomorrow, 10:00' };
+      const END_EN = { '29 Aralık, 14:15':'Dec 29, 14:15', '29 Aralık, 14:16':'Dec 29, 14:16', '29 Aralık, 14:17':'Dec 29, 14:17', 'Yarın, 10:00':'Tomorrow, 10:00' };
       const endText = s => (LANG === 'en' ? (END_EN[s] || s) : s);
 
       /* ================= Aydınlatıcı metinler ================= */
@@ -458,19 +484,19 @@
         tr: {
           how:{title:'Nasıl çalışır?', body:['Aracını ilana koyarsın. İhale seçersen belirlediğin süre boyunca Türkiye genelinden EİDS onaylı esnaf ve şahıslar teklif verir.','Hemen sat seçersen belirlediğin fiyattan alıcı çıktığında araç satılır.','Her iki durumda da satış, EİDS doğrulaması yapılmış taraflar arasında gerçekleşir.']},
           about:{title:'Hakkımızda', body:['Carmezat, araç sahiplerinin aracını ihale ya da hemen satış yoluyla satabildiği bir platformdur.','Amacımız, ilanlarda uzun süre satılmayan araçlar için şeffaf ve hızlı bir alternatif sunmaktır.']},
-          kvkk:{title:'KVKK Aydınlatma Metni', body:['Veri sorumlusu: [Şirket unvanı]. Ad, soyad, TCKN, iletişim ve araç bilgileriniz; EİDS doğrulaması, ilan yayını, teklif yönetimi ve yasal yükümlülüklerin yerine getirilmesi amacıyla işlenir.','Verileriniz 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, ilgili mevzuatta öngörülen süreler boyunca saklanır.','Haklarınız için kvkk@carmezat.com adresine yazabilirsiniz.']},
+          kvkk:{title:'KVKK Aydınlatma Metni', body:['Veri sorumlusu: [Şirket unvanı]. Ad, soyad, TCKN, iletişim ve araç bilgileriniz; EİDS doğrulaması, ilan yayını, teklif yönetimi ve yasal yükümlülüklerin yerine getirilmesi amacıyla işlenir.','Verileriniz 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, ilgili mevzuatta öngörülen süreler boyunca saklanır.','Haklarınız için [mail adresi] adresine yazabilirsiniz.']},
           privacy:{title:'Gizlilik Politikası', body:['Platform üzerinde toplanan bilgiler yalnızca hizmetin sunulması, güvenlik ve destek amacıyla kullanılır.','Bilgileriniz yasal zorunluluklar dışında üçüncü kişilerle paylaşılmaz.']},
           terms:{title:'Kullanım Koşulları', body:['Platformu kullanarak bu koşulları kabul etmiş sayılırsınız.','İlan verenlerin, teklif verenlerin ve diğer kullanıcıların sorumlulukları ayrıca belirtilir.','Platform, uygunsuz ilanları yayından kaldırma hakkını saklı tutar.']},
-          service:{title:'Hizmet Koşulları', body:['İlan ücreti 2.000 TL + KDV\'dir.','Satış sonrası sözleşme, noter ve devir işlemleri taraflar arasında yürütülür.','Ücret iadesi ve iptal koşulları ayrıca belirlenir.']},
+          service:{title:'Hizmet ve Aracılık Koşulları', body:['İlan ücreti 2.000 TL + KDV\'dir.','Satış sonrası sözleşme, noter ve devir işlemleri taraflar arasında yürütülür.','Ücret iadesi ve iptal koşulları ayrıca belirlenir.']},
           cookies:{title:'Çerez Politikası', body:['Sitenin düzgün çalışması ve tercihlerinizi hatırlaması için zorunlu çerezler kullanılır.','Ziyaret istatistikleri için kullanılan çerezler yalnızca onayınızla çalışır.']}
         },
         en: {
           how:{title:'How it works', body:['You list your vehicle. With an auction, EİDS-verified dealers and individuals from across Turkey bid for the period you choose.','With buy now, the vehicle is sold as soon as a buyer accepts your price.','In both cases, the sale takes place between parties verified through EİDS.']},
           about:{title:'About us', body:['Carmezat is a platform where vehicle owners can sell through an auction or a buy-now price.','Our goal is to offer a transparent and fast alternative for vehicles that remain unsold in listings for a long time.']},
-          kvkk:{title:'KVKK Privacy Notice', body:['Data controller: [Company name]. Your name, ID number, contact and vehicle details are processed for EİDS verification, listing publication, bid management and compliance with legal obligations.','Your data is retained for the periods required by Law No. 6698 on the Protection of Personal Data.','For your rights, write to kvkk@carmezat.com.']},
+          kvkk:{title:'KVKK Privacy Notice', body:['Data controller: [Company name]. Your name, ID number, contact and vehicle details are processed for EİDS verification, listing publication, bid management and compliance with legal obligations.','Your data is retained for the periods required by Law No. 6698 on the Protection of Personal Data.','For your rights, write to [email address].']},
           privacy:{title:'Privacy Policy', body:['Information collected on the platform is used only to provide the service, for security and for support.','Your information is not shared with third parties except where legally required.']},
           terms:{title:'Terms of Use', body:['By using the platform you accept these terms.','The responsibilities of listing sellers, bidders and other users are set out separately.','The platform reserves the right to remove improper listings.']},
-          service:{title:'Service Terms', body:['The listing fee is 2,000 TL + VAT.','Post-sale contracts, notary and transfer procedures are carried out between the parties.','Refund and cancellation terms are set separately.']},
+          service:{title:'Service & Brokerage Terms', body:['The listing fee is 2,000 TL + VAT.','Post-sale contracts, notary and transfer procedures are carried out between the parties.','Refund and cancellation terms are set separately.']},
           cookies:{title:'Cookie Policy', body:['Essential cookies are used so the site works properly and remembers your preferences.','Analytics cookies work only with your consent.']}
         }
       };
@@ -530,10 +556,10 @@
 
       /* ================= İlanlar ================= */
       const lots = [
-        { id:1, path:'Otomobil/Honda', type:'owner', mode:'ihale', plate:'35 CAR 01', title:'Honda City 1.5 i-VTEC Executive', year:2024, km:'22.429 km', fuel:'Benzin', gear:'Otomatik', city:'İzmir', end:'28 Aralık, 14:15', price:1234000, img:'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=70' },
-        { id:2, path:'Otomobil/Togg', type:'owner', mode:'ikisi', plate:'34 CAR 02', title:'TOGG T10X V2 RWD Uzun Menzil', year:2024, km:'22.027 km', fuel:'Elektrik', gear:'Otomatik', city:'İstanbul', end:'28 Aralık, 14:15', price:1919000, img:'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=70' },
-        { id:3, path:'Otomobil/Volkswagen', type:'corp', mode:'hemen', plate:'34 CAR 03', title:'Volkswagen Passat 1.5 TSI ACT', year:2021, km:'52.466 km', fuel:'Benzin', gear:'Otomatik', city:'İstanbul', end:'28 Aralık, 14:16', price:1664000, img:'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=70' },
-        { id:4, path:'Arazi, SUV & Pickup/Cupra', type:'corp', mode:'ihale', plate:'06 CAR 04', title:'Cupra Formentor 1.5 eTSI Mhev', year:2025, km:'25.600 km', fuel:'Benzin', gear:'Otomatik', city:'Ankara', end:'28 Aralık, 14:17', price:2469000, img:'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=70' }
+        { id:1, path:'Otomobil/Honda', type:'owner', mode:'ihale', plate:'35 CAR 01', title:'Honda City 1.5 i-VTEC Executive', year:2024, km:'22.429 km', fuel:'Benzin', gear:'Otomatik', city:'İzmir', end:'29 Aralık, 14:15', price:1234000, img:'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=70' },
+        { id:2, path:'Otomobil/Togg', type:'owner', mode:'ikisi', plate:'34 CAR 02', title:'TOGG T10X V2 RWD Uzun Menzil', year:2024, km:'22.027 km', fuel:'Elektrik', gear:'Otomatik', city:'İstanbul', end:'29 Aralık, 14:15', price:1919000, img:'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=70' },
+        { id:3, path:'Otomobil/Volkswagen', type:'corp', mode:'hemen', plate:'34 CAR 03', title:'Volkswagen Passat 1.5 TSI ACT', year:2021, km:'52.466 km', fuel:'Benzin', gear:'Otomatik', city:'İstanbul', end:'29 Aralık, 14:16', price:1664000, img:'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=70' },
+        { id:4, path:'Arazi, SUV & Pickup/Cupra', type:'corp', mode:'ihale', plate:'06 CAR 04', title:'Cupra Formentor 1.5 eTSI Mhev', year:2025, km:'25.600 km', fuel:'Benzin', gear:'Otomatik', city:'Ankara', end:'29 Aralık, 14:17', price:2469000, img:'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=70' }
       ];
       const favs = new Set([1]);
 
@@ -549,9 +575,9 @@
       }
 
       /* ================= Durum ================= */
-      const state = { view:'home', path:[], fav:false, type:'all', sortAsc:false };
+      const state = { view:'home', path:[], fav:false, type:'all', sortAsc:false, auctionOnly:false };
 
-      /* ================= Ana sayfa döngüsü ================= */
+      /* ================= Ana sayfa ================= */
       let cycleToken = 0, splashDone = false;
       const cycleHtml = () => ['c1','c2','c3','c4','c5'].map(k => `<p class="ln">${t(k)}</p>`).join('');
 
@@ -575,13 +601,40 @@
         setTimeout(step, 600);
       }
 
+      function footHtml() {
+        return `
+          <footer class="site-foot">
+            <div class="foot-h">${t('f_contact')}</div>
+            <div class="foot-list">
+              <span style="color:var(--white);font-size:.95rem;">${t('f_city')}</span>
+              <button type="button" data-act="sell">${t('f_become')}</button>
+              <a href="mailto:[mail adresi]">${t('f_mail')}</a>
+              <a href="https://wa.me/905000000000" target="_blank" rel="noopener">${t('f_wa')}</a>
+            </div>
+            <div class="foot-line"></div>
+            <div class="foot-links">
+              <button type="button" class="hot" data-act="track">${t('f_track')}</button>
+              <button type="button" data-info="kvkk">${t('f_kvkk')}</button>
+              <button type="button" data-info="privacy">${t('f_privacy')}</button>
+              <button type="button" data-info="terms">${t('f_terms')}</button>
+              <button type="button" data-info="service">${t('f_service')}</button>
+              <button type="button" data-info="cookies">${t('f_cookies')}</button>
+            </div>
+            <div class="foot-copy">${t('f_copy')}</div>
+          </footer>`;
+      }
+
       function renderHome() {
         $('list').innerHTML = `
           <section class="home">
             <div class="cycle" id="cycle">${cycleHtml()}</div>
-            <div class="home-cta"><button type="button" class="btn btn-brand" id="heroBtn">${t('hero')}</button></div>
-          </section>`;
-        $('heroBtn').onclick = openWiz;
+            <div class="home-actions">
+              <button type="button" class="hbox" data-act="list">${t('h_list')}<small>${t('h_list_s')}</small></button>
+              <button type="button" class="hbox" data-act="auction">${t('h_auc')}<small>${t('h_auc_s')}</small></button>
+            </div>
+            <button type="button" class="hbox-wide" data-act="buy">${t('h_buy')}<small>${t('h_buy_s')}</small></button>
+          </section>
+          ${footHtml()}`;
         if (splashDone) runCycle();
       }
 
@@ -595,6 +648,7 @@
         const p = state.path.join('/');
         let rows = lots.filter(l => state.fav ? favs.has(l.id) : (!p || l.path === p || l.path.startsWith(p + '/')));
         if (state.type !== 'all') rows = rows.filter(l => l.type === state.type);
+        if (state.auctionOnly) rows = rows.filter(l => l.mode !== 'hemen');
         rows.sort((a, b) => state.sortAsc ? a.price - b.price : b.price - a.price);
         const cards = rows.map(l => `
           <article class="lot-card" data-id="${l.id}">
@@ -621,7 +675,7 @@
         else renderBrowseCats(kids);
       }
 
-      /* ================= Dil değiştirme ================= */
+      /* ================= Dil ================= */
       function applyStatic() {
         document.documentElement.lang = LANG;
         document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
@@ -651,13 +705,25 @@
       $('menuTrack').onclick = () => { $('menu').classList.remove('open'); toast(t('toast_track')); };
       $('menuSeller').onclick = () => { $('menu').classList.remove('open'); openWiz(); };
 
-      /* ================= Browse olayları ================= */
+      /* ================= Liste olayları (ana sayfa, kategori, ilan, alt bilgi) ================= */
       $('list').onclick = e => {
+        const info = e.target.closest('[data-info]');
+        if (info) { openInfo(info.dataset.info); return; }
+        const act = e.target.closest('[data-act]');
+        if (act) {
+          const a = act.dataset.act;
+          if (a === 'list' || a === 'sell') { openWiz(); return; }
+          if (a === 'track') { toast(t('toast_track')); return; }
+          if (a === 'auction') { state.view = 'browse'; state.path = []; state.fav = false; state.auctionOnly = true; setTab('browse'); render(); return; }
+          if (a === 'buy') { state.view = 'browse'; state.path = []; state.fav = false; state.auctionOnly = false; setTab('browse'); render(); return; }
+          return;
+        }
         const row = e.target.closest('[data-name]');
         if (row) { state.path = [...state.path, row.dataset.name]; render(); return; }
         const card = e.target.closest('.lot-card');
         if (card) { const id = +card.dataset.id; favs.has(id) ? favs.delete(id) : favs.add(id); renderLots(); }
       };
+
       $('backBtn').onclick = () => {
         if (state.fav) { state.fav = false; state.view = 'browse'; setTab('browse'); }
         else state.path.pop();
@@ -671,6 +737,7 @@
       document.querySelectorAll('.b-btn[data-tab]').forEach(b => b.onclick = () => {
         const tb = b.dataset.tab;
         setTab(tb);
+        state.auctionOnly = false;
         if (tb === 'home') { state.view = 'home'; state.fav = false; state.path = []; }
         else if (tb === 'browse') { state.view = 'browse'; state.fav = false; state.path = []; }
         else if (tb === 'favs') { state.view = 'browse'; state.fav = true; state.path = []; }
@@ -709,7 +776,6 @@
         return `<option value="">${t('select')}</option>` + list.map(v => `<option value="${v}" ${String(v) === String(cur) ? 'selected' : ''}>${lbl(v)}</option>`).join('');
       }
 
-      /* Kategori panelleri: sağdan kayarak açılır */
       function buildPanes(parent) {
         panes = [];
         for (let k = 0; k <= parent.length; k++) {
@@ -910,7 +976,6 @@
       };
 
       $('openWizBottom').onclick = openWiz;
-      $('heroBtn') && ($('heroBtn').onclick = openWiz);
 
       /* ================= EİDS ve ilan ================= */
       let verified = false, lock = { ok:false, key:'m_need_verify', color:'' }, lastSug = 0;
