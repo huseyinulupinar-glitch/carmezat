@@ -7,20 +7,19 @@
   <title>CARMEZAT — Araç İhale ve Hemen Sat</title>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg:#059669; --deep:#065F46; --card:#047857; --line:rgba(255,255,255,.22);
-      --ink:#FFFFFF; --muted:#D1FAE5; --white:#FFFFFF; --green-ink:#065F46; --soft:#ECFDF5;
-    }
+    :root { --bg:#059669; --deep:#065F46; --card:#047857; --line:rgba(255,255,255,.22); --white:#FFFFFF; --muted:#D1FAE5; --green-ink:#065F46; --soft:#ECFDF5; }
     * { box-sizing:border-box; margin:0; padding:0; min-width:0; }
-    html,body { background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; padding-bottom:86px; max-width:100%; overflow-x:hidden; }
+    [hidden] { display:none !important; }
+    html,body { background:var(--bg); color:var(--white); font-family:'Inter',sans-serif; max-width:100%; overflow-x:hidden; }
+    body { padding-bottom:56px; }
 
-    /* ===== Tokmak: harf yüksekliği ve kalınlığıyla aynı ölçü ===== */
+    /* Tokmak */
     .gavel-wrap { position:relative; display:inline-block; width:.7em; height:.7em; vertical-align:0; }
     .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; transform-origin:50% 100%; }
     .gavel.strike { transform:rotate(80deg); transition:transform .3s cubic-bezier(.5,0,1,1); }
     .gavel.fly-back { transform:rotate(0deg); transition:transform .9s linear; }
 
-    /* ===== Açılış perdesi & harf harf logo ===== */
+    /* Açılış */
     .splash-backdrop { position:fixed; inset:0; z-index:85; background:var(--bg); transition:opacity .3s linear .6s, visibility 0s linear .9s; }
     .splash-backdrop.hide { opacity:0; visibility:hidden; pointer-events:none; }
     .splash-logo { position:fixed; left:50%; top:50%; z-index:95; transform:translate(-50%,-50%) scale(1); transform-origin:top left; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em; white-space:nowrap; pointer-events:none; color:var(--white); }
@@ -28,7 +27,7 @@
     @keyframes letterUp { from { opacity:0; transform:translateY(.8em); } to { opacity:1; transform:translateY(0); } }
     .splash-logo.fly { transition:transform .9s linear; }
 
-    /* ===== Üst bar ===== */
+    /* Üst bar */
     .app-header { position:sticky; top:0; z-index:20; background:var(--bg); padding:12px 14px; border-bottom:1px solid var(--line); }
     .header-row { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
     .header-left { display:flex; align-items:center; gap:8px; min-width:0; }
@@ -38,12 +37,11 @@
     .header-actions { display:flex; align-items:center; gap:8px; }
     .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid var(--white); background:transparent; color:var(--white); font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-size:1rem; flex:0 0 auto; }
     .back-btn { display:none; }
-
+    .sp { width:36px; flex:0 0 36px; }
     .lang { display:inline-flex; align-items:center; gap:4px; font-size:.82rem; font-weight:700; color:var(--muted); }
     .lang-btn { border:none; background:none; color:var(--muted); font-weight:700; font-size:.82rem; cursor:pointer; padding:4px 2px; }
     .lang-btn.on { color:var(--white); }
     .lang-sep { color:var(--line); }
-
     .burger { flex-direction:column; gap:4px; }
     .burger span { display:block; width:16px; height:2px; border-radius:2px; background:var(--white); }
 
@@ -54,25 +52,24 @@
     .chip { flex:0 0 auto; border:1.5px solid var(--white); background:transparent; color:var(--white); border-radius:999px; padding:7px 14px; font-size:.84rem; font-weight:600; cursor:pointer; white-space:nowrap; }
     .chip.active { background:var(--white); color:var(--green-ink); }
 
-    /* ===== Ana sayfa ===== */
-    .home { max-width:780px; margin:0 auto; display:flex; flex-direction:column; align-items:center; justify-content:flex-start; gap:28px; padding:34px 20px 24px; text-align:center; }
+    /* Ana sayfa */
+    .home { max-width:780px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:28px; padding:34px 20px 24px; text-align:center; }
     .cycle { position:relative; width:100%; max-width:620px; height:220px; }
     .ln { position:absolute; left:0; right:0; top:50%; margin:0; transform:translateY(-50%) translateY(12px); opacity:0; transition:opacity .6s ease, transform .6s ease; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.7rem,7vw,2.4rem); line-height:1.25; color:var(--white); }
     .ln.show { opacity:1; transform:translateY(-50%); }
     .ln em { font-style:normal; color:var(--soft); text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:6px; }
     .home-cta { width:100%; max-width:340px; }
 
-    /* ===== Browse listeleri ===== */
+    /* Browse */
     .list-wrap { max-width:780px; margin:0 auto; }
     .row { width:100%; display:flex; align-items:center; gap:10px; background:var(--card); border:none; border-bottom:1px solid var(--line); padding:14px 16px; color:var(--white); font-size:.98rem; text-align:left; cursor:pointer; }
     .rname { flex:1; }
     .cnt { color:var(--muted); font-size:.88rem; }
     .chev { color:var(--white); font-size:1.2rem; }
-    .sec { padding:14px 16px 8px; font-size:.78rem; font-weight:700; letter-spacing:.06em; color:var(--muted); background:var(--deep); }
     .count { padding:10px 14px; font-size:.82rem; color:var(--muted); }
     .empty { padding:24px; text-align:center; color:var(--muted); }
 
-    /* ===== İlan kartları ===== */
+    /* İlan kartları */
     .lot-card { background:var(--card); border-bottom:1px solid var(--line); padding:12px 14px; display:grid; grid-template-columns:120px 1fr; gap:12px; cursor:pointer; }
     .thumb-box { position:relative; border-radius:6px; overflow:hidden; height:92px; background:var(--deep); }
     .thumb-box img { width:100%; height:100%; object-fit:cover; display:block; }
@@ -86,12 +83,11 @@
     .end-pill { background:var(--deep); color:var(--soft); font-size:.8rem; padding:5px 9px; border-radius:6px; }
     .price-val { color:var(--white); font-weight:800; font-size:1.03rem; }
 
-    /* ===== Alt menü (yalnızca yazı) ===== */
-    .bottom-nav { position:fixed; left:0; right:0; bottom:0; z-index:20; background:var(--deep); border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(4,1fr); padding:12px 0 14px; }
-    .b-btn { border:none; background:none; color:var(--muted); font-size:.8rem; font-weight:600; cursor:pointer; text-align:center; }
-    .b-btn.active { color:var(--white); font-weight:800; }
+    /* Alt menü: yazısız */
+    .bottom-nav { position:fixed; left:0; right:0; bottom:0; z-index:20; background:var(--deep); border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(4,1fr); height:56px; }
+    .b-btn { border:none; background:none; cursor:pointer; }
 
-    /* ===== Hamburger menü ===== */
+    /* Hamburger menü */
     .menu { position:fixed; inset:0; z-index:88; background:var(--bg); display:none; flex-direction:column; overflow-y:auto; }
     .menu.open { display:flex; }
     .menu-top { display:flex; align-items:center; justify-content:space-between; padding:12px 14px; border-bottom:1px solid var(--line); }
@@ -106,7 +102,7 @@
     .menu-foot .links { display:grid; grid-template-columns:1fr 1fr; gap:12px 10px; }
     .menu-foot button { border:none; background:none; text-align:left; font-size:.85rem; color:var(--white); cursor:pointer; padding:0; }
 
-    /* ===== Aydınlatıcı metin penceresi ===== */
+    /* Aydınlatıcı metin */
     .info { position:fixed; inset:0; z-index:92; background:rgba(2,44,34,.6); display:none; align-items:flex-end; justify-content:center; }
     .info.open { display:flex; }
     .info-card { width:100%; max-width:640px; max-height:86vh; overflow-y:auto; background:var(--bg); border-radius:16px 16px 0 0; padding:16px 18px 28px; }
@@ -116,9 +112,10 @@
     .info-note { font-size:.82rem; color:var(--muted); border-top:1px solid var(--line); padding-top:12px; margin-top:8px; }
     .close-btn { border:none; background:rgba(255,255,255,.16); color:var(--white); width:32px; height:32px; border-radius:8px; cursor:pointer; font-weight:700; flex:0 0 auto; }
 
-    /* ===== Butonlar & formlar ===== */
-    input, select { width:100%; padding:11px; border-radius:10px; border:1px solid #A7F3D0; background:var(--white); color:var(--green-ink); font-size:.95rem; }
-    input:focus, select:focus { outline:2px solid var(--white); outline-offset:0; }
+    /* Formlar & butonlar */
+    input, select, textarea { width:100%; padding:11px; border-radius:10px; border:1px solid #A7F3D0; background:var(--white); color:var(--green-ink); font-size:.95rem; font-family:inherit; }
+    textarea { resize:vertical; }
+    input:focus, select:focus, textarea:focus { outline:2px solid var(--white); outline-offset:0; }
     .btn { width:100%; border:none; border-radius:12px; padding:13px; font-weight:800; cursor:pointer; margin-bottom:8px; font-size:.95rem; }
     .btn-brand { background:var(--white); color:var(--green-ink); }
     .btn-line { background:transparent; color:var(--white); border:1.5px solid var(--white); }
@@ -126,8 +123,9 @@
     .btn-verify.ok { background:var(--white); color:var(--green-ink); }
     .btn-brand:disabled { opacity:.45; cursor:not-allowed; }
     .msg { font-size:.82rem; color:var(--muted); margin-bottom:10px; min-height:1em; }
+    .sr { position:absolute; width:1px; height:1px; opacity:0; pointer-events:none; }
 
-    /* ===== İlan verme penceresi ===== */
+    /* İlan penceresi */
     .modal-bg { position:fixed; inset:0; z-index:50; background:rgba(2,44,34,.6); display:none; align-items:flex-end; justify-content:center; }
     .modal-bg.open { display:flex; }
     .modal-sheet { width:100%; max-width:640px; max-height:90vh; overflow-y:auto; background:var(--bg); color:var(--white); border-radius:16px 16px 0 0; padding:16px 16px 26px; }
@@ -135,38 +133,54 @@
     .modal-title { font-weight:800; color:var(--white); font-size:1rem; }
     .m-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; }
 
-    /* ===== Araç seçim / kriter ekranı (beyaz tema) ===== */
-    .wiz { position:fixed; inset:0; z-index:78; background:var(--bg); display:none; flex-direction:column; }
+    /* İlan verme sihirbazı */
+    .wiz { position:fixed; inset:0; z-index:78; background:var(--bg); display:none; flex-direction:column; height:100vh; height:100dvh; overflow:hidden; }
     .wiz.open { display:flex; }
-    .wiz-top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:12px 14px; border-bottom:1px solid var(--line); }
+    .wiz-top { flex:0 0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 14px; border-bottom:1px solid var(--line); }
     .wiz-count { font-size:.85rem; color:var(--muted); font-weight:600; }
-    .wiz-prog { height:4px; background:var(--deep); }
+    .wiz-prog { flex:0 0 auto; height:4px; background:var(--deep); }
     .wiz-prog > i { display:block; height:100%; width:0; background:var(--white); transition:width .3s ease; }
-    .wiz-body { flex:1; overflow-y:auto; padding:18px 16px; width:100%; max-width:560px; margin:0 auto; display:grid; gap:12px; align-content:start; }
+    .wiz-stage { position:relative; flex:1 1 auto; min-height:0; overflow:hidden; }
+
+    /* Kategori panelleri (sağdan açılır) */
+    .pane { position:absolute; inset:0; display:flex; flex-direction:column; background:var(--bg); transition:transform .28s ease; }
+    .pane.enter { transform:translateX(100%); }
+    .pane-head { flex:0 0 auto; display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 14px; border-bottom:1px solid var(--line); }
+    .pane-title { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1rem; color:var(--white); text-align:center; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .cat-list { flex:1 1 auto; min-height:0; display:flex; flex-direction:column; overflow-y:auto; background:var(--white); }
+    .cat-list.fit .cat-row { flex:1 1 0; min-height:0; }
+    .cat-row { flex:0 0 auto; width:100%; display:flex; align-items:center; gap:10px; background:var(--white); color:var(--green-ink); border:none; border-bottom:1px solid #D1FAE5; padding:0 16px; min-height:44px; font-size:.95rem; font-weight:600; text-align:left; cursor:pointer; }
+    .cat-row:last-child { border-bottom:none; }
+    .cat-row .rname { flex:1; }
+    .cat-row .cnt { color:#047857; font-size:.85rem; font-weight:600; }
+    .cat-row .chev { color:var(--green-ink); font-size:1.2rem; }
+
+    /* Adım içerikleri */
+    .step-body { flex:1 1 auto; min-height:0; overflow-y:auto; padding:16px; width:100%; max-width:560px; margin:0 auto; display:grid; gap:12px; align-content:start; }
     .wiz-title { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.3rem; color:var(--white); }
     .wiz-crumb { font-size:.82rem; color:var(--muted); min-height:1em; }
-    .wiz-foot { padding:12px 16px 18px; border-top:1px solid var(--line); width:100%; max-width:560px; margin:0 auto; }
-    .wlist { border-radius:14px; overflow:hidden; border:1px solid #A7F3D0; }
-    .wrow { width:100%; display:flex; align-items:center; gap:10px; background:var(--white); color:var(--green-ink); border:none; border-bottom:1px solid #D1FAE5; padding:15px 16px; font-size:.98rem; font-weight:600; text-align:left; cursor:pointer; }
-    .wrow:last-child { border-bottom:none; }
-    .wrow .rname { flex:1; }
-    .wrow .cnt { color:#047857; font-size:.85rem; font-weight:600; }
-    .wrow .chev { color:var(--green-ink); font-size:1.2rem; }
-    .opts { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-    .opt { border:none; background:var(--white); color:var(--green-ink); border-radius:12px; padding:14px 10px; font-weight:700; cursor:pointer; font-size:.95rem; }
-    .opt.on { box-shadow:inset 0 0 0 3px var(--deep); }
+    .wiz-foot { flex:0 0 auto; padding:12px 16px 18px; border-top:1px solid var(--line); width:100%; max-width:560px; margin:0 auto; }
     .fld { display:grid; gap:6px; font-size:.85rem; font-weight:700; color:var(--muted); }
+    .chips { display:flex; flex-wrap:wrap; gap:8px; }
+    .chip-s { border:1.5px solid var(--white); background:transparent; color:var(--white); border-radius:999px; padding:8px 13px; font-size:.86rem; font-weight:600; cursor:pointer; }
+    .chip-s.on { background:var(--white); color:var(--green-ink); }
+    .upload { display:block; text-align:center; border:2px dashed var(--white); border-radius:12px; padding:16px; font-weight:700; cursor:pointer; color:var(--white); }
+    .photos { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+    .ph { position:relative; aspect-ratio:4/3; border-radius:10px; overflow:hidden; background:var(--deep); }
+    .ph img { width:100%; height:100%; object-fit:cover; display:block; }
+    .ph button { position:absolute; top:4px; right:4px; border:none; background:rgba(6,95,70,.85); color:var(--white); width:24px; height:24px; border-radius:999px; cursor:pointer; font-size:.8rem; }
+    .ph .cover { position:absolute; left:4px; bottom:4px; background:var(--white); color:var(--green-ink); font-size:.7rem; font-weight:800; padding:2px 6px; border-radius:4px; }
     .sum { border:1px solid var(--line); border-radius:12px; overflow:hidden; }
     .sum-row { display:flex; justify-content:space-between; gap:12px; padding:12px 14px; border-bottom:1px solid var(--line); font-size:.92rem; }
     .sum-row span { color:var(--muted); }
     .sum-row b { color:var(--white); text-align:right; }
     .note { font-size:.88rem; color:var(--muted); line-height:1.5; }
+    .opts-note { font-size:.82rem; color:var(--muted); }
 
     .toast { position:fixed; top:72px; left:50%; transform:translateX(-50%); z-index:90; background:var(--white); color:var(--green-ink); padding:8px 14px; border-radius:8px; font-size:.84rem; font-weight:700; display:none; }
   </style>
 </head>
 <body>
-  <!-- Tokmak simgesi: tek tanım -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <mask id="gavelHeadMask" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
@@ -188,13 +202,11 @@
     </defs>
   </svg>
 
-  <!-- Açılış perdesi ve harf harf logo -->
   <div class="splash-backdrop" id="splashBackdrop"></div>
   <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0">C</span><span class="ch" style="--i:1">A</span><span class="ch" style="--i:2">R</span><span class="ch" style="--i:3">M</span><span class="ch" style="--i:4">E</span><span class="ch" style="--i:5">Z</span><span class="ch" style="--i:6">A</span><span class="ch" style="--i:7"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></div>
 
   <div class="toast" id="toast"></div>
 
-  <!-- Üst bar -->
   <header class="app-header">
     <div class="header-row">
       <div class="header-left">
@@ -225,13 +237,12 @@
   <main class="list-wrap" id="list"></main>
 
   <nav class="bottom-nav">
-    <button type="button" class="b-btn active" data-tab="home"><span data-i18n="nav_home">Ana Sayfa</span></button>
-    <button type="button" class="b-btn" data-tab="browse"><span data-i18n="nav_browse">Ara</span></button>
-    <button type="button" class="b-btn" data-tab="favs"><span data-i18n="nav_favs">Favorilerim</span></button>
-    <button type="button" class="b-btn" id="openWizBottom"><span data-i18n="nav_sell">İlan Ver</span></button>
+    <button type="button" class="b-btn" data-tab="home" aria-label="Ana sayfa"></button>
+    <button type="button" class="b-btn" data-tab="browse" aria-label="Ara"></button>
+    <button type="button" class="b-btn" data-tab="favs" aria-label="Favoriler"></button>
+    <button type="button" class="b-btn" id="openWizBottom" aria-label="İlan ver"></button>
   </nav>
 
-  <!-- Hamburger menü -->
   <div class="menu" id="menu" role="dialog" aria-modal="true">
     <div class="menu-top">
       <span class="header-brand"><span>CAR</span><span>MEZAT</span></span>
@@ -258,7 +269,6 @@
     </div>
   </div>
 
-  <!-- Aydınlatıcı metin penceresi -->
   <div class="info" id="info" role="dialog" aria-modal="true">
     <div class="info-card">
       <div class="info-head">
@@ -269,7 +279,7 @@
     </div>
   </div>
 
-  <!-- Araç seçim ve kriter ekranı -->
+  <!-- İlan verme sihirbazı -->
   <div class="wiz" id="wiz" role="dialog" aria-modal="true">
     <div class="wiz-top">
       <button type="button" class="icon-btn" id="wizBack" aria-label="Back">‹</button>
@@ -277,16 +287,15 @@
       <button type="button" class="icon-btn" id="wizClose" aria-label="Close">✕</button>
     </div>
     <div class="wiz-prog"><i id="wizProg"></i></div>
-    <div class="wiz-body">
-      <div class="wiz-title" id="wizTitle"></div>
-      <div class="wiz-crumb" id="wizCrumb"></div>
-      <div id="wizFields"></div>
+    <div class="wiz-stage" id="catStage"></div>
+    <div class="step-body" id="stepBody" hidden></div>
+    <div class="wiz-foot" id="wizFoot" hidden>
       <div class="msg" id="wizMsg"></div>
+      <button type="button" class="btn btn-brand" id="wizNext" data-i18n="wiz_next">Devam</button>
     </div>
-    <div class="wiz-foot"><button type="button" class="btn btn-brand" id="wizNext" data-i18n="wiz_next">Devam</button></div>
   </div>
 
-  <!-- İlan verme penceresi -->
+  <!-- EİDS ve ilan penceresi -->
   <div class="modal-bg" id="sellModal">
     <div class="modal-sheet">
       <div class="modal-head"><span class="modal-title" data-i18n="modal_title">EİDS Doğrulama &amp; İlan</span><button type="button" class="close-btn" id="closeSellBtn">✕</button></div>
@@ -305,112 +314,120 @@
   <script>
     (function () {
       const $ = id => document.getElementById(id);
+      const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 
       /* ================= Dil sözlüğü ================= */
-      const DICT = {
+      const T = {
         tr: {
           fee: 'EİDS doğrulamalı • Sabit ilan bedeli: <strong>2.000 TL + KDV (2.400 TL)</strong>',
-          chip_all: 'Tümü', chip_owner: 'Bireysel', chip_corp: 'Firmaya Kayıtlı', chip_sort: '⇅ Fiyat',
-          nav_home: 'Ana Sayfa', nav_browse: 'Ara', nav_favs: 'Favorilerim', nav_sell: 'İlan Ver',
-          c1: 'Aracın ilanlarda satılmıyor mu?',
-          c2: 'Peki ihalede satmayı denedin mi?',
-          c3: 'Türkiye’nin her noktasından <em>EİDS onaylı</em> esnaf veya şahıs aracına teklif versin.',
-          c4: 'En yüksek teklife <em>aracını sat</em>.',
-          c5: 'Ya da belirlediğin rakamdan <em>hemen sat</em>.',
-          hero: '👆 Hadi başlayalım',
-          sub_vasita: 'Vasıta', sub_favs: 'Favorilerim', sec_related: 'İLGİLİ KATEGORİLER',
-          empty_cat: 'Bu kategoride kayıt yok.', empty_lots: 'Araç bulunamadı.',
-          count: '{n} araç • Sabah 10:00', fav_mark: '★ Favori', fav_no: '☆',
-          price_wait: 'Teklif bekleniyor', ends: 'Bitiş:',
-          badge_owner: 'Bireysel satıcı', badge_corp: 'Firmaya kayıtlı',
-          mode_hemen: 'Hemen sat', mode_ihale: 'İhale', mode_ikisi: 'Hemen sat + ihale',
-          sort_asc: 'Fiyat: Artan', sort_desc: 'Fiyat: Azalan',
-          toast_track: 'Talep takibi yakında', toast_published: 'İlan yayına alındı',
-          menu_how: 'Nasıl çalışır?', menu_about: 'Hakkımızda', menu_track: 'Aracımın ilanını takip et',
-          menu_sell: 'Satıcı ol / İlan ver', menu_wa: 'WhatsApp hattı', menu_contact: 'İletişim',
-          menu_footer: 'Carmezat © 2026 · Tüm hakları saklıdır.', menu_kvkk: 'KVKK Aydınlatma',
-          menu_privacy: 'Gizlilik', menu_terms: 'Kullanım Koşulları', menu_service: 'Hizmet Koşulları',
-          menu_cookies: 'Çerez Politikası',
-          info_note: 'Bu metinler taslaktır. Yayına almadan önce hukuki danışmanınızca onaylanmalıdır.',
-          wiz_count: 'Adım {n} / 4',
-          wiz_pick_root: 'Aracın hangi kategoride?', wiz_pick: 'Seç',
-          wiz_details: 'Araç detayları', wiz_sale: 'Satış tercihin', wiz_summary: 'Bilgileri kontrol et',
-          wiz_next: 'Devam', wiz_to_listing: 'İlan bilgilerine geç',
-          f_model: 'Model', ph_model: 'Örn: City 1.5 Executive', f_year: 'Model yılı', f_km: 'Kilometre',
-          ph_km: 'Örn: 110000', f_fuel: 'Yakıt', f_gear: 'Vites', f_city: 'Şehir', ph_city: 'Örn: Ankara',
-          f_damage: 'Hasar durumu', select: 'Seç', f_quick: 'Hemen sat fiyatı (TL)', ph_quick: 'Örn: 940000',
-          btn_suggest: 'Önerilen fiyatı hesapla', f_duration: 'İhale süresi',
-          sum_cat: 'Kategori', sum_model: 'Marka / model', sum_year: 'Yıl / km', sum_fuel: 'Yakıt / vites',
-          sum_loc: 'Konum / hasar', sum_sale: 'Satış',
-          sum_note: 'Bir sonraki adımda EİDS ile doğrulayıp ilanını yayına alacaksın.',
-          err_model: 'Model adını yaz.', err_details: 'Yıl, km, yakıt, vites, şehir ve hasar durumunu tamamla.',
-          err_quick: 'Hemen sat fiyatını gir ya da önerilen fiyatı hesapla.',
-          modal_title: 'EİDS Doğrulama & İlan', ph_tckn: 'TCKN (11 hane)', ph_plate: 'Plaka (06ADA66)',
-          ph_title: 'Araç', ph_mcity: 'Şehir', ph_myear: 'Yıl', ph_mkm: 'KM', m_type_owner: 'Bireysel satıcı',
-          m_type_corp: 'Firmaya kayıtlı', ph_mprice: 'Hemen sat fiyatı (TL)', m_suggest: 'Önerilen fiyatı hesapla',
-          m_publish: 'İlanı yayına al', m_verify: 'EİDS ile Doğrula (Kilit Aç)', m_verified: '✓ EİDS Doğrulandı',
-          m_need_verify: 'Doğrulama yapılmadan ilan eklenemez.', m_changed: 'Bilgi değişti, yeniden doğrula.',
-          m_bad_verify: '11 haneli TCKN ve geçerli plaka gir.', m_ok: 'Onaylandı. Şimdi ilanını yayına alabilirsin.',
-          m_need_title: 'Araç adını yaz.', hint_suggest: 'Önerilen hemen sat fiyatı: {p} TL',
-          cat_bad: 'Kategori bulunamadı.'
+          chip_all:'Tümü', chip_owner:'Bireysel', chip_corp:'Firmaya Kayıtlı', chip_sort:'⇅ Fiyat',
+          c1:'Aracın ilanlarda satılmıyor mu?',
+          c2:'Peki ihalede satmayı denedin mi?',
+          c3:'Türkiye’nin her noktasından <em>EİDS onaylı</em> esnaf veya şahıs aracına teklif versin.',
+          c4:'En yüksek teklife <em>aracını sat</em>.',
+          c5:'Ya da belirlediğin rakamdan <em>hemen sat</em>.',
+          hero:'Hadi başlayalım',
+          sub_vasita:'Vasıta', sub_favs:'Favorilerim',
+          empty_cat:'Bu kategoride kayıt yok.', empty_lots:'Araç bulunamadı.',
+          count:'{n} araç • Sabah 10:00', fav_mark:'★ Favori', fav_no:'☆',
+          price_wait:'Teklif bekleniyor', ends:'Bitiş:',
+          badge_owner:'Bireysel satıcı', badge_corp:'Firmaya kayıtlı',
+          mode_hemen:'Hemen sat', mode_ihale:'İhale', mode_ikisi:'Hemen sat + ihale',
+          sort_asc:'Fiyat: Artan', sort_desc:'Fiyat: Azalan',
+          toast_track:'Talep takibi yakında', toast_published:'İlan yayına alındı',
+          menu_how:'Nasıl çalışır?', menu_about:'Hakkımızda', menu_track:'Aracımın ilanını takip et',
+          menu_sell:'Satıcı ol / İlan ver', menu_wa:'WhatsApp hattı', menu_contact:'İletişim',
+          menu_footer:'Carmezat © 2026 · Tüm hakları saklıdır.', menu_kvkk:'KVKK Aydınlatma',
+          menu_privacy:'Gizlilik', menu_terms:'Kullanım Koşulları', menu_service:'Hizmet Koşulları', menu_cookies:'Çerez Politikası',
+          info_note:'Bu metinler taslaktır. Yayına almadan önce hukuki danışmanınızca onaylanmalıdır.',
+          cat_title:'Aracın kategorisi',
+          wiz_count:'Adım {n} / {total}', wiz_next:'Devam', wiz_publish:'İlan bilgilerine geç',
+          select:'Seç', yes:'Var', no:'Yok',
+          st_info:'Araç bilgileri', st_damage:'Hasar ve geçmiş', st_photos:'Fotoğraflar',
+          st_desc:'Konum ve açıklama', st_price:'Satış tercihi', st_sum:'Bilgileri kontrol et',
+          f_model:'Model', ph_model:'Örn: City 1.5 Executive', f_year:'Model yılı', f_km:'Kilometre', ph_km:'Örn: 110000',
+          f_fuel:'Yakıt', f_gear:'Vites',
+          f_damage:'Hasar durumu', damage_none:'Hasarsız', damage_paint:'Boyalı / değişen', damage_bad:'Hasarlı',
+          f_tramer:'Tramer kaydı', f_expertise:'Ekspertiz raporu', f_parts:'Boyalı / değişen parçalar',
+          upload_btn:'+ Fotoğraf ekle', photo_hint:'En az 3, en fazla 10 fotoğraf. İlk fotoğraf kapak olur.', cover:'Kapak', remove:'Kaldır',
+          f_city:'İl', ph_city:'Örn: Ankara', f_district:'İlçe (isteğe bağlı)', ph_district:'Örn: Çankaya',
+          f_desc:'Açıklama', ph_desc:'Aracın durumu, bakım geçmişi, ek bilgiler...', chars:'{n} / 500',
+          f_quick:'Hemen sat fiyatı (TL)', ph_quick:'Örn: 940000', btn_suggest:'Önerilen fiyatı hesapla',
+          f_duration:'İhale süresi', dur_1w:'1 hafta', dur_2w:'2 hafta', dur_1m:'1 ay',
+          sum_cat:'Kategori', sum_vehicle:'Araç', sum_year:'Yıl / km', sum_fuel:'Yakıt / vites',
+          sum_damage:'Hasar / tramer', sum_photos:'Fotoğraf sayısı', sum_loc:'Konum', sum_sale:'Satış',
+          sum_note:'Bir sonraki adımda EİDS ile doğrulayıp ilanını yayına alacaksın.',
+          err_model:'Model adını yaz.', err_info:'Yıl, kilometre, yakıt ve vites bilgilerini tamamla.',
+          err_damage:'Hasar durumu, tramer ve ekspertiz bilgisini seç.', err_photos:'En az 3 fotoğraf ekle.',
+          err_city:'İl bilgisini yaz.', err_quick:'Hemen sat fiyatını gir ya da önerilen fiyatı hesapla.',
+          modal_title:'EİDS Doğrulama & İlan', ph_tckn:'TCKN (11 hane)', ph_plate:'Plaka (06ADA66)',
+          ph_title:'Araç', ph_mcity:'Şehir', ph_myear:'Yıl', ph_mkm:'KM', m_type_owner:'Bireysel satıcı',
+          m_type_corp:'Firmaya kayıtlı', ph_mprice:'Hemen sat fiyatı (TL)', m_suggest:'Önerilen fiyatı hesapla',
+          m_publish:'İlanı yayına al', m_verify:'EİDS ile Doğrula (Kilit Aç)', m_verified:'✓ EİDS Doğrulandı',
+          m_need_verify:'Doğrulama yapılmadan ilan eklenemez.', m_changed:'Bilgi değişti, yeniden doğrula.',
+          m_bad_verify:'11 haneli TCKN ve geçerli plaka gir.', m_ok:'Onaylandı. Şimdi ilanını yayına alabilirsin.',
+          m_need_title:'Araç adını yaz.', hint_suggest:'Önerilen hemen sat fiyatı: {p} TL'
         },
         en: {
           fee: 'EİDS verified • Fixed listing fee: <strong>2,000 TL + VAT (2,400 TL)</strong>',
-          chip_all: 'All', chip_owner: 'Private', chip_corp: 'Business', chip_sort: '⇅ Price',
-          nav_home: 'Home', nav_browse: 'Browse', nav_favs: 'Favorites', nav_sell: 'Sell',
-          c1: 'Is your vehicle not selling through listings?',
-          c2: 'Have you tried selling through an auction?',
-          c3: 'From every corner of Turkey, <em>EİDS-verified</em> dealers and individuals bid on your vehicle.',
-          c4: 'Sell your vehicle to the <em>highest bid</em>.',
-          c5: 'Or sell instantly at your price with <em>buy now</em>.',
-          hero: '👆 Let’s start',
-          sub_vasita: 'Vehicles', sub_favs: 'Favorites', sec_related: 'RELATED CATEGORIES',
-          empty_cat: 'No listings in this category.', empty_lots: 'No vehicles found.',
-          count: '{n} vehicles • 10:00 AM', fav_mark: '★ Favorite', fav_no: '☆',
-          price_wait: 'Awaiting bids', ends: 'Ends:',
-          badge_owner: 'Private seller', badge_corp: 'Business seller',
-          mode_hemen: 'Buy now', mode_ihale: 'Auction', mode_ikisi: 'Buy now + auction',
-          sort_asc: 'Price: low to high', sort_desc: 'Price: high to low',
-          toast_track: 'Request tracking coming soon', toast_published: 'Listing published',
-          menu_how: 'How it works', menu_about: 'About us', menu_track: 'Track my listing',
-          menu_sell: 'Become a seller / List', menu_wa: 'WhatsApp line', menu_contact: 'Contact',
-          menu_footer: 'Carmezat © 2026 · All rights reserved.', menu_kvkk: 'KVKK Notice',
-          menu_privacy: 'Privacy', menu_terms: 'Terms of Use', menu_service: 'Service Terms',
-          menu_cookies: 'Cookie Policy',
-          info_note: 'These texts are drafts and must be approved by legal counsel before publication.',
-          wiz_count: 'Step {n} / 4',
-          wiz_pick_root: 'Which category is your vehicle in?', wiz_pick: 'Choose',
-          wiz_details: 'Vehicle details', wiz_sale: 'Your sale preference', wiz_summary: 'Check the details',
-          wiz_next: 'Continue', wiz_to_listing: 'Go to listing details',
-          f_model: 'Model', ph_model: 'e.g. City 1.5 Executive', f_year: 'Model year', f_km: 'Mileage',
-          ph_km: 'e.g. 110000', f_fuel: 'Fuel', f_gear: 'Transmission', f_city: 'City', ph_city: 'e.g. Ankara',
-          f_damage: 'Damage status', select: 'Select', f_quick: 'Buy-now price (TL)', ph_quick: 'e.g. 940000',
-          btn_suggest: 'Calculate suggested price', f_duration: 'Auction duration',
-          sum_cat: 'Category', sum_model: 'Brand / model', sum_year: 'Year / km', sum_fuel: 'Fuel / transmission',
-          sum_loc: 'Location / damage', sum_sale: 'Sale',
-          sum_note: 'In the next step you will verify with EİDS and publish your listing.',
-          err_model: 'Enter the model name.', err_details: 'Complete year, mileage, fuel, transmission, city and damage status.',
-          err_quick: 'Enter a buy-now price or calculate the suggested price.',
-          modal_title: 'EİDS Verification & Listing', ph_tckn: 'ID number (11 digits)', ph_plate: 'Plate (06ADA66)',
-          ph_title: 'Vehicle', ph_mcity: 'City', ph_myear: 'Year', ph_mkm: 'KM', m_type_owner: 'Private seller',
-          m_type_corp: 'Business seller', ph_mprice: 'Buy-now price (TL)', m_suggest: 'Calculate suggested price',
-          m_publish: 'Publish listing', m_verify: 'Verify with EİDS (Unlock)', m_verified: '✓ EİDS verified',
-          m_need_verify: 'Listings cannot be published without verification.', m_changed: 'Details changed, verify again.',
-          m_bad_verify: 'Enter an 11-digit ID number and a valid plate.', m_ok: 'Verified. You can publish your listing now.',
-          m_need_title: 'Enter the vehicle name.', hint_suggest: 'Suggested buy-now price: {p} TL',
-          cat_bad: 'Category not found.'
+          chip_all:'All', chip_owner:'Private', chip_corp:'Business', chip_sort:'⇅ Price',
+          c1:'Is your vehicle not selling through listings?',
+          c2:'Have you tried selling through an auction?',
+          c3:'From every corner of Turkey, <em>EİDS-verified</em> dealers and individuals bid on your vehicle.',
+          c4:'Sell your vehicle to the <em>highest bid</em>.',
+          c5:'Or sell instantly at your price with <em>buy now</em>.',
+          hero:'Let’s start',
+          sub_vasita:'Vehicles', sub_favs:'Favorites',
+          empty_cat:'No listings in this category.', empty_lots:'No vehicles found.',
+          count:'{n} vehicles • 10:00 AM', fav_mark:'★ Favorite', fav_no:'☆',
+          price_wait:'Awaiting bids', ends:'Ends:',
+          badge_owner:'Private seller', badge_corp:'Business seller',
+          mode_hemen:'Buy now', mode_ihale:'Auction', mode_ikisi:'Buy now + auction',
+          sort_asc:'Price: low to high', sort_desc:'Price: high to low',
+          toast_track:'Request tracking coming soon', toast_published:'Listing published',
+          menu_how:'How it works', menu_about:'About us', menu_track:'Track my listing',
+          menu_sell:'Become a seller / List', menu_wa:'WhatsApp line', menu_contact:'Contact',
+          menu_footer:'Carmezat © 2026 · All rights reserved.', menu_kvkk:'KVKK Notice',
+          menu_privacy:'Privacy', menu_terms:'Terms of Use', menu_service:'Service Terms', menu_cookies:'Cookie Policy',
+          info_note:'These texts are drafts and must be approved by legal counsel before publication.',
+          cat_title:'Vehicle category',
+          wiz_count:'Step {n} / {total}', wiz_next:'Continue', wiz_publish:'Go to listing details',
+          select:'Select', yes:'Yes', no:'No',
+          st_info:'Vehicle details', st_damage:'Damage & history', st_photos:'Photos',
+          st_desc:'Location & description', st_price:'Sale preference', st_sum:'Check the details',
+          f_model:'Model', ph_model:'e.g. City 1.5 Executive', f_year:'Model year', f_km:'Mileage', ph_km:'e.g. 110000',
+          f_fuel:'Fuel', f_gear:'Transmission',
+          f_damage:'Damage status', damage_none:'No damage', damage_paint:'Painted / replaced', damage_bad:'Damaged',
+          f_tramer:'Insurance claim record', f_expertise:'Inspection report', f_parts:'Painted / replaced parts',
+          upload_btn:'+ Add photos', photo_hint:'At least 3, at most 10 photos. The first photo becomes the cover.', cover:'Cover', remove:'Remove',
+          f_city:'Province', ph_city:'e.g. Ankara', f_district:'District (optional)', ph_district:'e.g. Çankaya',
+          f_desc:'Description', ph_desc:'Condition, service history, extra notes...', chars:'{n} / 500',
+          f_quick:'Buy-now price (TL)', ph_quick:'e.g. 940000', btn_suggest:'Calculate suggested price',
+          f_duration:'Auction duration', dur_1w:'1 week', dur_2w:'2 weeks', dur_1m:'1 month',
+          sum_cat:'Category', sum_vehicle:'Vehicle', sum_year:'Year / km', sum_fuel:'Fuel / transmission',
+          sum_damage:'Damage / claims', sum_photos:'Photo count', sum_loc:'Location', sum_sale:'Sale',
+          sum_note:'In the next step you will verify with EİDS and publish your listing.',
+          err_model:'Enter the model name.', err_info:'Complete year, mileage, fuel and transmission.',
+          err_damage:'Select damage status, claim record and inspection report.', err_photos:'Add at least 3 photos.',
+          err_city:'Enter the province.', err_quick:'Enter a buy-now price or calculate the suggested price.',
+          modal_title:'EİDS Verification & Listing', ph_tckn:'ID number (11 digits)', ph_plate:'Plate (06ADA66)',
+          ph_title:'Vehicle', ph_mcity:'City', ph_myear:'Year', ph_mkm:'KM', m_type_owner:'Private seller',
+          m_type_corp:'Business seller', ph_mprice:'Buy-now price (TL)', m_suggest:'Calculate suggested price',
+          m_publish:'Publish listing', m_verify:'Verify with EİDS (Unlock)', m_verified:'✓ EİDS verified',
+          m_need_verify:'Listings cannot be published without verification.', m_changed:'Details changed, verify again.',
+          m_bad_verify:'Enter an 11-digit ID number and a valid plate.', m_ok:'Verified. You can publish your listing now.',
+          m_need_title:'Enter the vehicle name.', hint_suggest:'Suggested buy-now price: {p} TL'
         }
       };
-
       let LANG = 'tr';
       const t = (k, v) => {
-        let s = (DICT[LANG][k] ?? DICT.tr[k] ?? k);
+        let s = (T[LANG][k] ?? T.tr[k] ?? k);
         if (v) for (const x in v) s = s.replace('{' + x + '}', v[x]);
         return s;
       };
       const num = n => Number(n).toLocaleString(LANG === 'en' ? 'en-US' : 'tr-TR');
 
-      /* Kategori ve değer çevirileri */
+      /* ================= Etiketler ================= */
       const CAT_EN = {
         'Otomobil':'Cars','Arazi, SUV & Pickup':'SUV & Pickup','Elektrikli Araçlar':'Electric Vehicles','Motosiklet':'Motorcycles',
         'Minivan & Panelvan':'Minivan & Van','Ticari Araçlar':'Commercial Vehicles','Minibüs & Midibüs':'Minibus & Midibus',
@@ -424,130 +441,76 @@
       const LBL = {
         'Benzin':['Benzin','Petrol'], 'Dizel':['Dizel','Diesel'], 'LPG':['LPG','LPG'], 'Hibrit':['Hibrit','Hybrid'],
         'Elektrik':['Elektrik','Electric'], 'Manuel':['Manuel','Manual'], 'Otomatik':['Otomatik','Automatic'],
-        'Yarı otomatik':['Yarı otomatik','Semi-automatic'], 'Hasarsız':['Hasarsız','No damage'],
-        'Boyalı / değişen':['Boyalı / değişen','Painted / replaced'], 'Hasarlı':['Hasarlı','Damaged'],
-        '1 hafta':['1 hafta','1 week'], '2 hafta':['2 hafta','2 weeks'], '1 ay':['1 ay','1 month']
+        'Yarı otomatik':['Yarı otomatik','Semi-automatic']
       };
       const lbl = v => (LBL[v] ? LBL[v][LANG === 'en' ? 1 : 0] : v);
 
-      const END_EN = {
-        '28 Aralık, 14:15':'Dec 28, 14:15', '28 Aralık, 14:16':'Dec 28, 14:16', '28 Aralık, 14:17':'Dec 28, 14:17', 'Yarın, 10:00':'Tomorrow, 10:00'
-      };
+      const PARTS = [['Kaput','Hood'],['Ön tampon','Front bumper'],['Arka tampon','Rear bumper'],['Sağ ön kapı','Front right door'],
+        ['Sol ön kapı','Front left door'],['Sağ arka kapı','Rear right door'],['Sol arka kapı','Rear left door'],['Tavan','Roof'],
+        ['Bagaj kapağı','Trunk lid'],['Çamurluk','Fender']];
+      const partName = i => PARTS[i][LANG === 'en' ? 1 : 0];
+
+      const END_EN = { '28 Aralık, 14:15':'Dec 28, 14:15', '28 Aralık, 14:16':'Dec 28, 14:16', '28 Aralık, 14:17':'Dec 28, 14:17', 'Yarın, 10:00':'Tomorrow, 10:00' };
       const endText = s => (LANG === 'en' ? (END_EN[s] || s) : s);
 
-      /* Aydınlatıcı metinler */
+      /* ================= Aydınlatıcı metinler ================= */
       const INFO = {
         tr: {
-          how: { title:'Nasıl çalışır?', body:[
-            'Aracını ilana koyarsın. İhale seçersen belirlediğin süre boyunca Türkiye genelinden EİDS onaylı esnaf ve şahıslar teklif verir.',
-            'Hemen sat seçersen belirlediğin fiyattan alıcı çıktığında araç satılır.',
-            'Her iki durumda da satış, EİDS doğrulaması yapılmış taraflar arasında gerçekleşir.' ]},
-          about: { title:'Hakkımızda', body:[
-            'Carmezat, araç sahiplerinin aracını ihale ya da hemen satış yoluyla satabildiği bir platformdur.',
-            'Amacımız, ilanlarda uzun süre satılmayan araçlar için şeffaf ve hızlı bir alternatif sunmaktır.' ]},
-          kvkk: { title:'KVKK Aydınlatma Metni', body:[
-            'Veri sorumlusu: [Şirket unvanı]. Ad, soyad, TCKN, iletişim ve araç bilgileriniz; EİDS doğrulaması, ilan yayını, teklif yönetimi ve yasal yükümlülüklerin yerine getirilmesi amacıyla işlenir.',
-            'Verileriniz 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, ilgili mevzuatta öngörülen süreler boyunca saklanır.',
-            'Haklarınız için kvkk@carmezat.com adresine yazabilirsiniz.' ]},
-          privacy: { title:'Gizlilik Politikası', body:[
-            'Platform üzerinde toplanan bilgiler yalnızca hizmetin sunulması, güvenlik ve destek amacıyla kullanılır.',
-            'Bilgileriniz yasal zorunluluklar dışında üçüncü kişilerle paylaşılmaz.' ]},
-          terms: { title:'Kullanım Koşulları', body:[
-            'Platformu kullanarak bu koşulları kabul etmiş sayılırsınız.',
-            'İlan verenlerin, teklif verenlerin ve diğer kullanıcıların sorumlulukları ayrıca belirtilir.',
-            'Platform, uygunsuz ilanları yayından kaldırma hakkını saklı tutar.' ]},
-          service: { title:'Hizmet Koşulları', body:[
-            'İlan ücreti 2.000 TL + KDV\'dir.',
-            'Satış sonrası sözleşme, noter ve devir işlemleri taraflar arasında yürütülür.',
-            'Ücret iadesi ve iptal koşulları ayrıca belirlenir.' ]},
-          cookies: { title:'Çerez Politikası', body:[
-            'Sitenin düzgün çalışması ve tercihlerinizi hatırlaması için zorunlu çerezler kullanılır.',
-            'Ziyaret istatistikleri için kullanılan çerezler yalnızca onayınızla çalışır.' ]}
+          how:{title:'Nasıl çalışır?', body:['Aracını ilana koyarsın. İhale seçersen belirlediğin süre boyunca Türkiye genelinden EİDS onaylı esnaf ve şahıslar teklif verir.','Hemen sat seçersen belirlediğin fiyattan alıcı çıktığında araç satılır.','Her iki durumda da satış, EİDS doğrulaması yapılmış taraflar arasında gerçekleşir.']},
+          about:{title:'Hakkımızda', body:['Carmezat, araç sahiplerinin aracını ihale ya da hemen satış yoluyla satabildiği bir platformdur.','Amacımız, ilanlarda uzun süre satılmayan araçlar için şeffaf ve hızlı bir alternatif sunmaktır.']},
+          kvkk:{title:'KVKK Aydınlatma Metni', body:['Veri sorumlusu: [Şirket unvanı]. Ad, soyad, TCKN, iletişim ve araç bilgileriniz; EİDS doğrulaması, ilan yayını, teklif yönetimi ve yasal yükümlülüklerin yerine getirilmesi amacıyla işlenir.','Verileriniz 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, ilgili mevzuatta öngörülen süreler boyunca saklanır.','Haklarınız için kvkk@carmezat.com adresine yazabilirsiniz.']},
+          privacy:{title:'Gizlilik Politikası', body:['Platform üzerinde toplanan bilgiler yalnızca hizmetin sunulması, güvenlik ve destek amacıyla kullanılır.','Bilgileriniz yasal zorunluluklar dışında üçüncü kişilerle paylaşılmaz.']},
+          terms:{title:'Kullanım Koşulları', body:['Platformu kullanarak bu koşulları kabul etmiş sayılırsınız.','İlan verenlerin, teklif verenlerin ve diğer kullanıcıların sorumlulukları ayrıca belirtilir.','Platform, uygunsuz ilanları yayından kaldırma hakkını saklı tutar.']},
+          service:{title:'Hizmet Koşulları', body:['İlan ücreti 2.000 TL + KDV\'dir.','Satış sonrası sözleşme, noter ve devir işlemleri taraflar arasında yürütülür.','Ücret iadesi ve iptal koşulları ayrıca belirlenir.']},
+          cookies:{title:'Çerez Politikası', body:['Sitenin düzgün çalışması ve tercihlerinizi hatırlaması için zorunlu çerezler kullanılır.','Ziyaret istatistikleri için kullanılan çerezler yalnızca onayınızla çalışır.']}
         },
         en: {
-          how: { title:'How it works', body:[
-            'You list your vehicle. With an auction, EİDS-verified dealers and individuals from across Turkey bid for the period you choose.',
-            'With buy now, the vehicle is sold as soon as a buyer accepts your price.',
-            'In both cases, the sale takes place between parties verified through EİDS.' ]},
-          about: { title:'About us', body:[
-            'Carmezat is a platform where vehicle owners can sell through an auction or a buy-now price.',
-            'Our goal is to offer a transparent and fast alternative for vehicles that remain unsold in listings for a long time.' ]},
-          kvkk: { title:'KVKK Privacy Notice', body:[
-            'Data controller: [Company name]. Your name, ID number, contact and vehicle details are processed for EİDS verification, listing publication, bid management and compliance with legal obligations.',
-            'Your data is retained for the periods required by Law No. 6698 on the Protection of Personal Data and related legislation.',
-            'For your rights, write to kvkk@carmezat.com.' ]},
-          privacy: { title:'Privacy Policy', body:[
-            'Information collected on the platform is used only to provide the service, for security and for support.',
-            'Your information is not shared with third parties except where legally required.' ]},
-          terms: { title:'Terms of Use', body:[
-            'By using the platform you accept these terms.',
-            'The responsibilities of listing sellers, bidders and other users are set out separately.',
-            'The platform reserves the right to remove improper listings.' ]},
-          service: { title:'Service Terms', body:[
-            'The listing fee is 2,000 TL + VAT.',
-            'Post-sale contracts, notary and transfer procedures are carried out between the parties.',
-            'Refund and cancellation terms are set separately.' ]},
-          cookies: { title:'Cookie Policy', body:[
-            'Essential cookies are used so the site works properly and remembers your preferences.',
-            'Analytics cookies work only with your consent.' ]}
+          how:{title:'How it works', body:['You list your vehicle. With an auction, EİDS-verified dealers and individuals from across Turkey bid for the period you choose.','With buy now, the vehicle is sold as soon as a buyer accepts your price.','In both cases, the sale takes place between parties verified through EİDS.']},
+          about:{title:'About us', body:['Carmezat is a platform where vehicle owners can sell through an auction or a buy-now price.','Our goal is to offer a transparent and fast alternative for vehicles that remain unsold in listings for a long time.']},
+          kvkk:{title:'KVKK Privacy Notice', body:['Data controller: [Company name]. Your name, ID number, contact and vehicle details are processed for EİDS verification, listing publication, bid management and compliance with legal obligations.','Your data is retained for the periods required by Law No. 6698 on the Protection of Personal Data.','For your rights, write to kvkk@carmezat.com.']},
+          privacy:{title:'Privacy Policy', body:['Information collected on the platform is used only to provide the service, for security and for support.','Your information is not shared with third parties except where legally required.']},
+          terms:{title:'Terms of Use', body:['By using the platform you accept these terms.','The responsibilities of listing sellers, bidders and other users are set out separately.','The platform reserves the right to remove improper listings.']},
+          service:{title:'Service Terms', body:['The listing fee is 2,000 TL + VAT.','Post-sale contracts, notary and transfer procedures are carried out between the parties.','Refund and cancellation terms are set separately.']},
+          cookies:{title:'Cookie Policy', body:['Essential cookies are used so the site works properly and remembers your preferences.','Analytics cookies work only with your consent.']}
         }
       };
       let infoKey = null;
-
       function openInfo(key) {
-        const d = INFO[LANG][key];
-        if (!d) return;
+        const d = INFO[LANG][key]; if (!d) return;
         infoKey = key;
         $('infoTitle').textContent = d.title;
         $('infoBody').innerHTML = d.body.map(p => `<p>${p}</p>`).join('') + `<p class="info-note">${t('info_note')}</p>`;
         $('info').classList.add('open');
       }
       function closeInfo() { $('info').classList.remove('open'); infoKey = null; }
-      function openMenu() { $('menu').classList.add('open'); }
-      function closeMenu() { $('menu').classList.remove('open'); }
 
-      /* ================= Kategori ağacı ve modeller ================= */
+      /* ================= Kategori ağacı ================= */
       const brandsOto = ['Abarth','Aion','Alfa Romeo','Alpine','Anadol','Arora','Aston Martin','Audi','Bajaj','Bentley','BMW','Buick','BYD','Cadillac','Chery','Chevrolet','Chrysler','Citroen','Cupra','Dacia','Fiat','Ford','Honda','Hyundai','Kia','Land Rover','Lexus','Mazda','Mercedes-Benz','Mini','Nissan','Opel','Peugeot','Porsche','Renault','Seat','Skoda','Tesla','Togg','Toyota','Volkswagen','Volvo'];
       const brandsArazi = ['Audi','BMW','BYD','Chery','Chevrolet','Citroen','Cupra','Jeep','Land Rover','Mercedes-Benz','Nissan','Renault','Toyota','Volkswagen'];
 
       const MODELS = {
-        'Honda': ['City','Civic','Accord','Jazz','CR-V'],
-        'Togg': ['T10X','T10F'],
-        'Volkswagen': ['Passat','Golf','Polo','Tiguan','Caddy'],
-        'BMW': ['1 Serisi','3 Serisi','5 Serisi','X1','X3','X5'],
-        'Renault': ['Clio','Megane','Symbol','Captur'],
-        'Fiat': ['Egea','Linea','Doblo','Fiorino','Panda'],
-        'Toyota': ['Corolla','Yaris','C-HR','RAV4'],
-        'Hyundai': ['i10','i20','Bayon','Elantra','Tucson'],
-        'Mercedes-Benz': ['A Serisi','C Serisi','E Serisi','Vito'],
-        'Audi': ['A3','A4','A6','Q3','Q5'],
-        'Peugeot': ['208','308','3008','Rifter'],
-        'Ford': ['Fiesta','Focus','Puma','Kuga','Transit'],
-        'Kia': ['Picanto','Stonic','Ceed','Sportage'],
-        'Opel': ['Corsa','Astra','Mokka'],
-        'Skoda': ['Kamiq','Karoq','Octavia','Superb'],
-        'Nissan': ['Micra','Juke','Qashqai'],
-        'Dacia': ['Sandero','Jogger','Duster'],
-        'Chery': ['Tiggo 7','Tiggo 8'],
-        'BYD': ['Atto 3','Seal','Dolphin'],
-        'Tesla': ['Model 3','Model Y'],
-        'Cupra': ['Born','Leon','Formentor'],
-        'Porsche': ['911','Macan','Cayenne'],
-        'Volvo': ['XC40','XC60','S60'],
-        'Seat': ['Ibiza','Leon','Arona'],
-        'Mazda': ['2','3','CX-5'],
-        'Lexus': ['UX','NX','RX'],
-        'Citroen': ['C3','C5 Aircross','Berlingo'],
-        'Jeep': ['Renegade','Compass','Cherokee']
+        'Honda':['City','Civic','Accord','Jazz','CR-V'], 'Togg':['T10X','T10F'],
+        'Volkswagen':['Passat','Golf','Polo','Tiguan','Caddy'], 'BMW':['1 Serisi','3 Serisi','5 Serisi','X1','X3','X5'],
+        'Renault':['Clio','Megane','Symbol','Captur'], 'Fiat':['Egea','Linea','Doblo','Fiorino','Panda'],
+        'Toyota':['Corolla','Yaris','C-HR','RAV4'], 'Hyundai':['i10','i20','Bayon','Elantra','Tucson'],
+        'Mercedes-Benz':['A Serisi','C Serisi','E Serisi','Vito'], 'Audi':['A3','A4','A6','Q3','Q5'],
+        'Peugeot':['208','308','3008','Rifter'], 'Ford':['Fiesta','Focus','Puma','Kuga','Transit'],
+        'Kia':['Picanto','Stonic','Ceed','Sportage'], 'Opel':['Corsa','Astra','Mokka'],
+        'Skoda':['Kamiq','Karoq','Octavia','Superb'], 'Nissan':['Micra','Juke','Qashqai'],
+        'Dacia':['Sandero','Jogger','Duster'], 'Chery':['Tiggo 7','Tiggo 8'], 'BYD':['Atto 3','Seal','Dolphin'],
+        'Tesla':['Model 3','Model Y'], 'Cupra':['Born','Leon','Formentor'], 'Porsche':['911','Macan','Cayenne'],
+        'Volvo':['XC40','XC60','S60'], 'Seat':['Ibiza','Leon','Arona'], 'Mazda':['2','3','CX-5'],
+        'Lexus':['UX','NX','RX'], 'Citroen':['C3','C5 Aircross','Berlingo'], 'Jeep':['Renegade','Compass','Cherokee']
       };
+      const modelItems = b => (MODELS[b] ? MODELS[b].map(m => ({ n:m })) : null);
 
-      const tree = [
-        { n:'Otomobil', b:brandsOto },
-        { n:'Arazi, SUV & Pickup', b:brandsArazi },
+      const CAT_TREE = [
+        { n:'Otomobil', next: brandsOto.map(b => ({ n:b, next: modelItems(b) })) },
+        { n:'Arazi, SUV & Pickup', next: brandsArazi.map(b => ({ n:b, next: modelItems(b) })) },
         { n:'Elektrikli Araçlar' },
         { n:'Motosiklet' },
         { n:'Minivan & Panelvan' },
-        { n:'Ticari Araçlar', rel:['Kiralık Araçlar'], c:[
+        { n:'Ticari Araçlar', next: [
           { n:'Minibüs & Midibüs' }, { n:'Otobüs' }, { n:'Kamyon & Kamyonet' }, { n:'Çekici' },
           { n:'Dorse' }, { n:'Römork' }, { n:'Karoser & Üst Yapı' }, { n:'Oto Kurtarıcı & Taşıyıcı' }, { n:'Ticari Hat & Ticari Plaka' }
         ]},
@@ -555,47 +518,28 @@
         { n:'Karavan' }, { n:'Klasik Araçlar' }, { n:'Hava Araçları' }, { n:'ATV' }
       ];
 
-      function childList(node) {
-        if (!node) return tree;
-        if (node.c) return node.c;
-        if (node.b) return node.b.map(n => ({ n }));
-        return [];
-      }
-      function nodeAt(p) {
-        let list = tree, node = null;
-        for (const name of p) {
+      function itemsFor(path) {
+        let list = CAT_TREE, node = null;
+        for (const name of path) {
           node = list.find(x => x.n === name);
-          if (!node) return null;
-          list = childList(node);
+          if (!node) return [];
+          list = node.next || [];
         }
-        return node;
-      }
-      /* Sihirbaz için: marka altında modeller, yoksa boş (model elle yazılır) */
-      function kidsOf(p) {
-        if (!p.length) return tree;
-        const node = nodeAt(p);
-        if (!node) return [];
-        if (node.c) return node.c;
-        if (node.b) return node.b.map(n => ({ n }));
-        if (p.length === 2 && MODELS[p[1]]) return MODELS[p[1]].map(n => ({ n }));
-        return [];
+        return list;
       }
 
       /* ================= İlanlar ================= */
       const lots = [
-        { id:1, path:'Otomobil/Honda', type:'owner', mode:'ihale', plate:'35 CAR 01', title:'Honda City 1.5 i-VTEC Executive', year:2024, km:'22.429 KM', fuel:'Benzin', gear:'Otomatik', city:'İzmir', end:'28 Aralık, 14:15', price:1234000, img:'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=70' },
-        { id:2, path:'Otomobil/Togg', type:'owner', mode:'ikisi', plate:'34 CAR 02', title:'TOGG T10X V2 RWD Uzun Menzil', year:2024, km:'22.027 KM', fuel:'Elektrik', gear:'Otomatik', city:'İstanbul', end:'28 Aralık, 14:15', price:1919000, img:'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=70' },
-        { id:3, path:'Otomobil/Volkswagen', type:'corp', mode:'hemen', plate:'34 CAR 03', title:'Volkswagen Passat 1.5 TSI ACT', year:2021, km:'52.466 KM', fuel:'Benzin', gear:'Otomatik', city:'İstanbul', end:'28 Aralık, 14:16', price:1664000, img:'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=70' },
-        { id:4, path:'Arazi, SUV & Pickup/Cupra', type:'corp', mode:'ihale', plate:'06 CAR 04', title:'Cupra Formentor 1.5 eTSI Mhev', year:2025, km:'25.600 KM', fuel:'Benzin', gear:'Otomatik', city:'Ankara', end:'28 Aralık, 14:17', price:2469000, img:'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=70' }
+        { id:1, path:'Otomobil/Honda', type:'owner', mode:'ihale', plate:'35 CAR 01', title:'Honda City 1.5 i-VTEC Executive', year:2024, km:'22.429 km', fuel:'Benzin', gear:'Otomatik', city:'İzmir', end:'28 Aralık, 14:15', price:1234000, img:'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=70' },
+        { id:2, path:'Otomobil/Togg', type:'owner', mode:'ikisi', plate:'34 CAR 02', title:'TOGG T10X V2 RWD Uzun Menzil', year:2024, km:'22.027 km', fuel:'Elektrik', gear:'Otomatik', city:'İstanbul', end:'28 Aralık, 14:15', price:1919000, img:'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=70' },
+        { id:3, path:'Otomobil/Volkswagen', type:'corp', mode:'hemen', plate:'34 CAR 03', title:'Volkswagen Passat 1.5 TSI ACT', year:2021, km:'52.466 km', fuel:'Benzin', gear:'Otomatik', city:'İstanbul', end:'28 Aralık, 14:16', price:1664000, img:'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=70' },
+        { id:4, path:'Arazi, SUV & Pickup/Cupra', type:'corp', mode:'ihale', plate:'06 CAR 04', title:'Cupra Formentor 1.5 eTSI Mhev', year:2025, km:'25.600 km', fuel:'Benzin', gear:'Otomatik', city:'Ankara', end:'28 Aralık, 14:17', price:2469000, img:'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=70' }
       ];
       const favs = new Set([1]);
 
-      function countFor(p) {
-        return lots.filter(l => l.path === p || l.path.startsWith(p + '/')).length;
-      }
-      function priceText(l) {
-        return l.price > 0 ? num(l.price) + ' TL' : t('price_wait');
-      }
+      const countFor = p => lots.filter(l => l.path === p || l.path.startsWith(p + '/')).length;
+      const priceText = l => (l.price > 0 ? num(l.price) + ' TL' : t('price_wait'));
+
       function toast(m) {
         const el = $('toast'); el.textContent = m; el.style.display = 'block';
         clearTimeout(toast.timer); toast.timer = setTimeout(() => { el.style.display = 'none'; }, 2000);
@@ -608,12 +552,8 @@
       const state = { view:'home', path:[], fav:false, type:'all', sortAsc:false };
 
       /* ================= Ana sayfa döngüsü ================= */
-      let cycleToken = 0;
-      let splashDone = false;
-
-      function cycleHtml() {
-        return ['c1','c2','c3','c4','c5'].map(k => `<p class="ln">${t(k)}</p>`).join('');
-      }
+      let cycleToken = 0, splashDone = false;
+      const cycleHtml = () => ['c1','c2','c3','c4','c5'].map(k => `<p class="ln">${t(k)}</p>`).join('');
 
       function runCycle() {
         const token = ++cycleToken;
@@ -639,27 +579,16 @@
         $('list').innerHTML = `
           <section class="home">
             <div class="cycle" id="cycle">${cycleHtml()}</div>
-            <div class="home-cta">
-              <button type="button" class="btn btn-brand" id="heroBtn">${t('hero')}</button>
-            </div>
+            <div class="home-cta"><button type="button" class="btn btn-brand" id="heroBtn">${t('hero')}</button></div>
           </section>`;
         $('heroBtn').onclick = openWiz;
         if (splashDone) runCycle();
       }
 
-      /* ================= Browse listeleri ================= */
-      function renderCats(kids, node) {
-        const p = state.path;
-        let html = kids.map(k => {
-          const c = countFor([...p, k.n].join('/'));
-          return `<button type="button" class="row" data-name="${k.n}"><span class="rname">${catName(k.n)}</span><span class="cnt">${c}</span><span class="chev">›</span></button>`;
-        }).join('');
-        if (node && node.rel) {
-          html += `<div class="sec">${t('sec_related')}</div>` + node.rel.map(r =>
-            `<button type="button" class="row" data-rel="${r}"><span class="rname">${catName(r)}</span><span class="cnt">${countFor(r)}</span><span class="chev">›</span></button>`
-          ).join('');
-        }
-        $('list').innerHTML = html || `<div class="empty">${t('empty_cat')}</div>`;
+      /* ================= Browse ================= */
+      function renderBrowseCats(kids) {
+        $('list').innerHTML = kids.map(k => `<button type="button" class="row" data-name="${esc(k.n)}"><span class="rname">${catName(k.n)}</span><span class="cnt">${countFor([...state.path, k.n].join('/'))}</span><span class="chev">›</span></button>`).join('')
+          || `<div class="empty">${t('empty_cat')}</div>`;
       }
 
       function renderLots() {
@@ -667,35 +596,29 @@
         let rows = lots.filter(l => state.fav ? favs.has(l.id) : (!p || l.path === p || l.path.startsWith(p + '/')));
         if (state.type !== 'all') rows = rows.filter(l => l.type === state.type);
         rows.sort((a, b) => state.sortAsc ? a.price - b.price : b.price - a.price);
-
         const cards = rows.map(l => `
           <article class="lot-card" data-id="${l.id}">
-            <div class="thumb-box"><img src="${l.img}" alt="${l.title}" loading="lazy"><span class="badge ${l.type === 'corp' ? 'corp' : ''}">${l.type === 'owner' ? t('badge_owner') : t('badge_corp')}</span><span class="plate-tag">${l.plate}</span></div>
+            <div class="thumb-box"><img src="${l.img}" alt="${esc(l.title)}" loading="lazy"><span class="badge ${l.type === 'corp' ? 'corp' : ''}">${l.type === 'owner' ? t('badge_owner') : t('badge_corp')}</span><span class="plate-tag">${l.plate}</span></div>
             <div><h3 class="lot-title">${l.title}</h3><div class="specs"><span>• ${l.year}</span><span>• ${l.km}</span><span>• ${lbl(l.fuel)}</span><span>• ${lbl(l.gear)}</span><span>• ${t('mode_' + l.mode)}</span></div><div class="loc-row"><span>📍 ${l.city}</span><span>${favs.has(l.id) ? t('fav_mark') : t('fav_no')}</span></div></div>
-            <div class="lot-bottom"><div class="end-pill">${t('ends')} <strong style="color:var(--white);">${endText(l.end)}</strong></div><div class="price-val">${priceText(l)}</div></div>
+            <div class="lot-bottom"><div class="end-pill">${t('ends')} <strong>${endText(l.end)}</strong></div><div class="price-val">${priceText(l)}</div></div>
           </article>`).join('');
-
         $('list').innerHTML = `<div class="count">${t('count', { n: rows.length })}</div>` + (cards || `<div class="empty">${t('empty_lots')}</div>`);
       }
 
-      /* ================= Görünüm ================= */
       function render() {
         const p = state.path;
         const home = state.view === 'home' && !state.fav;
-        const node = nodeAt(p);
-        const kids = p.length ? childList(node) : tree;
+        const kids = itemsFor(p);
         const lotView = state.fav || (p.length > 0 && kids.length === 0);
         const nested = !home && (p.length > 0 || state.fav);
-
         $('backBtn').style.display = nested ? 'inline-flex' : 'none';
         $('headerBrand').style.display = nested ? 'none' : 'inline-flex';
         $('sub').textContent = home ? '' : state.fav ? t('sub_favs') : (p.length ? catName(p[p.length - 1]) : t('sub_vasita'));
         $('toolbarWrap').style.display = (!home && lotView) ? 'block' : 'none';
         $('feeStrip').style.display = home ? 'none' : 'block';
-
         if (home) renderHome();
         else if (lotView) renderLots();
-        else renderCats(kids, node);
+        else renderBrowseCats(kids);
       }
 
       /* ================= Dil değiştirme ================= */
@@ -719,37 +642,32 @@
         }
       });
 
-      /* ================= Menü & aydınlatıcı metinler ================= */
-      $('menuBtn').onclick = openMenu;
-      $('menuClose').onclick = closeMenu;
+      /* ================= Menü ================= */
+      $('menuBtn').onclick = () => $('menu').classList.add('open');
+      $('menuClose').onclick = () => $('menu').classList.remove('open');
       $('infoClose').onclick = closeInfo;
       $('info').onclick = e => { if (e.target === $('info')) closeInfo(); };
       document.querySelectorAll('#menu [data-info]').forEach(b => b.onclick = () => openInfo(b.dataset.info));
-      $('menuTrack').onclick = () => { closeMenu(); toast(t('toast_track')); };
-      $('menuSeller').onclick = () => { closeMenu(); openWiz(); };
+      $('menuTrack').onclick = () => { $('menu').classList.remove('open'); toast(t('toast_track')); };
+      $('menuSeller').onclick = () => { $('menu').classList.remove('open'); openWiz(); };
 
       /* ================= Browse olayları ================= */
       $('list').onclick = e => {
         const row = e.target.closest('[data-name]');
         if (row) { state.path = [...state.path, row.dataset.name]; render(); return; }
-        const rel = e.target.closest('[data-rel]');
-        if (rel) { state.path = [rel.dataset.rel]; state.fav = false; render(); return; }
         const card = e.target.closest('.lot-card');
         if (card) { const id = +card.dataset.id; favs.has(id) ? favs.delete(id) : favs.add(id); renderLots(); }
       };
-
       $('backBtn').onclick = () => {
         if (state.fav) { state.fav = false; state.view = 'browse'; setTab('browse'); }
         else state.path.pop();
         render();
       };
-
       document.querySelectorAll('.chip[data-type]').forEach(b => b.onclick = () => {
         document.querySelectorAll('.chip[data-type]').forEach(x => x.classList.remove('active'));
         b.classList.add('active'); state.type = b.dataset.type; render();
       });
       $('sortBtn').onclick = () => { state.sortAsc = !state.sortAsc; render(); toast(t(state.sortAsc ? 'sort_asc' : 'sort_desc')); };
-
       document.querySelectorAll('.b-btn[data-tab]').forEach(b => b.onclick = () => {
         const tb = b.dataset.tab;
         setTab(tb);
@@ -759,167 +677,243 @@
         render();
       });
 
-      /* ================= Araç seçim / kriter sihirbazı ================= */
+      /* ================= İlan sihirbazı ================= */
       const YEARS = Array.from({ length:37 }, (_, i) => 2026 - i);
       const FUELS = ['Benzin','Dizel','LPG','Hibrit','Elektrik'];
       const GEARS = ['Manuel','Otomatik','Yarı otomatik'];
-      const DAMAGES = ['Hasarsız','Boyalı / değişen','Hasarlı'];
-      const DURS = ['1 hafta','2 hafta','1 ay'];
+      const STEP_KEYS = ['', 'st_info', 'st_damage', 'st_photos', 'st_desc', 'st_price', 'st_sum'];
+      const TOTAL = 7;
 
-      let phase = 'pick';
-      let wiz = freshWiz();
-      let pending = null;
+      let phase = 0, panes = [], wiz = freshWiz(), pending = null;
 
       function freshWiz() {
-        return { path:[], model:'', year:'', km:'', fuel:'', gear:'', city:'', damage:'', mode:'ihale', quick:'', duration:'1 ay' };
+        return { path:[], model:'', year:'', km:'', fuel:'', gear:'', city:'', district:'', damage:'none', parts:[],
+          tramer:'no', expertise:'yes', photos:[], desc:'', mode:'ihale', quick:'', duration:'1m' };
       }
-      function getModel() { return wiz.path.length >= 3 ? wiz.path[2] : wiz.model; }
+      const manual = () => wiz.path.length < 3;
       function vehicleTitle() {
-        const brand = wiz.path.length >= 2 ? wiz.path[1] : '';
-        return [brand, getModel()].filter(Boolean).join(' ');
+        const parts = wiz.path.slice(1);
+        if (manual() && wiz.model.trim()) parts.push(wiz.model.trim());
+        return parts.join(' ') || catName(wiz.path[0] || '');
+      }
+      function crumb() {
+        const parts = wiz.path.map(catName);
+        if (manual() && wiz.model) parts.push(wiz.model);
+        return parts.join(' › ');
       }
       function suggest(y, km) {
         y = +y || 2020; km = +km || 90000;
         return Math.max(350000, Math.round(((1350000 - (2026 - y) * 65000 - km * 1.4) * .9) / 1000) * 1000);
       }
       function selOpts(list, cur) {
-        return `<option value="">${t('select')}</option>` + list.map(v => `<option value="${v}" ${v === cur ? 'selected' : ''}>${lbl(v)}</option>`).join('');
-      }
-      function countLabel(p) { const c = countFor(p); return c ? `<span class="cnt">${c}</span>` : ''; }
-
-      function rowsHtml(list, base) {
-        return list.map(k => {
-          const p = [...base, k.n].join('/');
-          return `<button type="button" class="wrow" data-wpick="${k.n}"><span class="rname">${catName(k.n)}</span>${countLabel(p)}<span class="chev">›</span></button>`;
-        }).join('');
+        return `<option value="">${t('select')}</option>` + list.map(v => `<option value="${v}" ${String(v) === String(cur) ? 'selected' : ''}>${lbl(v)}</option>`).join('');
       }
 
-      function crumbText() {
-        const parts = wiz.path.map(catName);
-        if (phase !== 'pick' && wiz.path.length < 3 && wiz.model) parts.push(wiz.model);
-        return parts.join(' › ');
+      /* Kategori panelleri: sağdan kayarak açılır */
+      function buildPanes(parent) {
+        panes = [];
+        for (let k = 0; k <= parent.length; k++) {
+          const pth = parent.slice(0, k);
+          panes.push({ path: pth, items: itemsFor(pth) });
+        }
+      }
+      function renderPanes(anim) {
+        const stage = $('catStage');
+        stage.innerHTML = '';
+        panes.forEach((p, i) => {
+          const el = document.createElement('section');
+          el.className = 'pane';
+          const title = i === 0 ? t('cat_title') : catName(p.path[p.path.length - 1]);
+          const fit = p.items.length <= 14;
+          el.innerHTML = `
+            <div class="pane-head">${i > 0 ? '<button type="button" class="icon-btn" data-back aria-label="Back">‹</button>' : '<span class="sp"></span>'}<span class="pane-title">${title}</span><span class="sp"></span></div>
+            <div class="cat-list${fit ? ' fit' : ''}">${p.items.map((it, k) => `<button type="button" class="cat-row" data-k="${k}"><span class="rname">${catName(it.n)}</span><span class="cnt">${countFor([...p.path, it.n].join('/'))}</span><span class="chev">›</span></button>`).join('')}</div>`;
+          stage.appendChild(el);
+          if (anim && i === panes.length - 1) { el.classList.add('enter'); void el.offsetWidth; el.classList.remove('enter'); }
+        });
       }
 
-      function fieldsHtml() {
-        if (phase === 'pick') {
-          return `<div class="wlist">${rowsHtml(kidsOf(wiz.path), wiz.path)}</div>`;
+      $('catStage').addEventListener('click', e => {
+        if (e.target.closest('[data-back]')) { panes.pop(); renderPanes(false); renderWiz(); return; }
+        const row = e.target.closest('.cat-row');
+        if (!row) return;
+        const top = panes[panes.length - 1];
+        const it = top.items[+row.dataset.k];
+        const pth = [...top.path, it.n];
+        if (it.next) { panes.push({ path: pth, items: it.next }); renderPanes(true); renderWiz(); }
+        else selectPath(pth);
+      });
+
+      function selectPath(pth) {
+        wiz.path = pth;
+        wiz.model = '';
+        phase = 1;
+        renderWiz();
+      }
+
+      function chip(key, val, label) {
+        return `<button type="button" class="chip-s${wiz[key] === val ? ' on' : ''}" data-chip="${key}" data-v="${val}">${label}</button>`;
+      }
+
+      function stepHtml() {
+        switch (phase) {
+          case 1:
+            return `
+              ${manual() ? `<label class="fld">${t('f_model')}<input data-f="model" value="${esc(wiz.model)}" placeholder="${t('ph_model')}"></label>` : ''}
+              <label class="fld">${t('f_year')}<select data-f="year">${selOpts(YEARS, wiz.year)}</select></label>
+              <label class="fld">${t('f_km')}<input type="number" inputmode="numeric" data-f="km" value="${esc(wiz.km)}" placeholder="${t('ph_km')}"></label>
+              <label class="fld">${t('f_fuel')}<select data-f="fuel">${selOpts(FUELS, wiz.fuel)}</select></label>
+              <label class="fld">${t('f_gear')}<select data-f="gear">${selOpts(GEARS, wiz.gear)}</select></label>`;
+          case 2:
+            return `
+              <div class="fld">${t('f_damage')}</div>
+              <div class="chips">${['none','paint','bad'].map(v => chip('damage', v, t('damage_' + v))).join('')}</div>
+              <div class="fld">${t('f_tramer')}</div>
+              <div class="chips">${chip('tramer','no',t('no'))}${chip('tramer','yes',t('yes'))}</div>
+              <div class="fld">${t('f_expertise')}</div>
+              <div class="chips">${chip('expertise','yes',t('yes'))}${chip('expertise','no',t('no'))}</div>
+              ${wiz.damage !== 'none' ? `<div class="fld">${t('f_parts')}</div><div class="chips">${PARTS.map((p, i) => `<button type="button" class="chip-s${wiz.parts.includes(i) ? ' on' : ''}" data-part="${i}">${partName(i)}</button>`).join('')}</div>` : ''}`;
+          case 3:
+            return `
+              <label class="upload">${t('upload_btn')}<input type="file" id="photoInput" accept="image/*" multiple class="sr"></label>
+              <p class="note">${t('photo_hint')}</p>
+              <div class="photos">${wiz.photos.map((u, i) => `<div class="ph"><img src="${u}" alt=""><button type="button" data-rm="${i}" aria-label="${t('remove')}">✕</button>${i === 0 ? `<span class="cover">${t('cover')}</span>` : ''}</div>`).join('')}</div>`;
+          case 4:
+            return `
+              <label class="fld">${t('f_city')}<input data-f="city" value="${esc(wiz.city)}" placeholder="${t('ph_city')}"></label>
+              <label class="fld">${t('f_district')}<input data-f="district" value="${esc(wiz.district)}" placeholder="${t('ph_district')}"></label>
+              <label class="fld">${t('f_desc')}<textarea data-f="desc" maxlength="500" rows="5" placeholder="${t('ph_desc')}">${esc(wiz.desc)}</textarea></label>
+              <div class="opts-note" id="charCount">${t('chars', { n: wiz.desc.length })}</div>`;
+          case 5:
+            return `
+              <div class="chips">${['hemen','ihale','ikisi'].map(v => chip('mode', v, t('mode_' + v))).join('')}</div>
+              ${wiz.mode !== 'ihale' ? `<label class="fld">${t('f_quick')}<input type="number" inputmode="numeric" data-f="quick" value="${esc(wiz.quick)}" placeholder="${t('ph_quick')}"></label><button type="button" class="btn btn-line" id="wizSuggest">${t('btn_suggest')}</button>` : ''}
+              ${wiz.mode !== 'hemen' ? `<label class="fld">${t('f_duration')}<select data-f="duration">${['1w','2w','1m'].map(d => `<option value="${d}" ${wiz.duration === d ? 'selected' : ''}>${t('dur_' + d)}</option>`).join('')}</select></label>` : ''}`;
+          case 6: {
+            const sale = [t('mode_' + wiz.mode), wiz.mode !== 'ihale' && wiz.quick ? num(wiz.quick) + ' TL' : '', wiz.mode !== 'hemen' ? t('dur_' + wiz.duration) : ''].filter(Boolean).join(' • ');
+            const rows = [
+              [t('sum_cat'), catName(wiz.path[0])],
+              [t('sum_vehicle'), vehicleTitle()],
+              [t('sum_year'), `${wiz.year} • ${num(wiz.km || 0)} km`],
+              [t('sum_fuel'), `${lbl(wiz.fuel)} • ${lbl(wiz.gear)}`],
+              [t('sum_damage'), `${t('damage_' + wiz.damage)} • ${t('f_tramer')}: ${wiz.tramer === 'yes' ? t('yes') : t('no')}`],
+              [t('sum_photos'), String(wiz.photos.length)],
+              [t('sum_loc'), [wiz.city, wiz.district].filter(Boolean).join(' / ')],
+              [t('sum_sale'), sale]
+            ];
+            return `<div class="sum">${rows.map(([k, v]) => `<div class="sum-row"><span>${k}</span><b>${v}</b></div>`).join('')}</div>
+              <p class="note">${t('sum_note')}</p>`;
+          }
         }
-        if (phase === 'details') {
-          const modelField = wiz.path.length < 3
-            ? `<label class="fld">${t('f_model')}<input data-f="model" value="${wiz.model}" placeholder="${t('ph_model')}"></label>` : '';
-          return `${modelField}
-            <label class="fld">${t('f_year')}<select data-f="year"><option value="">${t('select')}</option>${YEARS.map(y => `<option value="${y}" ${String(wiz.year) === String(y) ? 'selected' : ''}>${y}</option>`).join('')}</select></label>
-            <label class="fld">${t('f_km')}<input type="number" inputmode="numeric" data-f="km" value="${wiz.km}" placeholder="${t('ph_km')}"></label>
-            <label class="fld">${t('f_fuel')}<select data-f="fuel">${selOpts(FUELS, wiz.fuel)}</select></label>
-            <label class="fld">${t('f_gear')}<select data-f="gear">${selOpts(GEARS, wiz.gear)}</select></label>
-            <label class="fld">${t('f_city')}<input data-f="city" value="${wiz.city}" placeholder="${t('ph_city')}"></label>
-            <label class="fld">${t('f_damage')}<select data-f="damage">${selOpts(DAMAGES, wiz.damage)}</select></label>`;
-        }
-        if (phase === 'sale') {
-          const opts = [['hemen','mode_hemen'],['ihale','mode_ihale'],['ikisi','mode_ikisi']]
-            .map(([v, k]) => `<button type="button" class="opt ${wiz.mode === v ? 'on' : ''}" data-chip="mode" data-v="${v}">${t(k)}</button>`).join('');
-          return `<div class="opts">${opts}</div>
-            ${wiz.mode !== 'ihale' ? `<label class="fld">${t('f_quick')}<input type="number" inputmode="numeric" data-f="quick" value="${wiz.quick}" placeholder="${t('ph_quick')}"></label><button type="button" class="btn btn-line" id="wizSuggest">${t('btn_suggest')}</button>` : ''}
-            ${wiz.mode !== 'hemen' ? `<label class="fld">${t('f_duration')}<select data-f="duration">${selOpts(DURS, wiz.duration)}</select></label>` : ''}`;
-        }
-        // summary
-        const saleText = [t('mode_' + wiz.mode),
-          wiz.mode !== 'ihale' && wiz.quick ? num(wiz.quick) + ' TL' : '',
-          wiz.mode !== 'hemen' ? lbl(wiz.duration) : ''].filter(Boolean).join(' • ');
-        const rows = [
-          [t('sum_cat'), catName(wiz.path[0])],
-          [t('sum_model'), vehicleTitle()],
-          [t('sum_year'), `${wiz.year} • ${num(wiz.km || 0)} km`],
-          [t('sum_fuel'), `${lbl(wiz.fuel)} • ${lbl(wiz.gear)}`],
-          [t('sum_loc'), `${wiz.city} • ${lbl(wiz.damage)}`],
-          [t('sum_sale'), saleText]
-        ];
-        return `<div class="sum">${rows.map(([k, v]) => `<div class="sum-row"><span>${k}</span><b>${v}</b></div>`).join('')}</div>
-          <p class="note">${t('sum_note')}</p>`;
+        return '';
       }
 
       function renderWiz() {
-        const idx = { pick:0, details:1, sale:2, summary:3 }[phase];
-        $('wizProg').style.width = ((idx + 1) / 4 * 100) + '%';
-        $('wizCount').textContent = t('wiz_count', { n: idx + 1 });
-        const titleKey = { pick:'wiz_pick', details:'wiz_details', sale:'wiz_sale', summary:'wiz_summary' }[phase];
-        $('wizTitle').textContent = phase === 'pick' && !wiz.path.length ? t('wiz_pick_root') : (phase === 'pick' ? catName(wiz.path[wiz.path.length - 1]) : t(titleKey));
-        $('wizCrumb').textContent = crumbText();
-        $('wizBack').style.visibility = (phase === 'pick' && !wiz.path.length) ? 'hidden' : 'visible';
-        $('wizNext').style.display = phase === 'pick' ? 'none' : 'block';
-        $('wizNext').textContent = phase === 'summary' ? t('wiz_to_listing') : t('wiz_next');
+        $('wizProg').style.width = ((phase + 1) / TOTAL * 100) + '%';
+        $('wizCount').textContent = t('wiz_count', { n: phase + 1, total: TOTAL });
+        const onCat = phase === 0;
+        $('catStage').hidden = !onCat;
+        $('stepBody').hidden = onCat;
+        $('wizFoot').hidden = onCat;
+        $('wizBack').style.visibility = (onCat && panes.length <= 1) ? 'hidden' : 'visible';
+        if (onCat) { renderPanes(false); return; }
+        $('stepBody').innerHTML = `<div class="wiz-title">${t(STEP_KEYS[phase])}</div><div class="wiz-crumb">${crumb()}</div>${stepHtml()}`;
+        $('wizNext').textContent = phase === 6 ? t('wiz_publish') : t('wiz_next');
         $('wizMsg').textContent = '';
-        $('wizFields').innerHTML = fieldsHtml();
       }
 
       function openWiz() {
-        wiz = freshWiz(); phase = 'pick';
+        wiz = freshWiz();
+        phase = 0;
+        buildPanes([]);
         renderWiz();
         $('wiz').classList.add('open');
       }
       function closeWiz() { $('wiz').classList.remove('open'); }
 
-      $('wizFields').addEventListener('input', e => { const f = e.target.dataset.f; if (f) wiz[f] = e.target.value; });
-      $('wizFields').addEventListener('change', e => { const f = e.target.dataset.f; if (f) wiz[f] = e.target.value; });
-      $('wizFields').addEventListener('click', e => {
-        const pick = e.target.closest('[data-wpick]');
-        if (pick) {
-          wiz.path = [...wiz.path, pick.dataset.wpick];
-          wiz.model = '';
-          if (kidsOf(wiz.path).length === 0) phase = 'details';
+      const sb = $('stepBody');
+      sb.addEventListener('input', e => {
+        const f = e.target.dataset.f; if (!f) return;
+        wiz[f] = e.target.value;
+        if (f === 'desc') { const c = $('charCount'); if (c) c.textContent = t('chars', { n: wiz.desc.length }); }
+      });
+      sb.addEventListener('change', e => {
+        const f = e.target.dataset.f;
+        if (f) { wiz[f] = e.target.value; return; }
+        if (e.target.id === 'photoInput') {
+          for (const file of Array.from(e.target.files || [])) {
+            if (wiz.photos.length >= 10) break;
+            wiz.photos.push(URL.createObjectURL(file));
+          }
           renderWiz();
-          return;
         }
-        const chip = e.target.closest('[data-chip]');
-        if (chip) { wiz[chip.dataset.chip] = chip.dataset.v; renderWiz(); return; }
-        if (e.target.id === 'wizSuggest') { wiz.quick = suggest(wiz.year, wiz.km); renderWiz(); }
+      });
+      sb.addEventListener('click', e => {
+        const c = e.target.closest('[data-chip]');
+        if (c) {
+          wiz[c.dataset.chip] = c.dataset.v;
+          if (c.dataset.chip === 'damage' && c.dataset.v === 'none') wiz.parts = [];
+          renderWiz(); return;
+        }
+        const p = e.target.closest('[data-part]');
+        if (p) {
+          const i = +p.dataset.part;
+          wiz.parts = wiz.parts.includes(i) ? wiz.parts.filter(x => x !== i) : [...wiz.parts, i];
+          renderWiz(); return;
+        }
+        const rm = e.target.closest('[data-rm]');
+        if (rm) { wiz.photos.splice(+rm.dataset.rm, 1); renderWiz(); return; }
+        if (e.target.closest('#wizSuggest')) { wiz.quick = suggest(wiz.year, wiz.km); renderWiz(); }
       });
 
       function validate() {
-        if (phase === 'details') {
-          if (wiz.path.length < 3 && !wiz.model.trim()) return t('err_model');
-          if (!wiz.year || !wiz.km || !wiz.fuel || !wiz.gear || !wiz.city.trim() || !wiz.damage) return t('err_details');
+        switch (phase) {
+          case 1:
+            if (manual() && !wiz.model.trim()) return t('err_model');
+            if (!wiz.year || !wiz.km || !wiz.fuel || !wiz.gear) return t('err_info');
+            break;
+          case 2:
+            if (!wiz.damage || !wiz.tramer || !wiz.expertise) return t('err_damage');
+            break;
+          case 3:
+            if (wiz.photos.length < 3) return t('err_photos');
+            break;
+          case 4:
+            if (!wiz.city.trim()) return t('err_city');
+            break;
+          case 5:
+            if (wiz.mode !== 'ihale' && !(+wiz.quick > 0)) return t('err_quick');
+            break;
         }
-        if (phase === 'sale' && wiz.mode !== 'ihale' && !(+wiz.quick > 0)) return t('err_quick');
         return '';
       }
 
       $('wizBack').onclick = () => {
-        if (phase === 'pick') {
-          if (wiz.path.length) { wiz.path = wiz.path.slice(0, -1); renderWiz(); }
-          return;
-        }
-        if (phase === 'details') { phase = 'pick'; wiz.path = wiz.path.slice(0, -1); renderWiz(); return; }
-        if (phase === 'sale') { phase = 'details'; renderWiz(); return; }
-        if (phase === 'summary') { phase = 'sale'; renderWiz(); }
+        if (phase === 0) { if (panes.length > 1) { panes.pop(); renderPanes(false); renderWiz(); } return; }
+        if (phase === 1) { buildPanes(wiz.path.slice(0, -1)); phase = 0; renderWiz(); return; }
+        phase--; renderWiz();
       };
       $('wizClose').onclick = closeWiz;
       $('wizNext').onclick = () => {
         const err = validate();
         if (err) { $('wizMsg').textContent = err; return; }
-        if (phase === 'details') { phase = 'sale'; renderWiz(); return; }
-        if (phase === 'sale') { phase = 'summary'; renderWiz(); return; }
-        if (phase === 'summary') {
-          pending = { ...wiz, path:[...wiz.path] };
-          closeWiz();
-          openModal();
-          $('mTitle').value = vehicleTitle();
-          $('mYear').value = wiz.year;
-          $('mKm').value = wiz.km;
-          $('mCity').value = wiz.city;
-          $('mType').value = 'owner';
-          $('mPrice').value = wiz.mode !== 'ihale' ? wiz.quick : '';
-        }
+        if (phase < 6) { phase++; renderWiz(); return; }
+        pending = { ...wiz, path: [...wiz.path], photos: [...wiz.photos] };
+        closeWiz();
+        openModal();
+        $('mTitle').value = vehicleTitle();
+        $('mYear').value = wiz.year;
+        $('mKm').value = wiz.km;
+        $('mCity').value = wiz.city;
+        $('mType').value = 'owner';
+        $('mPrice').value = wiz.mode !== 'ihale' ? wiz.quick : '';
       };
 
       $('openWizBottom').onclick = openWiz;
-      $('menuSeller').onclick = () => { closeMenu(); openWiz(); };
       $('heroBtn') && ($('heroBtn').onclick = openWiz);
 
-      /* ================= EİDS & ilan ================= */
-      let verified = false;
-      let lock = { ok:false, key:'m_need_verify', color:'' };
-      let lastSug = 0;
+      /* ================= EİDS ve ilan ================= */
+      let verified = false, lock = { ok:false, key:'m_need_verify', color:'' }, lastSug = 0;
 
       function setLock(ok, key, color = '') {
         verified = ok;
@@ -929,7 +923,7 @@
         $('mVerifyBtn').textContent = ok ? t('m_verified') : t('m_verify');
         const m = $('mVerifyMsg');
         m.textContent = t(key);
-        m.style.color = color || '';
+        m.style.color = color;
       }
       function openModal() { setLock(false, 'm_need_verify'); $('sellModal').classList.add('open'); }
       function closeModal() { $('sellModal').classList.remove('open'); }
@@ -962,7 +956,7 @@
           year: +$('mYear').value || 2022, km: `${num($('mKm').value || 0)} km`,
           fuel: p.fuel || 'Benzin', gear: p.gear || 'Otomatik', city: $('mCity').value.trim() || 'Ankara',
           end: 'Yarın, 10:00', price: +$('mPrice').value || 0,
-          img: 'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=70'
+          img: (p.photos && p.photos[0]) || 'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=70'
         });
         closeModal();
         state.view = 'browse'; state.path = []; state.fav = false; setTab('browse');
