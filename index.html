@@ -10,9 +10,9 @@
     * { box-sizing:border-box; margin:0; padding:0; }
     html,body { min-height:101%; background:#070C16; color:var(--ink); font-family:'Inter',sans-serif; }
 
-    /* ===== Tokmak: marka harfiyle birebir aynı yükseklik ve taban hizası ===== */
-    .gavel-wrap { position:relative; display:inline-block; width:.76em; height:.74em; vertical-align:0; }
-    .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; transform-origin:50% 94%; }
+    /* ===== Tokmak: harf yüksekliğiyle aynı boyut, beyaz ===== */
+    .gavel-wrap { position:relative; display:inline-block; width:.72em; height:.72em; vertical-align:0; }
+    .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; transform-origin:50% 100%; }
 
     /* Vuruş: tokmak yatay bir şekilde savrulur */
     .gavel.strike { transform:rotate(80deg); transition:transform .3s cubic-bezier(.5,0,1,1); }
@@ -95,29 +95,33 @@
   </style>
 </head>
 <body>
+  <!-- Tokmak simgesi: fotoğraftaki kafa profiliyle, tek tanım -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
-      <symbol id="gavel" viewBox="0 0 56 56">
-        <!-- Kafa: baştan sona düz, uç kısımlar incelmez -->
-        <rect x="3" y="2" width="50" height="20" rx="1" fill="currentColor"/>
-        <!-- Sağlı sollu çizgiler -->
-        <rect x="10" y="2" width="2.4" height="20" fill="#070C16"/>
-        <rect x="16" y="2" width="2.4" height="20" fill="#070C16"/>
-        <rect x="37.6" y="2" width="2.4" height="20" fill="#070C16"/>
-        <rect x="43.6" y="2" width="2.4" height="20" fill="#070C16"/>
-        <!-- Sap: çizgisiz, marka harfleriyle aynı kalınlıkta -->
-        <rect x="17.5" y="22" width="21" height="33" fill="currentColor"/>
+      <!-- Sap üzerindeki halkalı oluklar -->
+      <mask id="gavelHandleMask" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+        <rect x="0" y="0" width="48" height="48" fill="#fff"/>
+        <rect x="0" y="27" width="48" height="1.4" fill="#000"/>
+        <rect x="0" y="31" width="48" height="1.4" fill="#000"/>
+      </mask>
+      <symbol id="gavel" viewBox="0 0 48 48">
+        <!-- Kafa: kubbe ucu, oluklar, boyun, halka, bant ve daralan alt kısım -->
+        <path d="M4 7 L5 4 L6.5 1.5 L8 0.2 L11 0 L13 0.4 L14 2 L15 3 L17 3.4 L18.5 2 L20 0.6 L23 0.2 L25 0.2 L27 0 L34 0 L35.5 0.8 L37 2 L39 3.4 L41 5.2 L42.5 7 L44 10 L42.5 13 L41 14.8 L39 16.6 L37 18 L35.5 19.2 L34 20 L27 20 L25 19.8 L23 19.8 L20 19.4 L18.5 18 L17 16.6 L15 17 L14 18 L13 19.6 L11 20 L8 19.8 L6.5 18.5 L5 16 L4 13 Z" fill="currentColor"/>
+        <!-- Kafanın sapa bağlandığı yakalık -->
+        <rect x="17.5" y="19" width="13" height="4.5" rx="1.5" fill="currentColor"/>
+        <!-- Sap: harf gövdesiyle aynı kalınlıkta, halkalı -->
+        <path d="M18.5 18 H29.5 V46 H18.5 Z" fill="currentColor" mask="url(#gavelHandleMask)"/>
       </symbol>
     </defs>
   </svg>
 
   <!-- Açılış perdesi ve harf harf logo -->
   <div class="splash-backdrop" id="splashBackdrop"></div>
-  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--accent);">C</span><span class="ch" style="--i:1;color:var(--accent);">A</span><span class="ch" style="--i:2;color:var(--accent);">R</span><span class="ch" style="--i:3;color:var(--white);">M</span><span class="ch" style="--i:4;color:var(--white);">E</span><span class="ch" style="--i:5;color:var(--white);">Z</span><span class="ch" style="--i:6;color:var(--white);">A</span><span class="ch" style="--i:7;color:var(--white);"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 56 56"><use href="#gavel"/></svg></span></span></div>
+  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--accent);">C</span><span class="ch" style="--i:1;color:var(--accent);">A</span><span class="ch" style="--i:2;color:var(--accent);">R</span><span class="ch" style="--i:3;color:var(--white);">M</span><span class="ch" style="--i:4;color:var(--white);">E</span><span class="ch" style="--i:5;color:var(--white);">Z</span><span class="ch" style="--i:6;color:var(--white);">A</span><span class="ch" style="--i:7;color:var(--white);"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></div>
 
   <!-- Sabit üst marka ve ilerleme çubuğu -->
   <div class="top-progress" id="progress"></div>
-  <div class="top-brand pending" id="topBrand"><span class="accent">CAR</span><span style="color:var(--white);">MEZA</span><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 56 56"><use href="#gavel"/></svg></span></div>
+  <div class="top-brand pending" id="topBrand"><span class="accent">CAR</span><span style="color:var(--white);">MEZA</span><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></div>
 
   <div class="deck" id="deck">
 
