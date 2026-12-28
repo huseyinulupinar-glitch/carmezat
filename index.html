@@ -65,17 +65,30 @@
     .chip.active { background:var(--brand); color:var(--white); border-color:var(--brand); }
 
     /* Ana sayfa */
-    .home { max-width:780px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:22px; padding:34px 20px 20px; text-align:center; }
-    .cycle { position:relative; width:100%; max-width:620px; height:220px; }
-    .ln { position:absolute; left:0; right:0; top:50%; margin:0; transform:translateY(-50%) translateY(12px); opacity:0; transition:opacity .6s ease, transform .6s ease; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.7rem,7vw,2.4rem); line-height:1.25; color:#111827; }
+    .home { max-width:780px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:14px; padding:16px 20px 16px; text-align:center; }
+    .cycle { position:relative; width:100%; max-width:620px; height:152px; }
+    .ln { position:absolute; left:0; right:0; top:50%; margin:0; transform:translateY(-50%) translateY(12px); opacity:0; transition:opacity .6s ease, transform .6s ease; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.45rem,6vw,2.1rem); line-height:1.22; color:#111827; }
     .ln.show { opacity:1; transform:translateY(-50%); }
     .ln em { font-style:normal; color:var(--brand); text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:6px; }
 
     .home-actions { width:100%; max-width:420px; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-    .hbox { background:var(--brand); color:var(--white); border:none; border-radius:14px; padding:14px 10px; font-family:'Montserrat',sans-serif; font-weight:800; font-size:.9rem; line-height:1.25; cursor:pointer; box-shadow:0 4px 12px rgba(5,150,105,.18); }
-    .hbox small { display:block; margin-top:5px; font-family:'Inter',sans-serif; font-weight:600; font-size:.72rem; color:var(--soft); }
-    .hbox-wide { width:100%; max-width:260px; background:var(--brand); color:var(--white); border:none; border-radius:14px; padding:12px 12px; font-family:'Montserrat',sans-serif; font-weight:800; font-size:.9rem; cursor:pointer; box-shadow:0 4px 12px rgba(5,150,105,.18); }
-    .hbox-wide small { display:block; margin-top:5px; font-family:'Inter',sans-serif; font-weight:600; font-size:.72rem; color:var(--soft); }
+    .hbox { background:var(--brand); color:var(--white); border:none; border-radius:14px; padding:13px 10px; font-family:'Montserrat',sans-serif; font-weight:800; font-size:.9rem; line-height:1.25; cursor:pointer; box-shadow:0 4px 12px rgba(5,150,105,.18); }
+    .hbox small { display:block; margin-top:4px; font-family:'Inter',sans-serif; font-weight:600; font-size:.72rem; color:var(--soft); }
+    .hbox-wide { width:100%; max-width:260px; background:var(--brand); color:var(--white); border:none; border-radius:14px; padding:11px 12px; font-family:'Montserrat',sans-serif; font-weight:800; font-size:.9rem; cursor:pointer; box-shadow:0 4px 12px rgba(5,150,105,.18); }
+    .hbox-wide small { display:block; margin-top:4px; font-family:'Inter',sans-serif; font-weight:600; font-size:.72rem; color:var(--soft); }
+
+    /* Nasıl Çalışır & İşleyiş ve Süreç bandı */
+    .process-band { width:100%; max-width:740px; margin-top:6px; display:grid; grid-template-columns:1.18fr .82fr; gap:12px; text-align:left; }
+    @media (max-width:680px) { .process-band { grid-template-columns:1fr; } }
+    .pbox { background:var(--brand); color:var(--white); border-radius:16px; padding:18px 18px 20px; box-shadow:0 8px 22px rgba(5,150,105,.18); display:flex; flex-direction:column; gap:10px; }
+    .pbox-title { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.02rem; letter-spacing:.02em; color:var(--white); display:flex; align-items:center; gap:8px; }
+    .pbox-text { font-size:.87rem; line-height:1.58; color:var(--white); font-weight:500; }
+    .flow-steps { display:grid; gap:10px; }
+    .flow-step { display:grid; grid-template-columns:34px 1fr; gap:10px; align-items:start; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22); border-radius:12px; padding:10px 11px; }
+    .flow-ic { width:34px; height:34px; border-radius:10px; background:var(--white); color:var(--deep); display:flex; align-items:center; justify-content:center; flex:0 0 34px; }
+    .flow-ic svg { width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+    .flow-h { font-size:.83rem; font-weight:800; color:var(--white); line-height:1.25; }
+    .flow-d { font-size:.77rem; line-height:1.45; color:var(--soft); margin-top:2px; }
 
     /* Alt bilgi */
     .site-foot { width:100%; margin-top:18px; background:#F9FAFB; border-top:1px solid var(--line); text-align:left; padding:26px 22px 30px; border-radius:18px 18px 0 0; }
@@ -401,6 +414,15 @@
           h_list:'İlan gir', h_list_s:'Aracını hemen ekle',
           h_auc:'Güncel ihaleler', h_auc_s:'Açık teklifleri gör',
           h_buy:'Avantajlı hemen al', h_buy_s:'Belirlenen fiyatla satın al',
+          how_box_title:'Nasıl Çalışır?',
+          how_box_text:'Carmezat’ta aracınız şeffaf ihale kurgusuyla satışa çıkar; kendi belirlediğiniz fiyattan hemen satılır. Süre sonunda satış gerçekleşmezse aracınız, tamamen sizin onayınız ve isteğiniz doğrultusunda bir haftalık periyotlarla yeniden ihaleye dahil edilir.',
+          proc_box_title:'İşleyiş ve Süreç',
+          proc_1_h:'Beyan ve İlan Girişi',
+          proc_1_d:'İlan aşamasında paylaştığınız araç bilgileri, açıklamalar ve beyanlar esas alınır.',
+          proc_2_h:'Anlık Teklif Takibi',
+          proc_2_d:'Aracınıza alıcı çıktığında Carmezat üzerinden gelen anlık teklifleri tek ekranda görürsünüz.',
+          proc_3_h:'Mezat Öncesi ve Sonrası Mesaj',
+          proc_3_d:'Taraflar mezat öncesi ve sonrası mesajlaşma altyapısıyla doğrudan, şeffaf iletişim kurar.',
           f_contact:'İLETİŞİM', f_city_l:'Ankara, Türkiye', f_become:'Hizmet veren ol ↗',
           f_mail:'info@carmezat.com', f_wa:'WhatsApp hattı',
           f_track:'Talep Takibi', f_kvkk:'KVKK Aydınlatma Metni', f_privacy:'Gizlilik Politikası',
@@ -471,6 +493,15 @@
           h_list:'List a vehicle', h_list_s:'Add your vehicle now',
           h_auc:'Live auctions', h_auc_s:'See open bids',
           h_buy:'Special buy now', h_buy_s:'Buy at the set price',
+          how_box_title:'How It Works?',
+          how_box_text:'On Carmezat, your vehicle enters a transparent auction and sells immediately at your set price. If it is not sold in time, it can re-enter auction in one-week cycles upon your request.',
+          proc_box_title:'Process & Workflow',
+          proc_1_h:'Declarations & Listing',
+          proc_1_d:'Built on the vehicle details, notes and declarations you provide at listing.',
+          proc_2_h:'Live Offer Visibility',
+          proc_2_d:'Once buyers emerge, Carmezat lets you view incoming live offers in one place.',
+          proc_3_h:'Pre & Post-Auction Messaging',
+          proc_3_d:'A transparent environment to message before and after the auction.',
           f_contact:'CONTACT', f_city_l:'Ankara, Turkey', f_become:'Become a provider ↗',
           f_mail:'info@carmezat.com', f_wa:'WhatsApp line',
           f_track:'Track Request', f_kvkk:'KVKK Privacy Notice', f_privacy:'Privacy Policy',
@@ -750,6 +781,30 @@
               <button type="button" class="hbox" data-act="auction">${t('h_auc')}<small>${t('h_auc_s')}</small></button>
             </div>
             <button type="button" class="hbox-wide" data-act="buy">${t('h_buy')}<small>${t('h_buy_s')}</small></button>
+
+            <div class="process-band" aria-label="Nasıl çalışır ve işleyiş">
+              <div class="pbox">
+                <div class="pbox-title">${t('how_box_title')}</div>
+                <p class="pbox-text">${esc(t('how_box_text'))}</p>
+              </div>
+              <div class="pbox">
+                <div class="pbox-title">${t('proc_box_title')}</div>
+                <div class="flow-steps">
+                  <div class="flow-step">
+                    <div class="flow-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 12h6M9 16h6M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></div>
+                    <div><div class="flow-h">${esc(t('proc_1_h'))}</div><div class="flow-d">${esc(t('proc_1_d'))}</div></div>
+                  </div>
+                  <div class="flow-step">
+                    <div class="flow-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></div>
+                    <div><div class="flow-h">${esc(t('proc_2_h'))}</div><div class="flow-d">${esc(t('proc_2_d'))}</div></div>
+                  </div>
+                  <div class="flow-step">
+                    <div class="flow-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+                    <div><div class="flow-h">${esc(t('proc_3_h'))}</div><div class="flow-d">${esc(t('proc_3_d'))}</div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </section>
           ${footHtml()}`;
         if (splashDone) runCycle();
