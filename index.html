@@ -42,13 +42,13 @@
     .chip { flex:0 0 auto; border:1.5px solid var(--brand); background:var(--bg); color:var(--brand-dark); border-radius:999px; padding:7px 14px; font-size:.84rem; font-weight:600; cursor:pointer; white-space:nowrap; }
     .chip.active { background:var(--brand); color:var(--white); }
 
-    /* ===== Ana sayfa: ortada döngü yazısı ===== */
-    .home { min-height:calc(100vh - 150px); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:36px; padding:24px 20px; text-align:center; }
-    .cycle { position:relative; width:100%; max-width:560px; height:170px; }
-    .ln { position:absolute; left:0; right:0; top:50%; margin:0; transform:translateY(-50%) translateY(12px); opacity:0; transition:opacity .6s ease, transform .6s ease; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.35rem,5.5vw,1.9rem); line-height:1.3; color:var(--ink); }
+    /* ===== Ana sayfa: yazı üstte, buton yazıyla birlikte ===== */
+    .home { max-width:780px; margin:0 auto; display:flex; flex-direction:column; align-items:center; justify-content:flex-start; gap:28px; padding:34px 20px 24px; text-align:center; }
+    .cycle { position:relative; width:100%; max-width:620px; height:220px; }
+    .ln { position:absolute; left:0; right:0; top:50%; margin:0; transform:translateY(-50%) translateY(12px); opacity:0; transition:opacity .6s ease, transform .6s ease; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.7rem,7vw,2.4rem); line-height:1.25; color:var(--ink); }
     .ln.show { opacity:1; transform:translateY(-50%); }
     .ln em { font-style:normal; color:var(--brand); }
-    .home-cta { width:100%; max-width:360px; }
+    .home-cta { width:100%; max-width:340px; }
 
     /* ===== Kategori & marka satırları ===== */
     .list-wrap { max-width:780px; margin:0 auto; }
@@ -326,8 +326,8 @@
           const els = Array.from(document.querySelectorAll('#cycle .ln'));
           if (!els.length) return;
           els.forEach(e => e.classList.remove('show'));
-          els[i % els.length].classList.add('show');
           const current = els[i % els.length];
+          current.classList.add('show');
           i++;
           setTimeout(() => {
             if (token !== cycleToken) return;
@@ -345,12 +345,10 @@
               ${CYCLE.map(t => `<p class="ln">${t}</p>`).join('')}
             </div>
             <div class="home-cta">
-              <button type="button" class="btn btn-brand" id="heroBtn">Hadi başlayalım</button>
-              <button type="button" class="btn btn-line" id="browseBtn">Araçlara göz at</button>
+              <button type="button" class="btn btn-brand" id="heroBtn">👆 Hadi başlayalım</button>
             </div>
           </section>`;
         $('heroBtn').onclick = openWiz;
-        $('browseBtn').onclick = () => { state.view = 'browse'; state.path = []; state.fav = false; setTab('browse'); render(); };
         runCycle();
       }
 
