@@ -24,27 +24,33 @@
     html,body { background:var(--bg); color:#111827; font-family:'Inter',sans-serif; max-width:100%; overflow-x:hidden; }
     body { padding-bottom:64px; }
 
+    /* Ortak kurumsal logo (CAR yeşil zemin/beyaz yazı, MEZAT beyaz zemin/yeşil yazı) */
+    .brand-lockup { display:inline-flex; align-items:center; font-family:'Montserrat',sans-serif; font-weight:800; letter-spacing:.05em; white-space:nowrap; line-height:1; }
+    .brand-lockup .b-car { background:var(--brand); color:var(--white); padding:4px 7px; border-radius:6px 0 0 6px; border:1.5px solid var(--brand); }
+    .brand-lockup .b-mezat { background:var(--white); color:var(--deep); padding:4px 7px; border-radius:0 6px 6px 0; border:1.5px solid var(--brand); border-left:none; display:inline-flex; align-items:center; }
+
     /* Tokmak */
-    .gavel-wrap { position:relative; display:inline-block; width:.7em; height:.7em; vertical-align:0; }
+    .gavel-wrap { position:relative; display:inline-block; width:.7em; height:.7em; vertical-align:0; margin-left:1px; }
     .gavel { width:100%; height:100%; color:var(--deep); overflow:visible; display:block; transform-origin:50% 100%; }
-    .splash-logo .gavel { color:var(--white); }
+    .splash-logo .gavel { color:var(--deep); }
     .gavel.strike { transform:rotate(80deg); transition:transform .3s cubic-bezier(.5,0,1,1); }
-    .gavel.fly-back { transform:rotate(0deg); transition:transform .9s linear; }
+    .gavel.fly-back { transform:rotate(0deg); transition:transform .7s linear; }
 
     /* Açılış */
-    .splash-backdrop { position:fixed; inset:0; z-index:85; background:var(--brand); transition:opacity .3s linear .6s, visibility 0s linear .9s; }
+    .splash-backdrop { position:fixed; inset:0; z-index:85; background:var(--brand); transition:opacity .28s ease, visibility 0s linear .3s; }
     .splash-backdrop.hide { opacity:0; visibility:hidden; pointer-events:none; }
-    .splash-logo { position:fixed; left:50%; top:50%; z-index:95; transform:translate(-50%,-50%) scale(1); transform-origin:top left; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em; white-space:nowrap; pointer-events:none; color:var(--white); }
-    .splash-logo .ch { display:inline-block; opacity:0; animation:letterUp .4s ease-out forwards; animation-delay:calc(var(--i) * .12s); }
-    @keyframes letterUp { from { opacity:0; transform:translateY(.8em); } to { opacity:1; transform:translateY(0); } }
-    .splash-logo.fly { transition:transform .9s linear; }
+    .splash-logo { position:fixed; left:50%; top:50%; z-index:95; transform:translate(-50%,-50%); font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.9rem,8vw,2.9rem); letter-spacing:.05em; white-space:nowrap; pointer-events:none; display:inline-flex; align-items:center; transition:opacity .28s ease; }
+    .splash-logo .b-car { background:var(--brand); color:var(--white); border:2px solid var(--white); border-radius:8px 0 0 8px; padding:6px 12px; }
+    .splash-logo .b-mezat { background:var(--white); color:var(--deep); border:2px solid var(--white); border-left:none; border-radius:0 8px 8px 0; padding:6px 12px; display:inline-flex; align-items:center; }
+    .splash-logo .ch { display:inline-block; opacity:0; animation:letterUp .35s ease-out forwards; animation-delay:calc(var(--i) * .08s); }
+    @keyframes letterUp { from { opacity:0; transform:translateY(.5em); } to { opacity:1; transform:translateY(0); } }
+    .splash-logo.done { opacity:0; pointer-events:none; }
 
     /* Üst bar */
-    .app-header { position:sticky; top:0; z-index:20; background:var(--bg); padding:12px 14px; border-bottom:1px solid var(--line); }
+    .app-header { position:sticky; top:0; z-index:20; background:var(--bg); padding:10px 14px; border-bottom:1px solid var(--line); }
     .header-row { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
     .header-left { display:flex; align-items:center; gap:8px; min-width:0; }
-    .header-brand { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.25rem; letter-spacing:.06em; white-space:nowrap; display:inline-flex; align-items:center; color:var(--deep); }
-    .header-brand.pending { visibility:hidden; }
+    .header-brand { font-size:.98rem; }
     .sub { flex:1; text-align:center; font-size:.95rem; font-weight:700; color:var(--deep); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
     .header-actions { display:flex; align-items:center; gap:8px; }
     .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid var(--deep); background:transparent; color:var(--deep); font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-size:1rem; flex:0 0 auto; }
@@ -132,14 +138,12 @@
     .saved-dot { position:absolute; top:10px; right:calc(50% - 18px); width:8px; height:8px; border-radius:999px; background:var(--brand); display:none; }
     .saved-dot.on { display:block; }
 
-    /* Üye Giriş / Kayıt Penceresi (arabam.com düzeni + Carmezat kurumsal yeşil) */
+    /* Üye Giriş / Kayıt Penceresi */
     .auth-bg { position:fixed; inset:0; z-index:84; background:rgba(17,24,39,.5); display:none; align-items:flex-end; justify-content:center; }
     .auth-bg.open { display:flex; }
     .auth-sheet { width:100%; max-width:520px; max-height:94vh; overflow-y:auto; background:var(--bg); color:#111827; border-radius:20px 20px 0 0; padding:18px 18px 28px; box-shadow:0 -12px 32px rgba(0,0,0,.18); }
     .auth-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; }
-    .auth-brand { display:inline-flex; align-items:center; font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.05rem; letter-spacing:.04em; }
-    .auth-brand .b-car { background:var(--brand); color:var(--white); padding:4px 7px; border-radius:4px 0 0 4px; }
-    .auth-brand .b-mezat { background:var(--deep); color:var(--white); padding:4px 7px; border-radius:0 4px 4px 0; }
+    .auth-brand { font-size:1rem; }
     .auth-tabs { display:grid; grid-template-columns:1fr 1fr; border-bottom:1px solid var(--line); margin-bottom:16px; }
     .auth-tab { border:none; background:none; padding:12px 8px; font-size:.98rem; font-weight:700; color:#6B7280; cursor:pointer; position:relative; }
     .auth-tab.on { color:var(--deep); }
@@ -152,11 +156,18 @@
     .legal-copy button { border:none; background:none; color:var(--brand); font-weight:700; cursor:pointer; padding:0; text-decoration:underline; }
     .or-row { display:flex; align-items:center; gap:12px; color:#6B7280; font-size:.85rem; margin:12px 0 14px; }
     .or-row::before, .or-row::after { content:''; flex:1; height:1px; background:var(--line); }
+
+    /* E-posta / Telefon küçük kutucuklu seçim */
+    .channel-picker { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px; }
+    .channel-box { display:flex; align-items:center; gap:8px; padding:10px 12px; border:1.5px solid #D1D5DB; border-radius:10px; background:var(--white); color:#111827; font-size:.88rem; font-weight:700; cursor:pointer; user-select:none; }
+    .channel-box.active { border-color:var(--brand); background:var(--soft); color:var(--deep); }
+    .channel-box input[type="checkbox"] { width:16px; height:16px; flex:0 0 16px; accent-color:var(--brand); pointer-events:none; }
+    .channel-ic { display:inline-flex; align-items:center; justify-content:center; color:var(--deep); flex:0 0 auto; }
+
     .auth-field { display:grid; gap:6px; margin-bottom:12px; }
     .auth-field label { font-size:.88rem; font-weight:700; color:#111827; }
     .auth-save-row { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:14px; }
     .auth-save-check { display:inline-flex; align-items:center; gap:9px; font-size:.92rem; font-weight:600; color:#111827; cursor:pointer; }
-    .save-badge { display:inline-flex; align-items:center; gap:5px; font-size:.78rem; font-weight:700; color:var(--deep); background:var(--soft); border:1px solid #A7F3D0; padding:4px 9px; border-radius:999px; }
     .auth-submit { width:100%; border:none; border-radius:10px; padding:13px; background:var(--brand); color:var(--white); font-size:.98rem; font-weight:800; cursor:pointer; }
     .auth-err { font-size:.84rem; color:#DC2626; font-weight:600; min-height:1.2em; margin-top:8px; }
     .session-bar { display:none; align-items:center; justify-content:space-between; gap:8px; background:var(--soft); border:1px solid #A7F3D0; color:var(--deep); border-radius:12px; padding:9px 12px; margin-bottom:12px; font-size:.83rem; font-weight:700; }
@@ -307,7 +318,10 @@
   </svg>
 
   <div class="splash-backdrop" id="splashBackdrop"></div>
-  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0">C</span><span class="ch" style="--i:1">A</span><span class="ch" style="--i:2">R</span><span class="ch" style="--i:3">M</span><span class="ch" style="--i:4">E</span><span class="ch" style="--i:5">Z</span><span class="ch" style="--i:6">A</span><span class="ch" style="--i:7"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></div>
+  <div class="splash-logo" id="splashLogo">
+    <span class="b-car"><span class="ch" style="--i:0">C</span><span class="ch" style="--i:1">A</span><span class="ch" style="--i:2">R</span></span>
+    <span class="b-mezat"><span class="ch" style="--i:3">M</span><span class="ch" style="--i:4">E</span><span class="ch" style="--i:5">Z</span><span class="ch" style="--i:6">A</span><span class="ch" style="--i:7"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
+  </div>
 
   <div class="toast" id="toast"></div>
 
@@ -315,7 +329,7 @@
     <div class="header-row">
       <div class="header-left">
         <button type="button" class="icon-btn back-btn" id="backBtn" aria-label="Back">‹</button>
-        <span class="header-brand pending" id="headerBrand"><span>CAR</span><span>MEZA</span><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span>
+        <span class="brand-lockup header-brand" id="headerBrand"><span class="b-car">CAR</span><span class="b-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
       </div>
       <div class="sub" id="sub"></div>
       <div class="header-actions">
@@ -360,7 +374,7 @@
   <div class="auth-bg" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
     <div class="auth-sheet">
       <div class="auth-top">
-        <div class="auth-brand" id="authTitle"><span class="b-car">CAR</span><span class="b-mezat">MEZAT</span></div>
+        <div class="brand-lockup auth-brand" id="authTitle"><span class="b-car">CAR</span><span class="b-mezat">MEZAT</span></div>
         <button type="button" class="close-btn" id="closeAuthBtn" aria-label="Close">✕</button>
       </div>
 
@@ -402,20 +416,36 @@
       <div class="or-row" data-i18n="auth_or">veya</div>
 
       <form id="authForm">
+        <div class="channel-picker" role="group" aria-label="Kayıt yöntemi">
+          <button type="button" class="channel-box active" id="pickEmailBtn" data-channel="email" aria-pressed="true">
+            <input type="checkbox" id="chkEmail" checked tabindex="-1" aria-hidden="true">
+            <span class="channel-ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </span>
+            <span data-i18n="auth_ch_email">E-posta ile</span>
+          </button>
+          <button type="button" class="channel-box" id="pickPhoneBtn" data-channel="phone" aria-pressed="false">
+            <input type="checkbox" id="chkPhone" tabindex="-1" aria-hidden="true">
+            <span class="channel-ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+            </span>
+            <span data-i18n="auth_ch_phone">Telefon ile</span>
+          </button>
+        </div>
+
         <div class="auth-field" id="authNameRow" hidden>
           <label for="authName" data-i18n="auth_name_lbl">Ad Soyad</label>
           <input id="authName" type="text" autocomplete="name" data-i18n-ph="auth_name_ph" placeholder="Adınız Soyadınız">
         </div>
         <div class="auth-field">
-          <label for="authContact" data-i18n="auth_contact_lbl">E-Posta veya cep telefonu</label>
-          <input id="authContact" type="text" autocomplete="username" data-i18n-ph="auth_contact_ph" placeholder="Girin">
+          <label for="authContact" id="authContactLabel" data-i18n="auth_contact_email_lbl">E-posta adresi</label>
+          <input id="authContact" type="email" autocomplete="email" data-i18n-ph="auth_contact_email_ph" placeholder="ornek@mail.com">
         </div>
         <div class="auth-save-row">
           <label class="auth-save-check">
             <input type="checkbox" id="authSaveCheck" checked>
-            <span data-i18n="auth_save_lbl">Beni hatırla &amp; Kaydet</span>
+            <span data-i18n="auth_save_lbl">Beni hatırla</span>
           </label>
-          <span class="save-badge">💾 <span data-i18n="auth_save_hint">Tek sefer kayıt</span></span>
         </div>
         <button type="submit" class="auth-submit" id="authSubmitBtn" data-i18n="auth_continue">Devam et</button>
         <div class="auth-err" id="authErr"></div>
@@ -425,7 +455,7 @@
 
   <div class="menu" id="menu" role="dialog" aria-modal="true">
     <div class="menu-top">
-      <span class="header-brand"><span>CAR</span><span>MEZAT</span></span>
+      <span class="brand-lockup header-brand"><span class="b-car">CAR</span><span class="b-mezat">MEZAT</span></span>
       <button type="button" class="close-btn" id="menuClose" aria-label="Close">✕</button>
     </div>
     <div class="menu-list">
@@ -530,10 +560,13 @@
           auth_legal_2:'’nı okuyup kabul etmiş sayılırsınız. Kişisel verileriniz', auth_kvkk:'Aydınlatma Metni',
           auth_legal_3:'kapsamında işlenmektedir.',
           auth_or:'veya', auth_name_lbl:'Ad Soyad', auth_name_ph:'Adınız Soyadınız',
-          auth_contact_lbl:'E-Posta veya cep telefonu', auth_contact_ph:'Girin',
-          auth_save_lbl:'Beni hatırla & Kaydet', auth_save_hint:'Tek sefer kayıt',
+          auth_ch_email:'E-posta ile', auth_ch_phone:'Telefon ile',
+          auth_contact_email_lbl:'E-posta adresi', auth_contact_email_ph:'ornek@mail.com',
+          auth_contact_phone_lbl:'Cep telefonu', auth_contact_phone_ph:'05xx xxx xx xx',
+          auth_save_lbl:'Beni hatırla',
           auth_continue:'Devam et', auth_logout:'Çıkış',
-          auth_need_contact:'Lütfen geçerli bir e-posta veya cep telefonu girin.',
+          auth_need_email:'Lütfen geçerli bir e-posta adresi girin.',
+          auth_need_phone:'Lütfen geçerli bir cep telefonu numarası girin.',
           auth_need_name:'Kayıt olmak için Ad Soyad girin.',
           auth_saved_toast:'Üyelik kaydedildi, ilan sihirbazına geçiliyor.',
           auth_welcome_toast:'Kayıtlı üyelikle devam ediliyor: {u}',
@@ -623,10 +656,13 @@
           auth_legal_2:'. Your personal data is processed under the', auth_kvkk:'Privacy Notice',
           auth_legal_3:'.',
           auth_or:'or', auth_name_lbl:'Full name', auth_name_ph:'Your full name',
-          auth_contact_lbl:'Email or mobile number', auth_contact_ph:'Enter',
-          auth_save_lbl:'Remember me & Save', auth_save_hint:'One-time save',
+          auth_ch_email:'By email', auth_ch_phone:'By phone',
+          auth_contact_email_lbl:'Email address', auth_contact_email_ph:'name@example.com',
+          auth_contact_phone_lbl:'Mobile number', auth_contact_phone_ph:'+90 5xx xxx xx xx',
+          auth_save_lbl:'Remember me',
           auth_continue:'Continue', auth_logout:'Sign out',
-          auth_need_contact:'Enter a valid email or mobile number.',
+          auth_need_email:'Enter a valid email address.',
+          auth_need_phone:'Enter a valid mobile number.',
           auth_need_name:'Enter your full name to register.',
           auth_saved_toast:'Membership saved, opening listing wizard.',
           auth_welcome_toast:'Continuing with saved account: {u}',
@@ -699,7 +735,7 @@
       };
       const num = n => Number(n).toLocaleString(LANG === 'en' ? 'en-US' : 'tr-TR');
 
-      /* ================= Üyelik Kaydı (Tek Sefer Kayıt) ================= */
+      /* ================= Üyelik Kaydı ================= */
       const AUTH_KEY = 'carmezat_member_v1';
       let member = null;
       try {
@@ -708,6 +744,24 @@
       } catch (_) {}
 
       let authTab = 'login';
+      let authChannel = 'email';
+
+      function syncChannelUI() {
+        const isEmail = authChannel === 'email';
+        $('pickEmailBtn').classList.toggle('active', isEmail);
+        $('pickPhoneBtn').classList.toggle('active', !isEmail);
+        $('pickEmailBtn').setAttribute('aria-pressed', String(isEmail));
+        $('pickPhoneBtn').setAttribute('aria-pressed', String(!isEmail));
+        $('chkEmail').checked = isEmail;
+        $('chkPhone').checked = !isEmail;
+        $('authContactLabel').textContent = t(isEmail ? 'auth_contact_email_lbl' : 'auth_contact_phone_lbl');
+        $('authContact').type = isEmail ? 'email' : 'tel';
+        $('authContact').autocomplete = isEmail ? 'email' : 'tel';
+        $('authContact').inputMode = isEmail ? 'email' : 'tel';
+        $('authContact').placeholder = t(isEmail ? 'auth_contact_email_ph' : 'auth_contact_phone_ph');
+        $('authErr').textContent = '';
+      }
+
       function syncMemberUI() {
         const dot = $('savedMemberDot');
         const bar = $('sessionBar');
@@ -730,6 +784,8 @@
       }
       function openAuthModal() {
         setAuthTab(member && member.saved ? 'login' : 'register');
+        authChannel = (member && member.channel === 'phone') ? 'phone' : 'email';
+        syncChannelUI();
         if (member && member.contact) $('authContact').value = member.contact;
         $('authSaveCheck').checked = true;
         $('authErr').textContent = '';
@@ -738,7 +794,7 @@
       }
       function closeAuthModal() { $('authModal').classList.remove('open'); }
       function completeAuth(user, method, contact, persist) {
-        const record = { user, method, contact: contact || user, saved: !!persist, at: Date.now() };
+        const record = { user, method, channel: authChannel, contact: contact || user, saved: !!persist, at: Date.now() };
         member = record;
         if (persist) {
           try { window.localStorage && localStorage.setItem(AUTH_KEY, JSON.stringify(record)); } catch (_) {}
@@ -775,7 +831,6 @@
       };
       const lbl = v => (LBL[v] ? LBL[v][LANG === 'en' ? 1 : 0] : v);
 
-      /* Kurumsal 13 parçalı açılım krokisi (320x430 viewBox) */
       const PARTS = [
         { id:'fbumper', tr:'Ön tampon', en:'Front bumper', d:'M112 36 Q160 22 208 36 L202 68 Q160 56 118 68 Z', cx:160, cy:46 },
         { id:'hood', tr:'Kaput', en:'Hood', d:'M120 74 Q160 63 200 74 L192 154 L128 154 Z', cx:160, cy:114 },
@@ -1041,6 +1096,7 @@
         document.querySelectorAll('[data-i18n-html]').forEach(el => { el.innerHTML = t(el.dataset.i18nHtml); });
         document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
         document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('on', b.dataset.lang === LANG));
+        syncChannelUI();
         syncMemberUI();
       }
 
@@ -1068,6 +1124,10 @@
       $('closeAuthBtn').onclick = closeAuthModal;
       $('authModal').onclick = e => { if (e.target === $('authModal')) closeAuthModal(); };
       document.querySelectorAll('.auth-tab').forEach(b => b.onclick = () => setAuthTab(b.dataset.authTab));
+      document.querySelectorAll('.channel-box[data-channel]').forEach(b => b.onclick = () => {
+        authChannel = b.dataset.channel;
+        syncChannelUI();
+      });
       document.querySelectorAll('.social-btn[data-provider]').forEach(b => b.onclick = () => {
         const provider = b.dataset.provider;
         completeAuth(`${provider} Üyesi`, provider, provider.toLowerCase() + '@carmezat.com', $('authSaveCheck').checked);
@@ -1083,8 +1143,13 @@
         const contact = $('authContact').value.trim();
         const name = $('authName').value.trim();
         if (authTab === 'register' && name.length < 2) { $('authErr').textContent = t('auth_need_name'); return; }
-        if (contact.length < 5) { $('authErr').textContent = t('auth_need_contact'); return; }
-        completeAuth(name || contact, authTab === 'register' ? 'Kayıt' : 'E-Posta/GSM', contact, $('authSaveCheck').checked);
+        if (authChannel === 'email') {
+          if (!contact.includes('@') || contact.length < 5) { $('authErr').textContent = t('auth_need_email'); return; }
+        } else {
+          const digits = contact.replace(/\D/g, '');
+          if (digits.length < 10) { $('authErr').textContent = t('auth_need_phone'); return; }
+        }
+        completeAuth(name || contact, authChannel === 'email' ? 'E-posta' : 'Telefon', contact, $('authSaveCheck').checked);
       });
 
       /* ================= Liste olayları ================= */
@@ -1204,7 +1269,6 @@
         return `<option value="">${t('select')}</option>` + list.map(v => `<option value="${v}" ${String(v) === String(cur) ? 'selected' : ''}>${lbl(v)}</option>`).join('');
       }
 
-      /* Kategori panelleri */
       function buildPanes(parent) {
         panes = [];
         for (let k = 0; k <= parent.length; k++) {
@@ -1249,7 +1313,6 @@
         return `<button type="button" class="chip-s${on ? ' on' : ''}" ${attrs}>${label}</button>`;
       }
 
-      /* Kurumsal açılım ekspertiz krokisi */
       function krokiSvg() {
         const o = wiz.dmg.orig;
         const selectedCount = o ? PARTS.length : Object.keys(wiz.dmg.parts).length;
@@ -1414,7 +1477,6 @@
       }
       function closeWiz() { $('wiz').classList.remove('open'); }
 
-      /* Adım alanlarındaki girişler */
       const sb = $('stepBody');
       const FIELD_SET = {
         model: v => { wiz.model = v; },
@@ -1497,7 +1559,6 @@
         if (e.target.closest('#wizSuggest')) { wiz.quick = suggest(wiz.year, wiz.km); renderWiz(); }
       });
 
-      /* Adım doğrulama */
       function validate() {
         switch (phase) {
           case 1:
@@ -1599,53 +1660,25 @@
         render(); toast(t('toast_published'));
       };
 
-      /* ================= Açılış animasyonu ================= */
+      /* ================= Stabil açılış animasyonu ================= */
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
       const splashGavel = $('splashGavel');
-      const headerBrand = $('headerBrand');
 
       function finishSplash() {
         if (splashDone) return;
         splashDone = true;
-        headerBrand.classList.remove('pending');
-        if (splashLogo && splashLogo.parentNode) splashLogo.remove();
-        if (splashBackdrop && splashBackdrop.parentNode) splashBackdrop.remove();
+        if (splashLogo) { splashLogo.classList.add('done'); setTimeout(() => splashLogo.remove(), 320); }
+        if (splashBackdrop) { splashBackdrop.classList.add('hide'); setTimeout(() => splashBackdrop.remove(), 350); }
         if (state.view === 'home' && !state.fav) runCycle();
       }
 
-      setTimeout(() => splashGavel && splashGavel.classList.add('strike'), 1300);
-
+      setTimeout(() => splashGavel && splashGavel.classList.add('strike'), 800);
       setTimeout(() => {
-        try {
-          const fromRect = splashLogo.getBoundingClientRect();
-          const toRect = headerBrand.getBoundingClientRect();
-          const scale = toRect.width / Math.max(fromRect.width, 1);
-
-          splashLogo.style.left = fromRect.left + 'px';
-          splashLogo.style.top = fromRect.top + 'px';
-          splashLogo.style.transform = 'none';
-          void splashLogo.offsetWidth;
-
-          const dx = toRect.left - fromRect.left;
-          const dy = toRect.top - fromRect.top;
-
-          splashGavel.classList.remove('strike');
-          splashGavel.classList.add('fly-back');
-
-          splashLogo.classList.add('fly');
-          requestAnimationFrame(() => {
-            splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
-          });
-          splashBackdrop.classList.add('hide');
-
-          setTimeout(finishSplash, 900);
-        } catch (_) {
-          finishSplash();
-        }
-      }, 1600);
-
-      setTimeout(finishSplash, 3200);
+        if (splashGavel) { splashGavel.classList.remove('strike'); splashGavel.classList.add('fly-back'); }
+        finishSplash();
+      }, 1350);
+      setTimeout(finishSplash, 2200);
 
       applyStatic();
       render();
