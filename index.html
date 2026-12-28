@@ -11,10 +11,10 @@
     html,body { margin:0; max-width:100%; overflow-x:hidden; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; padding-bottom:86px; }
 
     /* Açılış Perdesi & Harf Harf Logo */
-    /* Perde, logonun uçuş süresiyle aynı süre ve hız eğrisinde kaybolur */
+    /* Perde, uçuşun sonuna doğru kalkar: logo yerine oturmadan ana sayfa görünmez */
     .splash-backdrop {
       position:fixed; inset:0; z-index:85; background:#070C16;
-      transition:opacity .9s linear, visibility .9s linear;
+      transition:opacity .3s linear .6s, visibility 0s linear .9s;
     }
     .splash-backdrop.hide { opacity:0; visibility:hidden; pointer-events:none; }
     .splash-logo {
@@ -239,7 +239,7 @@
       // Açılış:
       // 1) Harfler soldan sağa, alttan yukarı tek tek belirir
       // 2) Kısa bekleme, sonra logo sabit hızla (0,9 sn) sol üst köşeye uçar
-      // 3) Perde, uçuşla aynı süre ve hızda kaybolur; ana sayfa birlikte açılır
+      // 3) Perde uçuşun son kısmında (0,6 sn sonra) silikleşir; ana sayfa logo otururken belirir
       // 4) Uçuş bitince üst bardaki yazı görünür olur ve ortadaki logo kalkar
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
@@ -259,14 +259,13 @@
         const dx = toRect.left - fromRect.left;
         const dy = toRect.top - fromRect.top;
 
-        // Logo uçuşu ve perdenin kaybolması aynı anda başlar
         splashLogo.classList.add('fly');
-        splashBackdrop.classList.add('hide');
         requestAnimationFrame(() => {
           splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
         });
+        // Perde, CSS'teki gecikmeyle uçuşun sonuna doğru kalkar
+        splashBackdrop.classList.add('hide');
 
-        // Uçuş bitince üst bardaki yazı görünür olur, ortadaki logo kaldırılır
         setTimeout(() => {
           headerBrand.classList.remove('pending');
           splashLogo.remove();
