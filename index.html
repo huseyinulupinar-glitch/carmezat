@@ -31,9 +31,19 @@
     .header-brand { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.25rem; letter-spacing:.06em; white-space:nowrap; display:inline-flex; align-items:center; color:var(--brand); }
     .header-brand.pending { visibility:hidden; }
     .sub { flex:1; text-align:center; font-size:.95rem; font-weight:700; color:var(--ink); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-    .header-actions { display:flex; gap:8px; }
-    .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid var(--brand); background:var(--bg); color:var(--brand); font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-size:1rem; }
+    .header-actions { display:flex; align-items:center; gap:8px; }
+    .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid var(--brand); background:var(--bg); color:var(--brand); font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-size:1rem; flex:0 0 auto; }
     .back-btn { display:none; }
+
+    /* Dil geçişi: TR · EN */
+    .lang { display:inline-flex; align-items:center; gap:4px; font-size:.82rem; font-weight:700; color:var(--muted); }
+    .lang-btn { border:none; background:none; color:var(--muted); font-weight:700; font-size:.82rem; cursor:pointer; padding:4px 2px; }
+    .lang-btn.on { color:var(--brand); }
+    .lang-sep { color:var(--line); }
+
+    /* Üç çizgi menü simgesi */
+    .burger { flex-direction:column; gap:4px; }
+    .burger span { display:block; width:16px; height:2px; border-radius:2px; background:var(--brand); }
 
     .fee-strip { background:var(--soft); border-bottom:1px solid var(--line); padding:8px 14px; font-size:.8rem; color:var(--brand-dark); }
     .toolbar-wrap { background:var(--bg); border-bottom:1px solid var(--line); padding:10px 14px; }
@@ -42,7 +52,7 @@
     .chip { flex:0 0 auto; border:1.5px solid var(--brand); background:var(--bg); color:var(--brand-dark); border-radius:999px; padding:7px 14px; font-size:.84rem; font-weight:600; cursor:pointer; white-space:nowrap; }
     .chip.active { background:var(--brand); color:var(--white); }
 
-    /* ===== Ana sayfa: yazı üstte, buton yazıyla birlikte ===== */
+    /* ===== Ana sayfa ===== */
     .home { max-width:780px; margin:0 auto; display:flex; flex-direction:column; align-items:center; justify-content:flex-start; gap:28px; padding:34px 20px 24px; text-align:center; }
     .cycle { position:relative; width:100%; max-width:620px; height:220px; }
     .ln { position:absolute; left:0; right:0; top:50%; margin:0; transform:translateY(-50%) translateY(12px); opacity:0; transition:opacity .6s ease, transform .6s ease; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.7rem,7vw,2.4rem); line-height:1.25; color:var(--ink); }
@@ -79,6 +89,31 @@
     .b-btn { border:none; background:none; color:var(--muted); font-size:.72rem; font-weight:600; display:flex; flex-direction:column; align-items:center; gap:3px; cursor:pointer; }
     .b-btn.active { color:var(--brand); }
 
+    /* ===== Hamburger menü paneli ===== */
+    .menu { position:fixed; inset:0; z-index:88; background:var(--bg); display:none; flex-direction:column; overflow-y:auto; }
+    .menu.open { display:flex; }
+    .menu-top { display:flex; align-items:center; justify-content:space-between; padding:12px 14px; border-bottom:1px solid var(--line); background:var(--bg); }
+    .menu-list { display:flex; flex-direction:column; padding:8px 0; }
+    .menu-item { display:flex; align-items:center; justify-content:space-between; width:100%; border:none; background:none; text-align:left; padding:18px 22px; font-size:1.02rem; font-weight:600; color:var(--ink); cursor:pointer; text-decoration:none; }
+    .menu-item .ic { color:var(--brand); font-size:1.1rem; }
+    .menu-cta { margin:12px 16px; border:none; background:var(--brand); color:var(--white); border-radius:14px; padding:16px 18px; font-weight:800; font-size:1rem; cursor:pointer; text-align:left; display:flex; justify-content:space-between; align-items:center; }
+    .menu-outline { margin:4px 16px 12px; border:1.5px solid var(--line); background:var(--bg); color:var(--ink); border-radius:14px; padding:16px 18px; font-weight:700; font-size:1rem; cursor:pointer; text-align:left; display:flex; justify-content:space-between; align-items:center; }
+    .menu-sep { height:1px; background:var(--line); margin:8px 16px; }
+    .menu-foot { margin-top:auto; background:var(--soft); padding:22px 22px 30px; }
+    .menu-foot p { font-size:.85rem; color:var(--muted); margin-bottom:14px; }
+    .menu-foot .links { display:grid; grid-template-columns:1fr 1fr; gap:12px 10px; }
+    .menu-foot button { border:none; background:none; text-align:left; font-size:.85rem; color:var(--brand-dark); cursor:pointer; padding:0; }
+
+    /* ===== Aydınlatıcı metin penceresi ===== */
+    .info { position:fixed; inset:0; z-index:92; background:rgba(15,23,42,.45); display:none; align-items:flex-end; justify-content:center; }
+    .info.open { display:flex; }
+    .info-card { width:100%; max-width:640px; max-height:86vh; overflow-y:auto; background:var(--bg); border-radius:16px 16px 0 0; padding:16px 18px 28px; }
+    .info-head { display:flex; justify-content:space-between; align-items:center; gap:10px; padding-bottom:10px; margin-bottom:12px; border-bottom:1px solid var(--line); }
+    .info-title { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.1rem; color:var(--brand-dark); }
+    .info-body p { font-size:.94rem; color:var(--ink); line-height:1.6; margin-bottom:12px; }
+    .info-note { font-size:.82rem; color:var(--muted); border-top:1px solid var(--line); padding-top:12px; margin-top:8px; }
+    .close-btn { border:none; background:var(--soft); color:var(--brand-dark); width:32px; height:32px; border-radius:8px; cursor:pointer; font-weight:700; flex:0 0 auto; }
+
     /* ===== Butonlar & formlar ===== */
     input, select { width:100%; padding:11px; border-radius:10px; border:1px solid #CBD5E1; background:var(--bg); color:var(--ink); font-size:.95rem; }
     input:focus, select:focus { outline:2px solid var(--brand); outline-offset:0; }
@@ -96,7 +131,6 @@
     .modal-sheet { width:100%; max-width:640px; max-height:90vh; overflow-y:auto; background:var(--bg); color:var(--ink); border-radius:16px 16px 0 0; padding:16px 16px 26px; }
     .modal-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; padding-bottom:8px; border-bottom:1px solid var(--line); }
     .modal-title { font-weight:800; color:var(--brand-dark); font-size:1rem; }
-    .close-btn { border:none; background:var(--soft); color:var(--brand-dark); width:32px; height:32px; border-radius:8px; cursor:pointer; font-weight:700; }
     .m-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; }
 
     /* ===== Araç kriterleri ekranı ===== */
@@ -164,7 +198,13 @@
       </div>
       <div class="sub" id="sub"></div>
       <div class="header-actions">
+        <div class="lang" id="langSwitch">
+          <button type="button" class="lang-btn on" data-lang="TR">TR</button>
+          <span class="lang-sep">·</span>
+          <button type="button" class="lang-btn" data-lang="EN">EN</button>
+        </div>
         <button type="button" class="icon-btn" id="searchToggle" aria-label="Ara">🔍</button>
+        <button type="button" class="icon-btn burger" id="menuBtn" aria-label="Menü"><span></span><span></span><span></span></button>
       </div>
     </div>
     <div id="searchBar" style="display:none; max-width:780px; margin:8px auto 0;"><input type="text" id="qInput" placeholder="Marka, model veya şehir ara..."></div>
@@ -187,6 +227,44 @@
     <button type="button" class="b-btn" data-tab="favs">★<span>Favorilerim</span></button>
     <button type="button" class="b-btn" id="openWizBottom">🚗<span>İlan Ver</span></button>
   </nav>
+
+  <!-- Hamburger menü -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menü">
+    <div class="menu-top">
+      <span class="header-brand"><span style="color:var(--brand)">CAR</span><span style="color:var(--brand)">MEZAT</span></span>
+      <button type="button" class="close-btn" id="menuClose" aria-label="Kapat">✕</button>
+    </div>
+    <div class="menu-list">
+      <button type="button" class="menu-item" data-info="how">Nasıl çalışır? <span class="ic">›</span></button>
+      <button type="button" class="menu-item" data-info="about">Hakkımızda <span class="ic">›</span></button>
+      <button type="button" class="menu-cta" id="menuTrack">Aracımın ilanını takip et <span>›</span></button>
+      <button type="button" class="menu-outline" id="menuSeller">Satıcı ol / İlan ver <span>›</span></button>
+      <div class="menu-sep"></div>
+      <a class="menu-item" href="https://wa.me/905000000000" target="_blank" rel="noopener">WhatsApp hattı <span class="ic">💬</span></a>
+      <a class="menu-item" href="mailto:info@carmezat.com">İletişim <span class="ic">✉</span></a>
+    </div>
+    <div class="menu-foot">
+      <p>Carmezat © 2026 · Tüm hakları saklıdır.</p>
+      <div class="links">
+        <button type="button" data-info="kvkk">KVKK Aydınlatma</button>
+        <button type="button" data-info="privacy">Gizlilik</button>
+        <button type="button" data-info="terms">Kullanım Koşulları</button>
+        <button type="button" data-info="service">Hizmet Koşulları</button>
+        <button type="button" data-info="cookies">Çerez Politikası</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aydınlatıcı metin penceresi -->
+  <div class="info" id="info" role="dialog" aria-modal="true">
+    <div class="info-card">
+      <div class="info-head">
+        <span class="info-title" id="infoTitle"></span>
+        <button type="button" class="close-btn" id="infoClose" aria-label="Kapat">✕</button>
+      </div>
+      <div class="info-body" id="infoBody"></div>
+    </div>
+  </div>
 
   <!-- Araç kriterleri ekranı -->
   <div class="wiz" id="wiz" role="dialog" aria-modal="true" aria-label="Aracını ilana hazırla">
@@ -224,6 +302,69 @@
     (function () {
       const $ = id => document.getElementById(id);
       let verified = false;
+
+      /* ---------- Hamburger menü & aydınlatıcı metinler ---------- */
+      const INFO = {
+        how: { title:'Nasıl çalışır?', body:[
+          'Aracını ilana koyarsın. İhale seçersen belirlediğin süre boyunca Türkiye genelinden EİDS onaylı esnaf ve şahıslar teklif verir.',
+          'Hemen sat seçersen belirlediğin fiyattan alıcı çıktığında araç satılır.',
+          'Her iki durumda da satış, EİDS doğrulaması yapılmış taraflar arasında gerçekleşir.'
+        ]},
+        about: { title:'Hakkımızda', body:[
+          'Carmezat, araç sahiplerinin aracını ihale ya da hemen satış yoluyla satabildiği bir platformdur.',
+          'Amacımız, ilanlarda uzun süre satılmayan araçlar için şeffaf ve hızlı bir alternatif sunmaktır.'
+        ]},
+        kvkk: { title:'KVKK Aydınlatma Metni', body:[
+          'Veri sorumlusu: [Şirket unvanı]. Ad, soyad, TCKN, iletişim ve araç bilgileriniz; EİDS doğrulaması, ilan yayını, teklif yönetimi ve yasal yükümlülüklerin yerine getirilmesi amacıyla işlenir.',
+          'Verileriniz 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, ilgili mevzuatta öngörülen süreler boyunca saklanır.',
+          'Haklarınız için kvkk@carmezat.com adresine yazabilirsiniz.'
+        ]},
+        privacy: { title:'Gizlilik Politikası', body:[
+          'Platform üzerinde toplanan bilgiler yalnızca hizmetin sunulması, güvenlik ve destek amacıyla kullanılır.',
+          'Bilgileriniz yasal zorunluluklar dışında üçüncü kişilerle paylaşılmaz.'
+        ]},
+        terms: { title:'Kullanım Koşulları', body:[
+          'Platformu kullanarak bu koşulları kabul etmiş sayılırsınız.',
+          'İlan verenlerin, teklif verenlerin ve diğer kullanıcıların sorumlulukları ayrıca belirtilir.',
+          'Platform, uygunsuz ilanları yayından kaldırma hakkını saklı tutar.'
+        ]},
+        service: { title:'Hizmet Koşulları', body:[
+          'İlan ücreti 2.000 TL + KDV\'dir.',
+          'Satış sonrası sözleşme, noter ve devir işlemleri taraflar arasında yürütülür.',
+          'Ücret iadesi ve iptal koşulları ayrıca belirlenir.'
+        ]},
+        cookies: { title:'Çerez Politikası', body:[
+          'Sitenin düzgün çalışması ve tercihlerinizi hatırlaması için zorunlu çerezler kullanılır.',
+          'Ziyaret istatistikleri için kullanılan çerezler yalnızca onayınızla çalışır.'
+        ]}
+      };
+
+      function openInfo(key) {
+        const d = INFO[key];
+        if (!d) return;
+        $('infoTitle').textContent = d.title;
+        $('infoBody').innerHTML = d.body.map(p => `<p>${p}</p>`).join('') +
+          '<p class="info-note">Bu metinler taslaktır. Yayına almadan önce hukuki danışmanınızca onaylanmalıdır.</p>';
+        $('info').classList.add('open');
+      }
+      function closeInfo() { $('info').classList.remove('open'); }
+
+      function openMenu() { $('menu').classList.add('open'); }
+      function closeMenu() { $('menu').classList.remove('open'); }
+
+      $('menuBtn').onclick = openMenu;
+      $('menuClose').onclick = closeMenu;
+      $('infoClose').onclick = closeInfo;
+      $('info').onclick = e => { if (e.target === $('info')) closeInfo(); };
+      document.querySelectorAll('#menu [data-info]').forEach(b => b.onclick = () => openInfo(b.dataset.info));
+      $('menuTrack').onclick = () => { closeMenu(); toast('Talep takibi yakında'); };
+      $('menuSeller').onclick = () => { closeMenu(); openWiz(); };
+
+      /* ---------- Dil geçişi ---------- */
+      document.querySelectorAll('.lang-btn').forEach(b => b.onclick = () => {
+        document.querySelectorAll('.lang-btn').forEach(x => x.classList.toggle('on', x === b));
+        if (b.dataset.lang === 'EN') toast('İngilizce metinler yakında');
+      });
 
       /* ---------- Kategori ağacı (Vasıta) ---------- */
       const brandsOto = ['Abarth','Aion','Alfa Romeo','Alpine','Anadol','Arora','Aston Martin','Audi','Bajaj','Bentley','BMW','Buick','BYD','Cadillac','Chery','Chevrolet','Chrysler','Citroen','Cupra','Dacia','Fiat','Ford','Honda','Hyundai','Kia','Land Rover','Lexus','Mazda','Mercedes-Benz','Mini','Nissan','Opel','Peugeot','Porsche','Renault','Seat','Skoda','Tesla','Togg','Toyota','Volkswagen','Volvo'];
