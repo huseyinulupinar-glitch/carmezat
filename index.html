@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -10,16 +11,12 @@
     * { box-sizing:border-box; margin:0; padding:0; }
     html,body { min-height:101%; background:#070C16; color:var(--ink); font-family:'Inter',sans-serif; }
 
-    /* ===== Tokmak: marka harfiyle aynı yükseklik ve kalınlık ===== */
     .gavel-wrap { position:relative; display:inline-block; width:1.05em; height:1em; vertical-align:-.06em; }
     .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; transform-origin:50% 94%; }
 
-    /* Vuruş: tokmak yatay bir şekilde savrulur */
     .gavel.strike { transform:rotate(80deg); transition:transform .3s cubic-bezier(.5,0,1,1); }
-    /* Dikleşme: logonun uçuşuyla aynı süre ve hız */
     .gavel.fly-back { transform:rotate(0deg); transition:transform .9s linear; }
 
-    /* ===== Açılış Perdesi & Harf Harf Logo ===== */
     .splash-backdrop {
       position:fixed; inset:0; z-index:85; background:#070C16;
       transition:opacity .3s linear .6s, visibility 0s linear .9s;
@@ -40,11 +37,10 @@
     }
     @keyframes letterUp {
       from { opacity:0; transform:translateY(.8em); }
-      to   { opacity:1; transform:translateY(0); }
+      to { opacity:1; transform:translateY(0); }
     }
     .splash-logo.fly { transition:transform .9s linear; }
 
-    /* ===== Sabit üst marka ===== */
     .top-brand {
       position:fixed; top:14px; left:18px; z-index:30;
       font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.35rem; letter-spacing:.06em;
@@ -53,7 +49,6 @@
     .top-brand.pending { visibility:hidden; }
     .top-progress { position:fixed; top:0; left:0; height:3px; background:linear-gradient(90deg,var(--accent),var(--white)); transition:width .4s ease; z-index:31; }
 
-    /* ===== Sunum ===== */
     .deck { position:fixed; inset:0; }
     .slide {
       position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center;
@@ -87,7 +82,6 @@
 
     .cta { display:inline-block; margin-top:24px; background:var(--accent); color:var(--accent-ink); font-weight:800; padding:13px 20px; border-radius:12px; text-decoration:none; align-self:flex-start; }
 
-    /* ===== Gezinme ===== */
     .nav { position:fixed; left:0; right:0; bottom:0; z-index:10; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 18px calc(14px + env(safe-area-inset-bottom,0px)); background:rgba(13,22,38,.96); border-top:1px solid var(--line); }
     .nav button { border:1.5px solid var(--accent); background:var(--card); color:var(--white); font-weight:700; border-radius:999px; padding:10px 18px; cursor:pointer; font-size:.9rem; }
     .nav button:disabled { opacity:.35; cursor:not-allowed; }
@@ -95,33 +89,115 @@
   </style>
 </head>
 <body>
-  <!-- Tokmak simgesi: köşeli-tornalı kafa, kuşak olukları ve harf kalınlığında sap -->
+
+  <!-- CARMEZAT tokmak logosu: tornalı klasik hâkim tokmağı -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
-      <mask id="gavelCutouts" maskUnits="userSpaceOnUse" x="0" y="0" width="56" height="56">
-        <rect x="0" y="0" width="56" height="56" fill="#fff"/>
-        <!-- Kafa pirinç kuşak olukları -->
-        <rect x="17" y="4" width="1.8" height="17" fill="#000"/>
-        <rect x="37.2" y="4" width="1.8" height="17" fill="#000"/>
-        <!-- Başlık uçlarındaki küt kademe çizgileri -->
-        <rect x="9.5" y="6.5" width="1.6" height="12" fill="#000"/>
-        <rect x="44.9" y="6.5" width="1.6" height="12" fill="#000"/>
-        <!-- Kafa-sap birleşim oluğu -->
-        <rect x="20" y="21.5" width="16" height="1.6" fill="#000"/>
-        <!-- Sap üzerindeki boğum/halka girintileri -->
-        <rect x="19.5" y="29" width="17" height="1.6" fill="#000"/>
-        <rect x="19.5" y="36.5" width="17" height="1.6" fill="#000"/>
-        <rect x="19.5" y="44" width="17" height="1.6" fill="#000"/>
-      </mask>
       <symbol id="gavel" viewBox="0 0 56 56">
-        <g mask="url(#gavelCutouts)" fill="currentColor">
-          <!-- Sol & sağ küt tornalı uçlar -->
-          <polygon points="2,6.5 9.5,5.5 9.5,19.5 2,18.5"/>
-          <polygon points="54,6.5 46.5,5.5 46.5,19.5 54,18.5"/>
-          <!-- Kafa kademeli gövdesi -->
-          <polygon points="10.5,4.2 15.5,4.2 17,2.4 39,2.4 40.5,4.2 45.5,4.2 45.5,20.8 40.5,20.8 39,22.6 17,22.6 15.5,20.8 10.5,20.8"/>
-          <!-- Sap: harf kalınlığına eşit, kademeli dip -->
-          <polygon points="20.5,22.2 35.5,22.2 34.8,47.5 37.8,49.5 37.8,54.2 18.2,54.2 18.2,49.5 21.2,47.5"/>
+        <g fill="currentColor">
+
+          <!-- Tokmak kafası: üst yuvarlak kapak -->
+          <path d="
+            M9 5
+            C9 2.5 13 1 17 1
+            L39 1
+            C44 1 48 3 48 6
+            L47 9
+            C46 12 43 13 39 13
+            L17 13
+            C12 13 9 10 9 7 Z"/>
+
+          <!-- Üst kapak altındaki tornalı boğum -->
+          <path d="
+            M10 9
+            C11 13 15 14 19 15
+            L37 15
+            C42 14 46 12 47 9
+            L49 13
+            C48 17 44 19 40 20
+            L16 20
+            C12 19 8 16 8 13 Z"/>
+
+          <!-- Kafa üst boyun kısmı -->
+          <path d="
+            M13 17
+            C17 20 19 21 19 24
+            L37 24
+            C37 21 40 20 43 17
+            L46 21
+            C43 25 41 27 41 30
+            L15 30
+            C15 27 12 24 10 21 Z"/>
+
+          <!-- Ana tokmak gövdesi -->
+          <path d="
+            M8 21
+            C10 24 13 25 15 26
+            L41 26
+            C44 25 47 23 48 21
+            L47 33
+            C46 37 42 40 39 41
+            L17 41
+            C13 40 9 37 8 33 Z"/>
+
+          <!-- Gövde altındaki tornalı halka -->
+          <path d="
+            M8 32
+            C10 35 13 36 16 37
+            L40 37
+            C43 36 46 34 48 32
+            L49 36
+            C47 40 43 42 39 43
+            L17 43
+            C13 42 9 40 7 36 Z"/>
+
+          <!-- Alt boğum ve sap bağlantısı -->
+          <path d="
+            M13 40
+            C16 43 19 44 20 47
+            L36 47
+            C37 44 40 43 43 40
+            L45 44
+            C42 48 39 49 37 50
+            L19 50
+            C16 49 12 47 11 44 Z"/>
+
+          <!-- Sap -->
+          <path d="
+            M20 46
+            C23 48 33 48 36 46
+            L35 50
+            C35 52 38 52 39 53
+            L39 56
+            L17 56
+            L17 53
+            C19 52 21 52 21 50 Z"/>
+
+        </g>
+
+        <!-- Tokmak üzerindeki tornalı oluklar -->
+        <g fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round">
+
+          <!-- Üst kapak çizgileri -->
+          <path d="M12 5 Q28 10 45 5"/>
+          <path d="M11 9 Q28 14 46 9"/>
+
+          <!-- Üst boğum çizgileri -->
+          <path d="M11 15 Q28 21 45 15"/>
+          <path d="M13 19 Q28 24 43 19"/>
+
+          <!-- Ana kafa gövdesi çizgileri -->
+          <path d="M9 27 Q28 32 47 27"/>
+          <path d="M9 33 Q28 38 47 33"/>
+
+          <!-- Alt boğum çizgileri -->
+          <path d="M12 41 Q28 47 44 41"/>
+          <path d="M17 47 Q28 50 39 47"/>
+
+          <!-- Sap üzerindeki halkalar -->
+          <path d="M19 51 Q28 54 37 51"/>
+          <path d="M18 54 Q28 57 38 54"/>
+
         </g>
       </symbol>
     </defs>
@@ -129,11 +205,36 @@
 
   <!-- Açılış perdesi ve harf harf logo -->
   <div class="splash-backdrop" id="splashBackdrop"></div>
-  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--accent);">C</span><span class="ch" style="--i:1;color:var(--accent);">A</span><span class="ch" style="--i:2;color:var(--accent);">R</span><span class="ch" style="--i:3;color:var(--white);">M</span><span class="ch" style="--i:4;color:var(--white);">E</span><span class="ch" style="--i:5;color:var(--white);">Z</span><span class="ch" style="--i:6;color:var(--white);">A</span><span class="ch" style="--i:7;color:var(--white);"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 56 56"><use href="#gavel"/></svg></span></span></div>
+
+  <div class="splash-logo" id="splashLogo">
+    <span class="ch" style="--i:0;color:var(--accent);">C</span>
+    <span class="ch" style="--i:1;color:var(--accent);">A</span>
+    <span class="ch" style="--i:2;color:var(--accent);">R</span>
+    <span class="ch" style="--i:3;color:var(--white);">M</span>
+    <span class="ch" style="--i:4;color:var(--white);">E</span>
+    <span class="ch" style="--i:5;color:var(--white);">Z</span>
+    <span class="ch" style="--i:6;color:var(--white);">A</span>
+    <span class="ch" style="--i:7;color:var(--white);">
+      <span class="gavel-wrap" role="img" aria-label="T">
+        <svg class="gavel" id="splashGavel" viewBox="0 0 56 56">
+          <use href="#gavel"/>
+        </svg>
+      </span>
+    </span>
+  </div>
 
   <!-- Sabit üst marka ve ilerleme çubuğu -->
   <div class="top-progress" id="progress"></div>
-  <div class="top-brand pending" id="topBrand"><span class="accent">CAR</span><span style="color:var(--white);">MEZA</span><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 56 56"><use href="#gavel"/></svg></span></div>
+
+  <div class="top-brand pending" id="topBrand">
+    <span class="accent">CAR</span>
+    <span style="color:var(--white);">MEZA</span>
+    <span class="gavel-wrap" role="img" aria-label="T">
+      <svg class="gavel" viewBox="0 0 56 56">
+        <use href="#gavel"/>
+      </svg>
+    </span>
+  </div>
 
   <div class="deck" id="deck">
 
@@ -236,8 +337,6 @@
       const splashGavel = document.getElementById('splashGavel');
       const topBrand = document.getElementById('topBrand');
 
-      // ~1,3 sn: tokmak yatay bir şekilde savrulur
-      // ~1,6 sn: tokmak vurur; logo sol üst köşeye uçmaya ve tokmak dikleşmeye aynı anda başlar
       setTimeout(() => splashGavel.classList.add('strike'), 1300);
 
       setTimeout(() => {
@@ -300,7 +399,10 @@
       });
 
       let startX = null;
-      document.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+      document.addEventListener('touchstart', e => {
+        startX = e.touches[0].clientX;
+      }, { passive: true });
+
       document.addEventListener('touchend', e => {
         if (startX === null) return;
         const dx = e.changedTouches[0].clientX - startX;
