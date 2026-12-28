@@ -34,8 +34,9 @@
       from { opacity:0; transform:translateY(8px); }
       to   { opacity:1; transform:translateY(0); }
     }
+    /* Uçuş: yavaş başlayan, yavaş biten, daha pürüzsüz bir hareket */
     .splash-logo.fly {
-      transition:transform .5s cubic-bezier(.22,1,.36,1), opacity .35s ease .35s;
+      transition:transform 1.2s cubic-bezier(.65,0,.35,1), opacity .4s ease .8s;
     }
 
     .app-header { position:sticky; top:0; z-index:20; background:var(--navy); padding:12px 14px; border-bottom:1px solid rgba(255,255,255,.14); }
@@ -232,8 +233,8 @@
 
       render();
 
-      // Açılış: harfler tek tek soldan sağa belirir (~1,1 sn) -> kısa bekleme -> sol üst köşedeki markaya uçar.
-      // Perde, uçuş başladıktan 300 ms sonra kalkar.
+      // Açılış: harfler tek tek belirir (~1,1 sn) -> kısa bekleme -> sol üst köşedeki markaya yavaşça uçar (1,2 sn).
+      // Perde, uçuş başladıktan 500 ms sonra kalkar.
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
       const headerBrand = $('headerBrand');
@@ -260,11 +261,11 @@
           splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
           splashLogo.style.opacity = '0';
         });
-        setTimeout(() => splashBackdrop.classList.add('hide'), 300);
+        setTimeout(() => splashBackdrop.classList.add('hide'), 500);
         setTimeout(() => {
           splashLogo.remove();
           splashBackdrop.remove();
-        }, 800);
+        }, 1500);
       }, 2100);
     })();
   </script>
