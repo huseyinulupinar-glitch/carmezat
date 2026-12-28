@@ -11,34 +11,22 @@
     html,body { min-height:101%; background:#070C16; color:var(--ink); font-family:'Inter',sans-serif; }
 
     /* ===== Tokmak (dik, T harfi olarak) ===== */
-    .gavel-wrap { position:relative; display:inline-block; width:.62em; height:.72em; vertical-align:-.02em; }
-    .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; }
+    .gavel-wrap { position:relative; display:inline-block; width:.62em; height:.62em; vertical-align:-.02em; }
+    .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; transform-origin:50% 100%; }
 
-    /* Açılışta tokmak sehpaya vurur: sağa savrulur, vurur, dik haline döner */
-    .gavel-wrap.strike .gavel {
-      transform-origin:50% 100%;
-      animation:gavelStrike 1s 1.5s both;
-    }
-    @keyframes gavelStrike {
-      0%   { transform:rotate(0deg);  animation-timing-function:ease-in; }
-      25%  { transform:rotate(78deg); animation-timing-function:ease-out; }
-      40%  { transform:rotate(78deg); animation-timing-function:ease-in-out; }
-      100% { transform:rotate(0deg); }
-    }
+    /* Vuruş: tokmak sağa doğru döner ve sehpanın üstüne iner. Geri dönmez. */
+    .gavel.strike { transform:rotate(42deg); transition:transform .5s cubic-bezier(.5,0,1,1); }
+    /* Uçuş sırasında tokmak yumuşakça dik haline döner */
+    .gavel.fly-back { transform:rotate(0deg); transition:transform .9s linear; }
 
-    /* Sehpa: tokmağın vuracağı küçük blok, vuruştan önce belirir ve vuruştan sonra kaybolur */
-    .splash-block {
-      position:absolute; left:.7em; bottom:0; width:.32em; height:.14em;
-      background:var(--white); border-radius:.04em .04em .08em .08em;
-      opacity:0; animation:blockLife 1.2s 1.4s linear forwards; pointer-events:none;
+    /* Sehpa: tokmağın vuracağı küçük blok. Tokmağın sağ alt köşesi bloğun üst kenarına denk gelir. */
+    .sehpa-blok {
+      position:absolute; left:.8em; bottom:0; width:.22em; height:.14em;
+      background:var(--white); border-radius:.03em .03em 0 0;
+      opacity:0; transition:opacity .3s ease;
     }
-    @keyframes blockLife {
-      0%   { opacity:0; transform:translateY(0); }
-      15%  { opacity:1; transform:translateY(0); }
-      40%  { opacity:1; transform:translateY(.03em); }
-      80%  { opacity:1; transform:translateY(0); }
-      100% { opacity:0; transform:translateY(0); }
-    }
+    .sehpa-blok.show { opacity:1; }
+    .sehpa-blok.hide { opacity:0; }
 
     /* ===== Açılış Perdesi & Harf Harf Logo ===== */
     .splash-backdrop {
@@ -138,7 +126,7 @@
 
   <!-- Açılış perdesi ve harf harf logo -->
   <div class="splash-backdrop" id="splashBackdrop"></div>
-  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--accent);">C</span><span class="ch" style="--i:1;color:var(--accent);">A</span><span class="ch" style="--i:2;color:var(--accent);">R</span><span class="ch" style="--i:3;color:var(--white);">M</span><span class="ch" style="--i:4;color:var(--white);">E</span><span class="ch" style="--i:5;color:var(--white);">Z</span><span class="ch" style="--i:6;color:var(--white);">A</span><span class="ch" style="--i:7;color:var(--white);"><span class="gavel-wrap strike" id="splashGavel" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg><span class="splash-block" id="splashBlock"></span></span></span></div>
+  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--accent);">C</span><span class="ch" style="--i:1;color:var(--accent);">A</span><span class="ch" style="--i:2;color:var(--accent);">R</span><span class="ch" style="--i:3;color:var(--white);">M</span><span class="ch" style="--i:4;color:var(--white);">E</span><span class="ch" style="--i:5;color:var(--white);">Z</span><span class="ch" style="--i:6;color:var(--white);">A</span><span class="ch" style="--i:7;color:var(--white);"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 48 48"><use href="#gavel"/></svg><span class="sehpa-blok" id="splashBlock"></span></span></span></div>
 
   <!-- Sabit üst marka ve ilerleme çubuğu -->
   <div class="top-progress" id="progress"></div>
@@ -242,13 +230,20 @@
       /* ---------- Açılış animasyonu ---------- */
       const splashLogo = document.getElementById('splashLogo');
       const splashBackdrop = document.getElementById('splashBackdrop');
-      const topBrand = document.getElementById('topBrand');
+      const splashGavel = document.getElementById('splashGavel');
       const splashBlock = document.getElementById('splashBlock');
+      const topBrand = document.getElementById('topBrand');
 
-      // Harfler ~1,2 sn'de belirir. Tokmak 1,5 sn'de savrulur, ~1,9 sn'de sehpaya vurur,
-      // 2,5 sn'de dik haline döner. Logo 2,6 sn'de sol üst köşeye uçmaya başlar.
+      // 1,2 sn: harfler tamam, sehpa belirir
+      // 1,4 sn: tokmak sağa savrulur
+      // 1,9 sn: tokmak sehpaya değer ve logo hemen sol üst köşeye uçmaya başlar
+      setTimeout(() => splashBlock.classList.add('show'), 1200);
+      setTimeout(() => splashGavel.classList.add('strike'), 1400);
+
       setTimeout(() => {
-        if (splashBlock) splashBlock.remove();
+        splashBlock.classList.add('hide');
+        splashGavel.classList.remove('strike');
+        splashGavel.classList.add('fly-back');
 
         const fromRect = splashLogo.getBoundingClientRect();
         const toRect = topBrand.getBoundingClientRect();
@@ -273,7 +268,7 @@
           splashLogo.remove();
           splashBackdrop.remove();
         }, 900);
-      }, 2600);
+      }, 1900);
 
       /* ---------- Sunum gezintisi ---------- */
       const slides = Array.from(document.querySelectorAll('.slide'));
