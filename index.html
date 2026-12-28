@@ -14,9 +14,7 @@
     .gavel-wrap { position:relative; display:inline-block; width:.72em; height:.72em; vertical-align:0; }
     .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; transform-origin:50% 100%; }
 
-    /* Vuruş: tokmak yatay bir şekilde savrulur */
     .gavel.strike { transform:rotate(80deg); transition:transform .3s cubic-bezier(.5,0,1,1); }
-    /* Dikleşme: logonun uçuşuyla aynı süre ve hız */
     .gavel.fly-back { transform:rotate(0deg); transition:transform .9s linear; }
 
     /* ===== Açılış Perdesi & Harf Harf Logo ===== */
@@ -95,16 +93,16 @@
   </style>
 </head>
 <body>
-  <!-- Modern geometrik tokmak simgesi -->
+  <!-- Düzeltilmiş geometrik tokmak simgesi -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <symbol id="gavel" viewBox="0 0 48 48">
-        <!-- İki ucu düz kesilmiş geometrik tokmak başı -->
-        <path d="M5 7 L9 3 H39 L43 7 V13 L39 17 H9 L5 13 Z" fill="currentColor"/>
-        <!-- Baş ve sap arasındaki bağlantı -->
-        <path d="M15.5 17 H32.5 V22 H15.5 Z" fill="currentColor"/>
-        <!-- Kalın ve düz tokmak sapı -->
-        <path d="M17 21 H31 V46 H17 Z" fill="currentColor"/>
+        <!-- İki ucu eşit, simetrik ve köşeli tokmak başı -->
+        <path d="M4 7 L9 2 H39 L44 7 V13 L39 18 H9 L4 13 Z" fill="currentColor"/>
+        <!-- Baş ve sap bağlantısı -->
+        <path d="M15 17 H33 V23 H15 Z" fill="currentColor"/>
+        <!-- Kalınlaştırılmış tokmak sapı -->
+        <path d="M16 21 H32 V46 H16 Z" fill="currentColor"/>
       </symbol>
     </defs>
   </svg>
@@ -218,8 +216,6 @@
       const splashGavel = document.getElementById('splashGavel');
       const topBrand = document.getElementById('topBrand');
 
-      // ~1,3 sn: tokmak yatay bir şekilde savrulur
-      // ~1,6 sn: tokmak vurur; logo sol üst köşeye uçmaya ve tokmak dikleşmeye aynı anda başlar
       setTimeout(() => splashGavel.classList.add('strike'), 1300);
 
       setTimeout(() => {
