@@ -10,7 +10,7 @@
     * { box-sizing:border-box; margin:0; padding:0; }
     html,body { min-height:101%; background:#070C16; color:var(--ink); font-family:'Inter',sans-serif; }
 
-    /* ===== Tokmak: harf yüksekliğiyle aynı boyut, beyaz ===== */
+    /* ===== Tokmak ===== */
     .gavel-wrap { position:relative; display:inline-block; width:.72em; height:.72em; vertical-align:0; }
     .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; transform-origin:50% 100%; }
 
@@ -95,22 +95,16 @@
   </style>
 </head>
 <body>
-  <!-- Tokmak simgesi: fotoğraftaki kafa profiliyle, tek tanım -->
+  <!-- Modern geometrik tokmak simgesi -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
-      <!-- Sap üzerindeki halkalı oluklar -->
-      <mask id="gavelHandleMask" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
-        <rect x="0" y="0" width="48" height="48" fill="#fff"/>
-        <rect x="0" y="27" width="48" height="1.4" fill="#000"/>
-        <rect x="0" y="31" width="48" height="1.4" fill="#000"/>
-      </mask>
       <symbol id="gavel" viewBox="0 0 48 48">
-        <!-- Kafa: kubbe ucu, oluklar, boyun, halka, bant ve daralan alt kısım -->
-        <path d="M4 7 L5 4 L6.5 1.5 L8 0.2 L11 0 L13 0.4 L14 2 L15 3 L17 3.4 L18.5 2 L20 0.6 L23 0.2 L25 0.2 L27 0 L34 0 L35.5 0.8 L37 2 L39 3.4 L41 5.2 L42.5 7 L44 10 L42.5 13 L41 14.8 L39 16.6 L37 18 L35.5 19.2 L34 20 L27 20 L25 19.8 L23 19.8 L20 19.4 L18.5 18 L17 16.6 L15 17 L14 18 L13 19.6 L11 20 L8 19.8 L6.5 18.5 L5 16 L4 13 Z" fill="currentColor"/>
-        <!-- Kafanın sapa bağlandığı yakalık -->
-        <rect x="17.5" y="19" width="13" height="4.5" rx="1.5" fill="currentColor"/>
-        <!-- Sap: harf gövdesiyle aynı kalınlıkta, halkalı -->
-        <path d="M18.5 18 H29.5 V46 H18.5 Z" fill="currentColor" mask="url(#gavelHandleMask)"/>
+        <!-- İki ucu düz kesilmiş geometrik tokmak başı -->
+        <path d="M5 7 L9 3 H39 L43 7 V13 L39 17 H9 L5 13 Z" fill="currentColor"/>
+        <!-- Baş ve sap arasındaki bağlantı -->
+        <path d="M15.5 17 H32.5 V22 H15.5 Z" fill="currentColor"/>
+        <!-- Kalın ve düz tokmak sapı -->
+        <path d="M17 21 H31 V46 H17 Z" fill="currentColor"/>
       </symbol>
     </defs>
   </svg>
