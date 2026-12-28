@@ -2,16 +2,15 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CARMEZAT — Bireysel &amp; İhale</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>CARMEZAT — Sunum</title>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root { --navy:#0A3D7A; --bg:#0B1220; --card:#111B2E; --ink:#F1F5F9; --muted:#94A3B8; --line:#1E2E4A; --gold:#E3A024; --green:#2E7D32; }
-    * { box-sizing:border-box; min-width:0; }
-    html,body { margin:0; max-width:100%; overflow-x:hidden; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; padding-bottom:86px; }
+    :root { --navy:#0A3D7A; --bg:#0B1220; --card:#111B2E; --ink:#F1F5F9; --muted:#94A3B8; --line:#1E2E4A; --gold:#E3A024; --coral:#FF6B6B; --blue:#2563EB; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html,body { height:100%; background:#070C16; color:var(--ink); font-family:'Inter',sans-serif; overflow:hidden; }
 
-    /* Açılış Perdesi & Harf Harf Logo */
-    /* Perde, uçuşun sonuna doğru kalkar: logo yerine oturmadan ana sayfa görünmez */
+    /* ===== Açılış Perdesi & Harf Harf Logo ===== */
     .splash-backdrop {
       position:fixed; inset:0; z-index:85; background:#070C16;
       transition:opacity .3s linear .6s, visibility 0s linear .9s;
@@ -25,7 +24,6 @@
       font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em;
       white-space:nowrap; pointer-events:none;
     }
-    /* Her harf soldan sağa sırayla, alttan yukarı doğru belirir */
     .splash-logo .ch {
       display:inline-block; opacity:0;
       animation:letterUp .4s ease-out forwards;
@@ -35,220 +33,171 @@
       from { opacity:0; transform:translateY(.8em); }
       to   { opacity:1; transform:translateY(0); }
     }
-    /* Uçuş: sabit hızla sol üst köşeye */
-    .splash-logo.fly {
-      transition:transform .9s linear;
+    .splash-logo.fly { transition:transform .9s linear; }
+
+    /* ===== Sabit üst marka ===== */
+    .top-brand {
+      position:fixed; top:16px; left:18px; z-index:30;
+      font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.1rem; letter-spacing:.06em;
+      white-space:nowrap;
     }
+    .top-brand.pending { visibility:hidden; }
+    .top-progress { position:fixed; top:0; left:0; height:3px; background:linear-gradient(90deg,var(--gold),var(--coral)); transition:width .4s ease; z-index:31; }
 
-    .app-header { position:sticky; top:0; z-index:20; background:var(--navy); padding:12px 14px; border-bottom:1px solid rgba(255,255,255,.14); }
-    .header-row { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
-    .header-left { display:flex; align-items:center; gap:8px; }
-    .header-brand { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.25rem; letter-spacing:.06em; white-space:nowrap; }
-    /* Uçuş bitene kadar üst bardaki yazı gizli kalır */
-    .header-brand.pending { visibility:hidden; }
-    .sub { font-size:.73rem; opacity:.9; text-align:right; }
-    .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid rgba(255,255,255,.7); background:rgba(255,255,255,.08); color:#fff; font-weight:700; cursor:pointer; }
+    /* ===== Sunum ===== */
+    .deck { position:fixed; inset:0; }
+    .slide {
+      position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center;
+      padding:76px 24px 96px; background:var(--bg); opacity:0; visibility:hidden;
+      transform:translateX(30px); transition:opacity .4s ease, transform .4s ease, visibility .4s;
+      max-width:780px; margin:0 auto; overflow-y:auto;
+    }
+    .slide.active { opacity:1; visibility:visible; transform:translateX(0); }
+    .slide.prev { transform:translateX(-30px); }
 
-    .fee-strip { background:#10213A; border-bottom:1px solid #1E3558; padding:8px 14px; font-size:.8rem; color:#CBD5E1; }
-    .toolbar-wrap { background:#0E1728; border-bottom:1px solid var(--line); padding:10px 14px; }
-    .toolbar { max-width:780px; margin:0 auto; display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; }
-    .toolbar::-webkit-scrollbar { display:none; }
-    .chip { flex:0 0 auto; border:1.5px solid #3B82F6; color:#E2E8F0; background:var(--card); border-radius:999px; padding:7px 14px; font-size:.84rem; font-weight:600; cursor:pointer; white-space:nowrap; }
-    .chip.active { background:#2563EB; color:#fff; }
+    .gold { color:var(--gold); } .coral { color:var(--coral); }
+    .tag { display:inline-block; font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
+    h1 { font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.8rem,7vw,2.8rem); line-height:1.15; margin-bottom:16px; }
+    h2 { font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.5rem,6vw,2.2rem); line-height:1.2; margin-bottom:20px; }
+    p.lead { font-size:1.05rem; color:#CBD5E1; line-height:1.6; margin-bottom:22px; }
 
-    .list-wrap { max-width:780px; margin:0 auto; }
-    .lot-card { background:var(--card); border-bottom:1px solid var(--line); padding:12px 14px; display:grid; grid-template-columns:120px 1fr; gap:12px; cursor:pointer; }
-    .thumb-box { position:relative; border-radius:6px; overflow:hidden; height:92px; background:#1E293B; }
-    .thumb-box img { width:100%; height:100%; object-fit:cover; display:block; }
-    .badge { position:absolute; top:6px; left:6px; color:#fff; font-size:.68rem; font-weight:700; padding:2px 6px; border-radius:4px; background:var(--green); }
-    .badge.corp { background:#2563EB; }
-    .plate-tag { position:absolute; bottom:5px; left:50%; transform:translateX(-50%); background:rgba(11,18,32,.92); color:#FACC15; font-size:.64rem; font-weight:800; padding:1px 6px; border-radius:3px; white-space:nowrap; }
-    .lot-title { margin:0 0 4px; font-size:.95rem; font-weight:700; color:#F8FAFC; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-    .specs { font-size:.8rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:4px 10px; }
-    .loc-row { margin-top:6px; display:flex; justify-content:space-between; font-size:.82rem; color:#CBD5E1; }
-    .lot-bottom { grid-column:1/-1; display:flex; justify-content:space-between; align-items:center; gap:8px; }
-    .end-pill { background:#2A1D17; color:#FDBA74; font-size:.8rem; padding:5px 9px; border-radius:6px; }
-    .price-val { color:#FACC15; font-weight:800; font-size:1.03rem; }
+    .cards { display:grid; gap:12px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
+    .card h3 { font-family:'Montserrat',sans-serif; font-weight:700; font-size:1rem; margin-bottom:6px; }
+    .card p { font-size:.92rem; color:var(--muted); line-height:1.5; }
+    .card .num { display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; border-radius:999px; background:var(--blue); color:#fff; font-weight:700; font-size:.85rem; margin-bottom:8px; }
 
-    .bottom-nav { position:fixed; left:0; right:0; bottom:0; z-index:20; background:#0D1626; border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(4,1fr); padding:6px 0 10px; }
-    .b-btn { border:none; background:none; color:var(--muted); font-size:.72rem; font-weight:600; display:flex; flex-direction:column; align-items:center; gap:3px; cursor:pointer; }
-    .b-btn.active { color:#FACC15; }
+    .price { font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.2rem,9vw,3.2rem); color:var(--gold); line-height:1; }
+    .price small { font-size:.45em; color:var(--muted); font-weight:600; }
 
-    .modal-bg { position:fixed; inset:0; z-index:50; background:rgba(2,6,23,.78); display:none; align-items:flex-end; justify-content:center; }
-    .modal-bg.open { display:flex; }
-    .modal-sheet { width:100%; max-width:640px; max-height:90vh; overflow-y:auto; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:16px 16px 0 0; padding:16px 16px 26px; }
-    .modal-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; padding-bottom:8px; border-bottom:1px solid var(--line); }
-    .modal-title { font-weight:700; color:#F8FAFC; font-size:1rem; }
-    .close-btn { border:none; background:rgba(255,255,255,.12); color:#fff; width:32px; height:32px; border-radius:8px; cursor:pointer; }
-    .m-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; }
-    input,select { width:100%; padding:10px; border-radius:8px; border:1px solid #2A3F63; background:var(--bg); color:#F8FAFC; font-size:.9rem; }
-    .btn { width:100%; border:none; border-radius:10px; padding:11px; font-weight:700; cursor:pointer; margin-bottom:8px; }
-    .btn-gold { background:var(--gold); color:#0B1220; }
-    .btn-verify { background:#334155; color:#fff; }
-    .btn-verify.ok { background:#16A34A; }
-    .btn-primary { background:#2563EB; color:#fff; }
-    .btn-primary:disabled { opacity:.45; cursor:not-allowed; }
-    .msg { font-size:.82rem; color:var(--muted); margin-bottom:10px; }
-    .toast { position:fixed; top:72px; left:50%; transform:translateX(-50%); z-index:60; background:#16A34A; color:#fff; padding:8px 14px; border-radius:8px; font-size:.84rem; font-weight:700; display:none; }
+    ul.steps { list-style:none; display:grid; gap:10px; }
+    ul.steps li { background:var(--card); border-left:3px solid var(--gold); border-radius:10px; padding:12px 14px; font-size:.95rem; color:#E2E8F0; line-height:1.45; }
+
+    .split { display:grid; gap:12px; }
+    .split .card.seller { border-top:3px solid var(--gold); }
+
+    .cta { display:inline-block; margin-top:24px; background:var(--blue); color:#fff; font-weight:700; padding:13px 20px; border-radius:12px; text-decoration:none; align-self:flex-start; }
+
+    /* ===== Gezinme ===== */
+    .nav { position:fixed; left:0; right:0; bottom:0; z-index:10; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 18px calc(14px + env(safe-area-inset-bottom,0px)); background:rgba(13,22,38,.96); border-top:1px solid var(--line); }
+    .nav button { border:1.5px solid #3B82F6; background:var(--card); color:#E2E8F0; font-weight:700; border-radius:999px; padding:10px 18px; cursor:pointer; font-size:.9rem; }
+    .nav button:disabled { opacity:.35; cursor:not-allowed; }
+    .counter { font-size:.85rem; color:var(--muted); font-weight:600; }
   </style>
 </head>
 <body>
+  <!-- Açılış perdesi ve harf harf logo -->
   <div class="splash-backdrop" id="splashBackdrop"></div>
-  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--gold);">C</span><span class="ch" style="--i:1;color:var(--gold);">A</span><span class="ch" style="--i:2;color:var(--gold);">R</span><span class="ch" style="--i:3;color:#FF6B6B;">M</span><span class="ch" style="--i:4;color:#FF6B6B;">E</span><span class="ch" style="--i:5;color:#FF6B6B;">Z</span><span class="ch" style="--i:6;color:#FF6B6B;">A</span><span class="ch" style="--i:7;color:#FF6B6B;">T</span></div>
+  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--gold);">C</span><span class="ch" style="--i:1;color:var(--gold);">A</span><span class="ch" style="--i:2;color:var(--gold);">R</span><span class="ch" style="--i:3;color:var(--coral);">M</span><span class="ch" style="--i:4;color:var(--coral);">E</span><span class="ch" style="--i:5;color:var(--coral);">Z</span><span class="ch" style="--i:6;color:var(--coral);">A</span><span class="ch" style="--i:7;color:var(--coral);">T</span></div>
 
-  <div class="toast" id="toast"></div>
-  <header class="app-header">
-    <div class="header-row">
-      <div class="header-left">
-        <span class="header-brand pending" id="headerBrand"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span></span>
+  <!-- Sabit üst marka ve ilerleme çubuğu -->
+  <div class="top-progress" id="progress"></div>
+  <div class="top-brand pending" id="topBrand"><span class="gold">CAR</span><span class="coral">MEZAT</span></div>
+
+  <div class="deck" id="deck">
+
+    <!-- 1. Kapak -->
+    <section class="slide active">
+      <span class="tag">Araç satışında yeni yöntem</span>
+      <h1>Aracını, sana uygun şekilde <span class="gold">sat</span>.</h1>
+      <p class="lead">Hemen sat seçeneğiyle hızlı çözüm ya da ihale yoluyla bir ay boyunca daha geniş bir alıcı kitlesi. Kararı sen verirsin.</p>
+    </section>
+
+    <!-- 2. Sorun -->
+    <section class="slide">
+      <span class="tag">Sorun</span>
+      <h2>Araç satışı neden uzuyor?</h2>
+      <div class="cards">
+        <div class="card"><h3>Belirsiz süre</h3><p>İlan günlerce bekler, teklifler gelmez ya da geç gelir.</p></div>
+        <div class="card"><h3>Pazarlık yorgunluğu</h3><p>Her görüşme yeni bir fiyat tartışmasına dönüşür.</p></div>
+        <div class="card"><h3>Güven eksikliği</h3><p>Alıcı, aracın gerçek durumunu ve geçmişini ilk bakışta göremez.</p></div>
       </div>
-      <div>
-        <div class="sub" id="lotCountText">4 araç • Sabah 10:00</div>
+    </section>
+
+    <!-- 3. Çözüm -->
+    <section class="slide">
+      <span class="tag">Çözüm</span>
+      <h2>İki yol, tek platform</h2>
+      <div class="cards">
+        <div class="card"><div class="num">1</div><h3>Hemen sat</h3><p>Kendi belirlediğin fiyattan, alıcılara hemen satış seçeneği sunulur. Kabul edildiğinde satış netleşir.</p></div>
+        <div class="card"><div class="num">2</div><h3>İhale</h3><p>Aracın bir ay boyunca alıcılarla buluşur. Teklifler şeffaf biçimde takip edilir.</p></div>
       </div>
-      <button type="button" class="icon-btn" id="searchToggle">🔍</button>
-    </div>
-    <div id="searchBar" style="display:none; max-width:780px; margin:8px auto 0;"><input type="text" id="qInput" placeholder="Marka, model veya şehir ara..."></div>
-  </header>
+    </section>
 
-  <div class="fee-strip"><div style="max-width:780px;margin:0 auto;">EİDS doğrulamalı • Sabit ilan bedeli: <strong>2.000 TL + KDV (2.400 TL)</strong></div></div>
+    <!-- 4. Satıcı -->
+    <section class="slide">
+      <span class="tag">Satıcı için</span>
+      <h2>Ücret netleşir, süreç sende</h2>
+      <p class="lead">Aracını ilana koymak için sabit bir ücret ödersin. Ek bir komisyon yoktur.</p>
+      <div class="price">2.000 TL <small>+ KDV</small></div>
+      <ul class="steps" style="margin-top:22px;">
+        <li>Aracının bilgilerini ve fotoğraflarını gir.</li>
+        <li>Ekspertiz bilgilerini ekle ve kimliğini doğrula.</li>
+        <li>Hemen sat fiyatını sen belirle, ihale süresini seç.</li>
+        <li>Teklifleri takip et, kabul ettiğinde satışı tamamla.</li>
+      </ul>
+    </section>
 
-  <div class="toolbar-wrap"><div class="toolbar">
-    <button type="button" class="chip active" data-filter="all">Tümü</button>
-    <button type="button" class="chip" data-filter="owner">Bireysel</button>
-    <button type="button" class="chip" data-filter="corp">Firmaya Kayıtlı</button>
-    <button type="button" class="chip" id="sortBtn">⇅ Fiyat</button>
-    <button type="button" class="chip" data-filter="fav">Favorilerim</button>
-  </div></div>
+    <!-- 5. Alıcı -->
+    <section class="slide">
+      <span class="tag">Alıcı için</span>
+      <h2>Şeffaf bilgi, net karar</h2>
+      <div class="cards">
+        <div class="card"><h3>Gerçek bilgi</h3><p>Ekspertiz raporu, fotoğraflar ve araç geçmişi ilanın içinde yer alır.</p></div>
+        <div class="card"><h3>Açık fiyat</h3><p>Fiyatı satıcı belirler. Platform fiyat önermez, yalnızca bilgi sunar.</p></div>
+        <div class="card"><h3>Hemen al seçeneği</h3><p>Satıcının belirlediği fiyatla, teklif sırasını beklemeden araca sahip olursun.</p></div>
+      </div>
+    </section>
 
-  <main class="list-wrap" id="lotList"></main>
+    <!-- 6. Nasıl çalışır -->
+    <section class="slide">
+      <span class="tag">Nasıl çalışır</span>
+      <h2>Üç adımda süreç</h2>
+      <div class="split">
+        <div class="card seller"><div class="num">1</div><h3>İlan</h3><p>Satıcı aracını ve ekspertiz bilgisini yükler.</p></div>
+        <div class="card seller"><div class="num">2</div><h3>Teklif veya hemen al</h3><p>Alıcılar hemen al ya da ihale teklifi ile katılır.</p></div>
+        <div class="card seller"><div class="num">3</div><h3>Satış</h3><p>Kabul edilen teklifle satış tamamlanır, noter ve devir süreci sürer.</p></div>
+      </div>
+    </section>
 
-  <nav class="bottom-nav">
-    <button type="button" class="b-btn active" data-tab="sessions">🔨<span>Oturumlar</span></button>
-    <button type="button" class="b-btn" data-tab="favs">★<span>Favorilerim</span></button>
-    <button type="button" class="b-btn" id="openSellBottom">🚗<span>İlan Ver</span></button>
-    <button type="button" class="b-btn" data-tab="account">👤<span>Hesabım</span></button>
-  </nav>
+    <!-- 7. Güven -->
+    <section class="slide">
+      <span class="tag">Güven</span>
+      <h2>Herkes için aynı kurallar</h2>
+      <div class="cards">
+        <div class="card"><h3>EİDS doğrulaması</h3><p>Her ilan kimlik doğrulamasından geçer.</p></div>
+        <div class="card"><h3>Ekspertiz zorunluluğu</h3><p>Aracın durumu raporla birlikte yayınlanır.</p></div>
+        <div class="card"><h3>Kişisel veri koruması</h3><p>Bilgiler KVKK kapsamında aydınlatma ve açık rıza ile işlenir.</p></div>
+      </div>
+    </section>
 
-  <div class="modal-bg" id="sellModal">
-    <div class="modal-sheet">
-      <div class="modal-head"><span class="modal-title">EİDS İlan Girişi &amp; Hemen Al</span><button type="button" class="close-btn" id="closeSellBtn">✕</button></div>
-      <div class="m-grid"><input id="mTckn" maxlength="11" inputmode="numeric" placeholder="TCKN (11 hane)"><input id="mPlate" placeholder="Plaka (06ADA66)"></div>
-      <div class="m-grid"><input id="mTitle" placeholder="Araç (Örn: Hyundai Getz 1.4)"><input id="mCity" placeholder="Şehir (Ankara)"></div>
-      <div class="m-grid"><input id="mYear" type="number" placeholder="Yıl (2019)"><input id="mKm" type="number" placeholder="KM (110000)"></div>
-      <div class="m-grid"><select id="mType"><option value="owner">Bireysel satıcı</option><option value="corp">Firmaya kayıtlı</option></select><input id="mPrice" type="number" placeholder="Fiyat (TL)"></div>
-      <button type="button" class="btn btn-gold" id="calcAutoBtn">Akıllı Hemen Al Hesapla</button>
-      <div id="autoHint" class="msg" style="color:#FACC15;"></div>
-      <button type="button" class="btn btn-verify" id="mVerifyBtn">EİDS ile Doğrula (Kilit Aç)</button>
-      <div id="mVerifyMsg" class="msg">Doğrulama yapılmadan ilan eklenemez.</div>
-      <button type="button" class="btn btn-primary" id="addLotBtn" disabled>2.400 TL (KDV Dahil) Onayla &amp; Listeye Ekle</button>
-    </div>
+    <!-- 8. Kapanış -->
+    <section class="slide">
+      <span class="tag">Başlayalım</span>
+      <h1>Aracını bugün <span class="gold">ilana</span> koy.</h1>
+      <p class="lead">Hemen sat ya da ihale, seçimi sen yap. Sorularını sormak için bizimle iletişime geç.</p>
+      <a class="cta" href="#">Hemen ilan ver</a>
+    </section>
+
+  </div>
+
+  <div class="nav">
+    <button id="prevBtn" type="button">← Geri</button>
+    <span class="counter" id="counter"></span>
+    <button id="nextBtn" type="button">İleri →</button>
   </div>
 
   <script>
     (function () {
-      const lots = [
-        { id: 1, type: 'owner', badge: 'Bireysel satıcı', plate: '35 CAR 01', title: 'Honda City 1.5 i-VTEC Executive', year: 2024, km: '22.429 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'İzmir', end: '28 Aralık, 14:15', price: 1234000, img: 'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=70' },
-        { id: 2, type: 'owner', badge: 'Bireysel satıcı', plate: '34 CAR 02', title: 'TOGG T10X V2 RWD Uzun Menzil', year: 2024, km: '22.027 KM', fuel: 'Elektrik', gear: 'Otomatik', city: 'İstanbul', end: '28 Aralık, 14:15', price: 1919000, img: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=70' },
-        { id: 3, type: 'corp', badge: 'Firmaya kayıtlı', plate: '34 CAR 03', title: 'Volkswagen Passat 1.5 TSI ACT', year: 2021, km: '52.466 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'İstanbul', end: '28 Aralık, 14:16', price: 1664000, img: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=70' },
-        { id: 4, type: 'corp', badge: 'Firmaya kayıtlı', plate: '06 CAR 04', title: 'Cupra Formentor 1.5 eTSI Mhev', year: 2025, km: '25.600 KM', fuel: 'Benzin', gear: 'Otomatik', city: 'Ankara', end: '28 Aralık, 14:17', price: 2469000, img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=70' }
-      ];
-      let favs = new Set([1]), filter = 'all', sortAsc = false, query = '', verified = false;
-      const $ = id => document.getElementById(id);
-      let toastTimer = null;
-      const toast = m => { const t = $('toast'); t.textContent = m; t.style.display = 'block'; clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2000); };
+      /* ---------- Açılış animasyonu ---------- */
+      const splashLogo = document.getElementById('splashLogo');
+      const splashBackdrop = document.getElementById('splashBackdrop');
+      const topBrand = document.getElementById('topBrand');
 
-      function render() {
-        const q = query.trim().toLowerCase();
-        const rows = lots
-          .filter(l => (filter === 'all' || (filter === 'fav' ? favs.has(l.id) : l.type === filter)))
-          .filter(l => !q || `${l.title} ${l.city} ${l.plate}`.toLowerCase().includes(q))
-          .sort((a, b) => sortAsc ? a.price - b.price : b.price - a.price);
-
-        $('lotCountText').textContent = `${rows.length} araç • Sabah 10:00`;
-        $('lotList').innerHTML = rows.map((l, i) => `
-          <article class="lot-card" data-id="${l.id}">
-            <div class="thumb-box"><img src="${l.img}" alt="${l.title}" loading="lazy"><span class="badge ${l.type === 'corp' ? 'corp' : ''}">${l.badge}</span><span class="plate-tag">${l.plate}</span></div>
-            <div><h3 class="lot-title">${l.title}</h3><div class="specs"><span>• ${l.year}</span><span>• ${l.km}</span><span>• ${l.fuel}</span><span>• ${l.gear}</span></div><div class="loc-row"><span>📍 ${l.city}</span><span>${i + 1}. sırada ${favs.has(l.id) ? '★' : '☆'}</span></div></div>
-            <div class="lot-bottom"><div class="end-pill">Bitiş: <strong>${l.end}</strong></div><div class="price-val">${l.price.toLocaleString('tr-TR')} TL</div></div>
-          </article>
-        `).join('') || '<div style="padding:24px;text-align:center;color:#94A3B8;">Araç bulunamadı.</div>';
-
-        document.querySelectorAll('.lot-card').forEach(c => c.onclick = () => { const id = +c.dataset.id; favs.has(id) ? favs.delete(id) : favs.add(id); render(); });
-      }
-
-      function setLock(ok, text, color) {
-        verified = ok;
-        $('addLotBtn').disabled = !ok;
-        $('mVerifyBtn').classList.toggle('ok', ok);
-        $('mVerifyBtn').textContent = ok ? '✓ EİDS Doğrulandı (Kilit Açık)' : 'EİDS ile Doğrula (Kilit Aç)';
-        $('mVerifyMsg').style.color = color || '#94A3B8';
-        $('mVerifyMsg').textContent = text;
-      }
-
-      function openModal() { setLock(false, 'Doğrulama yapılmadan ilan eklenemez.'); $('sellModal').classList.add('open'); }
-      function closeModal() { $('sellModal').classList.remove('open'); }
-
-      $('openSellBottom').onclick = openModal;
-      $('closeSellBtn').onclick = closeModal;
-      $('sellModal').onclick = e => { if (e.target === $('sellModal')) closeModal(); };
-      $('searchToggle').onclick = () => { const s = $('searchBar'); s.style.display = s.style.display === 'none' ? 'block' : 'none'; };
-      $('qInput').oninput = e => { query = e.target.value; render(); };
-      $('sortBtn').onclick = () => { sortAsc = !sortAsc; render(); toast(sortAsc ? 'Fiyat: Artan' : 'Fiyat: Azalan'); };
-      document.querySelectorAll('.chip[data-filter]').forEach(b => b.onclick = () => { document.querySelectorAll('.chip[data-filter]').forEach(x => x.classList.remove('active')); b.classList.add('active'); filter = b.dataset.filter; render(); });
-      ['mTckn', 'mPlate'].forEach(id => $(id).oninput = () => { if (verified) setLock(false, 'Bilgi değişti, yeniden doğrula.'); });
-
-      $('calcAutoBtn').onclick = () => {
-        const y = +$('mYear').value || 2020, km = +$('mKm').value || 90000;
-        const sug = Math.max(350000, Math.round(((1350000 - (2026 - y) * 65000 - km * 1.4) * .9) / 1000) * 1000);
-        $('mPrice').value = sug;
-        $('autoHint').textContent = `Önerilen Hemen Al: ${sug.toLocaleString('tr-TR')} TL`;
-      };
-
-      $('mVerifyBtn').onclick = () => {
-        const tckn = $('mTckn').value.replace(/\D/g, ''), plate = $('mPlate').value.replace(/\s+/g, '').toUpperCase();
-        if (tckn.length !== 11 || plate.length < 5) return setLock(false, '11 haneli TCKN ve geçerli plaka gir.', '#F87171');
-        setLock(true, 'Onaylandı. Şimdi listeye ekleyebilirsin.', '#4ADE80');
-      };
-
-      $('addLotBtn').onclick = () => {
-        if (!verified) return;
-        const title = $('mTitle').value.trim();
-        if (!title) return setLock(true, 'Araç adını yaz.', '#F87171');
-        const type = $('mType').value;
-        lots.unshift({
-          id: Date.now(), type, badge: type === 'owner' ? 'Bireysel satıcı' : 'Firmaya kayıtlı',
-          plate: ($('mPlate').value || '06 CAR 99').replace(/\s+/g, '').toUpperCase(), title,
-          year: +$('mYear').value || 2022, km: `${(+$('mKm').value || 65000).toLocaleString('tr-TR')} KM`,
-          fuel: 'Benzin', gear: 'Otomatik', city: $('mCity').value.trim() || 'Ankara',
-          end: 'Yarın, 10:00', price: +$('mPrice').value || 950000,
-          img: 'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=70'
-        });
-        closeModal(); render(); toast('İlan eklendi');
-      };
-
-      document.querySelectorAll('.b-btn[data-tab]').forEach(b => b.onclick = () => {
-        document.querySelectorAll('.b-btn[data-tab]').forEach(x => x.classList.remove('active'));
-        b.classList.add('active');
-        if (b.dataset.tab === 'favs') { filter = 'fav'; render(); }
-        else if (b.dataset.tab === 'sessions') { filter = 'all'; render(); }
-        else toast('Carmezat • EİDS Yetkili Üye');
-      });
-
-      render();
-
-      // Açılış:
-      // 1) Harfler soldan sağa, alttan yukarı tek tek belirir
-      // 2) Kısa bekleme, sonra logo sabit hızla (0,9 sn) sol üst köşeye uçar
-      // 3) Perde uçuşun son kısmında (0,6 sn sonra) silikleşir; ana sayfa logo otururken belirir
-      // 4) Uçuş bitince üst bardaki yazı görünür olur ve ortadaki logo kalkar
-      const splashLogo = $('splashLogo');
-      const splashBackdrop = $('splashBackdrop');
-      const headerBrand = $('headerBrand');
+      // Harfler ~1,2 sn'de belirir, 1,8 sn'de logo sol üst köşeye uçmaya başlar
       setTimeout(() => {
-        if (!splashLogo || !headerBrand) return;
-
         const fromRect = splashLogo.getBoundingClientRect();
-        const toRect = headerBrand.getBoundingClientRect();
+        const toRect = topBrand.getBoundingClientRect();
         const scale = toRect.width / Math.max(fromRect.width, 1);
 
         splashLogo.style.left = fromRect.left + 'px';
@@ -263,15 +212,55 @@
         requestAnimationFrame(() => {
           splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
         });
-        // Perde, CSS'teki gecikmeyle uçuşun sonuna doğru kalkar
         splashBackdrop.classList.add('hide');
 
         setTimeout(() => {
-          headerBrand.classList.remove('pending');
+          topBrand.classList.remove('pending');
           splashLogo.remove();
           splashBackdrop.remove();
         }, 900);
       }, 1800);
+
+      /* ---------- Sunum gezintisi ---------- */
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const counter = document.getElementById('counter');
+      const progress = document.getElementById('progress');
+      let index = 0;
+
+      function show(i) {
+        if (i < 0 || i >= slides.length) return;
+        slides.forEach((s, n) => {
+          s.classList.remove('active', 'prev');
+          if (n < i) s.classList.add('prev');
+        });
+        slides[i].classList.add('active');
+        index = i;
+        counter.textContent = `${i + 1} / ${slides.length}`;
+        prevBtn.disabled = i === 0;
+        nextBtn.disabled = i === slides.length - 1;
+        progress.style.width = ((i + 1) / slides.length * 100) + '%';
+      }
+
+      prevBtn.onclick = () => show(index - 1);
+      nextBtn.onclick = () => show(index + 1);
+
+      document.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight' || e.key === ' ') show(index + 1);
+        if (e.key === 'ArrowLeft') show(index - 1);
+      });
+
+      let startX = null;
+      document.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+      document.addEventListener('touchend', e => {
+        if (startX === null) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 50) dx < 0 ? show(index + 1) : show(index - 1);
+        startX = null;
+      });
+
+      show(0);
     })();
   </script>
 </body>
