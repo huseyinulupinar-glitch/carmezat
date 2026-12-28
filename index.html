@@ -3,23 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
   <title>CARMEZAT — Araç İhale ve Hemen Sat</title>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root { --brand:#059669; --brand-dark:#065F46; --soft:#ECFDF5; --bg:#FFFFFF; --ink:#0F172A; --muted:#64748B; --line:#E2E8F0; --white:#FFFFFF; }
+    :root {
+      --bg:#059669; --deep:#065F46; --card:#047857; --line:rgba(255,255,255,.22);
+      --ink:#FFFFFF; --muted:#D1FAE5; --white:#FFFFFF; --green-ink:#065F46; --soft:#ECFDF5;
+    }
     * { box-sizing:border-box; margin:0; padding:0; min-width:0; }
     html,body { background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; padding-bottom:86px; max-width:100%; overflow-x:hidden; }
 
-    /* ===== Tokmak: harf yüksekliğiyle aynı boyut, yeşil ===== */
+    /* ===== Tokmak: harf yüksekliğiyle aynı boyut, beyaz ===== */
     .gavel-wrap { position:relative; display:inline-block; width:.72em; height:.72em; vertical-align:0; }
-    .gavel { width:100%; height:100%; color:var(--brand); overflow:visible; display:block; transform-origin:50% 100%; }
+    .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; transform-origin:50% 100%; }
     .gavel.strike { transform:rotate(80deg); transition:transform .3s cubic-bezier(.5,0,1,1); }
     .gavel.fly-back { transform:rotate(0deg); transition:transform .9s linear; }
 
     /* ===== Açılış perdesi & harf harf logo ===== */
     .splash-backdrop { position:fixed; inset:0; z-index:85; background:var(--bg); transition:opacity .3s linear .6s, visibility 0s linear .9s; }
     .splash-backdrop.hide { opacity:0; visibility:hidden; pointer-events:none; }
-    .splash-logo { position:fixed; left:50%; top:50%; z-index:95; transform:translate(-50%,-50%) scale(1); transform-origin:top left; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em; white-space:nowrap; pointer-events:none; color:var(--brand); }
+    .splash-logo { position:fixed; left:50%; top:50%; z-index:95; transform:translate(-50%,-50%) scale(1); transform-origin:top left; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em; white-space:nowrap; pointer-events:none; color:var(--white); }
     .splash-logo .ch { display:inline-block; opacity:0; animation:letterUp .4s ease-out forwards; animation-delay:calc(var(--i) * .12s); }
     @keyframes letterUp { from { opacity:0; transform:translateY(.8em); } to { opacity:1; transform:translateY(0); } }
     .splash-logo.fly { transition:transform .9s linear; }
@@ -28,109 +32,107 @@
     .app-header { position:sticky; top:0; z-index:20; background:var(--bg); padding:12px 14px; border-bottom:1px solid var(--line); }
     .header-row { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
     .header-left { display:flex; align-items:center; gap:8px; min-width:0; }
-    .header-brand { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.25rem; letter-spacing:.06em; white-space:nowrap; display:inline-flex; align-items:center; color:var(--brand); }
+    .header-brand { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.25rem; letter-spacing:.06em; white-space:nowrap; display:inline-flex; align-items:center; color:var(--white); }
     .header-brand.pending { visibility:hidden; }
-    .sub { flex:1; text-align:center; font-size:.95rem; font-weight:700; color:var(--ink); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .sub { flex:1; text-align:center; font-size:.95rem; font-weight:700; color:var(--white); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
     .header-actions { display:flex; align-items:center; gap:8px; }
-    .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid var(--brand); background:var(--bg); color:var(--brand); font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-size:1rem; flex:0 0 auto; }
+    .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid var(--white); background:transparent; color:var(--white); font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-size:1rem; flex:0 0 auto; }
     .back-btn { display:none; }
 
-    /* Dil geçişi: TR · EN */
     .lang { display:inline-flex; align-items:center; gap:4px; font-size:.82rem; font-weight:700; color:var(--muted); }
     .lang-btn { border:none; background:none; color:var(--muted); font-weight:700; font-size:.82rem; cursor:pointer; padding:4px 2px; }
-    .lang-btn.on { color:var(--brand); }
+    .lang-btn.on { color:var(--white); }
     .lang-sep { color:var(--line); }
 
-    /* Üç çizgi menü simgesi */
     .burger { flex-direction:column; gap:4px; }
-    .burger span { display:block; width:16px; height:2px; border-radius:2px; background:var(--brand); }
+    .burger span { display:block; width:16px; height:2px; border-radius:2px; background:var(--white); }
 
-    .fee-strip { background:var(--soft); border-bottom:1px solid var(--line); padding:8px 14px; font-size:.8rem; color:var(--brand-dark); }
+    .fee-strip { background:var(--deep); border-bottom:1px solid var(--line); padding:8px 14px; font-size:.8rem; color:var(--soft); }
     .toolbar-wrap { background:var(--bg); border-bottom:1px solid var(--line); padding:10px 14px; }
     .toolbar { max-width:780px; margin:0 auto; display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; }
     .toolbar::-webkit-scrollbar { display:none; }
-    .chip { flex:0 0 auto; border:1.5px solid var(--brand); background:var(--bg); color:var(--brand-dark); border-radius:999px; padding:7px 14px; font-size:.84rem; font-weight:600; cursor:pointer; white-space:nowrap; }
-    .chip.active { background:var(--brand); color:var(--white); }
+    .chip { flex:0 0 auto; border:1.5px solid var(--white); background:transparent; color:var(--white); border-radius:999px; padding:7px 14px; font-size:.84rem; font-weight:600; cursor:pointer; white-space:nowrap; }
+    .chip.active { background:var(--white); color:var(--green-ink); }
 
     /* ===== Ana sayfa ===== */
     .home { max-width:780px; margin:0 auto; display:flex; flex-direction:column; align-items:center; justify-content:flex-start; gap:28px; padding:34px 20px 24px; text-align:center; }
     .cycle { position:relative; width:100%; max-width:620px; height:220px; }
-    .ln { position:absolute; left:0; right:0; top:50%; margin:0; transform:translateY(-50%) translateY(12px); opacity:0; transition:opacity .6s ease, transform .6s ease; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.7rem,7vw,2.4rem); line-height:1.25; color:var(--ink); }
+    .ln { position:absolute; left:0; right:0; top:50%; margin:0; transform:translateY(-50%) translateY(12px); opacity:0; transition:opacity .6s ease, transform .6s ease; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(1.7rem,7vw,2.4rem); line-height:1.25; color:var(--white); }
     .ln.show { opacity:1; transform:translateY(-50%); }
-    .ln em { font-style:normal; color:var(--brand); }
+    .ln em { font-style:normal; color:var(--soft); text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:6px; }
     .home-cta { width:100%; max-width:340px; }
 
     /* ===== Kategori & marka satırları ===== */
     .list-wrap { max-width:780px; margin:0 auto; }
-    .row { width:100%; display:flex; align-items:center; gap:10px; background:var(--bg); border:none; border-bottom:1px solid var(--line); padding:14px 16px; color:var(--ink); font-size:.98rem; text-align:left; cursor:pointer; }
+    .row { width:100%; display:flex; align-items:center; gap:10px; background:var(--card); border:none; border-bottom:1px solid var(--line); padding:14px 16px; color:var(--white); font-size:.98rem; text-align:left; cursor:pointer; }
     .rname { flex:1; }
     .cnt { color:var(--muted); font-size:.88rem; }
-    .chev { color:var(--brand); font-size:1.2rem; }
-    .sec { padding:14px 16px 8px; font-size:.78rem; font-weight:700; letter-spacing:.06em; color:var(--muted); background:var(--soft); }
+    .chev { color:var(--white); font-size:1.2rem; }
+    .sec { padding:14px 16px 8px; font-size:.78rem; font-weight:700; letter-spacing:.06em; color:var(--muted); background:var(--deep); }
     .count { padding:10px 14px; font-size:.82rem; color:var(--muted); }
     .empty { padding:24px; text-align:center; color:var(--muted); }
 
     /* ===== İlan kartları ===== */
-    .lot-card { background:var(--bg); border-bottom:1px solid var(--line); padding:12px 14px; display:grid; grid-template-columns:120px 1fr; gap:12px; cursor:pointer; }
-    .thumb-box { position:relative; border-radius:6px; overflow:hidden; height:92px; background:var(--line); }
+    .lot-card { background:var(--card); border-bottom:1px solid var(--line); padding:12px 14px; display:grid; grid-template-columns:120px 1fr; gap:12px; cursor:pointer; }
+    .thumb-box { position:relative; border-radius:6px; overflow:hidden; height:92px; background:var(--deep); }
     .thumb-box img { width:100%; height:100%; object-fit:cover; display:block; }
-    .badge { position:absolute; top:6px; left:6px; font-size:.68rem; font-weight:700; padding:2px 6px; border-radius:4px; background:var(--brand); color:var(--white); }
-    .badge.corp { background:var(--white); color:var(--brand-dark); border:1px solid var(--brand); }
-    .plate-tag { position:absolute; bottom:5px; left:50%; transform:translateX(-50%); background:var(--brand-dark); color:var(--white); font-size:.64rem; font-weight:800; padding:1px 6px; border-radius:3px; white-space:nowrap; }
-    .lot-title { margin:0 0 4px; font-size:.95rem; font-weight:700; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .badge { position:absolute; top:6px; left:6px; font-size:.68rem; font-weight:700; padding:2px 6px; border-radius:4px; background:var(--white); color:var(--green-ink); }
+    .badge.corp { background:transparent; color:var(--white); border:1px solid var(--white); }
+    .plate-tag { position:absolute; bottom:5px; left:50%; transform:translateX(-50%); background:var(--deep); color:var(--white); font-size:.64rem; font-weight:800; padding:1px 6px; border-radius:3px; white-space:nowrap; }
+    .lot-title { margin:0 0 4px; font-size:.95rem; font-weight:700; color:var(--white); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
     .specs { font-size:.8rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:4px 10px; }
     .loc-row { margin-top:6px; display:flex; justify-content:space-between; font-size:.82rem; color:var(--muted); }
     .lot-bottom { grid-column:1/-1; display:flex; justify-content:space-between; align-items:center; gap:8px; }
-    .end-pill { background:var(--soft); color:var(--brand-dark); font-size:.8rem; padding:5px 9px; border-radius:6px; }
-    .price-val { color:var(--brand-dark); font-weight:800; font-size:1.03rem; }
+    .end-pill { background:var(--deep); color:var(--soft); font-size:.8rem; padding:5px 9px; border-radius:6px; }
+    .price-val { color:var(--white); font-weight:800; font-size:1.03rem; }
 
     /* ===== Alt menü ===== */
-    .bottom-nav { position:fixed; left:0; right:0; bottom:0; z-index:20; background:var(--bg); border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(4,1fr); padding:6px 0 10px; }
+    .bottom-nav { position:fixed; left:0; right:0; bottom:0; z-index:20; background:var(--deep); border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(4,1fr); padding:6px 0 10px; }
     .b-btn { border:none; background:none; color:var(--muted); font-size:.72rem; font-weight:600; display:flex; flex-direction:column; align-items:center; gap:3px; cursor:pointer; }
-    .b-btn.active { color:var(--brand); }
+    .b-btn.active { color:var(--white); }
 
-    /* ===== Hamburger menü paneli ===== */
+    /* ===== Hamburger menü ===== */
     .menu { position:fixed; inset:0; z-index:88; background:var(--bg); display:none; flex-direction:column; overflow-y:auto; }
     .menu.open { display:flex; }
-    .menu-top { display:flex; align-items:center; justify-content:space-between; padding:12px 14px; border-bottom:1px solid var(--line); background:var(--bg); }
+    .menu-top { display:flex; align-items:center; justify-content:space-between; padding:12px 14px; border-bottom:1px solid var(--line); }
     .menu-list { display:flex; flex-direction:column; padding:8px 0; }
-    .menu-item { display:flex; align-items:center; justify-content:space-between; width:100%; border:none; background:none; text-align:left; padding:18px 22px; font-size:1.02rem; font-weight:600; color:var(--ink); cursor:pointer; text-decoration:none; }
-    .menu-item .ic { color:var(--brand); font-size:1.1rem; }
-    .menu-cta { margin:12px 16px; border:none; background:var(--brand); color:var(--white); border-radius:14px; padding:16px 18px; font-weight:800; font-size:1rem; cursor:pointer; text-align:left; display:flex; justify-content:space-between; align-items:center; }
-    .menu-outline { margin:4px 16px 12px; border:1.5px solid var(--line); background:var(--bg); color:var(--ink); border-radius:14px; padding:16px 18px; font-weight:700; font-size:1rem; cursor:pointer; text-align:left; display:flex; justify-content:space-between; align-items:center; }
+    .menu-item { display:flex; align-items:center; justify-content:space-between; width:100%; border:none; background:none; text-align:left; padding:18px 22px; font-size:1.02rem; font-weight:600; color:var(--white); cursor:pointer; text-decoration:none; }
+    .menu-item .ic { color:var(--white); font-size:1.1rem; }
+    .menu-cta { margin:12px 16px; border:none; background:var(--white); color:var(--green-ink); border-radius:14px; padding:16px 18px; font-weight:800; font-size:1rem; cursor:pointer; text-align:left; display:flex; justify-content:space-between; align-items:center; }
+    .menu-outline { margin:4px 16px 12px; border:1.5px solid var(--white); background:transparent; color:var(--white); border-radius:14px; padding:16px 18px; font-weight:700; font-size:1rem; cursor:pointer; text-align:left; display:flex; justify-content:space-between; align-items:center; }
     .menu-sep { height:1px; background:var(--line); margin:8px 16px; }
-    .menu-foot { margin-top:auto; background:var(--soft); padding:22px 22px 30px; }
+    .menu-foot { margin-top:auto; background:var(--deep); padding:22px 22px 30px; }
     .menu-foot p { font-size:.85rem; color:var(--muted); margin-bottom:14px; }
     .menu-foot .links { display:grid; grid-template-columns:1fr 1fr; gap:12px 10px; }
-    .menu-foot button { border:none; background:none; text-align:left; font-size:.85rem; color:var(--brand-dark); cursor:pointer; padding:0; }
+    .menu-foot button { border:none; background:none; text-align:left; font-size:.85rem; color:var(--white); cursor:pointer; padding:0; }
 
     /* ===== Aydınlatıcı metin penceresi ===== */
-    .info { position:fixed; inset:0; z-index:92; background:rgba(15,23,42,.45); display:none; align-items:flex-end; justify-content:center; }
+    .info { position:fixed; inset:0; z-index:92; background:rgba(2,44,34,.6); display:none; align-items:flex-end; justify-content:center; }
     .info.open { display:flex; }
     .info-card { width:100%; max-width:640px; max-height:86vh; overflow-y:auto; background:var(--bg); border-radius:16px 16px 0 0; padding:16px 18px 28px; }
     .info-head { display:flex; justify-content:space-between; align-items:center; gap:10px; padding-bottom:10px; margin-bottom:12px; border-bottom:1px solid var(--line); }
-    .info-title { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.1rem; color:var(--brand-dark); }
-    .info-body p { font-size:.94rem; color:var(--ink); line-height:1.6; margin-bottom:12px; }
+    .info-title { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.1rem; color:var(--white); }
+    .info-body p { font-size:.94rem; color:var(--white); line-height:1.6; margin-bottom:12px; }
     .info-note { font-size:.82rem; color:var(--muted); border-top:1px solid var(--line); padding-top:12px; margin-top:8px; }
-    .close-btn { border:none; background:var(--soft); color:var(--brand-dark); width:32px; height:32px; border-radius:8px; cursor:pointer; font-weight:700; flex:0 0 auto; }
+    .close-btn { border:none; background:rgba(255,255,255,.16); color:var(--white); width:32px; height:32px; border-radius:8px; cursor:pointer; font-weight:700; flex:0 0 auto; }
 
     /* ===== Butonlar & formlar ===== */
-    input, select { width:100%; padding:11px; border-radius:10px; border:1px solid #CBD5E1; background:var(--bg); color:var(--ink); font-size:.95rem; }
-    input:focus, select:focus { outline:2px solid var(--brand); outline-offset:0; }
+    input, select { width:100%; padding:11px; border-radius:10px; border:1px solid #A7F3D0; background:var(--white); color:var(--green-ink); font-size:.95rem; }
+    input:focus, select:focus { outline:2px solid var(--white); outline-offset:0; }
     .btn { width:100%; border:none; border-radius:12px; padding:13px; font-weight:800; cursor:pointer; margin-bottom:8px; font-size:.95rem; }
-    .btn-brand { background:var(--brand); color:var(--white); }
-    .btn-line { background:var(--bg); color:var(--brand-dark); border:1.5px solid var(--brand); }
-    .btn-verify { background:var(--line); color:var(--ink); }
-    .btn-verify.ok { background:var(--brand); color:var(--white); }
+    .btn-brand { background:var(--white); color:var(--green-ink); }
+    .btn-line { background:transparent; color:var(--white); border:1.5px solid var(--white); }
+    .btn-verify { background:var(--deep); color:var(--white); }
+    .btn-verify.ok { background:var(--white); color:var(--green-ink); }
     .btn-brand:disabled { opacity:.45; cursor:not-allowed; }
     .msg { font-size:.82rem; color:var(--muted); margin-bottom:10px; min-height:1em; }
 
     /* ===== İlan verme penceresi ===== */
-    .modal-bg { position:fixed; inset:0; z-index:50; background:rgba(15,23,42,.45); display:none; align-items:flex-end; justify-content:center; }
+    .modal-bg { position:fixed; inset:0; z-index:50; background:rgba(2,44,34,.6); display:none; align-items:flex-end; justify-content:center; }
     .modal-bg.open { display:flex; }
-    .modal-sheet { width:100%; max-width:640px; max-height:90vh; overflow-y:auto; background:var(--bg); color:var(--ink); border-radius:16px 16px 0 0; padding:16px 16px 26px; }
+    .modal-sheet { width:100%; max-width:640px; max-height:90vh; overflow-y:auto; background:var(--bg); color:var(--white); border-radius:16px 16px 0 0; padding:16px 16px 26px; }
     .modal-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; padding-bottom:8px; border-bottom:1px solid var(--line); }
-    .modal-title { font-weight:800; color:var(--brand-dark); font-size:1rem; }
+    .modal-title { font-weight:800; color:var(--white); font-size:1rem; }
     .m-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; }
 
     /* ===== Araç kriterleri ekranı ===== */
@@ -138,22 +140,22 @@
     .wiz.open { display:flex; }
     .wiz-top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:12px 14px; border-bottom:1px solid var(--line); }
     .wiz-count { font-size:.85rem; color:var(--muted); font-weight:600; }
-    .wiz-prog { height:4px; background:var(--soft); }
-    .wiz-prog > i { display:block; height:100%; width:0; background:var(--brand); transition:width .3s ease; }
+    .wiz-prog { height:4px; background:var(--deep); }
+    .wiz-prog > i { display:block; height:100%; width:0; background:var(--white); transition:width .3s ease; }
     .wiz-body { flex:1; overflow-y:auto; padding:18px 16px; width:100%; max-width:560px; margin:0 auto; display:grid; gap:12px; align-content:start; }
-    .wiz-title { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.3rem; color:var(--ink); }
+    .wiz-title { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.3rem; color:var(--white); }
     .wiz-foot { padding:12px 16px 18px; border-top:1px solid var(--line); width:100%; max-width:560px; margin:0 auto; }
     .opts { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-    .opt { border:1.5px solid var(--brand); background:var(--bg); color:var(--brand-dark); border-radius:12px; padding:14px 10px; font-weight:700; cursor:pointer; font-size:.95rem; }
-    .opt.on { background:var(--brand); color:var(--white); }
+    .opt { border:1.5px solid var(--white); background:transparent; color:var(--white); border-radius:12px; padding:14px 10px; font-weight:700; cursor:pointer; font-size:.95rem; }
+    .opt.on { background:var(--white); color:var(--green-ink); }
     .fld { display:grid; gap:6px; font-size:.85rem; font-weight:700; color:var(--muted); }
     .sum { border:1px solid var(--line); border-radius:12px; overflow:hidden; }
     .sum-row { display:flex; justify-content:space-between; gap:12px; padding:12px 14px; border-bottom:1px solid var(--line); font-size:.92rem; }
     .sum-row span { color:var(--muted); }
-    .sum-row b { color:var(--ink); text-align:right; }
+    .sum-row b { color:var(--white); text-align:right; }
     .note { font-size:.88rem; color:var(--muted); line-height:1.5; }
 
-    .toast { position:fixed; top:72px; left:50%; transform:translateX(-50%); z-index:90; background:var(--brand); color:var(--white); padding:8px 14px; border-radius:8px; font-size:.84rem; font-weight:700; display:none; }
+    .toast { position:fixed; top:72px; left:50%; transform:translateX(-50%); z-index:90; background:var(--white); color:var(--green-ink); padding:8px 14px; border-radius:8px; font-size:.84rem; font-weight:700; display:none; }
   </style>
 </head>
 <body>
@@ -210,7 +212,7 @@
     <div id="searchBar" style="display:none; max-width:780px; margin:8px auto 0;"><input type="text" id="qInput" placeholder="Marka, model veya şehir ara..."></div>
   </header>
 
-  <div class="fee-strip" id="feeStrip"><div style="max-width:780px;margin:0 auto;">EİDS doğrulamalı • Sabit ilan bedeli: <strong>2.000 TL + KDV (2.400 TL)</strong></div></div>
+  <div class="fee-strip" id="feeStrip"><div style="max-width:780px;margin:0 auto;">EİDS doğrulamalı • Sabit ilan bedeli: <strong style="color:var(--white);">2.000 TL + KDV (2.400 TL)</strong></div></div>
 
   <div class="toolbar-wrap" id="toolbarWrap" style="display:none;"><div class="toolbar">
     <button type="button" class="chip active" data-type="all">Tümü</button>
@@ -231,7 +233,7 @@
   <!-- Hamburger menü -->
   <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menü">
     <div class="menu-top">
-      <span class="header-brand"><span style="color:var(--brand)">CAR</span><span style="color:var(--brand)">MEZAT</span></span>
+      <span class="header-brand"><span>CAR</span><span>MEZAT</span></span>
       <button type="button" class="close-btn" id="menuClose" aria-label="Kapat">✕</button>
     </div>
     <div class="menu-list">
@@ -291,7 +293,7 @@
       <div class="m-grid"><input id="mYear" type="number" placeholder="Yıl"><input id="mKm" type="number" placeholder="KM"></div>
       <div class="m-grid"><select id="mType"><option value="owner">Bireysel satıcı</option><option value="corp">Firmaya kayıtlı</option></select><input id="mPrice" type="number" placeholder="Hemen sat fiyatı (TL)"></div>
       <button type="button" class="btn btn-line" id="calcAutoBtn">Önerilen fiyatı hesapla</button>
-      <div id="autoHint" class="msg" style="color:var(--brand-dark);"></div>
+      <div id="autoHint" class="msg" style="color:var(--white);"></div>
       <button type="button" class="btn btn-verify" id="mVerifyBtn">EİDS ile Doğrula (Kilit Aç)</button>
       <div id="mVerifyMsg" class="msg">Doğrulama yapılmadan ilan eklenemez.</div>
       <button type="button" class="btn btn-brand" id="addLotBtn" disabled>İlanı yayına al</button>
@@ -302,6 +304,7 @@
     (function () {
       const $ = id => document.getElementById(id);
       let verified = false;
+      let splashDone = false;
 
       /* ---------- Hamburger menü & aydınlatıcı metinler ---------- */
       const INFO = {
@@ -348,7 +351,6 @@
         $('info').classList.add('open');
       }
       function closeInfo() { $('info').classList.remove('open'); }
-
       function openMenu() { $('menu').classList.add('open'); }
       function closeMenu() { $('menu').classList.remove('open'); }
 
@@ -476,7 +478,8 @@
             setTimeout(step, 700);
           }, 2600);
         };
-        step();
+        // İlk cümle, açılış tamamen bittikten ve yazı yerine oturduktan sonra başlar
+        setTimeout(step, 600);
       }
 
       function renderHome() {
@@ -490,7 +493,7 @@
             </div>
           </section>`;
         $('heroBtn').onclick = openWiz;
-        runCycle();
+        if (splashDone) runCycle();
       }
 
       /* ---------- Kategori & ilan listeleri ---------- */
@@ -520,7 +523,7 @@
           <article class="lot-card" data-id="${l.id}">
             <div class="thumb-box"><img src="${l.img}" alt="${l.title}" loading="lazy"><span class="badge ${l.type === 'corp' ? 'corp' : ''}">${l.type === 'owner' ? 'Bireysel satıcı' : 'Firmaya kayıtlı'}</span><span class="plate-tag">${l.plate}</span></div>
             <div><h3 class="lot-title">${l.title}</h3><div class="specs"><span>• ${l.year}</span><span>• ${l.km}</span><span>• ${l.fuel}</span><span>• ${l.gear}</span><span>• ${MODE_LABEL[l.mode] || 'İhale'}</span></div><div class="loc-row"><span>📍 ${l.city}</span><span>${favs.has(l.id) ? '★ Favori' : '☆'}</span></div></div>
-            <div class="lot-bottom"><div class="end-pill">Bitiş: <strong>${l.end}</strong></div><div class="price-val">${priceText(l)}</div></div>
+            <div class="lot-bottom"><div class="end-pill">Bitiş: <strong style="color:var(--white);">${l.end}</strong></div><div class="price-val">${priceText(l)}</div></div>
           </article>`).join('');
 
         $('list').innerHTML = `<div class="count">${rows.length} araç • Sabah 10:00</div>` + (cards || '<div class="empty">Araç bulunamadı.</div>');
@@ -679,14 +682,14 @@
 
       $('mVerifyBtn').onclick = () => {
         const tckn = $('mTckn').value.replace(/\D/g, ''), plate = $('mPlate').value.replace(/\s+/g, '').toUpperCase();
-        if (tckn.length !== 11 || plate.length < 5) return setLock(false, '11 haneli TCKN ve geçerli plaka gir.', '#DC2626');
-        setLock(true, 'Onaylandı. Şimdi ilanını yayına alabilirsin.', 'var(--brand-dark)');
+        if (tckn.length !== 11 || plate.length < 5) return setLock(false, '11 haneli TCKN ve geçerli plaka gir.', '#FCA5A5');
+        setLock(true, 'Onaylandı. Şimdi ilanını yayına alabilirsin.', 'var(--soft)');
       };
 
       $('addLotBtn').onclick = () => {
         if (!verified) return;
         const title = $('mTitle').value.trim();
-        if (!title) return setLock(true, 'Araç adını yaz.', '#DC2626');
+        if (!title) return setLock(true, 'Araç adını yaz.', '#FCA5A5');
         const p = pending || freshWiz();
         const path = p.brand ? `${p.cat}/${p.brand}` : p.cat;
         lots.unshift({
@@ -738,6 +741,9 @@
           headerBrand.classList.remove('pending');
           splashLogo.remove();
           splashBackdrop.remove();
+          splashDone = true;
+          // Açılış bitince, ana sayfada ilk cümle bir tık sonra başlasın
+          if (state.view === 'home' && !state.fav) runCycle();
         }, 900);
       }, 1600);
 
