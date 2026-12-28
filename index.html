@@ -95,9 +95,15 @@
   </style>
 </head>
 <body>
-  <!-- Tokmak simgesi: görseldeki kapak, oluklar, gövde ve taban ölçüleriyle, tek tanım -->
+  <!-- Tokmak simgesi: simetrik kafa, sap taban çizgisine kadar iner, tek tanım -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
+      <!-- Kafadaki halka oluklar: iki uçta da aynı aralıkta -->
+      <mask id="gavelHeadMask" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+        <rect x="0" y="0" width="48" height="48" fill="#fff"/>
+        <rect x="14.2" y="0" width="1.6" height="13" fill="#000"/>
+        <rect x="32.2" y="0" width="1.6" height="13" fill="#000"/>
+      </mask>
       <!-- Sap üzerindeki halkalı oluklar -->
       <mask id="gavelHandleMask" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
         <rect x="0" y="0" width="48" height="48" fill="#fff"/>
@@ -105,10 +111,14 @@
         <rect x="0" y="31" width="48" height="1.4" fill="#000"/>
       </mask>
       <symbol id="gavel" viewBox="0 0 48 48">
-        <!-- Kafa: dar kapak, iki oluk, geniş gövde ve hafif genişleyen taban -->
-        <path d="M2.5 2.5 H8 V3.5 H9.5 V0 H20 V1.5 H21.5 V0 H30 V1.5 H31.5 V0.5 H45.5 L46 2 V11 L45.5 12.5 H31.5 V11.5 H30 V13 H21.5 V11.5 H20 V13 H9.5 V9.5 H8 V10.5 H2.5 L2 9 V4 Z" fill="currentColor"/>
-        <!-- Sap: kafanın ortasından çıkar, harf gövdesiyle aynı kalınlıkta -->
-        <path d="M18.5 12 H29.5 V46 H18.5 Z" fill="currentColor" mask="url(#gavelHandleMask)"/>
+        <!-- Kafa: gövde ve iki yanında aynı yuvarlak uçlar -->
+        <g mask="url(#gavelHeadMask)" fill="currentColor">
+          <rect x="6" y="0" width="36" height="13" rx="3"/>
+          <rect x="2" y="2.5" width="6" height="8" rx="3.5"/>
+          <rect x="40" y="2.5" width="6" height="8" rx="3.5"/>
+        </g>
+        <!-- Sap: kafanın ortasından taban çizgisine kadar -->
+        <path d="M18.5 12 H29.5 V48 H18.5 Z" fill="currentColor" mask="url(#gavelHandleMask)"/>
       </symbol>
     </defs>
   </svg>
