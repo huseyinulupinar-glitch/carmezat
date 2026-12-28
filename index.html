@@ -11,9 +11,10 @@
     html,body { margin:0; max-width:100%; overflow-x:hidden; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; padding-bottom:86px; }
 
     /* Açılış Perdesi & Harf Harf Logo */
+    /* Perde, logonun uçuş süresiyle aynı süre ve hız eğrisinde kaybolur */
     .splash-backdrop {
       position:fixed; inset:0; z-index:85; background:#070C16;
-      transition:opacity .45s cubic-bezier(.22,1,.36,1), visibility .45s ease;
+      transition:opacity .9s linear, visibility .9s linear;
     }
     .splash-backdrop.hide { opacity:0; visibility:hidden; pointer-events:none; }
     .splash-logo {
@@ -236,23 +237,20 @@
       render();
 
       // Açılış:
-      // 1) Harfler soldan sağa, alttan yukarı tek tek belirir (~1,2 sn)
-      // 2) Kısa bekleme, sonra logo sabit hızla (0,9 sn) sol üst köşedeki markaya uçar
-      // 3) Uçuş bitince üst bardaki yazı tam o noktada görünür olur ve ortadaki logo kalkar
+      // 1) Harfler soldan sağa, alttan yukarı tek tek belirir
+      // 2) Kısa bekleme, sonra logo sabit hızla (0,9 sn) sol üst köşeye uçar
+      // 3) Perde, uçuşla aynı süre ve hızda kaybolur; ana sayfa birlikte açılır
+      // 4) Uçuş bitince üst bardaki yazı görünür olur ve ortadaki logo kalkar
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
       const headerBrand = $('headerBrand');
       setTimeout(() => {
         if (!splashLogo || !headerBrand) return;
 
-        // Logonun o anki görsel konumunu ve hedef konumu ölç
         const fromRect = splashLogo.getBoundingClientRect();
         const toRect = headerBrand.getBoundingClientRect();
-
-        // Ölçek genişliğe göre hesaplanır, böylece uçuş sonu hedefle birebir örtüşür
         const scale = toRect.width / Math.max(fromRect.width, 1);
 
-        // Ortalama transform'unu kaldırıp logoyu sol üst köşesinden sabitle
         splashLogo.style.left = fromRect.left + 'px';
         splashLogo.style.top = fromRect.top + 'px';
         splashLogo.style.transform = 'none';
@@ -261,13 +259,12 @@
         const dx = toRect.left - fromRect.left;
         const dy = toRect.top - fromRect.top;
 
+        // Logo uçuşu ve perdenin kaybolması aynı anda başlar
         splashLogo.classList.add('fly');
+        splashBackdrop.classList.add('hide');
         requestAnimationFrame(() => {
           splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
         });
-
-        // Perde uçuş başlayınca hafifçe çekilir
-        setTimeout(() => splashBackdrop.classList.add('hide'), 150);
 
         // Uçuş bitince üst bardaki yazı görünür olur, ortadaki logo kaldırılır
         setTimeout(() => {
