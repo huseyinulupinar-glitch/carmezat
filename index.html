@@ -24,25 +24,27 @@
       font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em;
       white-space:nowrap; pointer-events:none;
     }
-    /* Her harf ayrı ayrı, --i değerine göre gecikmeli olarak belirir */
+    /* Her harf soldan sağa sırayla, alttan yukarı doğru belirir */
     .splash-logo .ch {
       display:inline-block; opacity:0;
-      animation:letterIn .25s ease-out forwards;
-      animation-delay:calc(var(--i) * .13s);
+      animation:letterUp .4s ease-out forwards;
+      animation-delay:calc(var(--i) * .12s);
     }
-    @keyframes letterIn {
-      from { opacity:0; transform:translateY(8px); }
+    @keyframes letterUp {
+      from { opacity:0; transform:translateY(.8em); }
       to   { opacity:1; transform:translateY(0); }
     }
-    /* Uçuş: yavaş başlayan, yavaş biten, daha pürüzsüz bir hareket */
+    /* Uçuş: sabit hızla, yavaşlamadan sol üst köşeye */
     .splash-logo.fly {
-      transition:transform 1.2s cubic-bezier(.65,0,.35,1), opacity .4s ease .8s;
+      transition:transform .9s linear;
     }
 
     .app-header { position:sticky; top:0; z-index:20; background:var(--navy); padding:12px 14px; border-bottom:1px solid rgba(255,255,255,.14); }
     .header-row { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
     .header-left { display:flex; align-items:center; gap:8px; }
     .header-brand { font-family:'Montserrat',sans-serif; font-weight:800; font-size:.98rem; letter-spacing:.04em; white-space:nowrap; }
+    /* Uçuş bitene kadar üst bardaki yazı gizli kalır, böylece iki yazı üst üste görünmez */
+    .header-brand.pending { visibility:hidden; }
     .sub { font-size:.73rem; opacity:.9; text-align:right; }
     .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid rgba(255,255,255,.7); background:rgba(255,255,255,.08); color:#fff; font-weight:700; cursor:pointer; }
 
@@ -97,7 +99,7 @@
   <header class="app-header">
     <div class="header-row">
       <div class="header-left">
-        <span class="header-brand" id="headerBrand"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span></span>
+        <span class="header-brand pending" id="headerBrand"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span></span>
       </div>
       <div>
         <div class="sub" id="lotCountText">4 araç • Sabah 10:00</div>
@@ -233,40 +235,46 @@
 
       render();
 
-      // Açılış: harfler tek tek belirir (~1,1 sn) -> kısa bekleme -> sol üst köşedeki markaya yavaşça uçar (1,2 sn).
-      // Perde, uçuş başladıktan 500 ms sonra kalkar.
+      // Açılış:
+      // 1) Harfler soldan sağa, alttan yukarı tek tek belirir (~1,2 sn)
+      // 2) Kısa bekleme (1,8 sn'de uçuş başlar)
+      // 3) Logo sabit hızla (0,9 sn) sol üst köşedeki markaya uçar
+      // 4) Uçuş bitince üst bardaki yazı görünür olur ve ortadaki logo kaldırılır
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
       const headerBrand = $('headerBrand');
       setTimeout(() => {
         if (!splashLogo || !headerBrand) return;
 
-        // 1) Logonun o anki görsel konumunu ölç
+        // Logonun o anki görsel konumunu ve hedef konumu ölç
         const fromRect = splashLogo.getBoundingClientRect();
         const toRect = headerBrand.getBoundingClientRect();
         const scale = toRect.height / Math.max(fromRect.height, 1);
 
-        // 2) Logonun sol üst köşesini ölçülen noktaya sabitle, ortalama transform'unu kaldır
+        // Ortalama transform'unu kaldırıp logoyu sol üst köşesinden sabitle
         splashLogo.style.left = fromRect.left + 'px';
         splashLogo.style.top = fromRect.top + 'px';
         splashLogo.style.transform = 'none';
         void splashLogo.offsetWidth;
 
-        // 3) Sol üst köşeden header'daki markanın sol üst köşesine git
         const dx = toRect.left - fromRect.left;
         const dy = toRect.top - fromRect.top;
 
         splashLogo.classList.add('fly');
         requestAnimationFrame(() => {
           splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
-          splashLogo.style.opacity = '0';
         });
-        setTimeout(() => splashBackdrop.classList.add('hide'), 500);
+
+        // Perde uçuş başlayınca hafifçe çekilir
+        setTimeout(() => splashBackdrop.classList.add('hide'), 150);
+
+        // Uçuş bitince üst bardaki yazı görünür, ortadaki logo kaldırılır
         setTimeout(() => {
+          headerBrand.classList.remove('pending');
           splashLogo.remove();
           splashBackdrop.remove();
-        }, 1500);
-      }, 2100);
+        }, 900);
+      }, 1800);
     })();
   </script>
 </body>
