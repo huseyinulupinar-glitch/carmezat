@@ -14,12 +14,12 @@
     .gavel-wrap { position:relative; display:inline-block; width:.62em; height:.62em; vertical-align:-.02em; }
     .gavel { width:100%; height:100%; color:var(--white); overflow:visible; display:block; transform-origin:50% 100%; }
 
-    /* Vuruş: tokmak sağa doğru döner ve sehpanın üstüne iner. Geri dönmez. */
+    /* Vuruş: tokmak sağa savrulur ve sehpanın üstüne iner */
     .gavel.strike { transform:rotate(42deg); transition:transform .5s cubic-bezier(.5,0,1,1); }
-    /* Uçuş sırasında tokmak yumuşakça dik haline döner */
+    /* Dikleşme: logonun uçuşuyla aynı süre ve aynı hız eğrisi */
     .gavel.fly-back { transform:rotate(0deg); transition:transform .9s linear; }
 
-    /* Sehpa: tokmağın vuracağı küçük blok. Tokmağın sağ alt köşesi bloğun üst kenarına denk gelir. */
+    /* Sehpa: tokmağın vuracağı küçük blok */
     .sehpa-blok {
       position:absolute; left:.8em; bottom:0; width:.22em; height:.14em;
       background:var(--white); border-radius:.03em .03em 0 0;
@@ -236,14 +236,12 @@
 
       // 1,2 sn: harfler tamam, sehpa belirir
       // 1,4 sn: tokmak sağa savrulur
-      // 1,9 sn: tokmak sehpaya değer ve logo hemen sol üst köşeye uçmaya başlar
+      // 1,9 sn: tokmak sehpaya değer; logo uçmaya ve tokmak dikleşmeye aynı anda başlar
       setTimeout(() => splashBlock.classList.add('show'), 1200);
       setTimeout(() => splashGavel.classList.add('strike'), 1400);
 
       setTimeout(() => {
         splashBlock.classList.add('hide');
-        splashGavel.classList.remove('strike');
-        splashGavel.classList.add('fly-back');
 
         const fromRect = splashLogo.getBoundingClientRect();
         const toRect = topBrand.getBoundingClientRect();
@@ -256,6 +254,10 @@
 
         const dx = toRect.left - fromRect.left;
         const dy = toRect.top - fromRect.top;
+
+        // Dikleşme ve uçuş aynı anda başlar, ikisi de .9 sn linear
+        splashGavel.classList.remove('strike');
+        splashGavel.classList.add('fly-back');
 
         splashLogo.classList.add('fly');
         requestAnimationFrame(() => {
