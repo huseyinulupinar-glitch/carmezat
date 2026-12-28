@@ -10,7 +10,7 @@
     * { box-sizing:border-box; min-width:0; }
     html,body { margin:0; max-width:100%; overflow-x:hidden; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; padding-bottom:86px; }
 
-    /* Açılış Perdesi & FLIP Logo */
+    /* Açılış Perdesi & Harf Harf Logo */
     .splash-backdrop {
       position:fixed; inset:0; z-index:85; background:#070C16;
       transition:opacity .45s cubic-bezier(.22,1,.36,1), visibility .45s ease;
@@ -23,16 +23,18 @@
       font-family:'Montserrat',sans-serif; font-weight:800;
       font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em;
       white-space:nowrap; pointer-events:none;
-      clip-path:inset(0 100% 0 0);
-      animation:revealLogo 1s cubic-bezier(.22,1,.36,1) forwards;
     }
-    @keyframes revealLogo {
-      from { clip-path:inset(0 100% 0 0); opacity:.4; }
-      to { clip-path:inset(0 0 0 0); opacity:1; }
+    /* Her harf ayrı ayrı, --i değerine göre gecikmeli olarak belirir */
+    .splash-logo .ch {
+      display:inline-block; opacity:0;
+      animation:letterIn .25s ease-out forwards;
+      animation-delay:calc(var(--i) * .13s);
+    }
+    @keyframes letterIn {
+      from { opacity:0; transform:translateY(8px); }
+      to   { opacity:1; transform:translateY(0); }
     }
     .splash-logo.fly {
-      animation:none;
-      clip-path:inset(0 0 0 0);
       transition:transform .5s cubic-bezier(.22,1,.36,1), opacity .35s ease .35s;
     }
 
@@ -88,7 +90,7 @@
 </head>
 <body>
   <div class="splash-backdrop" id="splashBackdrop"></div>
-  <div class="splash-logo" id="splashLogo"><span style="color:var(--gold);">CAR</span><span style="color:#FF6B6B;">MEZAT</span></div>
+  <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--gold);">C</span><span class="ch" style="--i:1;color:var(--gold);">A</span><span class="ch" style="--i:2;color:var(--gold);">R</span><span class="ch" style="--i:3;color:#FF6B6B;">M</span><span class="ch" style="--i:4;color:#FF6B6B;">E</span><span class="ch" style="--i:5;color:#FF6B6B;">Z</span><span class="ch" style="--i:6;color:#FF6B6B;">A</span><span class="ch" style="--i:7;color:#FF6B6B;">T</span></div>
 
   <div class="toast" id="toast"></div>
   <header class="app-header">
@@ -230,7 +232,7 @@
 
       render();
 
-      // Açılış: logo ortada 1 sn'de yazılır -> kısa süre durur -> header'daki markanın sol üst köşesine uçar.
+      // Açılış: harfler tek tek soldan sağa belirir (~1,1 sn) -> kısa bekleme -> sol üst köşedeki markaya uçar.
       // Perde, uçuş başladıktan 300 ms sonra kalkar.
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
@@ -238,7 +240,7 @@
       setTimeout(() => {
         if (!splashLogo || !headerBrand) return;
 
-        // 1) Logonun o anki görsel konumunu ölç (ortalama transform'u dahil)
+        // 1) Logonun o anki görsel konumunu ölç
         const fromRect = splashLogo.getBoundingClientRect();
         const toRect = headerBrand.getBoundingClientRect();
         const scale = toRect.height / Math.max(fromRect.height, 1);
@@ -263,7 +265,7 @@
           splashLogo.remove();
           splashBackdrop.remove();
         }, 800);
-      }, 1800);
+      }, 2100);
     })();
   </script>
 </body>
