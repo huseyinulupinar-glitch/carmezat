@@ -203,15 +203,17 @@
     .pick input { padding-right:44px; }
     .pbtn { position:absolute; right:6px; top:50%; transform:translateY(-50%); width:32px; height:32px; border:none; border-radius:8px; background:var(--deep); color:var(--white); font-size:1rem; cursor:pointer; }
 
-    /* Kroki (ortalanmış, sade üstten görünüm) */
-    .kroki-wrap { display:flex; flex-direction:column; align-items:center; gap:10px; width:100%; padding:14px 12px; background:var(--white); border-radius:14px; border:1px solid #D1FAE5; }
-    .kroki { display:block; width:100%; max-width:240px; height:auto; margin:0 auto; }
+    /* Kurumsal açılım krokisi */
+    .kroki-card { width:100%; background:var(--white); color:#1F2937; border-radius:14px; padding:14px 12px 16px; border:1px solid #D1FAE5; display:grid; gap:10px; }
+    .kroki-top { display:flex; flex-direction:column; gap:8px; padding-bottom:8px; border-bottom:1px solid #E5E7EB; }
+    .kroki-stat { font-size:.86rem; font-weight:700; color:#374151; }
+    .kroki-legend { display:flex; flex-wrap:wrap; gap:10px 14px; font-size:.8rem; font-weight:600; color:#374151; }
+    .kroki-legend span { display:inline-flex; align-items:center; gap:6px; }
+    .kroki-legend i { width:13px; height:13px; border-radius:2px; display:inline-block; }
+    .kroki { display:block; width:100%; max-width:320px; height:auto; margin:2px auto 0; }
     .kp { cursor:pointer; transition:opacity .15s ease; }
-    .kp:hover { opacity:.88; }
-    .kroki-legend { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; font-size:.78rem; font-weight:600; color:var(--green-ink); }
-    .kroki-legend span { display:inline-flex; align-items:center; gap:5px; }
-    .kroki-legend i { display:inline-block; width:12px; height:12px; border-radius:3px; border:1px solid #065F46; }
-    .pop { background:rgba(255,255,255,.12); border:1px solid var(--line); border-radius:12px; padding:12px; display:grid; gap:10px; width:100%; }
+    .kp:hover { opacity:.86; }
+    .pop { background:rgba(255,255,255,.14); border:1px solid var(--line); border-radius:12px; padding:12px; display:grid; gap:10px; width:100%; }
 
     /* Konum seçici */
     .pk { position:fixed; inset:0; z-index:96; background:rgba(2,44,34,.6); display:none; align-items:flex-end; justify-content:center; }
@@ -412,10 +414,11 @@
           st_desc:'Konum ve açıklama', st_price:'Satış tercihi', st_sum:'Bilgileri kontrol et',
           f_model:'Model', ph_model:'Örn: City 1.5 Executive', f_year:'Model yılı', f_km:'Kilometre', ph_km:'Örn: 110000',
           f_fuel:'Yakıt', f_gear:'Vites',
-          kroki_hint:'Parçanın üstündeki + işaretine dokunup Boyalı, Değişen veya Hasarlı seç.',
-          orig_all:'Aracın tüm parçaları orijinaldir',
+          kroki_stat:'{n}/{total} parça için seçim yapıldı.',
+          kroki_hint:'Parçanın üstündeki + işaretine dokunup durumunu seç.',
+          orig_all:'Aracın tüm parçaları orijinaldir. Değişen ve boyalı parçası bulunmamaktadır.',
           pop_hint:'durumunu seç',
-          dmg_paint:'Boyalı', dmg_replace:'Değişen', dmg_damage:'Hasarlı', dmg_clear:'Temizle',
+          dmg_orig:'Orijinal', dmg_local:'Lokal Boyalı', dmg_paint:'Boyalı', dmg_replace:'Değişen', dmg_clear:'Temizle',
           kroki_count:'{n} parça işaretli',
           f_tramer:'Tramer kaydı', tr_amt:'Tramer tutarı (TL)', ph_tr:'Örn: 12500', save:'Kaydet', saved:'✓ Kaydedildi',
           f_expertise:'Ekspertiz raporu',
@@ -481,10 +484,11 @@
           st_desc:'Location & description', st_price:'Sale preference', st_sum:'Check the details',
           f_model:'Model', ph_model:'e.g. City 1.5 Executive', f_year:'Model year', f_km:'Mileage', ph_km:'e.g. 110000',
           f_fuel:'Fuel', f_gear:'Transmission',
-          kroki_hint:'Tap + on a panel to mark Painted, Replaced or Damaged.',
-          orig_all:'All parts of the vehicle are original',
+          kroki_stat:'{n}/{total} parts selected.',
+          kroki_hint:'Tap + on a panel to choose its condition.',
+          orig_all:'All parts of the vehicle are original. No replaced or painted parts.',
           pop_hint:'choose condition',
-          dmg_paint:'Painted', dmg_replace:'Replaced', dmg_damage:'Damaged', dmg_clear:'Clear',
+          dmg_orig:'Original', dmg_local:'Local Paint', dmg_paint:'Painted', dmg_replace:'Replaced', dmg_clear:'Clear',
           kroki_count:'{n} parts marked',
           f_tramer:'Insurance claim record', tr_amt:'Claim amount (TL)', ph_tr:'e.g. 12500', save:'Save', saved:'✓ Saved',
           f_expertise:'Inspection report',
@@ -541,26 +545,26 @@
       };
       const lbl = v => (LBL[v] ? LBL[v][LANG === 'en' ? 1 : 0] : v);
 
-      /* Sade üstten araç krokisi (220x380 viewBox, ortalanmış) */
+      /* Kurumsal 13 parçalı açılım krokisi (320x430 viewBox) */
       const PARTS = [
-        { id:'fbumper', tr:'Ön tampon', en:'Front bumper', d:'M66 36 Q110 12 154 36 L150 56 Q110 46 70 56 Z', cx:110, cy:36 },
-        { id:'hood', tr:'Kaput', en:'Hood', d:'M70 58 Q110 48 150 58 L146 122 L74 122 Z', cx:110, cy:90 },
-        { id:'roof', tr:'Tavan', en:'Roof', d:'M76 136 L144 136 L140 248 L80 248 Z', cx:110, cy:192 },
-        { id:'trunk', tr:'Bagaj kapağı', en:'Trunk lid', d:'M76 254 L144 254 L149 314 Q110 322 71 314 Z', cx:110, cy:286 },
-        { id:'rbumper', tr:'Arka tampon', en:'Rear bumper', d:'M71 318 Q110 326 149 318 L153 344 Q110 364 67 344 Z', cx:110, cy:340 },
-        { id:'lfend', tr:'Sol ön çamurluk', en:'Front left fender', d:'M50 64 L68 58 L72 122 L48 122 Z', cx:59, cy:93 },
-        { id:'lfdoor', tr:'Sol ön kapı', en:'Front left door', d:'M48 126 L74 126 L76 190 L48 190 Z', cx:61, cy:158 },
-        { id:'lrdoor', tr:'Sol arka kapı', en:'Rear left door', d:'M48 194 L76 194 L76 252 L50 252 Z', cx:62, cy:223 },
-        { id:'lrfend', tr:'Sol arka çamurluk', en:'Rear left fender', d:'M50 256 L74 256 L69 312 L53 308 Z', cx:61, cy:286 },
-        { id:'rfend', tr:'Sağ ön çamurluk', en:'Front right fender', d:'M152 58 L170 64 L172 122 L148 122 Z', cx:161, cy:93 },
-        { id:'rfdoor', tr:'Sağ ön kapı', en:'Front right door', d:'M146 126 L172 126 L172 190 L144 190 Z', cx:159, cy:158 },
-        { id:'rrdoor', tr:'Sağ arka kapı', en:'Rear right door', d:'M144 194 L172 194 L170 252 L144 252 Z', cx:158, cy:223 },
-        { id:'rrfend', tr:'Sağ arka çamurluk', en:'Rear right fender', d:'M146 256 L170 256 L167 308 L151 312 Z', cx:159, cy:286 }
+        { id:'fbumper', tr:'Ön tampon', en:'Front bumper', d:'M112 36 Q160 22 208 36 L202 68 Q160 56 118 68 Z', cx:160, cy:46 },
+        { id:'hood', tr:'Kaput', en:'Hood', d:'M120 74 Q160 63 200 74 L192 154 L128 154 Z', cx:160, cy:114 },
+        { id:'roof', tr:'Tavan', en:'Roof', d:'M126 164 L194 164 L190 278 L130 278 Z', cx:160, cy:221 },
+        { id:'trunk', tr:'Bagaj kapağı', en:'Trunk lid', d:'M128 286 L192 286 L199 346 Q160 356 121 346 Z', cx:160, cy:318 },
+        { id:'rbumper', tr:'Arka tampon', en:'Rear bumper', d:'M119 354 Q160 364 201 354 L207 386 Q160 404 113 386 Z', cx:160, cy:374 },
+        { id:'lfend', tr:'Sol ön çamurluk', en:'Front left fender', d:'M76 72 L114 76 L108 152 L56 144 Z', cx:84, cy:114 },
+        { id:'lfdoor', tr:'Sol ön kapı', en:'Front left door', d:'M54 156 L118 158 L118 222 L54 222 Z', cx:86, cy:190 },
+        { id:'lrdoor', tr:'Sol arka kapı', en:'Rear left door', d:'M54 226 L118 226 L118 284 L58 284 Z', cx:86, cy:255 },
+        { id:'lrfend', tr:'Sol arka çamurluk', en:'Rear left fender', d:'M58 292 L110 290 L115 344 L76 350 Z', cx:85, cy:320 },
+        { id:'rfend', tr:'Sağ ön çamurluk', en:'Front right fender', d:'M206 76 L244 72 L264 144 L212 152 Z', cx:236, cy:114 },
+        { id:'rfdoor', tr:'Sağ ön kapı', en:'Front right door', d:'M202 158 L266 156 L266 222 L202 222 Z', cx:234, cy:190 },
+        { id:'rrdoor', tr:'Sağ arka kapı', en:'Rear right door', d:'M202 226 L266 226 L262 284 L202 284 Z', cx:234, cy:255 },
+        { id:'rrfend', tr:'Sağ arka çamurluk', en:'Rear right fender', d:'M210 290 L262 292 L244 350 L205 344 Z', cx:235, cy:320 }
       ];
       const partName = id => { const p = PARTS.find(x => x.id === id); return p ? (LANG === 'en' ? p.en : p.tr) : id; };
-      const STATE_FILL = { paint:'#FDE68A', replace:'#BFDBFE', damage:'#FECACA' };
-      const STATE_LETTER = { paint:'B', replace:'D', damage:'H' };
-      const DMG_LABEL = { paint:'dmg_paint', replace:'dmg_replace', damage:'dmg_damage' };
+      const STATE_FILL = { local:'#F59E0B', paint:'#2563EB', replace:'#EF4444' };
+      const STATE_LETTER = { local:'L', paint:'B', replace:'D' };
+      const DMG_LABEL = { local:'dmg_local', paint:'dmg_paint', replace:'dmg_replace' };
 
       const END_EN = { '29 Aralık, 14:15':'Dec 29, 14:15', '29 Aralık, 14:16':'Dec 29, 14:16', '29 Aralık, 14:17':'Dec 29, 14:17', 'Yarın, 10:00':'Tomorrow, 10:00' };
       const endText = s => (LANG === 'en' ? (END_EN[s] || s) : s);
@@ -968,37 +972,50 @@
         return `<button type="button" class="chip-s${on ? ' on' : ''}" ${attrs}>${label}</button>`;
       }
 
-      /* Sade ortalanmış ekspertiz krokisi */
+      /* Kurumsal açılım ekspertiz krokisi */
       function krokiSvg() {
         const o = wiz.dmg.orig;
+        const selectedCount = o ? PARTS.length : Object.keys(wiz.dmg.parts).length;
+        const wheels = `
+          <circle cx="62" cy="112" r="22" fill="#E5E7EB"/>
+          <circle cx="258" cy="112" r="22" fill="#E5E7EB"/>
+          <circle cx="62" cy="316" r="22" fill="#E5E7EB"/>
+          <circle cx="258" cy="316" r="22" fill="#E5E7EB"/>
+          <rect x="132" y="138" width="56" height="16" rx="4" fill="#D1FAE5" stroke="#9CA3AF" stroke-width="1.2"/>
+          <rect x="132" y="274" width="56" height="16" rx="4" fill="#D1FAE5" stroke="#9CA3AF" stroke-width="1.2"/>`;
         const body = PARTS.map(p => {
           const st = wiz.dmg.parts[p.id];
-          const fill = st ? STATE_FILL[st] : '#ECFDF5';
-          const stroke = wiz.dmg.sel === p.id ? '#059669' : '#065F46';
+          const fill = o ? '#D1FAE5' : (st ? STATE_FILL[st] : '#F3F4F6');
+          const stroke = wiz.dmg.sel === p.id ? '#059669' : '#9CA3AF';
           const sw = wiz.dmg.sel === p.id ? 2.6 : 1.5;
           return `<path class="kp" data-pid="${p.id}" d="${p.d}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round"/>`;
         }).join('');
         const marks = PARTS.map(p => {
           const st = wiz.dmg.parts[p.id];
           if (o) {
-            return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="9.5" fill="#059669"/><path d="M${p.cx - 4} ${p.cy} l3 3 l5 -6" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+            return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="11" fill="#FFFFFF" stroke="#059669" stroke-width="2"/><path d="M${p.cx - 4.5} ${p.cy} l3 3.2 l5.5 -6.2" stroke="#059669" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
           }
           if (st) {
-            return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="10" fill="${STATE_FILL[st]}" stroke="#065F46" stroke-width="1.4"/><text x="${p.cx}" y="${p.cy + 3.6}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#065F46">${STATE_LETTER[st]}</text></g>`;
+            return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="11.5" fill="#FFFFFF" stroke="${STATE_FILL[st]}" stroke-width="2.4"/><text x="${p.cx}" y="${p.cy + 4}" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">${STATE_LETTER[st]}</text></g>`;
           }
-          return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="9.5" fill="#FFFFFF" stroke="#065F46" stroke-width="1.4"/><path d="M${p.cx - 4} ${p.cy} H${p.cx + 4} M${p.cx} ${p.cy - 4} V${p.cy + 4}" stroke="#065F46" stroke-width="2" stroke-linecap="round"/></g>`;
+          return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="11" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/><path d="M${p.cx - 4.5} ${p.cy} H${p.cx + 4.5} M${p.cx} ${p.cy - 4.5} V${p.cy + 4.5}" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/></g>`;
         }).join('');
         return `
-          <div class="kroki-wrap">
-            <svg class="kroki" viewBox="0 0 220 380" role="img" aria-label="${esc(t('st_damage'))}">
+          <div class="kroki-card">
+            <div class="kroki-top">
+              <div class="kroki-stat">${t('kroki_stat', { n: selectedCount, total: PARTS.length })}</div>
+              <div class="kroki-legend">
+                <span><i style="background:#E5E7EB"></i>${t('dmg_orig')}</span>
+                <span><i style="background:#F59E0B"></i>${t('dmg_local')}</span>
+                <span><i style="background:#2563EB"></i>${t('dmg_paint')}</span>
+                <span><i style="background:#EF4444"></i>${t('dmg_replace')}</span>
+              </div>
+            </div>
+            <svg class="kroki" viewBox="0 0 320 430" role="img" aria-label="${esc(t('st_damage'))}">
+              ${wheels}
               ${body}
               ${marks}
             </svg>
-            <div class="kroki-legend">
-              <span><i style="background:#FDE68A"></i>${t('dmg_paint')} (B)</span>
-              <span><i style="background:#BFDBFE"></i>${t('dmg_replace')} (D)</span>
-              <span><i style="background:#FECACA"></i>${t('dmg_damage')} (H)</span>
-            </div>
           </div>`;
       }
 
@@ -1006,7 +1023,7 @@
         if (wiz.dmg.orig || !wiz.dmg.sel) return '';
         const sel = wiz.dmg.sel;
         const cur = wiz.dmg.parts[sel];
-        const chips = ['paint','replace','damage'].map(k =>
+        const chips = ['local','paint','replace'].map(k =>
           chipS(cur === k, `data-dset="${k}"`, t(DMG_LABEL[k]))).join('');
         return `<div class="pop"><div class="fld">${esc(partName(sel))} • ${t('pop_hint')}</div>
           <div class="chips">${chips}${chipS(false, 'data-dset="clear"', t('dmg_clear'))}</div></div>`;
@@ -1071,7 +1088,7 @@
           }
           case 6: {
             const dmgCount = Object.keys(wiz.dmg.parts).length;
-            const dmgText = wiz.dmg.orig ? t('orig_all') : t('kroki_count', { n: dmgCount });
+            const dmgText = wiz.dmg.orig ? t('dmg_orig') : t('kroki_count', { n: dmgCount });
             const trText = wiz.tr.state === 'yes' ? (num(wiz.tr.amt || 0) + ' TL') : t('no');
             const exText = wiz.ex.state === 'yes' ? (wiz.ex.file || t('yes')) : t('no');
             const saleParts = [t('mode_' + wiz.mode)];
