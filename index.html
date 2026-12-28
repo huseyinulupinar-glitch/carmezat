@@ -95,54 +95,61 @@
   </style>
 </head>
 <body>
+  <!-- Tokmak simgesi: fotoğraftaki girinti, boğum, kuşak ve sap hatları (tek renk) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
-      <linearGradient id="woodBody" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="#3B1D12"/>
-        <stop offset="26%" stop-color="#6A3823"/>
-        <stop offset="52%" stop-color="#4B2516"/>
-        <stop offset="82%" stop-color="#2B140C"/>
-        <stop offset="100%" stop-color="#522A1A"/>
-      </linearGradient>
-      <linearGradient id="brassBand" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="#9A6B16"/>
-        <stop offset="28%" stop-color="#FDE68A"/>
-        <stop offset="55%" stop-color="#D9A128"/>
-        <stop offset="85%" stop-color="#8B5E12"/>
-        <stop offset="100%" stop-color="#E5B946"/>
-      </linearGradient>
+      <mask id="gavelCutouts" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="56">
+        <rect x="0" y="0" width="48" height="56" fill="#fff"/>
+        <!-- Kafa ortasındaki pirinç kuşak olukları -->
+        <rect x="16.2" y="6.8" width="1.2" height="12.4" fill="#000"/>
+        <rect x="30.6" y="6.8" width="1.2" height="12.4" fill="#000"/>
+        <!-- Başlık uçlarındaki tornalı girintiler -->
+        <rect x="8.8" y="8.2" width="1.1" height="9.6" fill="#000"/>
+        <rect x="38.1" y="8.2" width="1.1" height="9.6" fill="#000"/>
+        <!-- Yaka ve boyun olukları -->
+        <rect x="18.6" y="21.1" width="10.8" height="1.1" fill="#000"/>
+        <!-- Sap üzerindeki boğum/halka girintileri -->
+        <rect x="20.4" y="28.6" width="7.2" height="1.2" fill="#000"/>
+        <rect x="20.8" y="33.4" width="6.4" height="1.1" fill="#000"/>
+        <rect x="21.2" y="38.2" width="5.6" height="1" fill="#000"/>
+        <!-- Topuz boğum çizgisi -->
+        <path d="M19.8 46.2 C21.8 45.4 26.2 45.4 28.2 46.2" fill="none" stroke="#000" stroke-width="1.2"/>
+      </mask>
       <symbol id="gavel" viewBox="0 0 48 56">
-        <path d="M21.2 23.5 H26.8 L26.2 42.5 C27.8 43.2 28.8 44.7 28.8 46.6 C28.8 49.4 26.8 51.8 24 51.8 C21.2 51.8 19.2 49.4 19.2 46.6 C19.2 44.7 20.2 43.2 21.8 42.5 Z" fill="url(#woodBody)" stroke="#1B0C07" stroke-width="1.1"/>
-        <rect x="20.1" y="25.2" width="7.8" height="2.2" rx="1" fill="url(#woodBody)" stroke="#1B0C07" stroke-width=".9"/>
-        <rect x="20.6" y="29.4" width="6.8" height="1.8" rx=".9" fill="url(#brassBand)" stroke="#1B0C07" stroke-width=".7"/>
-        <rect x="20.8" y="34.2" width="6.4" height="1.6" rx=".8" fill="#2A130B" opacity=".75"/>
-        <path d="M19.5 46.2 C21.5 45.2 26.5 45.2 28.5 46.2" fill="none" stroke="#1B0C07" stroke-width="1"/>
-        <path d="M11 21.4 C11 19.4 13.8 18.6 16.5 18.2 L18.2 16.5 H29.8 L31.5 18.2 C34.2 18.6 37 19.4 37 21.4 C37 22.7 35.6 23.6 33.4 23.8 L29.2 24.1 H18.8 L14.6 23.8 C12.4 23.6 11 22.7 11 21.4 Z" fill="url(#woodBody)" stroke="#1B0C07" stroke-width="1.1"/>
-        <rect x="8.2" y="6.8" width="31.6" height="11.8" rx="2.4" fill="url(#woodBody)" stroke="#1B0C07" stroke-width="1.15"/>
-        <path d="M11 6.8 C11 4.9 13.6 4.1 16.4 3.7 L18.5 2.4 H29.5 L31.6 3.7 C34.4 4.1 37 4.9 37 6.8 Z" fill="url(#woodBody)" stroke="#1B0C07" stroke-width="1.1"/>
-        <rect x="5.4" y="6.1" width="3.6" height="13.2" rx="1.3" fill="url(#woodBody)" stroke="#1B0C07" stroke-width="1"/>
-        <rect x="39" y="6.1" width="3.6" height="13.2" rx="1.3" fill="url(#woodBody)" stroke="#1B0C07" stroke-width="1"/>
-        <rect x="15.8" y="6.5" width="16.4" height="12.4" rx="1.1" fill="url(#brassBand)" stroke="#3B230B" stroke-width=".95"/>
-        <line x1="15.8" y1="8.3" x2="32.2" y2="8.3" stroke="#FEF9C3" stroke-width=".7" opacity=".75"/>
-        <line x1="15.8" y1="17.1" x2="32.2" y2="17.1" stroke="#451A03" stroke-width=".85" opacity=".75"/>
-        <rect x="18.2" y="20.4" width="11.6" height="3.2" rx="1.1" fill="url(#brassBand)" stroke="#1B0C07" stroke-width=".85"/>
+        <g mask="url(#gavelCutouts)" fill="currentColor">
+          <!-- Sol & sağ tornalı başlık çıkıntıları -->
+          <path d="M4.2 7.2 C4.2 5.9 5.5 5.2 7.6 5.2 L9.4 5.2 L9.4 20.8 L7.6 20.8 C5.5 20.8 4.2 20.1 4.2 18.8 L4.2 16.4 L6.4 15.3 L6.4 10.7 L4.2 9.6 Z"/>
+          <path d="M43.8 7.2 C43.8 5.9 42.5 5.2 40.4 5.2 L38.6 5.2 L38.6 20.8 L40.4 20.8 C42.5 20.8 43.8 20.1 43.8 18.8 L43.8 16.4 L41.6 15.3 L41.6 10.7 L43.8 9.6 Z"/>
+          <!-- Kafa üst ve alt boğumlu gövdesi -->
+          <path d="M10.4 6.6 C11.8 4.4 14.2 3.4 17.4 3.2 L19.2 1.8 L28.8 1.8 L30.6 3.2 C33.8 3.4 36.2 4.4 37.6 6.6 L37.6 19.4 C36.2 21.6 33.8 22.6 30.6 22.8 L28.8 24.4 L19.2 24.4 L17.4 22.8 C14.2 22.6 11.8 21.6 10.4 19.4 Z"/>
+          <!-- Sap ve uç topuzu -->
+          <path d="M20.6 24.2 H27.4 L26.6 42.6 C28.5 43.4 29.6 45 29.6 47.2 C29.6 50.4 27.3 53 24 53 C20.7 53 18.4 50.4 18.4 47.2 C18.4 45 19.5 43.4 21.4 42.6 Z"/>
+          <!-- Sap üzerindeki boğum halkaları -->
+          <rect x="19.8" y="25.6" width="8.4" height="2" rx="1"/>
+          <rect x="20.2" y="30.6" width="7.6" height="1.8" rx=".9"/>
+        </g>
       </symbol>
     </defs>
   </svg>
 
+  <!-- Açılış perdesi ve harf harf logo -->
   <div class="splash-backdrop" id="splashBackdrop"></div>
   <div class="splash-logo" id="splashLogo"><span class="ch" style="--i:0;color:var(--accent);">C</span><span class="ch" style="--i:1;color:var(--accent);">A</span><span class="ch" style="--i:2;color:var(--accent);">R</span><span class="ch" style="--i:3;color:var(--white);">M</span><span class="ch" style="--i:4;color:var(--white);">E</span><span class="ch" style="--i:5;color:var(--white);">Z</span><span class="ch" style="--i:6;color:var(--white);">A</span><span class="ch" style="--i:7;color:var(--white);"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 48 56"><use href="#gavel"/></svg></span></span></div>
 
+  <!-- Sabit üst marka ve ilerleme çubuğu -->
   <div class="top-progress" id="progress"></div>
   <div class="top-brand pending" id="topBrand"><span class="accent">CAR</span><span style="color:var(--white);">MEZA</span><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 56"><use href="#gavel"/></svg></span></div>
 
   <div class="deck" id="deck">
+
+    <!-- 1. Kapak -->
     <section class="slide active">
       <span class="tag">Araç satışında yeni yöntem</span>
       <h1>Aracını, sana uygun şekilde <span class="accent">sat</span>.</h1>
       <p class="lead">Hemen sat seçeneğiyle hızlı çözüm ya da ihale yoluyla bir ay boyunca daha geniş bir alıcı kitlesi. Kararı sen verirsin.</p>
     </section>
 
+    <!-- 2. Sorun -->
     <section class="slide">
       <span class="tag">Sorun</span>
       <h2>Araç satışı neden uzuyor?</h2>
@@ -153,6 +160,7 @@
       </div>
     </section>
 
+    <!-- 3. Çözüm -->
     <section class="slide">
       <span class="tag">Çözüm</span>
       <h2>İki yol, tek platform</h2>
@@ -162,6 +170,7 @@
       </div>
     </section>
 
+    <!-- 4. Satıcı -->
     <section class="slide">
       <span class="tag">Satıcı için</span>
       <h2>Ücret netleşir, süreç sende</h2>
@@ -175,6 +184,7 @@
       </ul>
     </section>
 
+    <!-- 5. Alıcı -->
     <section class="slide">
       <span class="tag">Alıcı için</span>
       <h2>Şeffaf bilgi, net karar</h2>
@@ -185,6 +195,7 @@
       </div>
     </section>
 
+    <!-- 6. Nasıl çalışır -->
     <section class="slide">
       <span class="tag">Nasıl çalışır</span>
       <h2>Üç adımda süreç</h2>
@@ -195,6 +206,7 @@
       </div>
     </section>
 
+    <!-- 7. Güven -->
     <section class="slide">
       <span class="tag">Güven</span>
       <h2>Herkes için aynı kurallar</h2>
@@ -205,12 +217,14 @@
       </div>
     </section>
 
+    <!-- 8. Kapanış -->
     <section class="slide">
       <span class="tag">Başlayalım</span>
       <h1>Aracını bugün <span class="accent">ilana</span> koy.</h1>
       <p class="lead">Hemen sat ya da ihale, seçimi sen yap. Sorularını sormak için bizimle iletişime geç.</p>
       <a class="cta" href="#">Hemen ilan ver</a>
     </section>
+
   </div>
 
   <div class="nav">
@@ -221,11 +235,14 @@
 
   <script>
     (function () {
+      /* ---------- Açılış animasyonu ---------- */
       const splashLogo = document.getElementById('splashLogo');
       const splashBackdrop = document.getElementById('splashBackdrop');
       const splashGavel = document.getElementById('splashGavel');
       const topBrand = document.getElementById('topBrand');
 
+      // ~1,3 sn: tokmak yatay bir şekilde savrulur
+      // ~1,6 sn: tokmak vurur; logo sol üst köşeye uçmaya ve tokmak dikleşmeye aynı anda başlar
       setTimeout(() => splashGavel.classList.add('strike'), 1300);
 
       setTimeout(() => {
@@ -257,6 +274,7 @@
         }, 900);
       }, 1600);
 
+      /* ---------- Sunum gezintisi ---------- */
       const slides = Array.from(document.querySelectorAll('.slide'));
       const prevBtn = document.getElementById('prevBtn');
       const nextBtn = document.getElementById('nextBtn');
