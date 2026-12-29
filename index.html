@@ -395,6 +395,7 @@ body:has(.wiz.open){overflow:hidden}
 .showroom{min-height:0!important}.showroom .intro{padding-bottom:48px}.cm-presentation{background:#fff;color:#102c24;padding:36px 20px 42px;text-align:center}.cm-presentation h2{font-family:Montserrat,Inter,sans-serif;font-size:clamp(20px,3vw,30px);letter-spacing:-.035em;margin:0 0 24px}.cm-benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:930px;margin:auto}.cm-benefits article{border:1px solid #e0ebe5;border-radius:12px;padding:22px;text-align:left}.cm-benefits svg{color:#059669;width:24px;height:24px;margin-bottom:12px}.cm-benefits h3{font-size:17px;margin-bottom:7px}.cm-benefits p{font-size:14px;line-height:1.55;color:#52655e}.cm-process{max-width:930px;margin:30px auto 0;padding-top:26px;border-top:1px solid #e0ebe5}.cm-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.cm-steps strong,.cm-steps span{display:block}.cm-steps strong{font-size:26px;color:#059669;margin-bottom:6px}.cm-steps span{font-size:14px;font-weight:600}@media(max-width:600px){.cm-benefits{grid-template-columns:1fr;gap:10px}.cm-benefits article{padding:15px;display:grid;grid-template-columns:32px 1fr;column-gap:12px}.cm-benefits svg{grid-row:1/3;margin:2px 0}.cm-benefits h3,.cm-benefits p{grid-column:2}.cm-presentation{padding:28px 18px}.showroom .intro{padding-bottom:36px}}
 /* Continuous green brand palette */
 .cm-presentation{background:linear-gradient(180deg,#02593d 0%,#064d3b 46%,#04382e 100%);color:#f2fbf7}.cm-presentation h2{font-family:'Inter',sans-serif;font-weight:600;font-size:clamp(21px,3vw,30px);letter-spacing:-.025em;line-height:1.3}.cm-benefits article{background:#ffffff09;border-color:#a7e8ca29;box-shadow:none}.cm-benefits svg{color:#9ae6bf}.cm-benefits h3{color:#f1fbf6;font-weight:600}.cm-benefits p{color:#c0dfd1}.cm-process{border-top-color:#a7e8ca29}.cm-steps strong{color:#91e1b7}.cm-steps span{color:#e0f3e9}.showroom{background:radial-gradient(ellipse 85% 79% at 105% 106%,#13855e 0%,#09694e88 42%,transparent 76%),radial-gradient(ellipse 88% 84% at -15% 104%,#0b704e 0%,#06503d99 50%,transparent 85%),linear-gradient(158deg,#021e19 2%,#00382e 55%,#02593d 100%)}.showroom:before,.showroom:after{opacity:.55}
+.showroom .intro{padding-top:clamp(76px,12svh,170px)}.intro #cycle .messages{min-height:3.9em;align-items:center;text-align:center}@media(max-width:600px){.showroom .intro{padding-top:clamp(72px,11svh,110px)}}
 </style>
 </head>
 <body>
@@ -1754,13 +1755,13 @@ function listing(w){
     let animation=0;
     function show(i){n=i;const id=++animation;slides.forEach((s,j)=>{s.hidden=j!==i;dots[j].setAttribute('aria-pressed',j===i)});
       if(paused)return;
-      setTimeout(()=>{if(id!==animation||token!==cycleToken||!frame.isConnected)return;slides[i].hidden=true;setTimeout(()=>{if(id===animation&&token===cycleToken&&frame.isConnected)show((n+1)%slides.length)},1100)},4200);
+      setTimeout(()=>{if(id!==animation||token!==cycleToken||!frame.isConnected)return;slides[i].hidden=true;setTimeout(()=>{if(id===animation&&token===cycleToken&&frame.isConnected)show((n+1)%slides.length)},1100)},3700);
     }
     dots.forEach((b,i)=>b.onclick=()=>{paused=true;show(i)});
     show(0);
   }
   function renderHome(){
-    const copy=tr(['Şahıstan şahısa araç alım satımı','Açık artırmayla araç sahibi olun','Aracınızı ihaleye çıkarın','Teklif verin veya hemen satın alın'],['Person-to-person vehicle trading','Buy a vehicle at auction','List your vehicle for auction','Place a bid or buy now']);
+    const copy=tr(['Araç alım satımında yepyeni bir dönem!','CARMEZAT','Aracını ihale ile sat','Dilersen belirlediğin Hemen Sat fiyatıyla hemen sat','Hemen sat veya hemen al','Burada mezatlar herkese açık','İster mezat ile al, istersen sat'],['A new era in vehicle trading!','CARMEZAT','Sell your vehicle at auction','Sell instantly at your chosen price','Sell now or buy now','Auctions are open to everyone','Buy or sell at auction']);
     $('list').innerHTML=`
     <section class="showroom">
 
