@@ -13,6 +13,8 @@
     html,body { background:var(--bg); color:#111827; font-family:'Inter',sans-serif; max-width:100%; overflow-x:hidden; }
     body { padding-bottom:64px; }
 
+    #jsError { display:none; position:fixed; left:8px; right:8px; top:8px; z-index:200; background:#7F1D1D; color:#fff; padding:10px 12px; border-radius:8px; font-size:.8rem; white-space:pre-wrap; word-break:break-word; }
+
     .brand-word { display:inline-flex; align-items:center; font-family:'Montserrat',sans-serif; font-weight:800; letter-spacing:.06em; white-space:nowrap; line-height:1; }
     .seg-car, .seg-mezat { display:inline-flex; align-items:center; padding:.08em .15em; }
     .seg-car { border-radius:4px 0 0 4px; }
@@ -251,6 +253,8 @@
   </style>
 </head>
 <body>
+  <div id="jsError"></div>
+
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <mask id="gavelHeadMask" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
@@ -447,7 +451,13 @@
       <button type="button" class="btn btn-brand" id="addLotBtn" disabled data-i18n="m_publish">İlanı yayına al</button>
     </div>
   </div>
-    <script>
+
+  <script>
+  window.addEventListener('error', function (e) {
+    var box = document.getElementById('jsError');
+    if (box) { box.style.display = 'block'; box.textContent = 'Betik hatası: ' + (e.message || e.error) + ' (satır ' + (e.lineno || '?') + ')'; }
+  });
+
   (function () {
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
@@ -495,7 +505,7 @@
       menu_kvkk:'KVKK Aydınlatma', menu_privacy:'Gizlilik', menu_terms:'Kullanım Koşulları', menu_service:'Hizmet Koşulları', menu_cookies:'Çerez Politikası',
       info_note:'Bu metinler taslaktır. Yayına almadan önce hukuki danışmanınızca onaylanmalıdır.',
       cat_title:'Araç kategorisi', current:'Güncel', f_brand:'Marka', f_model:'Model', f_fuel:'Yakıt', f_body:'Kasa tipi',
-      f_trans:'Vites / Şanzıman', f_pack:'Paket / Donanım', f_year:'Model yılı',
+      f_trans:'Vites / Şanzıman', f_pack:'Paket / Donanım', f_year:'Model yılı', f_seller:'Satıcı tipi',
       wiz_count:'Adım {n} / {total}', wiz_next:'Devam', wiz_publish:'İlan bilgilerine geç', select:'Seç', yes:'Var', no:'Yok',
       st_form:'Temel bilgiler', st_damage:'Ekspertiz krokisi', st_photos:'Fotoğraflar', st_loc:'Konum', st_price:'Satış tercihi', st_sum:'Bilgileri kontrol et',
       ff_title:'İlan Başlığı', ff_desc:'Açıklama', ff_price:'Fiyat (TL)', ff_price_note:'İlan ücreti aracınız için belirlediğiniz satış fiyatına göre değişkenlik gösterebilir.',
@@ -504,6 +514,7 @@
       ff_gear:'Vites', ff_body:'Kasa Tipi', ff_drive:'Çekiş', ph_vehicle:'Örn: 2022 BMW 320i', ph_desc:'Aracın durumu, bakım geçmişi, ek bilgiler...',
       kroki_stat:'{n}/{total} parça için seçim yapıldı.', orig_all:'Aracın tüm parçaları orijinaldir',
       st_orig:'Orijinal', st_local:'Lokal Boyalı', st_paint:'Boyalı', st_replace:'Değişen', pm_detail:'Detay', pm_cancel:'Vazgeç', pm_save:'Kaydet',
+      seller_owner:'Bireysel satıcı', seller_corp:'Firmaya kayıtlı',
       f_tramer:'Tramer kaydı', tr_amt:'Tramer tutarı (TL)', ph_tr:'Örn: 12500', save:'Kaydet', saved:'✓ Kaydedildi',
       f_expertise:'Ekspertiz raporu', ex_upload:'Ekspertiz raporunu yükle (PDF ve tüm formatlar)', ex_none:'Henüz dosya seçilmedi.',
       upload_btn:'Fotoğraf yükle', photo_hint:'En az 5, en fazla 30 fotoğraf. İlk fotoğraf kapak olur.', cover:'Kapak', remove:'Kaldır',
@@ -513,7 +524,7 @@
       dur_1m:'1 ay', dur_15d:'15 gün', dur_free:'İlk üyeliklere ücretsiz', price_1m:'3.000 TL + KDV', price_15d:'2.000 TL + KDV', price_free:'Ücretsiz (kontenjan dahilinde)',
       hemen_text:'Aracınızı bu fiyattan hemen satışa koyuyorsunuz. Sistem bir sonraki iş gününü hesaplayarak aracınızı {d} günü saat 10:00’da “Hemen al” ihalesine çıkaracaktır. Bu fiyattan ilk teklif veren alıcıya araç satılacaktır. Fiyatı ve bilgileri yayına almadan önce bir kez daha kontrol edin; yayın başladıktan sonra değişiklik yapılamaz.',
       sum_cat:'Kategori', sum_vehicle:'Araç', sum_year:'Yıl / km', sum_fuel:'Yakıt / vites', sum_damage:'Hasar', sum_tramer:'Tramer', sum_ex:'Ekspertiz',
-      sum_photos:'Fotoğraf sayısı', sum_loc:'Konum', sum_sale:'Satış', sum_ends:'Bitiş', sum_note:'Bir sonraki adımda EİDS ile doğrulayıp ilanını yayına alacaksın.',
+      sum_photos:'Fotoğraf sayısı', sum_loc:'Konum', sum_sale:'Satış', sum_ends:'Bitiş', sum_seller:'Satıcı tipi', sum_note:'Bir sonraki adımda EİDS ile doğrulayıp ilanını yayına alacaksın.',
       err_form:'Zorunlu alanların hepsini doldurun.', err_kroki:'Krokide parça işaretleyin ya da tüm parçaların orijinal olduğunu onaylayın.',
       err_tr:'Tramer durumunu seç ve tutarı kaydet.', err_ex:'Ekspertiz durumunu seç ve raporu kaydet.', err_photos:'En az 5 fotoğraf ekle.',
       err_city:'İl bilgisini seç veya yaz.', err_duration:'Bir ihale süresi seç.', err_quick:'Hemen sat fiyatını gir ya da önerilen fiyatı hesapla.',
@@ -556,7 +567,7 @@
       menu_kvkk:'KVKK Notice', menu_privacy:'Privacy', menu_terms:'Terms of Use', menu_service:'Service Terms', menu_cookies:'Cookie Policy',
       info_note:'These texts are drafts and must be approved by legal counsel before publication.',
       cat_title:'Vehicle category', current:'Current', f_brand:'Brand', f_model:'Model', f_fuel:'Fuel', f_body:'Body type',
-      f_trans:'Transmission', f_pack:'Package / trim', f_year:'Model year',
+      f_trans:'Transmission', f_pack:'Package / trim', f_year:'Model year', f_seller:'Seller type',
       wiz_count:'Step {n} / {total}', wiz_next:'Continue', wiz_publish:'Go to listing details', select:'Select', yes:'Yes', no:'No',
       st_form:'Basic information', st_damage:'Body diagram', st_photos:'Photos', st_loc:'Location', st_price:'Sale preference', st_sum:'Check the details',
       ff_title:'Listing title', ff_desc:'Description', ff_price:'Price (TL)', ff_price_note:'The listing fee may vary based on your sale price.',
@@ -565,6 +576,7 @@
       ff_gear:'Transmission', ff_body:'Body type', ff_drive:'Drivetrain', ph_vehicle:'e.g. 2022 BMW 320i', ph_desc:'Condition, service history, extra notes...',
       kroki_stat:'{n}/{total} parts selected.', orig_all:'All parts of the vehicle are original',
       st_orig:'Original', st_local:'Local paint', st_paint:'Painted', st_replace:'Replaced', pm_detail:'Detail', pm_cancel:'Cancel', pm_save:'Save',
+      seller_owner:'Private seller', seller_corp:'Business seller',
       f_tramer:'Insurance claim record', tr_amt:'Claim amount (TL)', ph_tr:'e.g. 12500', save:'Save', saved:'✓ Saved',
       f_expertise:'Inspection report', ex_upload:'Upload the inspection report (PDF and all formats)', ex_none:'No file selected yet.',
       upload_btn:'Upload photos', photo_hint:'At least 5, at most 30 photos. The first photo becomes the cover.', cover:'Cover', remove:'Remove',
@@ -574,7 +586,7 @@
       dur_1m:'1 month', dur_15d:'15 days', dur_free:'Free for early members', price_1m:'3,000 TL + VAT', price_15d:'2,000 TL + VAT', price_free:'Free (within the quota)',
       hemen_text:'You are putting your vehicle up for an immediate sale at this price. The system will calculate the next business day and list your vehicle in a “Buy now” auction at 10:00 on {d}. The vehicle will be sold to the first buyer who accepts this price. Please review the price and details before publishing; they cannot be changed once the listing is live.',
       sum_cat:'Category', sum_vehicle:'Vehicle', sum_year:'Year / km', sum_fuel:'Fuel / transmission', sum_damage:'Damage', sum_tramer:'Claims',
-      sum_ex:'Inspection report', sum_photos:'Photo count', sum_loc:'Location', sum_sale:'Sale', sum_ends:'Ends', sum_note:'In the next step you will verify with EİDS and publish your listing.',
+      sum_ex:'Inspection report', sum_photos:'Photo count', sum_loc:'Location', sum_sale:'Sale', sum_ends:'Ends', sum_seller:'Seller type', sum_note:'In the next step you will verify with EİDS and publish your listing.',
       err_form:'Fill in all required fields.', err_kroki:'Mark a part on the diagram or confirm that all parts are original.',
       err_tr:'Choose the claim status and save the amount.', err_ex:'Choose the inspection status and save the report.', err_photos:'Add at least 5 photos.',
       err_city:'Choose or type a province.', err_duration:'Choose an auction duration.', err_quick:'Enter a buy-now price or calculate the suggested price.',
@@ -608,6 +620,7 @@
     'Diğer':['Diğer','Other'], 'Çizik':['Çizik','Scratch'], 'Göçük':['Göçük','Dent'], 'Boya':['Boya','Paint'], 'Değişim':['Değişim','Replacement']
   };
   const lbl = v => (LBL[v] ? LBL[v][LANG === 'en' ? 1 : 0] : v);
+  const sellerLbl = v => t(v === 'corp' ? 'seller_corp' : 'seller_owner');
 
   const CAT_EN = {
     'Otomobil':'Cars','Arazi, SUV & Pickup':'SUV & Pickup','Elektrikli Araçlar':'Electric Vehicles','Motosiklet':'Motorcycles',
@@ -675,7 +688,7 @@
   function freshWiz() {
     return {
       catPath:[], vehicle:false, year:'', brand:'', model:'', fuel:'', body:'', trans:'', pack:'', variant:null,
-      f:{ title:'', desc:'', price:'', status:'', km:'', color:'', service:'', heavy:'', trade:'', plateType:'', plate:'', model:'', gear:'', body:'', drive:'' },
+      f:{ title:'', desc:'', price:'', status:'', km:'', color:'', service:'', heavy:'', trade:'', plateType:'', plate:'', model:'', gear:'', body:'', drive:'', seller:'owner' },
       dmg:{ orig:false, parts:{} },
       tr:{ state:'', amt:'', saved:false }, ex:{ state:'', file:'', saved:false },
       photos:[], city:'', district:'', mode:'ihale', quick:'', duration:''
@@ -766,7 +779,8 @@
     d.setHours(10, 0, 0, 0);
     return d;
   }
-      /* ================= Sihirbaz: paneller ================= */
+
+  /* ================= Sihirbaz: paneller ================= */
   function yearItems() { return YEARS.map(y => ({ label:String(y), value:String(y), sub: y === CUR_YEAR ? t('current') : '' })); }
 
   function pickPane(step) {
@@ -839,7 +853,12 @@
     const marks = PARTS.map(p => {
       if (origAll) return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="11" fill="#fff" stroke="#059669" stroke-width="2"/><path d="M${p.cx - 4.5} ${p.cy} l3 3.2 l5.5 -6.2" stroke="#059669" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
       const s = wiz.dmg.parts[p.id];
-      if (s) return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="11.5" fill="#fff" stroke="${STATE_FILL[s.state]}" stroke-width="2.4"/><text x="${p.cx}" y="${p.cy + 4}" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">${STATE_LETTER[s.state]}</text></g>`;
+      if (s) {
+        const detail = s.detail && s.state !== 'orig'
+          ? `<text x="${p.cx}" y="${p.cy + 24}" text-anchor="middle" font-size="9" font-weight="700" fill="#111827">${esc(lbl(s.detail))}</text>`
+          : '';
+        return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="11.5" fill="#fff" stroke="${STATE_FILL[s.state]}" stroke-width="2.4"/><text x="${p.cx}" y="${p.cy + 4}" text-anchor="middle" font-size="11" font-weight="800" fill="#111827">${STATE_LETTER[s.state]}</text>${detail}</g>`;
+      }
       return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="11" fill="#fff" stroke="#2563EB" stroke-width="1.8"/><path d="M${p.cx - 4.5} ${p.cy} H${p.cx + 4.5} M${p.cx} ${p.cy - 4.5} V${p.cy + 4.5}" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/></g>`;
     }).join('');
     return `
@@ -865,6 +884,10 @@
       : `<label class="fld">${label}<select data-f="${key}">${selOpts(opts, wiz.f[key])}</select></label>`;
     const inputField = (key, label, type, extra = '') => `<label class="fld">${label}<input type="${type}" data-f="${key}" value="${esc(wiz.f[key])}" ${extra}></label>`;
     const selectField = (key, label, opts) => `<label class="fld">${label}<select data-f="${key}">${selOpts(opts, wiz.f[key])}</select></label>`;
+    const sellerField = `<label class="fld">${t('f_seller')}<select data-f="seller">
+      <option value="owner" ${wiz.f.seller !== 'corp' ? 'selected' : ''}>${t('seller_owner')}</option>
+      <option value="corp" ${wiz.f.seller === 'corp' ? 'selected' : ''}>${t('seller_corp')}</option>
+    </select></label>`;
     return `
       <div class="sum">
         <div class="sum-row"><span>${t('sum_vehicle')}</span><b>${esc(vehicleTitle())}</b></div>
@@ -874,6 +897,7 @@
       ${pickOrSelect('gear', t('ff_gear'), wiz.trans, TRANS_ORDER)}
       ${pickOrSelect('body', t('ff_body'), wiz.body, BODY_ORDER)}
       ${pickOrSelect('drive', t('ff_drive'), v && v.drive, DRIVES)}
+      ${sellerField}
       ${inputField('title', t('ff_title'), 'text', `placeholder="${esc(t('ph_vehicle'))}"`)}
       <label class="fld">${t('ff_desc')}<textarea data-f="desc" maxlength="500" rows="4" placeholder="${esc(t('ph_desc'))}">${esc(wiz.f.desc)}</textarea></label>
       <label class="fld">${t('ff_price')}<input type="number" inputmode="numeric" data-f="price" value="${esc(wiz.f.price)}"><span class="opts-note">${t('ff_price_note')}</span></label>
@@ -949,6 +973,7 @@
       [t('sum_vehicle'), vehicleTitle()],
       [t('sum_year'), `${wiz.year} • ${num(wiz.f.km || 0)} km`],
       [t('sum_fuel'), `${lbl(wiz.fuel)} • ${lbl(effGear() || '')}`],
+      [t('sum_seller'), sellerLbl(wiz.f.seller)],
       [t('sum_damage'), dmgText],
       [t('sum_tramer'), wiz.tr.state === 'yes' ? num(wiz.tr.amt || 0) + ' TL' : t('no')],
       [t('sum_ex'), wiz.ex.state === 'yes' ? (wiz.ex.file || t('yes')) : t('no')],
@@ -1045,7 +1070,6 @@
     wiz.f[k] = v;
   }
   const sb = $('stepBody');
-      const sb = $('stepBody');
   sb.addEventListener('input', e => {
     const k = e.target.dataset.f;
     if (!k) return;
@@ -1059,11 +1083,13 @@
         if (wiz.photos.length >= 30) break;
         wiz.photos.push(URL.createObjectURL(file));
       }
+      e.target.value = '';
       renderWiz(false); return;
     }
     if (e.target.id === 'expFile') {
       const file = e.target.files && e.target.files[0];
       wiz.ex.file = file ? file.name : ''; wiz.ex.saved = false;
+      e.target.value = '';
       renderWiz(false); return;
     }
     if (e.target.id === 'origChk') {
@@ -1218,7 +1244,7 @@
       $('mYear').value = wiz.year;
       $('mKm').value = wiz.f.km;
       $('mCity').value = wiz.city;
-      $('mType').value = 'owner';
+      $('mType').value = wiz.f.seller === 'corp' ? 'corp' : 'owner';
       $('mPrice').value = wiz.mode !== 'ihale' ? wiz.quick : wiz.f.price;
       return;
     }
