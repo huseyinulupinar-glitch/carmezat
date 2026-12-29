@@ -381,6 +381,7 @@ body:has(.wiz.open){overflow:hidden}
 .sampleCar{display:grid;place-items:center;height:100%;color:#a2f5cd;background:#033e32;letter-spacing:2px;font-weight:700}.sampleCar svg{width:50px;height:50px}
 #connection{padding:12px;font-size:14px;color:#065f46}.market span{font-size:14px}button:disabled{opacity:.5}
 .toolbar{flex-wrap:wrap;gap:6px}.toolbar .chip{padding:8px 10px;font-size:13px}.filterbox{display:flex;max-width:780px;gap:8px;margin:10px auto 0}.filterbox input,.filterbox select{border:1px solid var(--line);background:white;border-radius:10px;color:#12352c;font-size:16px;padding:10px}.filterbox input{flex:1}.filterbox select{max-width:40%}.lot-card .lot-title{white-space:normal;overflow-wrap:anywhere}.detail-h{overflow-wrap:anywhere}
+.intro .messages{font-size:clamp(23px,4.4vw,38px);font-weight:700;line-height:1.35;min-height:3em;align-items:center;max-width:720px}.intro .messages p:not([hidden])::after{content:'|';color:#10B981;margin-left:3px;animation:cmCaret .8s step-end infinite}@keyframes cmCaret{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.intro .messages p:not([hidden])::after{display:none}}
 </style>
 </head>
 <body>
@@ -1737,20 +1738,24 @@ function listing(w){
     const frame=$('cycle');if(!frame)return;
     const slides=[...frame.querySelectorAll('p')],dots=[...frame.querySelectorAll('button')];
     let paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function show(i){n=i;slides.forEach((s,j)=>{s.classList.toggle('show',j===i);s.hidden=j!==i;dots[j].setAttribute('aria-pressed',j===i)})}
+    let animation=0;
+    const originals=slides.map(s=>s.textContent);
+    function show(i){n=i;const id=++animation;slides.forEach((s,j)=>{s.classList.toggle('show',j===i);s.hidden=j!==i;s.textContent=originals[j];dots[j].setAttribute('aria-pressed',j===i)});
+      if(paused)return;
+      const el=slides[i],chars=Array.from(originals[i]);let k=0;el.textContent='';
+      function type(){if(id!==animation||token!==cycleToken||!frame.isConnected)return;el.textContent=chars.slice(0,++k).join('');if(k<chars.length)setTimeout(type,48);else setTimeout(erase,2300)}
+      function erase(){if(id!==animation||token!==cycleToken||!frame.isConnected)return;el.textContent=chars.slice(0,--k).join('');if(k>0)setTimeout(erase,25);else setTimeout(()=>{if(id===animation&&token===cycleToken&&frame.isConnected)show((n+1)%slides.length)},250)}
+      type();
+    }
     dots.forEach((b,i)=>b.onclick=()=>{paused=true;show(i)});
     show(0);
-    function advance(){if(token!==cycleToken||!frame.isConnected||paused)return;if(!document.hidden)show((n+1)%slides.length);setTimeout(advance,6000)}
-    setTimeout(advance,6000);
   }
   function renderHome(){
-    const copy=tr(['Açık artırmada teklif verin veya Hemen Al ile aracı doğrudan sahibinden satın alın.','Aracınız için başlangıç fiyatını ve ihale süresini belirleyin. Teklifleri tek ekrandan takip edin.','Araç ihaleleri bireysel alıcılara açık. İlanları inceleyin, bütçenize uygun teklifi verin.'],['Buy directly from the owner at the Buy Now price or place a bid at auction.','Set a starting price and auction duration. Follow offers from buyers.','Join as a private buyer. Review the vehicle and place your bid.']);
+    const copy=tr(['Sahibinden doğrudan araç alım satımı.','Aracınızı açık artırmaya çıkarın.','İhalelere katılın, teklifinizi verin.','Hemen Al ile doğrudan satın alın.','Satış fiyatınızı ve ihale sürenizi belirleyin.'],['Buy and sell directly with vehicle owners.','List your vehicle for auction.','Join auctions and place your bid.','Purchase directly with Buy Now.','Set your price and auction duration.']);
     $('list').innerHTML=`
     <section class="showroom">
 
       <div class="intro">
-        <div class="signature">${tr('Otomobilin yeşil adresi','The green address for cars')}</div>
-        <h1>${tr('Şahıstan şahısa<br><span>araç alım satımı</span>','Person-to-person<br><span>car sales</span>')}</h1>
         <div id="cycle"><div class="messages">${copy.map((x,i)=>'<p '+(i?'hidden':'')+'>'+x+'</p>').join('')}</div>
         <div class="pages">${copy.map((x,i)=>'<button aria-label="'+tr('Mesaj ','Message ')+(i+1)+'" aria-pressed="'+(!i)+'"></button>').join('')}</div></div>
         <div class="choices"><button data-act="list">${plus}${tr('İlan Gir','List a vehicle')}</button><button data-act="auction">${hammer}${tr('Güncel İhaleler','Live auctions')}</button></div>
