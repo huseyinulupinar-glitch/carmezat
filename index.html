@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <title>CARMEZAT — Araç İhale ve Hemen Sat</title>
+  <title>CARMEZAT — Türkiye’nin Araç İhale Platformu</title>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -18,13 +18,14 @@
       --green-ink:#065F46;
       --soft:#ECFDF5;
       --accent-link:#059669;
+      --ticker-accent:#F59E0B;
     }
     * { box-sizing:border-box; margin:0; padding:0; min-width:0; }
     [hidden] { display:none !important; }
     html,body { background:var(--bg); color:#111827; font-family:'Inter',sans-serif; max-width:100%; overflow-x:hidden; }
     body { padding-bottom:64px; }
 
-    /* Ortak marka yazımı (ölçü ve harf aralığı sabit: CAR yeşil/beyaz, MEZAT beyaz/yeşil) */
+    /* Ortak marka yazımı: CAR yeşil/beyaz, MEZAT beyaz/yeşil */
     .brand-word { display:inline-flex; align-items:center; font-family:'Montserrat',sans-serif; font-weight:800; letter-spacing:.06em; white-space:nowrap; line-height:1; }
     .brand-word .seg-car { background:var(--brand); color:var(--white); padding:.08em .14em .08em .16em; border-radius:4px 0 0 4px; }
     .brand-word .seg-mezat { background:var(--white); color:var(--deep); padding:.08em .16em .08em .06em; border-radius:0 4px 4px 0; display:inline-flex; align-items:center; }
@@ -32,26 +33,73 @@
     /* Tokmak */
     .gavel-wrap { position:relative; display:inline-block; width:.7em; height:.7em; vertical-align:0; }
     .gavel { width:100%; height:100%; color:var(--deep); overflow:visible; display:block; transform-origin:50% 100%; }
-    .splash-logo .gavel { color:var(--deep); }
+    .splash-logo .gavel { color:var(--white); }
     .gavel.strike { transform:rotate(80deg); transition:transform .3s cubic-bezier(.5,0,1,1); }
     .gavel.fly-back { transform:rotate(0deg); transition:transform .9s linear; }
 
-    /* Açılış */
+    /* Açılış: yeşil zemin üzerinde tek tek beyaz harfler + tokmak */
     .splash-backdrop { position:fixed; inset:0; z-index:85; background:var(--brand); transition:opacity .3s linear .6s, visibility 0s linear .9s; }
     .splash-backdrop.hide { opacity:0; visibility:hidden; pointer-events:none; }
-    .splash-logo { position:fixed; left:50%; top:50%; z-index:95; transform:translate(-50%,-50%) scale(1); transform-origin:top left; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em; white-space:nowrap; pointer-events:none; display:inline-flex; align-items:center; }
-    .splash-logo .seg-car { background:var(--brand); color:var(--white); padding:.08em .14em .08em .16em; border-radius:6px 0 0 6px; }
-    .splash-logo .seg-mezat { background:var(--white); color:var(--deep); padding:.08em .16em .08em .06em; border-radius:0 6px 6px 0; display:inline-flex; align-items:center; }
+    .splash-logo { position:fixed; left:50%; top:50%; z-index:95; transform:translate(-50%,-50%) scale(1); transform-origin:top left; font-family:'Montserrat',sans-serif; font-weight:800; font-size:clamp(2.2rem,9vw,3.3rem); letter-spacing:.06em; white-space:nowrap; pointer-events:none; display:inline-flex; align-items:center; color:var(--white); }
+    .splash-logo .seg-car,
+    .splash-logo .seg-mezat { background:transparent; color:var(--white); padding:0; border-radius:0; display:inline-flex; align-items:center; transition:background .35s ease, color .35s ease, padding .35s ease; }
+    .splash-logo.settled .seg-car { background:var(--brand); color:var(--white); padding:.08em .14em .08em .16em; border-radius:4px 0 0 4px; }
+    .splash-logo.settled .seg-mezat { background:var(--white); color:var(--deep); padding:.08em .16em .08em .06em; border-radius:0 4px 4px 0; }
+    .splash-logo.settled .gavel { color:var(--deep); }
     .splash-logo .ch { display:inline-block; opacity:0; animation:letterUp .4s ease-out forwards; animation-delay:calc(var(--i) * .12s); }
     @keyframes letterUp { from { opacity:0; transform:translateY(.8em); } to { opacity:1; transform:translateY(0); } }
     .splash-logo.fly { transition:transform .9s linear; }
 
     /* Üst bar */
-    .app-header { position:sticky; top:0; z-index:20; background:var(--bg); padding:12px 14px; border-bottom:1px solid var(--line); }
+    .app-header { position:sticky; top:0; z-index:40; background:var(--bg); padding:12px 14px; border-bottom:1px solid var(--line); }
     .header-row { max-width:780px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
-    .header-left { display:flex; align-items:center; gap:8px; min-width:0; }
-    .header-brand { font-size:1.25rem; }
+    .header-left { display:flex; align-items:center; gap:8px; min-width:0; position:relative; }
+    .header-brand { font-size:1.25rem; transition:opacity .25s ease, transform .25s ease; }
     .header-brand.pending { visibility:hidden; }
+
+    /* Videodaki iki geçişli marka şeridi */
+    .brand-ticker {
+      display:none;
+      align-items:center;
+      height:32px;
+      max-width:240px;
+      border-radius:7px;
+      overflow:hidden;
+      background:var(--deep);
+      color:var(--white);
+      box-shadow:0 2px 8px rgba(6,95,70,.16);
+      transform:translateY(2px);
+      opacity:0;
+      transition:opacity .28s ease, transform .28s ease;
+    }
+    .brand-ticker.open { display:inline-flex; opacity:1; transform:translateY(0); }
+    .brand-ticker-track {
+      padding:0 10px;
+      font-size:.74rem;
+      font-weight:700;
+      white-space:nowrap;
+      letter-spacing:.01em;
+      animation:tickerSlide 2.6s ease-in-out forwards;
+    }
+    .brand-ticker-badge {
+      height:100%;
+      padding:0 8px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      background:var(--ticker-accent);
+      color:#111827;
+      font-size:.72rem;
+      font-weight:800;
+      flex:0 0 auto;
+    }
+    @keyframes tickerSlide {
+      0% { transform:translateX(28%); opacity:.2; }
+      18% { transform:translateX(0); opacity:1; }
+      82% { transform:translateX(0); opacity:1; }
+      100% { transform:translateX(-18%); opacity:.15; }
+    }
+
     .sub { flex:1; text-align:center; font-size:.95rem; font-weight:700; color:var(--deep); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
     .header-actions { display:flex; align-items:center; gap:8px; }
     .icon-btn { width:36px; height:36px; border-radius:999px; border:1.5px solid var(--deep); background:transparent; color:var(--deep); font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-size:1rem; flex:0 0 auto; }
@@ -207,11 +255,13 @@
     .modal-title { font-weight:800; color:var(--deep); font-size:1rem; }
     .m-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; }
 
-    /* İlan sihirbazı */
-    .wiz { position:fixed; inset:0; z-index:78; background:var(--bg); color:#111827; display:none; flex-direction:column; height:100vh; height:100dvh; overflow:hidden; }
+    /* İlan sihirbazı: üst marka logosu her zaman sabit ve görünür */
+    .wiz { position:fixed; inset:0; z-index:78; background:var(--bg); color:#111827; display:none; flex-direction:column; width:100%; height:100dvh; overflow:hidden; }
     .wiz.open { display:flex; }
-    .wiz-top { flex:0 0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 14px; border-bottom:1px solid var(--line); }
-    .wiz-count { font-size:.85rem; color:#4B5563; font-weight:600; }
+    .wiz-top { flex:0 0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 14px; border-bottom:1px solid var(--line); background:var(--bg); }
+    .wiz-brand-wrap { display:flex; align-items:center; gap:8px; min-width:0; }
+    .wiz-brand { font-size:1.05rem; }
+    .wiz-count { font-size:.82rem; color:#4B5563; font-weight:600; white-space:nowrap; }
     .wiz-prog { flex:0 0 auto; height:4px; background:#E5E7EB; }
     .wiz-prog > i { display:block; height:100%; width:0; background:var(--brand); transition:width .3s ease; }
     .wiz-stage { position:relative; flex:1 1 auto; min-height:0; overflow:hidden; }
@@ -315,6 +365,10 @@
       <div class="header-left">
         <button type="button" class="icon-btn back-btn" id="backBtn" aria-label="Back">‹</button>
         <span class="brand-word header-brand pending" id="headerBrand"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
+        <div class="brand-ticker" id="brandTicker" aria-live="polite">
+          <span class="brand-ticker-track" id="brandTickerText">Türkiye’nin araç ihale platformu</span>
+          <span class="brand-ticker-badge">İHALE</span>
+        </div>
       </div>
       <div class="sub" id="sub"></div>
       <div class="header-actions">
@@ -359,7 +413,7 @@
   <div class="auth-bg" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
     <div class="auth-sheet">
       <div class="auth-top">
-        <div class="brand-word auth-brand" id="authTitle"><span class="seg-car">CAR</span><span class="seg-mezat">MEZAT</span></div>
+        <div class="brand-word auth-brand" id="authTitle"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></div>
         <button type="button" class="close-btn" id="closeAuthBtn" aria-label="Close">✕</button>
       </div>
 
@@ -440,7 +494,7 @@
 
   <div class="menu" id="menu" role="dialog" aria-modal="true">
     <div class="menu-top">
-      <span class="brand-word header-brand"><span class="seg-car">CAR</span><span class="seg-mezat">MEZAT</span></span>
+      <span class="brand-word header-brand"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
       <button type="button" class="close-btn" id="menuClose" aria-label="Close">✕</button>
     </div>
     <div class="menu-list">
@@ -485,7 +539,10 @@
 
   <div class="wiz" id="wiz" role="dialog" aria-modal="true">
     <div class="wiz-top">
-      <button type="button" class="icon-btn" id="wizBack" aria-label="Back">‹</button>
+      <div class="wiz-brand-wrap">
+        <button type="button" class="icon-btn" id="wizBack" aria-label="Back">‹</button>
+        <span class="brand-word wiz-brand"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
+      </div>
       <span class="wiz-count" id="wizCount"></span>
       <button type="button" class="icon-btn" id="wizClose" aria-label="Close">✕</button>
     </div>
@@ -521,6 +578,7 @@
       /* ================= Dil ================= */
       const T = {
         tr: {
+          ticker:'Türkiye’nin araç ihale platformu',
           fee: 'EİDS doğrulamalı • İlan ücreti ihale süresine göre belirlenir',
           chip_all:'Tümü', chip_owner:'Bireysel', chip_corp:'Firmaya Kayıtlı', chip_sort:'⇅ Fiyat',
           c1:'Aracın ilanlarda satılmıyor mu?',
@@ -609,6 +667,7 @@
           m_need_title:'Araç adını yaz.', m_need_price:'Hemen sat için geçerli bir fiyat gir.', hint_suggest:'Önerilen hemen sat fiyatı: {p} TL'
         },
         en: {
+          ticker:'Turkey’s vehicle auction platform',
           fee: 'EİDS verified • Listing fee is set by auction duration',
           chip_all:'All', chip_owner:'Private', chip_corp:'Business', chip_sort:'⇅ Price',
           c1:'Is your vehicle not selling through listings?',
@@ -704,6 +763,25 @@
         return s;
       };
       const num = n => Number(n).toLocaleString(LANG === 'en' ? 'en-US' : 'tr-TR');
+
+      /* ================= Videodaki İki Geçişli Marka Şeridi ================= */
+      let tickerTimer = null;
+      function playBrandTicker() {
+        const ticker = $('brandTicker');
+        const brand = $('headerBrand');
+        const text = $('brandTickerText');
+        if (!ticker || !brand || !text || brand.style.display === 'none') return;
+        clearTimeout(tickerTimer);
+        text.textContent = t('ticker');
+        brand.style.display = 'none';
+        ticker.classList.add('open');
+        const track = ticker.querySelector('.brand-ticker-track');
+        if (track) { track.style.animation = 'none'; void track.offsetWidth; track.style.animation = ''; }
+        tickerTimer = setTimeout(() => {
+          ticker.classList.remove('open');
+          brand.style.display = 'inline-flex';
+        }, 2600);
+      }
 
       /* ================= Üyelik Kaydı ================= */
       const AUTH_KEY = 'carmezat_member_v1';
@@ -1029,6 +1107,7 @@
         const lotView = state.fav || (p.length > 0 && kids.length === 0);
         const nested = !home && (p.length > 0 || state.fav);
         $('backBtn').style.display = nested ? 'inline-flex' : 'none';
+        $('brandTicker').classList.remove('open');
         $('headerBrand').style.display = nested ? 'none' : 'inline-flex';
         $('sub').textContent = home ? '' : state.fav ? t('sub_favs') : (p.length ? catName(p[p.length - 1]) : t('sub_vasita'));
         $('toolbarWrap').style.display = (!home && lotView) ? 'block' : 'none';
@@ -1045,6 +1124,7 @@
         document.querySelectorAll('[data-i18n-html]').forEach(el => { el.innerHTML = t(el.dataset.i18nHtml); });
         document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
         document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('on', b.dataset.lang === LANG));
+        $('brandTickerText').textContent = t('ticker');
         syncChannelUI();
         syncMemberUI();
       }
@@ -1053,6 +1133,7 @@
         LANG = b.dataset.lang;
         applyStatic();
         render();
+        playBrandTicker();
         if ($('wiz').classList.contains('open')) renderWiz();
         if ($('info').classList.contains('open') && infoKey) openInfo(infoKey);
         if ($('sellModal').classList.contains('open')) {
@@ -1608,7 +1689,7 @@
         render(); toast(t('toast_published'));
       };
 
-      /* ================= Açılış animasyonu (sol üste uçma) ================= */
+      /* ================= Açılış animasyonu (sol üste uçma + renk geçişi + şerit) ================= */
       const splashLogo = $('splashLogo');
       const splashBackdrop = $('splashBackdrop');
       const splashGavel = $('splashGavel');
@@ -1621,6 +1702,7 @@
         if (splashLogo && splashLogo.parentNode) splashLogo.remove();
         if (splashBackdrop && splashBackdrop.parentNode) splashBackdrop.remove();
         if (state.view === 'home' && !state.fav) runCycle();
+        setTimeout(playBrandTicker, 450);
       }
 
       setTimeout(() => splashGavel && splashGavel.classList.add('strike'), 1300);
@@ -1642,6 +1724,7 @@
           splashGavel.classList.remove('strike');
           splashGavel.classList.add('fly-back');
 
+          splashLogo.classList.add('settled');
           splashLogo.classList.add('fly');
           requestAnimationFrame(() => {
             splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`;
