@@ -392,6 +392,7 @@ body:has(.wiz.open){overflow:hidden}
 .intro .choices button{min-height:52px;font-size:15px;border-radius:10px;gap:8px;flex:1;box-shadow:0 5px 16px #00110e26}
 .intro .choices svg{width:18px;height:18px;flex-shrink:0}
 @media(max-width:600px){.showroom .intro{padding-top:clamp(90px,16svh,160px)}.intro .choices{max-width:340px;gap:9px}.intro .choices button{min-height:48px;font-size:13px;gap:6px}.intro .choices svg{width:16px;height:16px}.intro #cycle .messages{font-size:clamp(28px,7.6vw,36px)}}
+.showroom{min-height:0!important}.showroom .intro{padding-bottom:48px}.cm-presentation{background:#fff;color:#102c24;padding:36px 20px 42px;text-align:center}.cm-presentation h2{font-family:Montserrat,Inter,sans-serif;font-size:clamp(20px,3vw,30px);letter-spacing:-.035em;margin:0 0 24px}.cm-benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:930px;margin:auto}.cm-benefits article{border:1px solid #e0ebe5;border-radius:12px;padding:22px;text-align:left}.cm-benefits svg{color:#059669;width:24px;height:24px;margin-bottom:12px}.cm-benefits h3{font-size:17px;margin-bottom:7px}.cm-benefits p{font-size:14px;line-height:1.55;color:#52655e}.cm-process{max-width:930px;margin:30px auto 0;padding-top:26px;border-top:1px solid #e0ebe5}.cm-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.cm-steps strong,.cm-steps span{display:block}.cm-steps strong{font-size:26px;color:#059669;margin-bottom:6px}.cm-steps span{font-size:14px;font-weight:600}@media(max-width:600px){.cm-benefits{grid-template-columns:1fr;gap:10px}.cm-benefits article{padding:15px;display:grid;grid-template-columns:32px 1fr;column-gap:12px}.cm-benefits svg{grid-row:1/3;margin:2px 0}.cm-benefits h3,.cm-benefits p{grid-column:2}.cm-presentation{padding:28px 18px}.showroom .intro{padding-bottom:36px}}
 </style>
 </head>
 <body>
@@ -1767,6 +1768,15 @@ function listing(w){
         <div class="choices"><button data-act="list">${plus}${tr('İlan Gir','List a vehicle')}</button><button data-act="auction">${hammer}${tr('Güncel İhaleler','Live auctions')}</button></div>
         <button class="shortcut" data-act="buy">${tag}${tr('Hemen Al ilanlarını incele','Browse Buy Now listings')}</button>
       </div>
+    </section>
+    <section class="cm-presentation">
+      <h2>${tr('Araç ticaretinde yeni bir dönem','A new era in vehicle trading')}</h2>
+      <div class="cm-benefits">
+        <article>${hammer}<h3>${tr('Açık artırma','Auction')}</h3><p>${tr('Teklifinizi verin, bütçenize uygun aracı keşfedin.','Place a bid and discover vehicles within your budget.')}</p></article>
+        <article>${tag}<h3>${tr('Hemen Al','Buy Now')}</h3><p>${tr('İhale süresini beklemeden satın alın.','Buy without waiting for the auction to end.')}</p></article>
+        <article>${plus}<h3>${tr('Kontrol sizde','You are in control')}</h3><p>${tr('Başlangıç fiyatınızı ve ihale sürenizi belirleyin.','Set your starting price and auction duration.')}</p></article>
+      </div>
+      <div class="cm-process"><h2>${tr('Carmezat nasıl çalışır?','How does Carmezat work?')}</h2><div class="cm-steps">${tr(['İlanı incele','Teklif ver','Satın al'],['Browse listings','Place a bid','Buy']).map((x,i)=>'<div><strong>0'+(i+1)+'</strong><span>'+x+'</span></div>').join('')}</div></div>
     </section>
     <footer class="base"><span>© Carmezat · ${tr('Yerel deneme · Yenileyince sıfırlanır','Local demo · Resets on reload')}</span><button data-info="how">${tr('Nasıl çalışır?','How it works')}</button><a href="mailto:info@carmezat.com">info@carmezat.com</a></footer>`;
     if(splashDone)runCycle();
