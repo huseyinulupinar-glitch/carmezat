@@ -381,7 +381,7 @@ body:has(.wiz.open){overflow:hidden}
 .sampleCar{display:grid;place-items:center;height:100%;color:#a2f5cd;background:#033e32;letter-spacing:2px;font-weight:700}.sampleCar svg{width:50px;height:50px}
 #connection{padding:12px;font-size:14px;color:#065f46}.market span{font-size:14px}button:disabled{opacity:.5}
 .toolbar{flex-wrap:wrap;gap:6px}.toolbar .chip{padding:8px 10px;font-size:13px}.filterbox{display:flex;max-width:780px;gap:8px;margin:10px auto 0}.filterbox input,.filterbox select{border:1px solid var(--line);background:white;border-radius:10px;color:#12352c;font-size:16px;padding:10px}.filterbox input{flex:1}.filterbox select{max-width:40%}.lot-card .lot-title{white-space:normal;overflow-wrap:anywhere}.detail-h{overflow-wrap:anywhere}
-.intro .messages{font-size:clamp(23px,4.4vw,38px);font-weight:700;line-height:1.35;min-height:3em;align-items:center;max-width:720px}.intro .messages p:not([hidden])::after{content:'|';color:#10B981;margin-left:3px;animation:cmCaret .8s step-end infinite}@keyframes cmCaret{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.intro .messages p:not([hidden])::after{display:none}}
+.intro .messages{font-size:clamp(23px,4.4vw,38px);font-weight:700;line-height:1.35;min-height:3em;align-items:center;max-width:720px}@keyframes cmCaret{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.intro .messages p:not([hidden])::after{display:none}}
 </style>
 </head>
 <body>
@@ -1739,19 +1739,15 @@ function listing(w){
     const slides=[...frame.querySelectorAll('p')],dots=[...frame.querySelectorAll('button')];
     let paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
     let animation=0;
-    const originals=slides.map(s=>s.textContent);
-    function show(i){n=i;const id=++animation;slides.forEach((s,j)=>{s.classList.toggle('show',j===i);s.hidden=j!==i;s.textContent=originals[j];dots[j].setAttribute('aria-pressed',j===i)});
+    function show(i){n=i;const id=++animation;slides.forEach((s,j)=>{s.hidden=j!==i;dots[j].setAttribute('aria-pressed',j===i)});
       if(paused)return;
-      const el=slides[i],chars=Array.from(originals[i]);let k=0;el.textContent='';
-      function type(){if(id!==animation||token!==cycleToken||!frame.isConnected)return;el.textContent=chars.slice(0,++k).join('');if(k<chars.length)setTimeout(type,48);else setTimeout(erase,2300)}
-      function erase(){if(id!==animation||token!==cycleToken||!frame.isConnected)return;el.textContent=chars.slice(0,--k).join('');if(k>0)setTimeout(erase,25);else setTimeout(()=>{if(id===animation&&token===cycleToken&&frame.isConnected)show((n+1)%slides.length)},250)}
-      type();
+      setTimeout(()=>{if(id!==animation||token!==cycleToken||!frame.isConnected)return;slides[i].hidden=true;setTimeout(()=>{if(id===animation&&token===cycleToken&&frame.isConnected)show((n+1)%slides.length)},650)},3400);
     }
     dots.forEach((b,i)=>b.onclick=()=>{paused=true;show(i)});
     show(0);
   }
   function renderHome(){
-    const copy=tr(['Sahibinden doğrudan araç alım satımı.','Aracınızı açık artırmaya çıkarın.','İhalelere katılın, teklifinizi verin.','Hemen Al ile doğrudan satın alın.','Satış fiyatınızı ve ihale sürenizi belirleyin.'],['Buy and sell directly with vehicle owners.','List your vehicle for auction.','Join auctions and place your bid.','Purchase directly with Buy Now.','Set your price and auction duration.']);
+    const copy=tr(['Şahıstan şahısa araç alım satımı.','Açık artırmayla araç sahibi olun.','Aracınızı ihaleye çıkarın.','Teklif verin veya hemen satın alın.'],['Person-to-person vehicle trading.','Buy a vehicle at auction.','List your vehicle for auction.','Place a bid or buy now.']);
     $('list').innerHTML=`
     <section class="showroom">
 
