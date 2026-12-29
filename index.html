@@ -384,6 +384,14 @@ body:has(.wiz.open){overflow:hidden}
 .intro .messages{font-size:clamp(23px,4.4vw,38px);font-weight:700;line-height:1.35;min-height:3em;align-items:center;max-width:720px}@keyframes cmCaret{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.intro .messages p:not([hidden])::after{display:none}}
 /* Stable homepage message rotation */
 .intro #cycle .pages{display:none!important}.intro #cycle .messages{font-family:'Montserrat','Inter',sans-serif;font-weight:700;font-size:clamp(25px,4.6vw,42px);letter-spacing:-.035em;line-height:1.3;min-height:3.9em;max-width:780px;align-items:center}.intro #cycle .messages p,.intro #cycle .messages p[hidden]{transition:opacity 1s ease-in-out,visibility 1s;}.intro #cycle .messages p::after{content:none!important}@media(prefers-reduced-motion:reduce){.intro #cycle .messages p{transition:none!important}}
+
+/* Compact corporate home controls */
+.showroom .intro{padding-top:clamp(100px,17svh,235px)}
+.intro #cycle .messages{font-size:clamp(28px,5vw,46px);min-height:3.9em}
+.intro .choices{max-width:420px;gap:12px}
+.intro .choices button{min-height:52px;font-size:15px;border-radius:10px;gap:8px;flex:1;box-shadow:0 5px 16px #00110e26}
+.intro .choices svg{width:18px;height:18px;flex-shrink:0}
+@media(max-width:600px){.showroom .intro{padding-top:clamp(90px,16svh,160px)}.intro .choices{max-width:340px;gap:9px}.intro .choices button{min-height:48px;font-size:13px;gap:6px}.intro .choices svg{width:16px;height:16px}.intro #cycle .messages{font-size:clamp(28px,7.6vw,36px)}}
 </style>
 </head>
 <body>
