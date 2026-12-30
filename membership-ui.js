@@ -30,6 +30,20 @@
   }
   const methodIcons={"google":"<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\"><path fill=\"#EA4335\" d=\"M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z\"/><path fill=\"#4285F4\" d=\"M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.95-2.23 5.43-4.74 7.11l7.73 6C44.44 37.96 46.98 31.82 46.98 24.55Z\"/><path fill=\"#FBBC05\" d=\"M10.53 28.59A14.4 14.4 0 0 1 9.75 24c0-1.58.28-3.12.78-4.59l-7.97-6.19A23.9 23.9 0 0 0 0 24c0 3.87.93 7.53 2.56 10.78l7.97-6.19Z\"/><path fill=\"#34A853\" d=\"M24 48c6.48 0 11.93-2.13 15.93-5.87l-7.73-6c-2.15 1.45-4.92 2.31-8.2 2.31-6.26 0-11.57-4.22-13.46-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48Z\"/></svg>","apple":"<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path fill=\"#161918\" d=\"M17.05 20.28c-.96.94-2.02.79-3.05.35-1.09-.45-2.08-.47-3.23 0-1.43.62-2.18.44-3.04-.35C2.86 15.25 3.58 7.59 9.11 7.31c1.34.07 2.29.75 3.08.81 1.18-.24 2.31-.93 3.57-.84 1.52.12 2.67.72 3.43 1.83-3.14 1.89-2.4 6.04.52 7.22-.58 1.52-1.36 3.04-2.66 3.95ZM12.03 7.25C11.89 4.99 13.7 3.12 15.85 3c.3 2.61-2.36 4.56-3.82 4.25Z\"/></svg>","sms":"<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"#176349\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4.5h16a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5H9l-5.5 3v-3H4A1.5 1.5 0 0 1 2.5 16V6A1.5 1.5 0 0 1 4 4.5Z\"/><circle cx=\"7.5\" cy=\"11\" r=\".8\" fill=\"#176349\" stroke=\"none\"/><circle cx=\"12\" cy=\"11\" r=\".8\" fill=\"#176349\" stroke=\"none\"/><circle cx=\"16.5\" cy=\"11\" r=\".8\" fill=\"#176349\" stroke=\"none\"/></svg>"};
   const button=(key,label)=>'<button type="button" class="cm-sign-method" data-method="'+key+'" '+(!enabled(key)||busy?'disabled':'')+'>'+(methodIcons[key]||'')+'<span>'+esc(label)+'</span></button>';
+  function passwordPreview(){
+    const registering=mode==='register';
+    const field=(id,label,type,placeholder,autocomplete)=>'<label class="cm-account-field" for="'+id+'"><span>'+esc(label)+'</span><input id="'+id+'" type="'+type+'" placeholder="'+esc(placeholder)+'" autocomplete="'+autocomplete+'" disabled></label>';
+    const loginFields=field('cmAccountIdentifier',tr('E-posta veya cep telefonu','Email or mobile phone'),'text',tr('E-posta adresiniz veya telefonunuz','Your email address or phone'),'username')+
+       field('cmAccountPassword',tr('Parola','Password'),'password',tr('Parolanız','Your password'),'current-password');
+    const registerFields=field('cmAccountName',tr('Ad Soyad','Full name'),'text',tr('Adınız ve soyadınız','Your first and last name'),'name')+
+       field('cmAccountEmail',tr('E-posta adresi','Email address'),'email',tr('E-posta adresiniz','Your email address'),'email')+
+       field('cmAccountPhone',tr('Cep telefonu','Mobile phone'),'tel',tr('05XX XXX XX XX','Mobile phone number'),'tel')+
+       field('cmAccountPassword',tr('Parola','Password'),'password',tr('Bir parola oluşturun','Create a password'),'new-password')+
+       field('cmAccountConfirm',tr('Parola tekrar','Confirm password'),'password',tr('Parolanızı tekrar girin','Enter your password again'),'new-password');
+    return '<p class="cm-membership-status">'+(cfg?.enabled?tr('Parolalı giriş ve kayıt henüz açılmadı.','Password sign-in and registration are not enabled yet.'):tr('Üyelik işlemleri yakında kullanıma açılacaktır.','Membership will be available soon.'))+'</p><div class="cm-account-credentials" role="group">'+
+      (registering?registerFields:loginFields+'<button class="cm-account-forgot" type="button" disabled>'+tr('Parolamı unuttum','Forgot password?')+'</button>')+
+      '<button class="cm-account-submit" type="button" disabled>'+tr(registering?'Üye Ol':'Giriş Yap',registering?'Sign Up':'Sign In')+'</button></div><div class="cm-account-or">'+tr('veya','or')+'</div>';
+  }
   function render(){
     if(!isOpen())return;
     const title=el('cmMembershipTitle'),body=el('cmMembershipBody');
@@ -45,8 +59,8 @@
     }else{
       h='<div class="cm-sign-tabs"><button type="button" data-mode="login" '+(mode==='login'?'aria-current="true"':'')+'>'+tr('Giriş Yap','Sign In')+'</button><button type="button" data-mode="register" '+(mode==='register'?'aria-current="true"':'')+'>'+tr('Üye Ol','Sign Up')+'</button></div>';
       if(step==='methods'){
-        h+=legal()+'<div class="cm-sign-methods">'+button('google',tr('Google ile devam et','Continue with Google'))+button('apple',tr('Apple ile devam et','Continue with Apple'))+button('sms',tr('SMS ile devam et','Continue with SMS'))+(enabled('email')?button('email',tr('E-posta ile devam et','Continue with email')):'')+'</div>';
-        if(!cfg?.enabled)h+='<p class="cm-membership-status">'+tr('Üyelik altyapısı hazırlık aşamasında. Henüz kişisel bilgi girilemez.','Membership is being prepared. No personal information can be entered yet.')+'</p>';
+        const registering=mode==='register';
+        h+=passwordPreview()+legal()+'<div class="cm-sign-methods">'+button('google',registering?tr('Google ile üye ol','Sign up with Google'):tr('Google ile giriş yap','Sign in with Google'))+button('apple',registering?tr('Apple ile üye ol','Sign up with Apple'):tr('Apple ile giriş yap','Sign in with Apple'))+button('sms',registering?tr('SMS ile üye ol','Sign up with SMS'):tr('SMS ile giriş yap','Sign in with SMS'))+(enabled('email')?button('email',tr('E-posta ile devam et','Continue with email')):'')+'</div>';
       }else if(step==='identifier'){
         h+=legal()+'<form data-form="send"><label>'+ (method==='sms'?tr('Cep telefonu','Mobile phone'):tr('E-posta adresi','Email address'))+'<input name="identifier" type="'+(method==='sms'?'tel':'email')+'" autocomplete="'+(method==='sms'?'tel':'email')+'" required maxlength="'+(method==='sms'?20:254)+'" '+(method==='sms'?'placeholder="05xx xxx xx xx"':'placeholder="ornek@mail.com"')+'></label><button class="cm-membership-submit" '+(busy?'disabled':'')+'>'+tr('Doğrulama kodu gönder','Send verification code')+'</button></form><button class="cm-membership-back" type="button" data-action="back">'+tr('Diğer giriş yöntemleri','Other sign-in methods')+'</button>';
       }else if(step==='verify'){
