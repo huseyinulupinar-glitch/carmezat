@@ -418,6 +418,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
 #stepBody .kroki-card .kroki{width:auto;max-width:100%;height:min(350px,43dvh);max-height:350px;margin:0 auto}#stepBody .kroki-card{padding:10px}#stepBody .kroki-top{gap:6px}#stepBody .kroki-legend{gap:5px 9px;font-size:11px}
 #stepBody .kroki-card .kroki{width:auto!important;height:min(300px,38dvh)!important;max-height:355px!important;max-width:100%!important;flex-shrink:0}#stepBody .kroki-card{gap:8px}#stepBody .kroki-top{border-bottom:0;border-top:1px solid #e5e7eb;padding:8px 0 0}#stepBody .kroki-legend{font-size:11px;gap:5px 10px}
 #wiz.open{overscroll-behavior-x:none;touch-action:pan-y}html:has(#wiz.open){overscroll-behavior-x:none}
+#stepBody .cm-location .pbtn{background:transparent!important;color:#17694f!important;border:0!important;box-shadow:none!important;right:34px;width:32px;display:grid;place-items:center}#stepBody .cm-location input{padding-right:76px!important}#stepBody .cm-control-wrap:has(.cm-location)>.cm-field-mark{right:14px!important;pointer-events:none}
 </style>
 </head>
 <body>
@@ -1039,7 +1040,7 @@ function listing(w){
       f:{ title:'', desc:'', price:'', status:'', km:'', color:'', service:'', heavy:'', trade:'', plateType:'', plate:'', model:'', gear:'', body:'', drive:'', seller:'' },
       dmg:{ orig:false, parts:{} },
       tr:{ state:'', amt:'', saved:false }, ex:{ state:'', file:'', saved:false },
-      photos:[], city:'', district:'', mode:'ihale', quick:'', duration:''
+      photos:[], city:'', district:'', neighborhood:'', mode:'ihale', quick:'', duration:''
     };
   }
   let wiz = freshWiz();
@@ -1379,10 +1380,10 @@ function listing(w){
       <div class="photos">${wiz.photos.map((u, i) => `<div class="ph"><img src="${u}" alt=""><button type="button" data-rm="${i}" aria-label="${esc(t('remove'))}">✕</button>${i === 0 ? `<span class="cover">${t('cover')}</span>` : ''}</div>`).join('')}</div>`;
   }
 
-  function locHtml() {
-    return `
-      ${fld(t('f_city'), `<div class="pick"><input readonly data-f="city" value="${esc(wiz.city)}" placeholder="${esc(t('ph_city'))}"><button type="button" class="pbtn" data-pick="prov" aria-label="İl">▾</button></div>`)}
-      ${fld(t('f_district'), `<div class="pick"><input data-f="district" value="${esc(wiz.district)}" placeholder="${esc(t('ph_district'))}"><button type="button" class="pbtn" data-pick="dist" aria-label="İlçe">▾</button></div>`)}`;
+  function locHtml(){
+    const pin='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>';
+    const field=(label,key,kind,value,placeholder)=>fld(label,`<div class="pick cm-location"><input readonly data-f="${key}" value="${esc(value||'')}" placeholder="${esc(placeholder)}"><button type="button" class="pbtn" data-pick="${kind}" aria-label="${esc(label)}">${pin}</button></div>`);
+    return field(t('f_city'),'city','prov',wiz.city,t('ph_city'))+field(t('f_district'),'district','dist',wiz.district,tr('İlçe seçin','Select district'))+field(tr('Mahalle','Neighborhood'),'neighborhood','neigh',wiz.neighborhood,tr('Mahalle seçin','Select neighborhood'));
   }
 
   function saleHtml() {
@@ -1735,29 +1736,35 @@ function listing(w){
 
   /* İl / ilçe seçici */
   const PROVINCES = ['Adana','Adıyaman','Afyonkarahisar','Ağrı','Amasya','Ankara','Antalya','Artvin','Aydın','Balıkesir','Bilecik','Bingöl','Bitlis','Bolu','Burdur','Bursa','Çanakkale','Çankırı','Çorum','Denizli','Diyarbakır','Edirne','Elazığ','Erzincan','Erzurum','Eskişehir','Gaziantep','Giresun','Gümüşhane','Hakkari','Hatay','Isparta','Mersin','İstanbul','İzmir','Kars','Kastamonu','Kayseri','Kırklareli','Kırşehir','Kocaeli','Konya','Kütahya','Malatya','Manisa','Kahramanmaraş','Mardin','Muğla','Muş','Nevşehir','Niğde','Ordu','Rize','Sakarya','Samsun','Siirt','Sinop','Sivas','Tekirdağ','Tokat','Trabzon','Tunceli','Şanlıurfa','Uşak','Van','Yozgat','Zonguldak','Aksaray','Bayburt','Karaman','Kırıkkale','Batman','Şırnak','Bartın','Ardahan','Iğdır','Yalova','Karabük','Kilis','Osmaniye','Düzce'];
-  const DISTRICTS = {
-    'Ankara': ['Altındağ','Çankaya','Etimesgut','Gölbaşı','Keçiören','Mamak','Pursaklar','Sincan','Yenimahalle'],
-    'İstanbul': ['Ataşehir','Bağcılar','Bakırköy','Başakşehir','Beşiktaş','Beylikdüzü','Beyoğlu','Esenyurt','Fatih','Kadıköy','Kartal','Küçükçekmece','Maltepe','Pendik','Sarıyer','Şişli','Üsküdar','Ümraniye'],
-    'İzmir': ['Balçova','Bayraklı','Bornova','Buca','Çiğli','Gaziemir','Karabağlar','Karşıyaka','Konak','Menemen'],
-    'Bursa': ['Gemlik','Mudanya','Nilüfer','Osmangazi','Yıldırım'],
-    'Antalya': ['Alanya','Döşemealtı','Kepez','Konyaaltı','Manavgat','Muratpaşa']
-  };
-  let pkKind = null, pkItems = [];
-  function openPicker(kind) {
-    pkKind = kind;
-    if (kind === 'prov') { pkItems = PROVINCES; $('pkTitle').textContent = t('f_city'); }
-    else {
-      if (!wiz.city.trim()) { toast(t('pick_dist_none')); return; }
-      const list = DISTRICTS[wiz.city.trim()];
-      $('pkTitle').textContent = t('f_district');
-      if (!list) { toast(t('pick_dist_missing')); return; }
-      pkItems = list;
-    }
-    $('pkSearch').value = '';
-    $('pkSearch').placeholder = t('pick_search');
-    drawPicker();
-    $('pk').classList.add('open');
-    setTimeout(() => $('pkSearch').focus(), 50);
+  const cmAddressCache=new Map();
+  async function cmAddress(path){
+    if(cmAddressCache.has(path))return cmAddressCache.get(path);
+    const rows=[];let offset=0;
+    while(true){const res=await fetch('https://api.turkiyeapi.dev/v2/'+path+(path.includes('?')?'&':'?')+'limit=1000&offset='+offset);
+      if(!res.ok)throw Error('address');const json=await res.json();if(!Array.isArray(json.data))throw Error('address');rows.push(...json.data);if(json.data.length<1000)break;offset+=1000;}
+    cmAddressCache.set(path,rows);return rows;
+  }
+  let pkKind=null,pkItems=[],cmPickSeq=0;
+  async function openPicker(kind){
+    if(kind!=='prov'&&!wiz.city){toast('Önce il seçin.');return;}
+    if(kind==='neigh'&&!wiz.district){toast('Önce ilçe seçin.');return;}
+    const seq=++cmPickSeq;pkKind=kind;pkItems=[];
+    $('pkTitle').textContent=kind==='prov'?t('f_city'):kind==='dist'?t('f_district'):tr('Mahalle','Neighborhood');
+    $('pkSearch').value='';$('pkSearch').placeholder=t('pick_search');$('pk').classList.add('open');
+    $('pkList').textContent='Yükleniyor…';
+    try{
+      if(kind==='prov')pkItems=PROVINCES;
+      else{
+        const provinces=await cmAddress('provinces');
+        const p=provinces.find(x=>x.name===wiz.city);if(!p)throw Error('province');
+        const districts=await cmAddress('districts?provinceId='+p.id);
+        if(seq!==cmPickSeq)return;
+        if(kind==='dist')pkItems=districts.map(x=>x.name);
+        else{const d=districts.find(x=>x.name===wiz.district);if(!d)throw Error('district');
+          const rows=await cmAddress('neighborhoods?districtId='+d.id);if(seq!==cmPickSeq)return;pkItems=rows.map(x=>x.name);}
+      }
+      pkItems=[...new Set(pkItems)].sort((a,b)=>a.localeCompare(b,'tr'));drawPicker();
+    }catch(e){if(seq===cmPickSeq)$('pkList').textContent='Adres listesi yüklenemedi. Kapatıp tekrar deneyin.';}
   }
   function drawPicker() {
     const q = $('pkSearch').value.trim().toLocaleLowerCase('tr');
@@ -1768,8 +1775,7 @@ function listing(w){
   $('pk').onclick = e => { if (e.target === $('pk')) $('pk').classList.remove('open'); };
   $('pkList').onclick = e => {
     const it = e.target.closest('[data-pkv]'); if (!it) return;
-    if (pkKind === 'prov') { wiz.city = it.dataset.pkv; wiz.district = ''; }
-    else wiz.district = it.dataset.pkv;
+    if(pkKind==='prov'){wiz.city=it.dataset.pkv;wiz.district='';wiz.neighborhood='';}else if(pkKind==='dist'){wiz.district=it.dataset.pkv;wiz.neighborhood='';}else wiz.neighborhood=it.dataset.pkv;
     $('pk').classList.remove('open');
     renderWiz(false);
   };
@@ -1798,7 +1804,7 @@ function listing(w){
         if (wiz.ex.state==='yes'&&(!wiz.ex.saved||!uploads.has('report'))) return t('err_ex');
         return '';
       case 'photos': return wiz.photos.length < 5 ? t('err_photos') : '';
-      case 'loc': return !PROVINCES.includes(wiz.city) ? t('err_city') : '';
+      case 'loc': return !PROVINCES.includes(wiz.city) ? t('err_city') : !wiz.district||!wiz.neighborhood ? tr('İlçe ve mahalle seçin.','Select district and neighborhood.') : '';
       case 'sale':
         if(wiz.mode==='ikisi'&&+wiz.quick<=+wiz.f.price)return 'Hemen Al fiyatı başlangıçtan yüksek olmalı.';
         if (wiz.mode !== 'hemen' && !wiz.duration) return t('err_duration');
