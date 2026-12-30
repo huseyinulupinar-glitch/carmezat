@@ -1,0 +1,7 @@
+{
+  "name": "carmezat-membership",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {"node": "22.x"},
+  "dependencies": {"@supabase/supabase-js": "2.121.0", "@supabase/ssr": "0.12.7"}
+}
