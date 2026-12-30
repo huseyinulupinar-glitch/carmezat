@@ -1178,7 +1178,7 @@ function listing(w){
   function buildSteps(){
     const steps=['cat','brand','year','model','engine'];
     if(options('trans').length>1)steps.push('trans');
-    return [...steps,'pack','form','listing','damage','photos','loc','sale','sum'];
+    return wiz.valuation?[...steps,'pack','form','damage','loc','valuationResult']:[...steps,'pack','form','listing','damage','photos','loc','sale','sum'];
   }
   function clearPicks(){
     for(const k of [...PICK,'body','fuel'])wiz[k]='';
@@ -1438,7 +1438,7 @@ function listing(w){
     if (!steps.includes(cur)) cur = steps[0];
     const idx = steps.indexOf(cur);
     const phases=tr(['Araç seçimi','İlan bilgileri','Hasar ve ekspertiz','Fotoğraf ve konum','Satış yöntemi','Önizleme'],['Vehicle','Details','Condition','Photos and location','Sale method','Review']);
-    const phase=({form:1,listing:1,damage:2,photos:3,loc:3,sale:4,sum:5})[cur]||0;
+    const phase=({form:1,listing:1,damage:2,photos:3,loc:3,sale:4,sum:5,valuationResult:5})[cur]||0;
     const selection=[wiz.brand,wiz.year,wiz.model,wiz.engine].filter(Boolean).join(' · ');
     $('road').textContent=phase===0&&selection?selection:phases[phase];
     $('stepBody').scrollTop=0;
@@ -1450,14 +1450,15 @@ function listing(w){
     $('stepBody').hidden = isPick;
     $('wizFoot').hidden = isPick;
     if (isPick) { renderStage(anim, steps, idx); return; }
+    if(cur==='valuationResult'){ $('stepBody').innerHTML='<div class="wiz-title">'+tr('Hemen Sat fiyatınız','Your instant sale price')+'</div><div class="wiz-crumb">'+esc(vehicleTitle())+'</div><p style="padding:16px;line-height:1.6">'+tr('Doğrulanmış emsal verisi henüz bağlı değil. Şu anda güvenilir bir fiyat hesaplanamıyor. İlanınız yayımlanmadı.','Verified comparable data is not connected yet. No reliable price can be calculated. No listing was published.')+'</p>'; $('wizNext').textContent=tr('Kapat','Close');$('wizMsg').textContent='';return; }
     $('stepBody').innerHTML = `<div class="wiz-title">${t(STEP_TITLE[cur])}</div>${cur==='form'||cur==='sum'?'':'<div class="wiz-crumb">'+esc(vehicleTitle())+'</div>'}${stepHtml(cur)}`;
-    $('wizNext').textContent = cur === 'sum' ? t('wiz_publish') : t('wiz_next');
+    $('wizNext').textContent = cur === 'sum' ? t('wiz_publish') : (wiz.valuation&&cur==='loc'?tr('Fiyatı öğren','Get price'):t('wiz_next'));
     $('wizMsg').textContent = '';
   }
   function renderWiz(anim = false) { drawWiz(anim); saveUIDebounced(); }
 
-  function openWiz() {
-    wiz.photos.forEach(url=>URL.revokeObjectURL(url));uploads.clear();wiz = freshWiz();
+  function openWiz(valuation=false) {
+    wiz.photos.forEach(url=>URL.revokeObjectURL(url));uploads.clear();wiz = freshWiz();wiz.valuation=valuation;
     cur = 'cat';
     renderWiz(false);
     $('wiz').classList.add('open');
@@ -1684,7 +1685,7 @@ function listing(w){
       case 'damage':
         if (!(wiz.dmg.orig || Object.keys(wiz.dmg.parts).length)) return t('err_kroki');
         if (!wiz.tr.state || (wiz.tr.state === 'yes' && !wiz.tr.saved)) return t('err_tr');
-        if (wiz.ex.state!=='yes'||!wiz.ex.saved||!uploads.has('report')) return t('err_ex');
+        if (!wiz.valuation&&(wiz.ex.state!=='yes'||!wiz.ex.saved||!uploads.has('report'))) return t('err_ex');
         return '';
       case 'photos': return wiz.photos.length < 5 ? t('err_photos') : '';
       case 'loc': return !PROVINCES.includes(wiz.city) ? t('err_city') : '';
@@ -1699,6 +1700,7 @@ function listing(w){
   }
 
   $('wizNext').onclick = async () => {
+    if(cur==='valuationResult'){closeWiz();return;}
     const err = validate(cur);
     if (err) { $('wizMsg').textContent = err; return; }
     if (cur === 'sum') {
@@ -1764,16 +1766,7 @@ function listing(w){
     dots.forEach((b,i)=>b.onclick=()=>{paused=true;show(i)});
     show(0);
   }
-  function openCMValuation(){
-    let d=document.getElementById('cmValuation');
-    if(!d){
-      d=document.createElement('dialog');d.id='cmValuation';
-      d.innerHTML='<form method="dialog"><button class="cm-val-close" aria-label="Kapat">×</button></form><h2>Hemen Sat Fiyatını Öğren</h2><p>Aracınızın bilgilerini girin. Bu hizmet satın alma teklifi değildir.</p><form id="cmValForm"><div class="cm-val-grid">'+['Marka','Model','Motor / yakıt','Şanzıman','Donanım paketi'].map((x,i)=>'<label>'+x+'<input name="v'+i+'" required maxlength="100"></label>').join('')+'<label>Model yılı<input name="year" type="number" min="1900" max="'+(new Date().getFullYear()+1)+'" required></label><label>Kilometre<input name="km" type="number" min="0" max="2000000" required></label><label>Hasar kaydı (TL)<input name="damage" type="number" min="0" required></label></div><label>Boya ve değişen bilgileri<textarea name="condition" required maxlength="1000"></textarea></label><button class="cm-val-submit">Değerle</button></form><div id="cmValResult" role="status"></div>';
-      document.body.appendChild(d);
-      d.querySelector('#cmValForm').addEventListener('submit',e=>{e.preventDefault();d.querySelector('#cmValResult').textContent='Şu anda doğrulanmış emsal veri kaynağı bağlı değil. Güvenilir bir fiyat hesaplanamadı. Herhangi bir satın alma teklifi oluşturulmadı.';});
-    }
-    d.querySelector('#cmValResult').textContent='';d.showModal();
-  }
+  function openCMValuation(){openWiz(true);}
   function renderHome(){
     const copy=tr(['Araç ticaretinde yeni nesil ihale altyapısı','Aracınızı ihale ile satışa çıkarın','İster alın, ister satın','Tekliflerinizi canlı takip edin','Tek ilanla hem bireysel hem de kurumsal alıcı ve satıcılara ulaşın','Acil mi? Hedef fiyattan hemen satın veya alın','Aracınızı EİDS onaylı katılımcılarla teklife sunun'],['Next-generation auction infrastructure for vehicle trading','List your vehicle for auction','Buy or sell','Track your bids live','Reach individual and corporate buyers and sellers with a single listing','In a hurry? Sell or buy instantly at your target price','Offer your vehicle for bids with EİDS-approved participants']);
     $('list').innerHTML=`
@@ -1945,7 +1938,7 @@ function listing(w){
   let saveTimer;
   function saveUIDebounced(){clearTimeout(saveTimer);saveTimer=setTimeout(saveUI,200)}
   function saveUI(){
-    if(!wiz.token||cur==='cat'||!$('wiz').classList.contains('open'))return;
+    if(wiz.valuation||!wiz.token||cur==='cat'||!$('wiz').classList.contains('open'))return;
     writeJSON(SS,'cm_static_draft6',{cur,w:{...wiz,photos:[],ex:{state:'yes',saved:false,file:''}}})
   }
   window.addEventListener('pagehide',saveUI);
