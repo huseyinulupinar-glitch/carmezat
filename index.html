@@ -579,6 +579,29 @@ html,body{overscroll-behavior-x:none}#menuBrand,#headerBrand,#wizBrand{pointer-e
 /* Orange icons, with a deeper orange over the already-orange listing button for contrast. */
 body.landing #list .intro .choices.cm-four button svg{color:#ff9b55!important;stroke:currentColor!important}
 body.landing #list .intro .choices.cm-four button[data-act="list"] svg{color:#71280c!important}
+/* Full, undistorted listing photos on a neutral surface and fixed snap pages. */
+.detail .gallery{width:100%;min-width:0;max-width:100%;height:min(561px,calc(75vw - 24px),74dvh);gap:0;align-items:stretch;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scroll-behavior:auto;background:#fff;border-radius:12px;scrollbar-width:none;touch-action:pan-x pan-y}
+.detail .gallery::-webkit-scrollbar{display:none}
+.detail .gallery img{display:block;flex:0 0 100%;width:100%;min-width:0;height:100%;max-width:none;max-height:none;object-fit:contain;object-position:center;background:#fff;border-radius:0;scroll-snap-align:start;scroll-snap-stop:always;image-rendering:auto}
+.thumb-box:has(img),.ph{background:#fff}
+.thumb-box img,.ph img{object-fit:contain;object-position:center;image-rendering:auto}
+/* Clearer form control outlines in both flows, without changing status colors. */
+#stepBody .fld .ro-val,#stepBody .fld select,#stepBody .fld textarea,#stepBody .fld input:not([type=checkbox]):not([type=radio]):not([type=file]),#stepBody .cm-location-control,#wiz .searchpick,#pk #pkSearch,#partModal select{border:2px solid #a5bcb2}
+#stepBody .fld :is(input,select,textarea,button):focus-visible,#wiz .searchpick:focus-visible,#pk #pkSearch:focus-visible{border-color:#008353;outline:2px solid #008353;outline-offset:1px}
+#stepBody .origrow,#stepBody .chip-s,#stepBody .dcard{border-width:2px}
+#stepBody .origrow{border-color:#a5bcb2}#wiz .searchpick{width:calc(100% - 20px)}#stepBody .sum{border:2px solid #a5bcb2}
+.kroki-legend i.cm-orig-tick{width:15px;height:15px;border-radius:50%;background:#fff;border:1.5px solid #07884d;position:relative;flex:none}
+.kroki-legend i.cm-orig-tick::after{content:"";position:absolute;left:4px;top:1px;width:4px;height:7px;border:solid #07884d;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#pk .pk-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px}
+#pkTitle{text-align:center;overflow-wrap:anywhere}
+#pkBack{display:inline-flex;align-items:center;gap:6px;min-height:44px;border:1.5px solid #a5bcb2;border-radius:9px;background:#fff;color:#064635;padding:8px 12px;font-size:14px;font-weight:650;white-space:nowrap;touch-action:manipulation}
+#pkBack svg{width:17px;height:17px;flex:none}
+#pk #pkClose{width:44px;height:44px}
+#pk .pk-empty{display:grid;gap:12px;justify-items:start;padding:16px;font-size:14px;line-height:1.6;color:#334d43}
+#pk .pk-empty .btn{width:auto;margin:0}
+.cm-valuation-result{background:#fff;border:2px solid #a5bcb2;border-radius:12px;padding:20px;display:grid;gap:10px;text-align:center}
+.cm-valuation-result strong{font-size:20px;color:#123c30}
+.cm-valuation-result p{color:#52665e;line-height:1.55;font-size:14px;margin:0}
 </style>
 </head>
 <body>
@@ -701,7 +724,7 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] svg{color:#71
 
   <div class="pk" id="pk" role="dialog" aria-modal="true">
     <div class="pk-sheet">
-      <div class="pk-head"><span id="pkTitle"></span><button type="button" class="close-btn" id="pkClose">✕</button></div>
+      <div class="pk-head"><button type="button" id="pkBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><span id="pkBackLabel">Geri</span></button><span id="pkTitle"></span><button type="button" class="close-btn" id="pkClose" aria-label="Kapat">✕</button></div>
       <input id="pkSearch" type="search" autocomplete="off">
       <div class="pk-list" id="pkList"></div>
     </div>
@@ -800,7 +823,7 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] svg{color:#71
       info_note:'Bu metinler taslaktır. Yayına almadan önce hukuki danışmanınızca onaylanmalıdır.',
       cat_title:'Araç kategorisi', current:'Güncel', f_brand:'Marka', f_model:'Model', f_fuel:'Yakıt', f_body:'Kasa tipi',
       f_trans:'Vites / Şanzıman', f_pack:'Paket / Donanım', f_year:'Model yılı', f_seller:'Satıcı tipi',
-      wiz_count:'Adım {n} / {total}', wiz_next:'Devam', wiz_publish:'Deneme ilanını kaydet', select:'Seç', yes:'Var', no:'Yok',
+      wiz_count:'Adım {n} / {total}', wiz_next:'Devam', wiz_publish:'İlanı kaydet', select:'Seç', yes:'Var', no:'Yok',
       st_form:'Temel bilgiler', st_listing:'İlan bilgileri', st_damage:'Ekspertiz krokisi', st_photos:'Fotoğraflar', st_loc:'Konum', st_price:'Satış tercihi', st_sum:'Bilgileri kontrol et',
       ff_title:'İlan başlığı', ff_desc:'Açıklama', ff_price:'Fiyat (TL)', ff_price_note:'İhale başlangıç tutarı. Hemen Al fiyatı sonraki adımda belirlenir.',
       title_min:'En az 5 karakter', desc_min:'En az 10 karakter', desc_count:'{n} / 10 karakter (en az)',
@@ -867,7 +890,7 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] svg{color:#71
       info_note:'These texts are drafts and must be approved by legal counsel before publication.',
       cat_title:'Vehicle category', current:'Current', f_brand:'Brand', f_model:'Model', f_fuel:'Fuel', f_body:'Body type',
       f_trans:'Transmission', f_pack:'Package / trim', f_year:'Model year', f_seller:'Seller type',
-      wiz_count:'Step {n} / {total}', wiz_next:'Continue', wiz_publish:'Save demo listing', select:'Select', yes:'Yes', no:'No',
+      wiz_count:'Step {n} / {total}', wiz_next:'Continue', wiz_publish:'Save listing', select:'Select', yes:'Yes', no:'No',
       st_form:'Basic information', st_listing:'Listing details', st_damage:'Body diagram', st_photos:'Photos', st_loc:'Location', st_price:'Sale preference', st_sum:'Check the details',
       ff_title:'Listing title', ff_desc:'Description', ff_price:'Price (TL)', ff_price_note:'Starting price. Set Buy Now separately.',
       title_min:'At least 5 characters', desc_min:'At least 10 characters', desc_count:'{n} / 10 characters (minimum)',
@@ -968,13 +991,13 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] svg{color:#71
   function krokiSvg(parts, origAll, interactive) {
     const body = PARTS.map(p => {
       const s = parts[p.id];
-      const fill = origAll ? '#D1FAE5' : (s ? (s.state === 'orig' ? '#E5E7EB' : STATE_FILL[s.state]) : '#F3F4F6');
+      const fill = origAll || !s || s.state === 'orig' ? '#F3F4F6' : STATE_FILL[s.state];
       const attr = interactive ? ` class="kp" data-pid="${p.id}"` : '';
       return `<path${attr}${p.id.startsWith("r")&&["rfend","rfdoor","rrdoor","rrfend"].includes(p.id)?' transform="translate(874 0) scale(-1 1)"':""} d="${p.d}" fill="${fill}" stroke="#252525" stroke-width="2.5" stroke-linejoin="round"/>`;
     }).join('');
     const marks = PARTS.map(p => {
-      if (origAll) return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="11" fill="#fff" stroke="#059669" stroke-width="2"/><path d="M${p.cx - 4.5} ${p.cy} l3 3.2 l5.5 -6.2" stroke="#059669" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
       const s = parts[p.id];
+      if (origAll || s?.state === 'orig') return `<g class="kp-original-mark" pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="15" fill="#fff" stroke="#07884d" stroke-width="2.5"/><path d="M${p.cx - 7} ${p.cy} l4.8 5.4 l9.2 -10.5" stroke="#07884d" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
       if (s) {
         const detail = s.detail && s.state !== 'orig'
           ? `<text x="${p.cx}" y="${p.cy + 23}" text-anchor="middle" font-size="9" font-weight="700" fill="#111827">${esc(lbl(s.detail))}</text>`
@@ -1135,7 +1158,7 @@ function listing(w){
   }
   const cmUploadedKeys=new WeakMap();
   async function submitLot(){
-    if(!loaded||offline)await sync();if(!loaded||offline)throw Error('Yerel deneme başlatılamadı.');
+    if(!loaded||offline)await sync();if(!loaded||offline)throw Error(tr('İlan kayıt sistemi şu anda kullanılamıyor.','Listing service is currently unavailable.'));
     const w=wiz;w.token ||=crypto.randomUUID();
     const photos=[];
     async function upload(file,missingMessage){
@@ -1356,7 +1379,7 @@ function listing(w){
   function buildSteps(){
     const steps=['cat','brand','year','model','fuel','engine'];
     if(options('trans').length>1)steps.push('trans');
-    return wiz.valuation?[...steps,'pack','form','damage','loc','valuationResult']:[...steps,'pack','form','listing','damage','photos','loc','sale','sum'];
+    return wiz.valuation?[...steps,'pack','form','damage','valuationResult']:[...steps,'pack','form','listing','damage','photos','loc','sale','sum'];
   }
   function clearPicks(){
     for(const k of [...PICK,'body','fuel'])wiz[k]='';
@@ -1449,7 +1472,7 @@ function listing(w){
         const on = (p.kind === 'cat' ? wiz.catPath[p.depth]===it.n : String(wiz[p.key]) === String(it.value)) ? ' on' : '';
         return `<button type="button" class="cat-row${on}" data-i="${pi}" data-k="${k}"><span class="rname">${esc(label)}</span>${it.sub ? `<span class="cnt">${esc(it.sub)}</span>` : ''}<span class="chev">›</span></button>`;
       }).join('');
-      const empty = p.key==="brand" ? `<p class="notice">${tr("Model bilgisi beklenen markalar listenin sonunda.","Brands awaiting model data are listed last.")}</p>` : p.kind==="cat" ? `<p class="notice">${tr("Yerel deneme. Yalnızca örnek dosyalar kullanın. İlan ve teklifler sayfa yenilendiğinde silinir.","Only sample catalogue cars are available.")}</p>` : p.items.length ? '' : `<div class="empty">${t('no_models')}</div>`;
+      const empty = p.key==="brand" ? `<p class="notice">${tr("Model bilgisi beklenen markalar listenin sonunda.","Brands awaiting model data are listed last.")}</p>` : p.items.length ? '' : `<div class="empty">${t('no_models')}</div>`;
       return `
       <section class="pane">
         <div class="pane-head"><span class="sp"></span><span class="pane-title">${esc(p.title)}</span><span class="sp"></span></div>
@@ -1473,7 +1496,7 @@ function listing(w){
         <div class="kroki-top">
           <div class="kroki-stat">${t('kroki_stat', { n:count, total:PARTS.length })}</div>
           <div class="kroki-legend">
-            <span><i style="background:#9CA3AF"></i>${t('st_orig')}</span>
+            <span><i class="cm-orig-tick" aria-hidden="true"></i>${t('st_orig')}</span>
             <span><i style="background:#F59E0B"></i>${t('st_local')}</span>
             <span><i style="background:#2563EB"></i>${t('st_paint')}</span>
             <span><i style="background:#EF4444"></i>${t('st_replace')}</span><span><i style="background:#A78BFA"></i>${tr('Çizik / Göçük / Diğer','Scratch / Dent / Other')}</span>
@@ -1620,23 +1643,23 @@ function listing(w){
     const steps = buildSteps();
     if (!steps.includes(cur)) cur = steps[0];
     const idx = steps.indexOf(cur);
-    const phases=tr(['Araç seçimi','İlan bilgileri','Hasar ve ekspertiz','Fotoğraf ve konum','Satış yöntemi','Önizleme'],['Vehicle','Details','Condition','Photos and location','Sale method','Review']);
-    const phase=({form:1,listing:1,damage:2,photos:3,loc:3,sale:4,sum:5,valuationResult:5})[cur]||0;
+    const phases=wiz.valuation?tr(['Araç seçimi','Araç bilgileri','Hasar ve ekspertiz','Değerleme sonucu'],['Vehicle','Vehicle details','Condition','Valuation result']):tr(['Araç seçimi','İlan bilgileri','Hasar ve ekspertiz','Fotoğraf ve konum','Satış yöntemi','Önizleme'],['Vehicle','Details','Condition','Photos and location','Sale method','Review']);
+    const phase=({form:1,listing:1,damage:2,photos:3,loc:3,sale:4,sum:5,valuationResult:3})[cur]||0;
     const selection=[wiz.brand,wiz.year,wiz.model,wiz.engine].filter(Boolean).join(' · ');
     $('road').textContent=phase===0&&selection?selection:phases[phase];
     $('stepBody').scrollTop=0;
-    $('wizProg').style.width = ((phase+1)/6*100) + '%';
-    $('wizCount').textContent = tr('Deneme','Demo')+' · '+(phase+1)+' / 6';
+    $('wizProg').style.width = ((phase+1)/phases.length*100) + '%';
+    $('wizCount').textContent = t('wiz_count',{n:phase+1,total:phases.length});
     $('wizBack').style.visibility = (idx > 0 || (cur === 'cat' && wiz.catPath.length > 0)) ? 'visible' : 'hidden';
     const isPick = cur === 'cat' || PICK.includes(cur);
     $('catStage').hidden = !isPick;
     $('stepBody').hidden = isPick;
     $('wizFoot').hidden = isPick;
     if (isPick) { renderStage(anim, steps, idx); return; }
-    if(cur==='valuationResult'){ $('stepBody').innerHTML='<div class="wiz-title">'+tr('Hemen Sat fiyatınız','Your instant sale price')+'</div><div class="wiz-crumb">'+esc(vehicleTitle())+'</div><p style="padding:16px;line-height:1.6">'+tr('Doğrulanmış emsal verisi henüz bağlı değil. Şu anda güvenilir bir fiyat hesaplanamıyor. İlanınız yayımlanmadı.','Verified comparable data is not connected yet. No reliable price can be calculated. No listing was published.')+'</p>'; $('wizNext').textContent=tr('Kapat','Close');$('wizMsg').textContent='';return; }
+    if(cur==='valuationResult'){ $('stepBody').innerHTML='<div class="wiz-title">'+tr('Hemen Sat fiyatınız','Your instant sale price')+'</div><div class="wiz-crumb">'+esc(vehicleTitle())+'</div><section class="cm-valuation-result" role="status"><strong>'+tr('Fiyat şu anda hesaplanamıyor','Price currently unavailable')+'</strong><p>'+tr('Doğrulanmış piyasa fiyatı verisi henüz mevcut değil. Güvenilir bir fiyat oluştuğunda burada gösterilecek.','Verified market pricing data is not available yet. A reliable price will be displayed here when available.')+'</p></section>'; $('wizNext').textContent=tr('Kapat','Close');$('wizMsg').textContent='';return; }
     $('stepBody').innerHTML = `${cur==='damage'?'':`<div class="wiz-title">${t(STEP_TITLE[cur])}</div>`}${cur==='form'||cur==='sum'?'':'<div class="wiz-crumb">'+esc(vehicleTitle())+'</div>'}${stepHtml(cur)}`;
     if(cur==='damage'&&!$('stepBody').querySelector('.wiz-title')){cmFitKroki();$('stepBody').scrollTop=0;}
-    $('wizNext').textContent = cur === 'sum' ? t('wiz_publish') : (wiz.valuation&&cur==='loc'?tr('Fiyatı öğren','Get price'):t('wiz_next'));
+    $('wizNext').textContent = cur === 'sum' ? t('wiz_publish') : t('wiz_next');
     $('wizMsg').textContent = '';
   }
   function renderWiz(anim = false) { drawWiz(anim); saveUIDebounced(); }
@@ -1940,25 +1963,40 @@ function listing(w){
   async function openPicker(kind){
     if(kind!=='prov'&&!wiz.city){toast('Önce il seçin.');return;}
     if(kind==='neigh'&&!wiz.district){toast('Önce ilçe seçin.');return;}
-    const seq=++cmPickSeq;pkKind=kind;pkItems=[];
+    const seq=++cmPickSeq,city=wiz.city,district=wiz.district;pkKind=kind;pkItems=[];
     $('pkTitle').textContent=kind==='prov'?t('f_city'):kind==='dist'?t('f_district'):tr('Mahalle','Neighborhood');
-    $('pkSearch').value='';$('pkSearch').placeholder=t('pick_search');cmPickerScroll=$('stepBody').scrollTop;cmPending=null;clearTimeout(cmFocusTimer);$('pk').classList.add('open');cmPickerViewport();
+    $('pkBackLabel').textContent=tr('Geri','Back');
+    $('pkBack').setAttribute('aria-label',kind==='neigh'?tr('İlçe seçimine geri dön','Back to district selection'):kind==='dist'?tr('İl seçimine geri dön','Back to province selection'):tr('Konuma geri dön','Back to location'));
+    $('pkClose').setAttribute('aria-label',tr('Kapat','Close'));
+    $('pkSearch').value='';$('pkSearch').disabled=true;$('pkSearch').placeholder=t('pick_search');cmPickerScroll=$('stepBody').scrollTop;cmPending=null;clearTimeout(cmFocusTimer);$('pk').classList.add('open');cmPickerViewport();
     $('pkList').textContent='Yükleniyor…';
     try{
       if(kind==='prov')pkItems=PROVINCES;
       else{
-        const provinces=await cmAddress('provinces');
-        const p=provinces.find(x=>x.name===wiz.city);if(!p)throw Error('province');
+        const provinces=await cmAddress('provinces');if(seq!==cmPickSeq)return;
+        const p=provinces.find(x=>x.name===city);if(!p)throw Error('province');
         const districts=await cmAddress('districts?provinceId='+p.id);
         if(seq!==cmPickSeq)return;
         if(kind==='dist')pkItems=districts.map(x=>x.name);
-        else{const d=districts.find(x=>x.name===wiz.district);if(!d)throw Error('district');
+        else{const d=districts.find(x=>x.name===district);if(!d)throw Error('district');
           const rows=await cmAddress('neighborhoods?districtId='+d.id);if(seq!==cmPickSeq)return;pkItems=rows.map(x=>x.name);}
       }
-      pkItems=[...new Set(pkItems)].sort((a,b)=>a.localeCompare(b,'tr'));drawPicker();
-    }catch(e){if(seq===cmPickSeq)$('pkList').textContent='Adres listesi yüklenemedi. Kapatıp tekrar deneyin.';}
+      if(seq!==cmPickSeq)return;
+      pkItems=[...new Set(pkItems)].sort((a,b)=>a.localeCompare(b,'tr'));
+      if(!pkItems.length){showPickerIssue(kind==='neigh'?tr('Bu ilçe için mahalle listesi bulunamadı. İlçe seçimine geri dönebilir veya yeniden deneyebilirsiniz.','No neighborhoods are available for this district. Go back to district selection or try again.'):tr('Adres listesi boş. Geri dönüp tekrar deneyebilirsiniz.','The address list is empty. Go back or try again.'));return;}
+      $('pkSearch').disabled=false;drawPicker();
+    }catch(e){if(seq===cmPickSeq)showPickerIssue(tr('Adres listesi yüklenemedi. Geri dönebilir veya tekrar deneyebilirsiniz.','The address list could not be loaded. Go back or try again.'));}
+  }
+  function showPickerIssue(message){
+    $('pkList').innerHTML=`<div class="pk-empty"><span role="status">${esc(message)}</span><button type="button" class="btn btn-line" data-pkretry>${tr('Tekrar dene','Try again')}</button></div>`;
+  }
+  function backPicker(){
+    if(pkKind==='neigh')return openPicker('dist');
+    if(pkKind==='dist')return openPicker('prov');
+    closePicker();
   }
   function drawPicker() {
+    if($('pkSearch').disabled)return;
     const q = $('pkSearch').value.trim().toLocaleLowerCase('tr');
     $('pkList').innerHTML = pkItems.filter(x => x.toLocaleLowerCase('tr').includes(q)).map(x => `<button type="button" class="pk-item" data-pkv="${esc(x)}">${esc(x)}</button>`).join('') || '<div class="empty">—</div>';
   }
@@ -1977,8 +2015,10 @@ function listing(w){
     $('stepBody').scrollTop=cmPickerScroll;
   }
   $('pkClose').onclick = closePicker;
+  $('pkBack').onclick = backPicker;
   $('pk').onclick = e => { if (e.target === $('pk')) closePicker(); };
   $('pkList').onclick = e => {
+    if(e.target.closest('[data-pkretry]')){openPicker(pkKind);return;}
     const it = e.target.closest('[data-pkv]'); if (!it) return;
     if(pkKind==='prov'){wiz.city=it.dataset.pkv;wiz.district='';wiz.neighborhood='';}else if(pkKind==='dist'){wiz.district=it.dataset.pkv;wiz.neighborhood='';}else wiz.neighborhood=it.dataset.pkv;
     closePicker();
@@ -2152,6 +2192,8 @@ function listing(w){
 
   /* İlan detayı: tüm bilgiler, ekspertiz krokisi ve açıklama */
   function renderDetail() {
+    const prevGallery=$('list').querySelector('.gallery');
+    const prevGalleryIndex=prevGallery&&prevGallery.dataset.lotId===String(state.detail)&&prevGallery.clientWidth?Math.round(prevGallery.scrollLeft/prevGallery.clientWidth):0;
     const l = lots.find(x => x.id === state.detail);
     if (!l) { state.detail = null; drawMain(); return; }
     const d = l.details || {};
@@ -2183,7 +2225,7 @@ function listing(w){
     ];
     $('list').innerHTML = `
       <section class="detail">
-        ${l.photos.length?`<div class="gallery">${l.photos.map(k=>`<img src="${demo.files.get(k)}" alt="${esc(l.title)}" loading="lazy">`).join('')}</div><small>${l.photos.length} fotoğraf · Kaydırarak inceleyin</small>`:'<div class="notice">5 dakikalık örnek ihale</div>'}
+        ${l.photos.length?`<div class="gallery" data-lot-id="${l.id}" aria-label="${tr('Araç fotoğrafları','Vehicle photos')}">${l.photos.map((k,i)=>`<img src="${demo.files.get(k)}" alt="${esc(l.title)} · ${tr('Fotoğraf','Photo')} ${i+1}" loading="${i===0?'eager':'lazy'}" draggable="false">`).join('')}</div><small>${l.photos.length} fotoğraf · Kaydırarak inceleyin</small>`:'<div class="notice">5 dakikalık örnek ihale</div>'}
         <div class="detail-h">${esc(l.title)}</div>
         <div class="detail-price">${priceText(l)}</div>${tradeBox(l)}
         <div class="sum">${rows.map(([k, v]) => `<div class="sum-row"><span>${k}</span><b>${esc(String(v))}</b></div>`).join('')}</div>
@@ -2193,6 +2235,8 @@ function listing(w){
         ${partRows ? `<div class="sum">${partRows}</div>` : ''}
         <button type="button" class="btn btn-line" data-favtoggle="${l.id}">${favs.has(l.id) ? t('fav_on') : t('fav_off')}</button>
       </section>`;
+    const gallery=$('list').querySelector('.gallery');
+    if(gallery&&prevGalleryIndex)gallery.scrollLeft=Math.min(prevGalleryIndex,l.photos.length-1)*gallery.clientWidth;
   }
 
   function drawMain() {
@@ -2247,7 +2291,7 @@ function listing(w){
 
   function cmArmBack(){if(!history.state?.cmWizard)history.pushState({...history.state,cmWizard:true},'',location.href);}
   function cmBack(){
-    if($('pk').classList.contains('open')){closePicker();return;}
+    if($('pk').classList.contains('open')){backPicker();return;}
     if($('partModal').classList.contains('open')){$('partModal').classList.remove('open');return;}
     if($('info').classList.contains('open')){closeInfo();return;}
     if($('menu').classList.contains('open')){$('menu').classList.remove('open');return;}
@@ -2259,7 +2303,7 @@ function listing(w){
   document.addEventListener('click',()=>cmArmBack(),{capture:true});
   let swStartX=null,swStartY=null;
   document.addEventListener('touchstart',e=>{
-    const p=e.touches[0];swStartX=e.touches.length===1&&!e.target.closest('input,textarea,select,[contenteditable]')?p.clientX:null;swStartY=p.clientY;
+    const p=e.touches[0];swStartX=e.touches.length===1&&!e.target.closest('input,textarea,select,[contenteditable],.gallery')?p.clientX:null;swStartY=p.clientY;
   },{passive:true});
   document.addEventListener('touchmove',e=>{
     if(swStartX===null||e.touches.length!==1)return;
