@@ -12,8 +12,8 @@ Mevcut üretim sitesi statik ve örnek ilanlar tarayıcı belleğinde. Bu dal ay
 ## Vercel çevre değişkenleri
 - CM_MEMBERSHIP_ENABLED=false (varsayılan; tüm kontroller bitince aç)
 - CM_SITE_ORIGIN=https://www.carmezat.com (geliştirme için onaylı ayrı HTTPS alanı)
-- CM_SUPABASE_URL=https://<project>.supabase.co
-- CM_SUPABASE_PUBLISHABLE_KEY=sb_publishable_... (service role/secret KULLANMA)
+- CM_SUPABASE_URL=https://<project>.supabase.co (Vercel Native tarafından eklenen SUPABASE_URL da kabul edilir)
+- CM_SUPABASE_PUBLISHABLE_KEY=sb_publishable_... (Vercel Native tarafından eklenen SUPABASE_PUBLISHABLE_KEY da kabul edilir; service role/secret KULLANMA)
 - CM_TERMS_URL, CM_KVKK_URL: aynı alan adındaki **onaylı**, erişilebilir gerçek metinler.
 - CM_TERMS_VERSION, CM_KVKK_VERSION: yayımlanmış metin sürümleri, veritabanındaki politika ile aynı olmalı.
 - CM_AUTH_GOOGLE, CM_AUTH_APPLE, CM_AUTH_SMS, CM_AUTH_EMAIL: sağlayıcı ayarları ve testleri başarılı oldukça ayrı ayrı true.
