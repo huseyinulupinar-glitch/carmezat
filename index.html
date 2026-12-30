@@ -917,15 +917,6 @@ body.landing #list .intro .choices.cm-four button[data-act="auction"] svg{color:
   const favs=new Set(), uploads=new Map(),serverTime=()=>clock+performance.now()-stamp;
   const freeSlotAvailable=()=>free;
   function startListing(){
-    const draft=readJSON(SS,'cm_static_draft6');
-    if(draft&&draft.w&&confirm(tr('Yarım kalan ilanınıza devam etmek ister misiniz? Sayfa yenilendiyse dosyaları tekrar ekleyin.','Continue your draft? Reattach files after refresh.'))){
-      if(wiz.token!==draft.w.token){
-        wiz={...freshWiz(),...draft.w,photos:[],ex:{state:'yes',file:'',saved:false}};
-        const steps=buildSteps();
-        cur=steps.includes(draft.cur)&&steps.indexOf(draft.cur)<steps.indexOf('damage')?draft.cur:'damage';
-      }
-      $('wiz').classList.add('open');renderWiz();return
-    }
     try{SS?.removeItem('cm_static_draft6')}catch{}
     openWiz();wiz.token=crypto.randomUUID()
   }
@@ -954,7 +945,7 @@ function listing(w){
  check(field(f.title,5,80)&&field(f.desc,50,500)&&/^\d{1,7}$/.test(String(f.km)));
  check(PROVINCES.includes(w.city)&&field(w.district||'',0,60),'Listeden geçerli bir şehir seçin.');
  check(COLORS.includes(f.color)&&['owner','corp'].includes(f.seller)&&['İkinci El','Sıfır'].includes(f.status));
- check(['Var','Yok'].includes(f.service)&&[f.heavy,f.trade].every(x=>['Evet','Hayır'].includes(x))&&['Türk Plakası','Yabancı Plaka'].includes(f.plateType));
+ check(['Var','Yok'].includes(f.service)&&['Evet','Hayır'].includes(f.heavy)&&['Türk Plakası','Yabancı Plaka'].includes(f.plateType));
  check(w.dmg&&typeof w.dmg.orig==='boolean');
  const parts={};
  if(!w.dmg.orig){
@@ -968,7 +959,7 @@ function listing(w){
  check(Array.isArray(w.photos)&&w.photos.length>=5&&w.photos.length<=30&&new Set(w.photos).size===w.photos.length&&w.photos.every(validKey),'5–30 fotoğraf gerekli.');
  check(w.ex?.state==='yes'&&validKey(w.ex.key),'Örnek ekspertiz PDF’si gerekli.');
  const data={path:'Otomobil/'+v.brand,title:f.title,year:+v.year,km:Number(f.km).toLocaleString('tr-TR')+' km',city:[w.city,w.district].filter(Boolean).join(' / '),type:f.seller,fuel:v.fuel,gear:v.trans,photos:w.photos,report:w.ex.key,vehicle:[v.brand,v.model,v.engine,v.pack].join(' '),
- details:{desc:f.desc,orig:w.dmg.orig,parts,tr:{state:w.tr.state,amt:w.tr.state==='yes'?+w.tr.amt:0},ex:{state:'yes',file:'Ekspertiz PDF'},body:v.body,drive:v.drive,color:f.color,status:f.status,service:f.service,heavy:f.heavy,trade:f.trade,plateType:f.plateType}};
+ details:{desc:f.desc,orig:w.dmg.orig,parts,tr:{state:w.tr.state,amt:w.tr.state==='yes'?+w.tr.amt:0},ex:{state:'yes',file:'Ekspertiz PDF'},body:v.body,drive:v.drive,color:f.color,status:f.status,service:f.service,heavy:f.heavy,plateType:f.plateType}};
  return {data,start,quick,mode};
 }
 
@@ -1101,7 +1092,7 @@ function listing(w){
   function freshWiz() {
     return {
       catPath:[], vehicle:false, year:'', brand:'', model:'', fuel:'', body:'', trans:'', pack:'', variant:null,
-      f:{ title:'', desc:'', price:'', status:'', km:'', color:'', service:'', heavy:'', trade:'', plateType:'', plate:'', model:'', gear:'', body:'', drive:'', seller:'' },
+      f:{ title:'', desc:'', price:'', status:'', km:'', color:'', service:'', heavy:'',  plateType:'', plate:'', model:'', gear:'', body:'', drive:'', seller:'' },
       dmg:{ orig:false, parts:{} },
       tr:{ state:'', amt:'', saved:false }, ex:{ state:'', file:'', saved:false },
       photos:[], city:'', district:'', neighborhood:'', mode:'ihale', quick:'', duration:''
@@ -1396,7 +1387,7 @@ function listing(w){
       ${selectField('color', t('ff_color'), COLORS)}
       ${selectField('service', t('ff_service'), ['Var','Yok'])}
       ${selectField('heavy', t('ff_heavy'), ['Evet','Hayır'])}
-      ${wiz.valuation?'':selectField('trade', t('ff_trade'), ['Evet','Hayır'])}
+      
       ${wiz.valuation?'':selectField('plateType', t('ff_plate_type'), ['Türk Plakası','Yabancı Plaka'])}
 `;
   }
@@ -1874,7 +1865,7 @@ function listing(w){
   /* Adım doğrulama */
   function formMissing() {
     const f = wiz.f, miss = [];
-    (wiz.valuation?['status','km','color','service','heavy']:['seller','status','km','color','service','heavy','trade','plateType']).forEach(k => { if (!String(f[k] || '').trim()) miss.push(k); });
+    (wiz.valuation?['status','km','color','service','heavy']:['seller','status','km','color','service','heavy','plateType']).forEach(k => { if (!String(f[k] || '').trim()) miss.push(k); });
     if (!gearOf(wiz)) miss.push('gear');
     if (!bodyOf(wiz)) miss.push('body');
     if (!driveOf(wiz)) miss.push('drive');
@@ -2049,7 +2040,7 @@ function listing(w){
       [t('ff_status'), d.status ? lbl(d.status) : '—'],
       [t('ff_service'), d.service ? lbl(d.service) : '—'],
       [t('ff_heavy'), d.heavy ? lbl(d.heavy) : '—'],
-      [t('ff_trade'), d.trade ? lbl(d.trade) : '—'],
+      
       [t('ff_plate_type'), d.plateType ? lbl(d.plateType) : '—'],
       [t('sum_damage'), dmgTxt],
       [t('sum_tramer'), d.tr && d.tr.state === 'yes' ? num(d.tr.amt || 0) + ' TL' : t('no')],
