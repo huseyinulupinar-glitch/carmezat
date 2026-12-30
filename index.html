@@ -140,19 +140,90 @@
     .session-bar.on { display:flex; }
     .session-bar button { border:1px solid #A7F3D0; background:#fff; color:var(--deep); border-radius:8px; padding:5px 9px; font-size:.78rem; font-weight:700; cursor:pointer; }
 
-    .menu { position:fixed; inset:0; z-index:88; background:#fff; color:#111827; display:none; flex-direction:column; overflow-y:auto; overscroll-behavior:contain; }
-    .menu.open { display:flex; }
-    .menu-top { display:flex; align-items:center; justify-content:space-between; padding:12px 14px; border-bottom:1px solid var(--line); }
-    .menu-list { display:flex; flex-direction:column; padding:8px 0; }
-    .menu-item { display:flex; align-items:center; justify-content:space-between; width:100%; border:none; background:none; text-align:left; padding:18px 22px; font-size:1.02rem; font-weight:600; color:#111827; cursor:pointer; text-decoration:none; border-bottom:1px solid #F3F4F6; }
-    .menu-item .ic { color:var(--deep); font-size:1.1rem; }
-    .menu-cta { margin:12px 16px; border:none; background:var(--brand); color:#fff; border-radius:14px; padding:16px 18px; font-weight:800; font-size:1rem; cursor:pointer; text-align:left; display:flex; justify-content:space-between; align-items:center; }
-    .menu-outline { margin:4px 16px 12px; border:1.5px solid var(--deep); background:#fff; color:var(--deep); border-radius:14px; padding:16px 18px; font-weight:700; font-size:1rem; cursor:pointer; text-align:left; display:flex; justify-content:space-between; align-items:center; }
-    .menu-sep { height:1px; background:var(--line); margin:8px 16px; }
-    .menu-foot { margin-top:auto; background:#F9FAFB; border-top:1px solid var(--line); padding:22px 22px 30px; }
-    .menu-foot p { font-size:.85rem; color:#4B5563; margin-bottom:14px; }
-    .menu-foot .links { display:grid; grid-template-columns:1fr 1fr; gap:12px 10px; }
-    .menu-foot button { border:none; background:none; text-align:left; font-size:.85rem; color:#374151; cursor:pointer; padding:0; }
+    /* CARMEZAT — kurumsal menü; sadece tam ekran menüyü etkiler. */
+    #menu {
+      position:fixed; inset:0; z-index:88; display:none; flex-direction:column;
+      overflow-x:hidden; overflow-y:auto; overscroll-behavior:contain;
+      -webkit-overflow-scrolling:touch; touch-action:pan-y;
+      color:#19332f; color-scheme:light; background:#f4f7f6;
+      font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      -webkit-tap-highlight-color:rgba(6,95,70,.10);
+    }
+    #menu.open { display:flex; }
+    #menu .menu-top {
+      position:sticky; top:0; z-index:2; flex-shrink:0; display:block;
+      padding:calc(10px + env(safe-area-inset-top,0px)) 0 10px;
+      background:#062b29; color:#fff; border-bottom:1px solid #244640;
+    }
+    #menu .menu-top-inner {
+      width:100%; max-width:620px; margin:0 auto;
+      padding:0 max(18px,env(safe-area-inset-right,0px)) 0 max(18px,env(safe-area-inset-left,0px));
+      display:flex; align-items:center; justify-content:space-between; gap:16px;
+    }
+    #menuBrand { min-height:44px; display:inline-flex; align-items:center; font-size:1.18rem; }
+    #menu #menuClose { flex:0 0 44px; border-radius:9px; }
+    #menu #menuClose:focus-visible,#menuBrand:focus-visible { outline:2px solid #fff; outline-offset:3px; }
+    #menu .menu-list,#menu .menu-foot {
+      width:100%; max-width:620px; padding-left:max(18px,env(safe-area-inset-left,0px));
+      padding-right:max(18px,env(safe-area-inset-right,0px)); margin:0 auto; flex-shrink:0;
+    }
+    #menu .menu-list { display:grid; gap:18px; padding-top:18px; padding-bottom:20px; }
+    #menu #connection {
+      color:#596e68; font:500 .75rem/1.5 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      margin:0 2px; padding:0; overflow-wrap:anywhere;
+    }
+    #menu .menu-section { display:grid; gap:8px; }
+    #menu .menu-heading {
+      font:600 .76rem/1.35 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      letter-spacing:.025em; color:#516761; margin:0 2px;
+    }
+    #menu .menu-panel {
+      display:flex; flex-direction:column; overflow:hidden; background:#fff;
+      border:1px solid #dce5e0; border-radius:12px;
+    }
+    #menu .menu-item {
+      appearance:none; -webkit-appearance:none; display:flex; align-items:center; justify-content:space-between;
+      gap:14px; min-height:48px; width:100%; border:none; border-radius:0;
+      background:#fff; text-align:left; padding:12px 15px; color:#20352f;
+      font:500 .95rem/1.4 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      cursor:pointer; text-decoration:none; touch-action:manipulation;
+    }
+    #menu .menu-item + .menu-item { border-top:1px solid #edf1ef; }
+    #menu .menu-item > span { min-width:0; overflow-wrap:anywhere; }
+    #menu .menu-item::after {
+      content:''; flex:0 0 8px; width:8px; height:8px; box-sizing:border-box;
+      border-right:1.6px solid #82958e; border-top:1.6px solid #82958e; transform:rotate(45deg);
+    }
+    #menu .menu-primary {
+      background:#fcf7f2; color:#164b3e; font-weight:600;
+      box-shadow:inset 3px 0 0 #d77a42;
+    }
+    #menu .menu-primary::after { border-color:#bd6939; }
+    #menu .menu-item:active { background:#e8f0ec; }
+    #menu .menu-item:focus-visible,#menu .menu-link:focus-visible { outline:2px solid #137d65; outline-offset:-3px; }
+    @media (hover:hover) {
+      #menu .menu-item:hover { background:#f1f6f3; }
+      #menu .menu-primary:hover { background:#f8eee5; }
+      #menu .menu-link:hover { color:#085f4e; text-decoration:underline; text-underline-offset:3px; }
+    }
+    #menu .menu-foot { padding-top:0; padding-bottom:calc(22px + env(safe-area-inset-bottom,0px)); }
+    #menu .menu-foot-inner { border-top:1px solid #dce5e0; padding-top:15px; }
+    #menu .menu-links { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:14px; margin-top:6px; }
+    #menu .menu-link {
+      appearance:none; -webkit-appearance:none; display:flex; align-items:center;
+      min-height:44px; border:0; background:none; padding:6px 2px;
+      color:#344f48; text-align:left; font:500 .84rem/1.4 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      overflow-wrap:anywhere; cursor:pointer; touch-action:manipulation;
+    }
+    #menu .menu-copyright {
+      color:#61736e; font:400 .73rem/1.5 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      margin:10px 2px 0;
+    }
+    @media (max-width:360px) {
+      #menu .menu-list,#menu .menu-foot { padding-left:12px; padding-right:12px; }
+      #menu .menu-item { padding-left:13px; padding-right:13px; font-size:.92rem; }
+      #menu .menu-links { column-gap:8px; }
+    }
 
     .info { position:fixed; inset:0; z-index:96; background:rgba(17,24,39,.45); display:none; align-items:flex-end; justify-content:center; }
     .info.open { display:flex; }
@@ -476,9 +547,8 @@ body.landing::after{content:"";position:fixed;bottom:0;left:0;right:0;height:env
 .brand-word .seg-car{background:transparent!important}
 .menu-top,.wiz-top,.app-header:not(body.landing .app-header){background:#062b29!important;color:#fff}
 .menu-top .close-btn,.wiz-top .icon-btn,.wiz-top .wiz-count,.app-header:not(body.landing .app-header) .icon-btn{color:#fff!important}
-body.landing #list .intro .choices.cm-four button[data-act="list"],#menu .menu-cta{background:linear-gradient(110deg,#e9782e,#d96820)!important;border-color:#f49b62!important;color:#fff!important}
+body.landing #list .intro .choices.cm-four button[data-act="list"]{background:linear-gradient(110deg,#e9782e,#d96820)!important;border-color:#f49b62!important;color:#fff!important}
 body.landing #list .intro .choices.cm-four button[data-act="auction"] svg{color:#ff9b55;stroke:currentColor}
-#menu .menu-outline{border-color:#e9782e;color:#9c4518}
 /* Continuous white wordmark */
 .brand-word{gap:0!important;color:#fff!important;opacity:1!important}
 .brand-word .seg-car,.brand-word .seg-mezat{padding:0!important;margin:0!important;gap:0!important;color:#fff!important;background:transparent!important;opacity:1!important;font-size:inherit!important;font-weight:inherit!important;letter-spacing:inherit!important;line-height:1!important}
@@ -553,30 +623,47 @@ html,body{overscroll-behavior-x:none}#menuBrand,#headerBrand,#wizBrand{pointer-e
     <button type="button" class="b-btn" id="openWizBottom" aria-label="İlan ver" data-i18n-aria="nav_sell"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><span class="saved-dot" id="savedMemberDot" aria-hidden="true"></span></button>
   </nav>
 
-  <div class="menu" id="menu" role="dialog" aria-modal="true">
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menü" data-i18n-aria="menu_label">
     <div class="menu-top">
-      <span class="brand-word brand-link" id="menuBrand" role="link" tabindex="0"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
-      <button type="button" class="close-btn" id="menuClose" aria-label="Menüyü kapat" style="background:#062b29!important;color:#fff!important;border:1px solid #ffffff80!important;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-    </div>
-    <div class="menu-list"><p id="connection">…</p><button class="menu-item" id="control" hidden>Deneme paneli</button><button class="menu-item" id="myBids">Tekliflerim ve sonuçlar</button>
-      <button type="button" class="menu-item" data-info="how"><span data-i18n="menu_how">Nasıl çalışır?</span> <span class="ic">›</span></button>
-      <button type="button" class="menu-item" data-info="process"><span data-i18n="menu_process">İşleyiş ve süreç</span> <span class="ic">›</span></button>
-      <button type="button" class="menu-item" data-info="about"><span data-i18n="menu_about">Hakkımızda</span> <span class="ic">›</span></button>
-      <button type="button" class="menu-cta" id="menuTrack"><span data-i18n="menu_track">Aracımın ilanını takip et</span><span>›</span></button>
-      <button type="button" class="menu-outline" id="menuSeller"><span data-i18n="menu_sell">Satıcı ol / İlan ver</span><span>›</span></button>
-      <div class="menu-sep"></div>
-      <a class="menu-item" href="mailto:info@carmezat.com"><span data-i18n="menu_contact">İletişim</span> <span class="ic">✉</span></a>
-    </div>
-    <div class="menu-foot">
-      <p data-i18n="menu_footer">Carmezat © 2026 · Tüm hakları saklıdır.</p>
-      <div class="links">
-        <button type="button" data-info="kvkk" data-i18n="menu_kvkk">KVKK Aydınlatma</button>
-        <button type="button" data-info="privacy" data-i18n="menu_privacy">Gizlilik</button>
-        <button type="button" data-info="terms" data-i18n="menu_terms">Kullanım Koşulları</button>
-        <button type="button" data-info="service" data-i18n="menu_service">Hizmet Koşulları</button>
-        <button type="button" data-info="cookies" data-i18n="menu_cookies">Çerez Politikası</button>
+      <div class="menu-top-inner">
+        <span class="brand-word brand-link" id="menuBrand" role="link" tabindex="0"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
+        <button type="button" class="close-btn" id="menuClose" aria-label="Menüyü kapat" style="background:#062b29!important;color:#fff!important;border:1px solid #ffffff80!important;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
       </div>
     </div>
+    <nav class="menu-list" aria-label="Site menüsü" data-i18n-aria="menu_nav">
+      <p id="connection" role="status">…</p>
+      <section class="menu-section" aria-labelledby="menuActionsTitle">
+        <h2 class="menu-heading" id="menuActionsTitle" data-i18n="menu_actions">İşlemlerim</h2>
+        <div class="menu-panel">
+          <button type="button" class="menu-item menu-primary" id="menuSeller"><span data-i18n="menu_sell">İlan ver</span></button>
+          <button type="button" class="menu-item" id="menuTrack"><span data-i18n="menu_track">İlanlarımı takip et</span></button>
+          <button type="button" class="menu-item" id="myBids"><span data-i18n="menu_bids">Tekliflerim ve sonuçlarım</span></button>
+          <button type="button" class="menu-item" id="control" hidden><span data-i18n="menu_demo">Deneme paneli</span></button>
+        </div>
+      </section>
+      <section class="menu-section" aria-labelledby="menuCompanyTitle">
+        <h2 class="menu-heading" id="menuCompanyTitle" data-i18n="menu_company">Kurumsal</h2>
+        <div class="menu-panel">
+          <button type="button" class="menu-item" data-info="how"><span data-i18n="menu_how">Nasıl çalışır?</span></button>
+          <button type="button" class="menu-item" data-info="process"><span data-i18n="menu_process">İşleyiş ve süreç</span></button>
+          <button type="button" class="menu-item" data-info="about"><span data-i18n="menu_about">Hakkımızda</span></button>
+          <a class="menu-item" href="mailto:info@carmezat.com"><span data-i18n="menu_contact">İletişim</span></a>
+        </div>
+      </section>
+    </nav>
+    <footer class="menu-foot">
+      <div class="menu-foot-inner">
+        <h2 class="menu-heading" data-i18n="menu_legal">Yasal bilgiler</h2>
+        <div class="menu-links">
+          <button class="menu-link" type="button" data-info="kvkk" data-i18n="menu_kvkk">KVKK Aydınlatma Metni</button>
+          <button class="menu-link" type="button" data-info="privacy" data-i18n="menu_privacy">Gizlilik Politikası</button>
+          <button class="menu-link" type="button" data-info="terms" data-i18n="menu_terms">Kullanım Koşulları</button>
+          <button class="menu-link" type="button" data-info="service" data-i18n="menu_service">Hizmet Koşulları</button>
+          <button class="menu-link" type="button" data-info="cookies" data-i18n="menu_cookies">Çerez Politikası</button>
+        </div>
+        <p class="menu-copyright" data-i18n="menu_footer">© 2026 Carmezat. Tüm hakları saklıdır.</p>
+      </div>
+    </footer>
   </div>
 
   <div class="info" id="info" role="dialog" aria-modal="true">
@@ -683,9 +770,10 @@ html,body{overscroll-behavior-x:none}#menuBrand,#headerBrand,#wizBrand{pointer-e
       price_wait:'Teklif bekleniyor', price_label:'Fiyat', ends:'Bitiş:',
       badge_owner:'Bireysel satıcı', badge_corp:'Firmaya kayıtlı', mode_hemen:'Hemen sat', mode_ihale:'İhale', mode_ikisi:'Hemen sat + ihale',
       sort_asc:'Fiyat: Artan', sort_desc:'Fiyat: Azalan', toast_track:'Talep takibi yakında', toast_published:'İlanınız yayına alındı',
-      menu_how:'Nasıl çalışır?', menu_process:'İşleyiş ve süreç', menu_about:'Hakkımızda', menu_track:'Aracımın ilanını takip et',
-      menu_sell:'Satıcı ol / İlan ver', menu_wa:'WhatsApp hattı', menu_contact:'İletişim', menu_footer:'Carmezat © 2026 · Tüm hakları saklıdır.',
-      menu_kvkk:'KVKK Aydınlatma', menu_privacy:'Gizlilik', menu_terms:'Kullanım Koşulları', menu_service:'Hizmet Koşulları', menu_cookies:'Çerez Politikası',
+      menu_label:'Menü', menu_nav:'Site menüsü', menu_actions:'İşlemlerim', menu_company:'Kurumsal', menu_legal:'Yasal bilgiler', menu_demo:'Deneme paneli', menu_bids:'Tekliflerim ve sonuçlarım',
+      menu_how:'Nasıl çalışır?', menu_process:'İşleyiş ve süreç', menu_about:'Hakkımızda', menu_track:'İlanlarımı takip et',
+      menu_sell:'İlan ver', menu_wa:'WhatsApp hattı', menu_contact:'İletişim', menu_footer:'© 2026 Carmezat. Tüm hakları saklıdır.',
+      menu_kvkk:'KVKK Aydınlatma Metni', menu_privacy:'Gizlilik Politikası', menu_terms:'Kullanım Koşulları', menu_service:'Hizmet Koşulları', menu_cookies:'Çerez Politikası',
       info_note:'Bu metinler taslaktır. Yayına almadan önce hukuki danışmanınızca onaylanmalıdır.',
       cat_title:'Araç kategorisi', current:'Güncel', f_brand:'Marka', f_model:'Model', f_fuel:'Yakıt', f_body:'Kasa tipi',
       f_trans:'Vites / Şanzıman', f_pack:'Paket / Donanım', f_year:'Model yılı', f_seller:'Satıcı tipi',
@@ -749,9 +837,10 @@ html,body{overscroll-behavior-x:none}#menuBrand,#headerBrand,#wizBrand{pointer-e
       price_wait:'Awaiting bids', price_label:'Price', ends:'Ends:',
       badge_owner:'Private seller', badge_corp:'Business seller', mode_hemen:'Buy now', mode_ihale:'Auction', mode_ikisi:'Buy now + auction',
       sort_asc:'Price: low to high', sort_desc:'Price: high to low', toast_track:'Request tracking coming soon', toast_published:'Your listing is published',
-      menu_how:'How it works', menu_process:'Process & flow', menu_about:'About us', menu_track:'Track my listing',
-      menu_sell:'Become a seller / List', menu_wa:'WhatsApp line', menu_contact:'Contact', menu_footer:'Carmezat © 2026 · All rights reserved.',
-      menu_kvkk:'KVKK Notice', menu_privacy:'Privacy', menu_terms:'Terms of Use', menu_service:'Service Terms', menu_cookies:'Cookie Policy',
+      menu_label:'Menu', menu_nav:'Site navigation', menu_actions:'My activity', menu_company:'Company', menu_legal:'Legal information', menu_demo:'Demo panel', menu_bids:'My bids and results',
+      menu_how:'How it works', menu_process:'Process & flow', menu_about:'About us', menu_track:'Track my listings',
+      menu_sell:'Create listing', menu_wa:'WhatsApp line', menu_contact:'Contact', menu_footer:'© 2026 Carmezat. All rights reserved.',
+      menu_kvkk:'KVKK Notice', menu_privacy:'Privacy Policy', menu_terms:'Terms of Use', menu_service:'Service Terms', menu_cookies:'Cookie Policy',
       info_note:'These texts are drafts and must be approved by legal counsel before publication.',
       cat_title:'Vehicle category', current:'Current', f_brand:'Brand', f_model:'Model', f_fuel:'Fuel', f_body:'Body type',
       f_trans:'Transmission', f_pack:'Package / trim', f_year:'Model year', f_seller:'Seller type',
@@ -1008,7 +1097,7 @@ function listing(w){
       clock=x.now;stamp=performance.now();loaded=true;offline=false;lots=x.lots;admin=x.admin;free=x.free;
       favs.clear();x.favs.forEach(id=>favs.add(id));
       $('control').hidden=!admin;
-      $('connection').textContent=tr('Tek sekmelik deneme · Yenileyince sıfırlanır','Local demo · Resets on reload');
+      $('connection').textContent=tr('Deneme ortamı · İlan ve teklifler yenilemede sıfırlanır','Demo · Listings and bids reset on refresh');
       if(changed&&(state.view!=='home'||state.fav||state.detail))drawMain();
       updateClock()
     }catch(e){
