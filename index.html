@@ -416,6 +416,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
 #stepBody .cm-control-wrap{position:relative;width:100%;min-width:0}#stepBody .cm-control-wrap>input,#stepBody .cm-control-wrap>select,#stepBody .cm-control-wrap>textarea,#stepBody .cm-control-wrap>.ro-val{display:block;width:100%;margin:0}#stepBody .fld.cm-marked .cm-control-wrap>.cm-field-mark{top:50%;bottom:auto!important;transform:translateY(-50%);right:14px!important;line-height:20px}#stepBody .fld.cm-marked .cm-control-wrap:has(textarea)>.cm-field-mark{top:14px;transform:none}#stepBody .cm-control-wrap>.ro-val{display:flex}
 #wiz .wiz-title{font-weight:600}#wiz .wiz-crumb{font-weight:600;color:#36574b;font-size:14px}#wiz .sum-row>span{font-weight:600;color:#36574b}#wiz .cm-vehicle-trim,#wiz .cm-vehicle-specs{font-weight:600}
 #stepBody .kroki-card .kroki{width:auto;max-width:100%;height:min(350px,43dvh);max-height:350px;margin:0 auto}#stepBody .kroki-card{padding:10px}#stepBody .kroki-top{gap:6px}#stepBody .kroki-legend{gap:5px 9px;font-size:11px}
+#stepBody .kroki-card .kroki{width:auto!important;height:min(300px,38dvh)!important;max-height:320px!important;max-width:100%!important;flex-shrink:0}#stepBody .kroki-card{gap:8px}#stepBody .kroki-top{border-bottom:0;border-top:1px solid #e5e7eb;padding:8px 0 0}#stepBody .kroki-legend{font-size:11px;gap:5px 10px}
 </style>
 </head>
 <body>
@@ -1287,6 +1288,7 @@ function listing(w){
     const count = origAll ? PARTS.length : Object.keys(wiz.dmg.parts).length;
     return `
       <div class="kroki-card">
+        ${krokiSvg(wiz.dmg.parts, origAll, !origAll)}
         <div class="kroki-top">
           <div class="kroki-stat">${t('kroki_stat', { n:count, total:PARTS.length })}</div>
           <div class="kroki-legend">
@@ -1296,7 +1298,7 @@ function listing(w){
             <span><i style="background:#EF4444"></i>${t('st_replace')}</span><span><i style="background:#A78BFA"></i>${tr('Çizik / Göçük / Diğer','Scratch / Dent / Other')}</span>
           </div>
         </div>
-        ${krokiSvg(wiz.dmg.parts, origAll, !origAll)}
+
       </div>`;
   }
 
@@ -1569,10 +1571,16 @@ function listing(w){
     const fields=[...sb.querySelectorAll(cmEditable)].filter(x=>!x.disabled&&x.getClientRects().length);
     return fields[fields.indexOf(el)+1]||null;
   }
+  function cmFitKroki(){
+    const svg=sb.querySelector('.kroki-card .kroki');if(!svg)return;
+    svg.style.setProperty('height',Math.max(120,Math.min(320,sb.clientHeight-28))+'px','important');
+  }
+  new ResizeObserver(cmFitKroki).observe(sb);
+  new MutationObserver(cmFitKroki).observe(sb,{childList:true});
   function cmDamagePosition(selector,center=false){
     const el=sb.querySelector(selector);if(!el)return;
     const r=el.getBoundingClientRect(),b=sb.getBoundingClientRect();
-    const target=b.top+(center?Math.max(8,(b.height-r.height)/2):Math.min(90,b.height*.22));
+    const target=b.top+(center?Math.max(8,(b.height-r.height)/2):Math.max(12,(b.height-r.height)*.48));
     sb.scrollTop=Math.max(0,sb.scrollTop+r.top-target);
   }
   function cmAdvanceSelect(el){
@@ -1651,12 +1659,12 @@ function listing(w){
     const kr = e.target.closest('[data-pid]');
     if (kr) { if (!wiz.dmg.orig) openPart(kr.dataset.pid); return; }
     const trs = e.target.closest('[data-trs]');
-    if (trs) { wiz.tr.state = trs.dataset.trs; if (wiz.tr.state === 'no') { wiz.tr.amt = ''; wiz.tr.saved = false; } const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; if(wiz.tr.state==='yes')requestAnimationFrame(()=>cmDamagePosition('[data-f="tramerAmt"]'));else requestAnimationFrame(()=>cmDamagePosition('#expFile')); return; }
+    if (trs) { wiz.tr.state = trs.dataset.trs; if (wiz.tr.state === 'no') { wiz.tr.amt = ''; wiz.tr.saved = false; } const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; if(wiz.tr.state==='yes')requestAnimationFrame(()=>cmDamagePosition('.subbox:has(#trSave)',true));else requestAnimationFrame(()=>cmDamagePosition('.chips:has([data-exs])',true)); return; }
     const exs = e.target.closest('[data-exs]');
     if (exs) { wiz.ex.state = exs.dataset.exs; if (wiz.ex.state === 'no') { wiz.ex.file = ''; wiz.ex.saved = false; uploads.delete('report'); } const pos=sb.scrollTop;renderWiz(false);sb.scrollTop=pos;if(wiz.ex.state==='yes')requestAnimationFrame(()=>cmDamagePosition('.subbox:has(#expFile)'));return; }
     if (e.target.closest('#trSave')) {
       if (!Number.isSafeInteger(+wiz.tr.amt)||+wiz.tr.amt<=0||+wiz.tr.amt>1e9) { $('wizMsg').textContent = t('err_tr'); return; }
-      wiz.tr.saved = true; const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; requestAnimationFrame(()=>cmDamagePosition('#expFile')); return;
+      wiz.tr.saved = true; const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; requestAnimationFrame(()=>cmDamagePosition('.chips:has([data-exs])',true)); return;
     }
     if (e.target.closest('#exSave')) {
       if (!wiz.ex.file) { $('wizMsg').textContent = t('err_ex'); return; }
@@ -1709,7 +1717,7 @@ function listing(w){
     if (!pmState && !pmDetail) return;
     wiz.dmg.parts[pmId] = { state: pmState || 'detail', detail: pmDetail };
     closePart();
-    renderWiz(false);sb.scrollTop=0;requestAnimationFrame(()=>{sb.scrollTop=0;requestAnimationFrame(()=>{sb.scrollTop=0;});});
+    renderWiz(false);requestAnimationFrame(()=>{cmFitKroki();requestAnimationFrame(()=>cmDamagePosition('.kroki-card .kroki',true));});
   };
 
   /* İl / ilçe seçici */
