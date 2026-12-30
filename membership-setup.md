@@ -4,6 +4,7 @@ Mevcut üretim sitesi statik ve örnek ilanlar tarayıcı belleğinde. Bu dal ay
 ## 30.12.2026 — Geliştirme altyapısı
 - Vercel Native üzerinden Supabase Free Plan, Frankfurt bölgesinde `carmezat-membership-dev` oluşturuldu; `carmezat-h4x8` projesine yalnız Preview ortamında Sensitive değişkenlerle bağlandı.
 - 001 üyelik şeması uygulandı. İki yapay üyeyle test transaction içinde kişisel profil izolasyonu, kayıt/audit erişim kontrolleri ve sözleşme kaydı doğrulandı; ROLLBACK sonrası profil, kabul ve etkin politika satır sayıları sıfır.
+- Supabase site URL ve tek izinli callback test dalının kalıcı HTTPS adresine ayarlandı. `CM_SITE_ORIGIN` Vercel'de yalnız `membership-integration` dalına tanımlandı.
 - Gerçek yeni kayıtlar Supabase Auth ayarlarında kapalı. Google, Apple ve telefon doğrulaması henüz aktif değil. Gerçek müşteri verisi alınmıyor.
 - Vercel Native `NEXT_PUBLIC_SUPABASE_URL` ve `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` adları da destekleniyor; gizli anahtarlar kullanılmıyor.
 
