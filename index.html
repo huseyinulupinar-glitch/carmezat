@@ -721,6 +721,30 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] .cm-action-la
 #infoBody .cm-kvkk h3{font-size:15px;line-height:1.4;font-weight:600;color:var(--deep);margin:17px 0 6px}
 #infoBody .cm-kvkk p{font-size:14px;line-height:1.65;margin-bottom:9px}
 #infoBody .cm-kvkk a{color:var(--deep);text-decoration:underline}
+/* Carmezat membership panel — mobile and desktop. */
+#cmMembership{z-index:97}
+#cmMembership .auth-sheet{padding:20px 22px 24px;max-width:440px;border-radius:16px 16px 0 0}
+#cmMembership .auth-top{margin:0 0 16px}
+#cmMembershipTitle{color:#163c30;font-size:1.12rem;font-weight:600}
+.cm-sign-tabs{display:flex;gap:8px;margin-bottom:14px;border-bottom:1px solid #dce5e0}
+.cm-sign-tabs button{flex:1;min-height:40px;border:0;background:transparent;color:#50665b;font-weight:500}
+.cm-sign-tabs button[aria-current="true"]{border-bottom:2px solid #087653;color:#075941;font-weight:600}
+.cm-sign-methods{display:grid;gap:9px;margin-top:10px}
+.cm-sign-method,.cm-membership-submit{box-sizing:border-box;display:block;width:100%;min-height:44px;border:1.5px solid #bfd0c7;background:#fff;color:#1b4434;border-radius:8px;font-size:14px;font-weight:600;padding:10px}
+.cm-sign-method:disabled,.cm-membership-submit:disabled{opacity:.47;cursor:not-allowed}
+.cm-membership-submit{background:#087653;border-color:#087653;color:#fff;margin-top:12px}
+#cmMembershipBody label:not(.cm-terms){display:grid;gap:6px;margin:10px 0;font-size:13px;font-weight:500;color:#254b3d}
+#cmMembershipBody label:not(.cm-terms) input{width:100%;padding:11px;border:1.5px solid #bfd0c7;border-radius:8px;background:#fff;color:#1c382e;min-height:44px;font-size:16px}
+#cmMembershipBody p,#cmMembershipMessage{font-size:13px;line-height:1.55;color:#52665e;margin:10px 0}
+#cmMembershipMessage{color:#a33131}
+.cm-membership-legal a,.cm-terms a{color:#087653;text-decoration:underline}
+.cm-terms{display:flex;align-items:flex-start;gap:8px;font-size:13px;line-height:1.5;margin-top:12px;color:#374f45}
+.cm-terms input{accent-color:#087653;margin-top:3px}
+.cm-membership-back{background:none;border:0;color:#087653;font-size:13px;padding:11px 0}
+.cm-member-summary,.cm-eids-status{display:grid;gap:5px;padding:12px;border:1px solid #dce5e0;border-radius:8px;margin:10px 0;color:#264c3d;font-size:14px;overflow-wrap:anywhere}
+.cm-member-summary span,.cm-eids-status span{font-size:13px;font-weight:400;color:#52665e}
+#menu .cm-mobile-account{display:grid;gap:8px}
+@media(min-width:900px){#cmMembership{align-items:center;padding:24px}#cmMembership .auth-sheet{border-radius:15px;max-height:calc(100dvh - 48px)}#menu .cm-mobile-account{display:none}}
 </style>
 </head>
 <body>
@@ -798,6 +822,10 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] .cm-action-la
     </div>
     <nav class="menu-list" aria-label="Site menüsü" data-i18n-aria="menu_nav">
       <p id="connection" role="status">…</p>
+      <section class="cm-mobile-account"><div class="menu-panel">
+        <button type="button" class="menu-item" id="menuLogin"><span>Giriş Yap</span></button>
+        <button type="button" class="menu-item" id="menuRegister"><span>Üye Ol</span></button>
+      </div></section>
       <section class="menu-section" aria-labelledby="menuActionsTitle">
         <h2 class="menu-heading" id="menuActionsTitle" data-i18n="menu_actions">İşlemlerim</h2>
         <div class="menu-panel">
@@ -833,6 +861,9 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] .cm-action-la
     </div>
   </div>
 
+  <div class="auth-bg" id="cmMembership" role="dialog" aria-modal="true" aria-labelledby="cmMembershipTitle">
+    <section class="auth-sheet"><div class="auth-top"><strong id="cmMembershipTitle"></strong><button type="button" class="close-btn" id="cmMembershipClose" aria-label="Kapat">✕</button></div><div id="cmMembershipBody"></div><p id="cmMembershipMessage" role="status" aria-live="polite"></p></section>
+  </div>
   <div class="info" id="info" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
     <div class="info-card">
       <div class="info-head">
@@ -893,7 +924,8 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] .cm-action-la
   </div>
   <div class="cm-photo-bottom"></div>
 </div>
-<dialog id="confirmation"><form method="dialog" class="market"><strong id="confirmLabel"></strong><p>Bu bir deneme işlemidir. Ödeme veya araç devri yapılmaz.</p><button class="btn btn-line" value="no" autofocus>Vazgeç</button><button class="btn btn-brand" value="yes">Denemeyi onayla</button></form></dialog>  <script>
+<dialog id="confirmation"><form method="dialog" class="market"><strong id="confirmLabel"></strong><p>Bu bir deneme işlemidir. Ödeme veya araç devri yapılmaz.</p><button class="btn btn-line" value="no" autofocus>Vazgeç</button><button class="btn btn-brand" value="yes">Denemeyi onayla</button></form></dialog>  <script src="/membership-ui.js"></script>
+<script>
   window.addEventListener('error', function (e) {
     var box = document.getElementById('jsError');
     if (box) { box.style.display = 'block'; box.textContent = 'Betik hatası: ' + (e.message || e.error) + ' (satır ' + (e.lineno || '?') + ')'; }
@@ -2539,6 +2571,7 @@ function listing(w){
   function render() { drawMain(); saveUI(); }
 
   function goHome() {
+    if(window.cmMembership.isOpen())window.cmMembership.close();
     if($('wiz').classList.contains('open')&&$('wizNext').disabled)return;
     closePhotoViewer();
     closeWiz();
@@ -2559,6 +2592,7 @@ function listing(w){
 
   function cmArmBack(){if(!history.state?.cmWizard)history.pushState({...history.state,cmWizard:true},'',location.href);}
   function cmBack(){
+    if(window.cmMembership.isOpen()){window.cmMembership.close();return;}
     if(isPhotoViewerOpen()){closePhotoViewer();return;}
     if($('pk').classList.contains('open')){backPicker();return;}
     if($('partModal').classList.contains('open')){$('partModal').classList.remove('open');return;}
@@ -2595,8 +2629,10 @@ function listing(w){
   /* ================= Dil ================= */
   function applyStatic() {
     $('links').innerHTML='<span class="cm-account-links"><button type="button" id="headerLogin">'+tr('Giriş Yap','Sign In')+'</button><span class="cm-account-divider" aria-hidden="true"></span><button type="button" id="headerRegister">'+tr('Üye Ol','Sign Up')+'</button></span>';
-    $('headerLogin').onclick=()=>openInfo('login');
-    $('headerRegister').onclick=()=>openInfo('register');
+    $('headerLogin').onclick=()=>window.cmMembership.open('login');
+    $('headerRegister').onclick=()=>window.cmMembership.open('register');
+    $('menuLogin').onclick=()=>{setSiteMenu(false);window.cmMembership.open('login')};
+    $('menuRegister').onclick=()=>{setSiteMenu(false);window.cmMembership.open('register')};
 
     document.documentElement.lang = LANG;
     document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
@@ -2604,6 +2640,7 @@ function listing(w){
     document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
     document.querySelectorAll('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
     document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('on', b.dataset.lang === LANG));
+    window.cmMembership.syncLanguage();
 
   }
   document.querySelectorAll('.lang-btn').forEach(b => b.onclick = () => {
@@ -2731,6 +2768,7 @@ function listing(w){
   document.addEventListener('keydown',e=>{
     if(e.defaultPrevented || isPhotoViewerOpen())return;
     if(e.key==='Escape'){
+      if(window.cmMembership.isOpen()){e.preventDefault();window.cmMembership.close();return;}
       if($('info').classList.contains('open')){e.preventDefault();closeInfo();return;}
       if($('menu').classList.contains('open')){e.preventDefault();setSiteMenu(false,true);return;}
     }
@@ -2826,6 +2864,7 @@ function listing(w){
 
   /* ================= Başlangıç ================= */
   applyStatic();setTab(tab);render();sync();
+  window.cmMembership.init();
   setInterval(updateClock,1000);
   setInterval(()=>{if(!document.hidden&&(state.view!=='home'||offline||state.detail)&&!$('wiz').classList.contains('open'))sync()},3000);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});
