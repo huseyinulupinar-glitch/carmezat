@@ -471,6 +471,14 @@ body.landing{color-scheme:normal}
 body.landing #list .base{background:#13866d!important}
 body.landing #list .base::after{background:#13866d!important;height:env(safe-area-inset-bottom)}
 body.landing::after{content:"";position:fixed;bottom:0;left:0;right:0;height:env(safe-area-inset-bottom);background:#13866d;pointer-events:none;z-index:1}
+/* White wordmark and restrained orange action accents */
+.brand-word .seg-car,.brand-word .seg-mezat,.brand-word .gavel{color:#fff!important}
+.brand-word .seg-car{background:transparent!important}
+.menu-top,.wiz-top,.app-header:not(body.landing .app-header){background:#062b29!important;color:#fff}
+.menu-top .close-btn,.wiz-top .icon-btn,.wiz-top .wiz-count,.app-header:not(body.landing .app-header) .icon-btn{color:#fff!important}
+body.landing #list .intro .choices.cm-four button[data-act="list"],#menu .menu-cta{background:linear-gradient(110deg,#e9782e,#d96820)!important;border-color:#f49b62!important;color:#fff!important}
+body.landing #list .intro .choices.cm-four button[data-act="auction"] svg{color:#ff9b55;stroke:currentColor}
+#menu .menu-outline{border-color:#e9782e;color:#9c4518}
 </style>
 </head>
 <body>
@@ -1974,7 +1982,7 @@ function listing(w){
       <div class="intro">
         <div id="cycle"><div class="messages">${copy.map((x,i)=>'<p '+(i?'hidden':'')+'>'+x+'</p>').join('')}</div>
         <div class="pages">${copy.map((x,i)=>'<button aria-label="'+tr('Mesaj ','Message ')+(i+1)+'" aria-pressed="'+(!i)+'"></button>').join('')}</div></div>
-        <div class="choices cm-four"><button data-act="list">${plus}${tr('İlan Gir','List a vehicle')}</button><button data-act="buy">${tag}${tr('Hemen Al Araçlarını İncele','Browse Buy Now vehicles')}</button><button data-act="valuation">${tag}${tr('Hemen Sat Fiyatını Öğren','Get an instant sale price')}</button><button data-act="auction">${hammer}${tr('Güncel İhaleler','Live auctions')}</button></div>
+        <div class="choices cm-four"><button data-act="list">${plus}${tr('İlan Ver','List a vehicle')}</button><button data-act="buy">${tag}${tr('Hemen Al Araçlarını İncele','Browse Buy Now vehicles')}</button><button data-act="valuation">${tag}${tr('Hemen Sat Fiyatını Öğren','Get an instant sale price')}</button><button data-act="auction">${hammer}${tr('Güncel İhaleler','Live auctions')}</button></div>
       </div>
     </section>
     
