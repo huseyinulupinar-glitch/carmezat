@@ -406,6 +406,7 @@ body:has(.wiz.open){overflow:hidden}
 #stepBody .btn.cm-saved{background:#059669!important;border-color:#059669!important;color:#fff!important;font-weight:600}#stepBody .btn.cm-saved:hover{background:#047857!important}
 #stepBody{scroll-padding-block:16px;overscroll-behavior-y:contain}#stepBody .fld{scroll-margin-block:16px}#stepBody input[data-f],#stepBody textarea[data-f],#stepBody select[data-f]{scroll-margin-block:24px}
 #stepBody .fld.cm-marked{position:relative}#stepBody .cm-field-mark{position:absolute;right:12px;bottom:12px;line-height:22px;font-size:20px;font-weight:700;color:#dc2626;pointer-events:none}#stepBody .cm-field-mark.cm-ok{color:#059669}#stepBody .fld.cm-marked input,#stepBody .fld.cm-marked textarea,#stepBody .fld.cm-marked .ro-val{padding-right:40px}#stepBody .fld.cm-marked select{padding-right:64px}#stepBody .fld.cm-marked:has(select) .cm-field-mark,#stepBody .fld.cm-marked:has(.pick) .cm-field-mark{right:36px}#stepBody .fld.cm-marked:has(textarea) .cm-field-mark{bottom:12px}
+#stepBody{overflow-anchor:none;scroll-behavior:auto!important}
 </style>
 </head>
 <body>
@@ -1534,47 +1535,50 @@ function listing(w){
   sb.addEventListener('input',cmFieldMarks);
   sb.addEventListener('change',cmFieldMarks);
 
-  // Shared mobile form navigation; do not move while typing.
+  // Keep active fields immediately above the actual visual keyboard.
   const cmEditable='input[data-f]:not([readonly]):not([type=file]),textarea[data-f],select[data-f]';
-  let cmFocusTimer=0;
-  function cmReveal(el,smooth=true){
-    if(!el||!el.isConnected||!$('wiz').classList.contains('open')||sb.hidden)return;
-    const target=el.closest('.fld')||el;
-    const r=target.getBoundingClientRect(),b=sb.getBoundingClientRect(),vv=window.visualViewport;
+  let cmFocusTimer=0,cmPending=null;
+  function cmReveal(el){
+    if(!el||!el.isConnected||!$('wiz').classList.contains('open'))return;
+    const r=el.getBoundingClientRect(),b=sb.getBoundingClientRect(),vv=window.visualViewport;
     const top=Math.max(b.top,vv?vv.offsetTop:0)+12;
-    const bottom=Math.min(b.bottom,vv?vv.offsetTop+vv.height:window.innerHeight)-18;
+    const bottom=Math.min(b.bottom,vv?vv.offsetTop+vv.height:window.innerHeight)-24;
     if(bottom<=top)return;
-    const desired=el.dataset.f==='km'?top+8:top+Math.max(0,Math.min((bottom-top)*0.60,(bottom-top)-r.height-8));
-    sb.scrollTo({top:Math.max(0,sb.scrollTop+r.top-desired),behavior:smooth&&!matchMedia('(prefers-reduced-motion: reduce)').matches?'smooth':'instant'});
+    const desired=Math.max(top,bottom-r.height);
+    sb.scrollTop=Math.max(0,sb.scrollTop+r.top-desired);
   }
   function cmNextField(el){
     const fields=[...sb.querySelectorAll(cmEditable)].filter(x=>!x.disabled&&x.getClientRects().length);
-    const next=fields[fields.indexOf(el)+1];
-    if(next)cmReveal(next);else cmReveal($('wizNext'));
+    return fields[fields.indexOf(el)+1]||null;
+  }
+  function cmSchedule(el){
+    clearTimeout(cmFocusTimer);
+    cmFocusTimer=setTimeout(()=>{if(document.activeElement===el||cmPending===el)cmReveal(el)},100);
   }
   sb.addEventListener('focusin',e=>{
     const el=e.target;if(!el.matches(cmEditable))return;
-    clearTimeout(cmFocusTimer);cmReveal(el,false);
-    cmFocusTimer=setTimeout(()=>{if(document.activeElement===el)cmReveal(el,false)},320);if(el.dataset.f==='km')setTimeout(()=>{if(document.activeElement===el)cmReveal(el,false)},650);
+    cmPending=null;cmSchedule(el);
   });
   window.visualViewport?.addEventListener('resize',()=>{
     const el=document.activeElement;
-    if(sb.contains(el)&&el.matches(cmEditable)){clearTimeout(cmFocusTimer);cmFocusTimer=setTimeout(()=>{if(document.activeElement===el)cmReveal(el,false)},100);}
-  });
-  sb.addEventListener('change',e=>{
-    const el=e.target;if(!el.matches(cmEditable)||!el.value.trim()||!el.checkValidity())return;
-    if(el.tagName==='SELECT')requestAnimationFrame(()=>cmNextField(el));
+    if(sb.contains(el)&&el.matches(cmEditable))cmSchedule(el);
+    else if(cmPending&&cmPending.isConnected)cmSchedule(cmPending);
   });
   sb.addEventListener('focusout',e=>{
-    const el=e.target;if(!el.matches(cmEditable)||el.tagName==='SELECT'||!el.value.trim()||!el.checkValidity())return;
-    clearTimeout(cmFocusTimer);
-    setTimeout(()=>{if(el.isConnected&&!sb.contains(document.activeElement)&&$('wiz').classList.contains('open'))cmNextField(el)},280);
+    const el=e.target;clearTimeout(cmFocusTimer);
+    if(!el.matches(cmEditable)||el.tagName==='SELECT'||!el.value.trim()||!el.checkValidity())return;
+    if(e.relatedTarget&&sb.contains(e.relatedTarget))return;
+    cmPending=cmNextField(el);
+    // Do not scroll on keyboard dismissal; preserve the current position.
   });
   sb.addEventListener('keydown',e=>{
     const el=e.target;if(e.key!=='Enter'||e.isComposing||!el.matches('input[data-f]:not([readonly])')||!el.value.trim()||!el.checkValidity())return;
-    e.preventDefault();el.blur();setTimeout(()=>cmNextField(el),300);
+    e.preventDefault();
+    const next=cmNextField(el);
+    if(next&&next.tagName!=='SELECT'){next.focus({preventScroll:true});cmSchedule(next);}
+    else {el.blur();cmPending=next;if(next)cmSchedule(next);}
   });
-
+  sb.addEventListener('pointerdown',()=>{cmPending=null;clearTimeout(cmFocusTimer)});
   sb.addEventListener('input', e => {
     const k = e.target.dataset.f;
     if (!k) return;
