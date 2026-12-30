@@ -695,6 +695,19 @@ body.landing #list .cm-desktop-footer{display:none}
   .info{align-items:center;justify-content:center;padding:24px}
   .info .info-card{width:min(100%,640px);max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);border-radius:16px;overflow-y:auto;overscroll-behavior:contain}
 }
+/* Desktop account navigation: two existing links plus account actions. */
+.cm-account-links{display:none}
+@media(min-width:900px){
+  body.landing .toplinks{gap:clamp(14px,1.65vw,26px);padding-right:clamp(14px,1.65vw,26px);white-space:nowrap}
+  body.landing .toplinks>button,body.landing .cm-account-links button{min-height:36px;white-space:nowrap;padding:0}
+  body.landing .cm-account-links{display:inline-flex;align-items:center;gap:clamp(11px,1.35vw,20px);flex-shrink:0}
+  body.landing .cm-account-divider{display:block;width:1px;height:16px;background:#ffffff40;flex:0 0 1px}
+  body.landing .cm-account-links button{color:#f1f9f6;font-weight:500}
+  body.landing .cm-account-links button:hover{color:#84edbf}
+}
+#info.cm-account-info .info-card{max-width:420px}
+#info.cm-account-info .info-body p{line-height:1.65;font-size:14px;color:#415e53}
+#info.cm-account-info .info-body p:last-child{margin-bottom:0}
 /* Center the label independently of its left icon, at every screen width. */
 body.landing #list .intro .choices.cm-four button[data-act="list"]{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;column-gap:7px;text-align:center}
 body.landing #list .intro .choices.cm-four button[data-act="list"] svg{grid-column:1;grid-row:1;justify-self:end}
@@ -2580,8 +2593,10 @@ function listing(w){
   window.addEventListener('pagehide',saveUI);
   /* ================= Dil ================= */
   function applyStatic() {
-    $('links').innerHTML='<button id="allCars">'+tr('Tüm araçlar','All cars')+'</button><button id="toHow">'+tr('Nasıl çalışır?','How it works')+'</button>';
+    $('links').innerHTML='<button type="button" id="allCars">'+tr('Tüm araçlar','All cars')+'</button><button type="button" id="toHow">'+tr('Nasıl çalışır?','How it works')+'</button><span class="cm-account-links"><button type="button" id="headerLogin">'+tr('Giriş Yap','Sign In')+'</button><span class="cm-account-divider" aria-hidden="true"></span><button type="button" id="headerRegister">'+tr('Üye Ol','Sign Up')+'</button></span>';
     $('toHow').onclick=()=>openInfo('how');
+    $('headerLogin').onclick=()=>openInfo('login');
+    $('headerRegister').onclick=()=>openInfo('register');
 
     $('allCars').onclick=()=>{Object.assign(state,{view:'browse',path:[],showAll:true,filter:'all',fav:false,detail:null});setTab('browse');render()};
     document.documentElement.lang = LANG;
@@ -2604,6 +2619,8 @@ function listing(w){
   /* ================= Bilgi metinleri ================= */
   const INFO = {
     tr: {
+      login:{title:'Giriş Yap', body:['Hesap girişi henüz kullanıma açılmadı. Üyelik sistemi tamamlandığında hesabınıza bu bölümden erişebileceksiniz.']},
+      register:{title:'Üye Ol', body:['Yeni üyelik başvuruları henüz açılmadı. Üyelik sistemi kullanıma alındığında bu bölümden kayıt olabileceksiniz.']},
       how:{title:'Nasıl çalışır?', body:['Carmezat’ta aracınız şeffaf ihale kurgusuyla satışa çıkar; kendi belirlediğiniz fiyattan hemen satılabilir. Süre sonunda satış gerçekleşmezse aracınız, sizin onayınız doğrultusunda yeniden ihaleye dahil edilebilir.','İhale seçerseniz belirlediğiniz süre boyunca Türkiye genelinden EİDS onaylı esnaf ve şahıslar teklif verir.','Hemen sat seçerseniz belirlediğiniz fiyattan alıcı çıktığında araç satılır. Her iki durumda da satış EİDS doğrulaması yapılmış taraflar arasında gerçekleşir.']},
       process:{title:'İşleyiş ve süreç', body:['1. Beyan ve ilan girişi: İlanda paylaştığınız araç bilgileri, ekspertiz ve tramer beyanları esas alınır.','2. Teklif takibi: Alıcı çıktığında teklifleri tek ekrandan görürsünüz.','3. İletişim: Taraflar satıştan önce ve sonra platform üzerinden mesajlaşabilir.']},
       about:{title:'Hakkımızda', body:['Carmezat, araç sahiplerinin aracını ihale ya da hemen satış yoluyla satabildiği bir platformdur.','Amacımız, ilanlarda uzun süre satılmayan araçlar için şeffaf ve hızlı bir alternatif sunmaktır.']},
@@ -2623,6 +2640,8 @@ function listing(w){
       cookies:{title:'Çerez Politikası', body:['Sitenin düzgün çalışması ve tercihlerinizi hatırlaması için zorunlu çerezler kullanılır.','Ziyaret istatistikleri için kullanılan çerezler yalnızca onayınızla çalışır.']}
     },
     en: {
+      login:{title:'Sign In', body:['Account sign-in is not available yet. You will be able to access your account here once the membership system is launched.']},
+      register:{title:'Sign Up', body:['Registration is not open yet. You will be able to sign up here once the membership system is launched.']},
       how:{title:'How it works', body:['On Carmezat, your vehicle enters a transparent auction and can sell immediately at your set price. If it is not sold in time, it can re-enter auction with your approval.','With an auction, EİDS-verified dealers and individuals from across Turkey bid for the period you choose.','With buy now, the vehicle is sold as soon as a buyer accepts your price; in both cases, verification runs through EİDS.']},
       process:{title:'Process & flow', body:['1. Declarations & listing: Your vehicle details, inspection and claim declarations are used as provided.','2. Offer tracking: Once buyers appear, you see their offers on one screen.','3. Communication: Parties can message each other on the platform before and after the sale.']},
       about:{title:'About us', body:['Carmezat is a platform where vehicle owners can sell through an auction or a buy-now price.','Our goal is to offer a transparent and fast alternative for vehicles that remain unsold in listings for a long time.']},
@@ -2647,9 +2666,11 @@ function listing(w){
     const d = INFO[LANG][key] || INFO.tr[key]; if (!d) return;
     if(!$('info').classList.contains('open')) infoReturnFocus=document.activeElement;
     infoKey = key;
+    const accountInfo=key==='login'||key==='register';
+    $('info').classList.toggle('cm-account-info',accountInfo);
     $('infoTitle').textContent = d.title;
     const copy=({how:['İlan Gir ile araç bilgilerini, örnek fotoğrafları ve ekspertiz PDF’sini ekleyin. Açık artırmada teklifler 1.000 TL artar. Süre sonunda en yüksek teklif kazanır. Hemen Al işlemi ilanı kapatır.'],process:['Deneme panelinde 5 dakikalık örnek ihale açabilirsiniz. Bu sürümde teklifler ve sonuçlar sadece deneme amaçlıdır.'],terms:['Test ortamında gerçek satış, ödeme veya devir yapılmaz.'],service:['İlan ücretleri örnek olarak gösterilir. Tahsilat kapalıdır.'],privacy:['Örnek fotoğraf ve belgeler bu sekmede işlenir. Kişisel bilgi paylaşmayın.']})[key]||d.body;
-    $('infoBody').innerHTML = key==='kvkk'? `<article class="cm-kvkk"><p class="cm-kvkk-draft">${esc(d.draft)}</p>${d.sections.map(([heading,body])=>`<section><h3>${esc(heading)}</h3><p>${esc(body)}</p></section>`).join('')}<p class="info-note">${t('info_note')}</p><p><a href="https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu-" target="_blank" rel="noopener noreferrer">${tr('KVKK Kurumu — Aydınlatma yükümlülüğü','KVKK Authority — Obligation to inform')}</a></p></article>`:copy.map(p => `<p>${esc(p)}</p>`).join('') + `<p class="info-note">${t('info_note')}</p>`;
+    $('infoBody').innerHTML = key==='kvkk'? `<article class="cm-kvkk"><p class="cm-kvkk-draft">${esc(d.draft)}</p>${d.sections.map(([heading,body])=>`<section><h3>${esc(heading)}</h3><p>${esc(body)}</p></section>`).join('')}<p class="info-note">${t('info_note')}</p><p><a href="https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu-" target="_blank" rel="noopener noreferrer">${tr('KVKK Kurumu — Aydınlatma yükümlülüğü','KVKK Authority — Obligation to inform')}</a></p></article>`:copy.map(p => `<p>${esc(p)}</p>`).join('') + (accountInfo?'':`<p class="info-note">${t('info_note')}</p>`);
     if(key==='how')$('infoBody').insertAdjacentHTML('afterbegin',`<p class="cm-how-lead">${tr('Carmezat, bireysel kullanıcıları, otomotiv sektöründe faaliyet gösteren esnaf ve işletmeleri, kurumsal alıcı ve satıcıları aynı platformda buluşturan yeni nesil bir araç alım satım platformudur. Açık artırma ve doğrudan satış seçenekleriyle kullanıcılarına alternatif ticaret yöntemleri sunar.','Carmezat is a next-generation vehicle trading platform bringing together private individuals, automotive dealers and businesses, and corporate buyers and sellers. It offers auction and direct-sale options.')}</p>
         <div class="cm-how-columns">
           <div><h3>${tr('Satıcılar için','For sellers')}</h3><p>${tr('Aracınızın bilgilerini ve fotoğraflarını ekleyin. İhale başlangıç fiyatını ve süresini belirleyerek aracınızı satışa sunun. Gelen teklifleri canlı takip edin veya belirlediğiniz Hemen Sat fiyatıyla doğrudan satış gerçekleştirin.','Add vehicle details and photos. Set the auction starting price and duration, follow incoming bids live, or sell directly at your chosen fixed price.')}</p></div>
