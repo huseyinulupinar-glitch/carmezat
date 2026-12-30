@@ -402,6 +402,7 @@ body:has(.wiz.open){overflow:hidden}
 #cmValuation{margin:auto;width:min(92vw,580px);max-height:85dvh;overflow:auto;border:1px solid #cce5d9;border-radius:16px;padding:24px;color:#12382c;background:#f4fbf7;font-family:Inter,Arial,sans-serif}#cmValuation::backdrop{background:#021e19aa}#cmValuation h2{font-size:22px;margin:8px 0 12px}#cmValuation p{font-size:14px;line-height:1.5;margin-bottom:16px}#cmValuation label{display:block;font-size:13px;font-weight:600;margin-bottom:12px}#cmValuation input,#cmValuation textarea{display:block;width:100%;border:1px solid #b6d6c8;border-radius:7px;padding:10px;margin-top:5px;font:inherit;background:white;color:#12382c}.cm-val-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.cm-val-close{float:right;border:0;background:none;font-size:26px;color:#12382c}.cm-val-submit{width:100%;padding:13px;border:0;border-radius:8px;background:#087a55;color:white;font-weight:600}#cmValResult:not(:empty){margin-top:15px;padding:12px;border:1px solid #b6d6c8;border-radius:8px;font-size:14px;line-height:1.5}
 /* Shared vehicle wizard: clearer labels and consistent controls */
 #stepBody .fld{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;min-height:0}#stepBody .fld .fl{display:block;font-family:Inter,Arial,sans-serif;font-size:15px;font-weight:600;line-height:1.4;color:#123c30;margin:0;padding:0}#stepBody .fld .ro-val,#stepBody .fld select,#stepBody .fld input:not([type=checkbox]):not([type=radio]):not([type=file]){width:100%;min-height:46px;height:auto;padding:12px 14px;border:1px solid #d7e5df;border-radius:8px;font-size:15px;line-height:1.4;box-sizing:border-box;margin:0}#stepBody .fld .ro-val{display:flex;align-items:center;background:#f3f8f5;color:#24483d;font-weight:400;box-shadow:none}#stepBody .fld select,#stepBody .fld input:not([type=checkbox]):not([type=radio]):not([type=file]){background:#fff;color:#163c30;font-size:16px}#stepBody{gap:20px}.wiz .pane-head{padding:16px 14px;background:#f3f8f5}.wiz .pane-title{font-size:18px;font-weight:600;color:#123c30}.wiz .cat-row{min-height:50px;padding:12px 16px;line-height:1.4}.wiz .cat-row.on{background:#e8f5ee}@media(max-width:600px){#stepBody{gap:18px}.wiz .pane-title{font-size:17px}}
+.kroki-card .kroki{width:100%;max-width:430px;height:auto;max-height:none;display:block;margin:0 auto}.kroki .kp{cursor:pointer}#stepBody{overflow-anchor:none}#stepBody .subbox{padding:16px;display:grid;gap:12px;border-radius:10px}
 </style>
 </head>
 <body>
@@ -740,19 +741,19 @@ body:has(.wiz.open){overflow:hidden}
   /* ================= Ekspertiz krokisi (ön taraf yukarıda, dik; görsele uygun) ================= */
   /* Her parça: id, ad, SVG yolu, + işaretinin merkezi. Koordinatlar 320x420 görünüm alanındadır. */
   const PARTS = [
-    { id:'fbumper', tr:'Ön tampon', en:'Front bumper', d:'M104 30 Q160 10 216 30 L222 56 L98 56 Z', cx:160, cy:40 },
-    { id:'hood', tr:'Motor kaputu', en:'Hood', d:'M106 62 L214 62 L210 146 Q160 136 110 146 Z', cx:160, cy:104 },
-    { id:'roof', tr:'Tavan', en:'Roof', d:'M116 186 L204 186 L204 300 L116 300 Z', cx:160, cy:243 },
-    { id:'trunk', tr:'Bagaj kapağı', en:'Trunk lid', d:'M110 326 Q160 340 210 326 L214 366 L106 366 Z', cx:160, cy:346 },
-    { id:'rbumper', tr:'Arka tampon', en:'Rear bumper', d:'M98 370 L222 370 L222 400 Q160 418 98 400 Z', cx:160, cy:388 },
-    { id:'lfend', tr:'Sol ön çamurluk', en:'Front left fender', d:'M68 64 L104 58 L110 150 L76 162 Q62 118 68 64 Z', cx:86, cy:110 },
-    { id:'lfdoor', tr:'Sol ön kapı', en:'Front left door', d:'M74 166 L112 166 L112 250 L74 250 Z', cx:93, cy:208 },
-    { id:'lrdoor', tr:'Sol arka kapı', en:'Rear left door', d:'M74 254 L112 254 L112 326 L74 326 Z', cx:93, cy:290 },
-    { id:'lrfend', tr:'Sol arka çamurluk', en:'Rear left fender', d:'M76 330 L110 330 L108 370 L78 378 Q66 352 76 330 Z', cx:90, cy:352 },
-    { id:'rfend', tr:'Sağ ön çamurluk', en:'Front right fender', d:'M252 64 L216 58 L210 150 L244 162 Q258 118 252 64 Z', cx:234, cy:110 },
-    { id:'rfdoor', tr:'Sağ ön kapı', en:'Front right door', d:'M246 166 L208 166 L208 250 L246 250 Z', cx:227, cy:208 },
-    { id:'rrdoor', tr:'Sağ arka kapı', en:'Rear right door', d:'M246 254 L208 254 L208 326 L246 326 Z', cx:227, cy:290 },
-    { id:'rrfend', tr:'Sağ arka çamurluk', en:'Rear right fender', d:'M244 330 L210 330 L212 370 L242 378 Q254 352 244 330 Z', cx:230, cy:352 }
+    { id:'fbumper', tr:'Ön tampon', en:'Front bumper', d:'M310 111 Q308 90 333 90 H540 Q560 90 563 111 L563 129 H310 Z M317 130 H556 V150 Q555 160 540 160 H489 L485 153 H387 L382 160 H332 Q317 160 317 150 Z', cx:436, cy:120 },
+    { id:'hood', tr:'Motor kaputu', en:'Hood', d:'M331 242 L396 229 H478 L544 242 V407 Q437 384 331 407 Z', cx:437, cy:320 },
+    { id:'roof', tr:'Tavan', en:'Roof', d:'M354 488 Q437 477 523 488 L521 690 Q437 672 354 690 Z', cx:437, cy:590 },
+    { id:'trunk', tr:'Bagaj kapağı', en:'Trunk lid', d:'M331 806 Q437 846 545 806 V869 Q437 886 331 869 Z', cx:437, cy:850 },
+    { id:'rbumper', tr:'Arka tampon', en:'Rear bumper', d:'M309 950 H564 V965 Q557 988 540 988 H332 Q315 988 309 965 Z', cx:437, cy:970 },
+    { id:'lfend', tr:'Sol ön çamurluk', en:'Front left fender', d:'M172 232 L194 219 Q225 208 228 250 L253 262 V239 Q274 274 277 340 L285 410 Q230 388 172 410 V389 A58 58 0 0 0 172 278 Z', cx:253, cy:365 },
+    { id:'lfdoor', tr:'Sol ön kapı', en:'Front left door', d:'M172 410 Q230 388 285 410 L325 476 Q341 500 341 570 L172 574 Z', cx:243, cy:488 },
+    { id:'lrdoor', tr:'Sol arka kapı', en:'Rear left door', d:'M172 574 Q245 560 341 574 V642 Q340 669 279 714 Q254 736 239 705 Q216 677 172 664 Z', cx:246, cy:622 },
+    { id:'lrfend', tr:'Sol arka çamurluk', en:'Rear left fender', d:'M172 664 Q216 677 239 705 Q254 736 279 714 L337 669 Q323 733 282 798 L272 854 Q266 877 253 868 L257 850 L227 846 Q229 880 207 873 L172 853 V787 A58 58 0 0 0 172 664 Z', cx:254, cy:802 },
+    { id:'rfend', tr:'Sağ ön çamurluk', en:'Front right fender', d:'M172 232 L194 219 Q225 208 228 250 L253 262 V239 Q274 274 277 340 L285 410 Q230 388 172 410 V389 A58 58 0 0 0 172 278 Z', cx:621, cy:365 },
+    { id:'rfdoor', tr:'Sağ ön kapı', en:'Front right door', d:'M172 410 Q230 388 285 410 L325 476 Q341 500 341 570 L172 574 Z', cx:631, cy:488 },
+    { id:'rrdoor', tr:'Sağ arka kapı', en:'Rear right door', d:'M172 574 Q245 560 341 574 V642 Q340 669 279 714 Q254 736 239 705 Q216 677 172 664 Z', cx:628, cy:622 },
+    { id:'rrfend', tr:'Sağ arka çamurluk', en:'Rear right fender', d:'M172 664 Q216 677 239 705 Q254 736 279 714 L337 669 Q323 733 282 798 L272 854 Q266 877 253 868 L257 850 L227 846 Q229 880 207 873 L172 853 V787 A58 58 0 0 0 172 664 Z', cx:620, cy:802 }
   ];
   const partName = id => { const p = PARTS.find(x => x.id === id); return p ? (LANG === 'en' ? p.en : p.tr) : id; };
   const STATE_FILL = { orig:'#9CA3AF', local:'#F59E0B', paint:'#2563EB', replace:'#EF4444' };
@@ -760,39 +761,13 @@ body:has(.wiz.open){overflow:hidden}
 
   /* Kroki gövdesi: ön cam, arka cam, yan aynalar, farlar, stop lambaları, tekerlekler, kapı kolları ve jantlar */
   const KROKI_STATIC = `
-    <!-- Tekerlekler -->
-    <rect x="52" y="60" width="26" height="62" rx="8" fill="#1F2937"/>
-    <rect x="242" y="60" width="26" height="62" rx="8" fill="#1F2937"/>
-    <rect x="52" y="296" width="26" height="62" rx="8" fill="#1F2937"/>
-    <rect x="242" y="296" width="26" height="62" rx="8" fill="#1F2937"/>
-    <!-- Yan aynalar -->
-    <rect x="62" y="182" width="12" height="18" rx="4" fill="#9CA3AF" stroke="#6B7280" stroke-width="1"/>
-    <rect x="246" y="182" width="12" height="18" rx="4" fill="#9CA3AF" stroke="#6B7280" stroke-width="1"/>
-    <!-- Ön ve arka cam -->
-    <path d="M124 144 L196 144 L192 186 L128 186 Z" fill="#E0F2FE" stroke="#6B7280" stroke-width="1"/>
-    <path d="M128 300 L192 300 L198 330 L122 330 Z" fill="#E0F2FE" stroke="#6B7280" stroke-width="1"/>
-    <!-- Yan camlar -->
-    <path d="M78 176 L108 176 L108 206 L78 206 Z" fill="#E0F2FE" opacity=".7"/>
-    <path d="M212 176 L242 176 L242 206 L212 206 Z" fill="#E0F2FE" opacity=".7"/>
-    <path d="M78 258 L108 258 L108 290 L78 290 Z" fill="#E0F2FE" opacity=".7"/>
-    <path d="M212 258 L242 258 L242 290 L212 290 Z" fill="#E0F2FE" opacity=".7"/>
-    <!-- Farlar -->
-    <ellipse cx="128" cy="44" rx="14" ry="6" fill="#FEF3C7" stroke="#9CA3AF" stroke-width="1"/>
-    <ellipse cx="192" cy="44" rx="14" ry="6" fill="#FEF3C7" stroke="#9CA3AF" stroke-width="1"/>
-    <!-- Stop lambaları -->
-    <rect x="114" y="356" width="18" height="6" rx="2" fill="#FCA5A5" stroke="#9CA3AF" stroke-width="1"/>
-    <rect x="188" y="356" width="18" height="6" rx="2" fill="#FCA5A5" stroke="#9CA3AF" stroke-width="1"/>
-    <!-- Kapı kolları -->
-    <rect x="98" y="200" width="10" height="3" rx="1.5" fill="#6B7280"/>
-    <rect x="212" y="200" width="10" height="3" rx="1.5" fill="#6B7280"/>
-    <rect x="98" y="282" width="10" height="3" rx="1.5" fill="#6B7280"/>
-    <rect x="212" y="282" width="10" height="3" rx="1.5" fill="#6B7280"/>
-    <!-- Ön ve arka plaka alanı -->
-    <rect x="144" y="62" width="32" height="10" rx="2" fill="#F9FAFB" stroke="#9CA3AF" stroke-width=".8"/>
-    <rect x="144" y="384" width="32" height="10" rx="2" fill="#F9FAFB" stroke="#9CA3AF" stroke-width=".8"/>
-    <!-- Ön ve arka hat çizgileri (gövde ayrıntısı) -->
-    <path d="M110 150 L210 150" stroke="#9CA3AF" stroke-width=".8" fill="none"/>
-    <path d="M112 326 L208 326" stroke="#9CA3AF" stroke-width=".8" fill="none"/>`;
+  <g fill="#eaf9e9" stroke="#252525" stroke-width="2.5" stroke-linejoin="round">
+  <path d="M331 407 Q437 384 544 407 L523 488 Q437 477 354 488 Z"/>
+  <path d="M354 690 Q437 672 521 690 L545 806 Q437 846 331 806 Z" fill="#fff"/>
+  <path d="M365 699 Q437 685 509 699 L527 790 H348 Z"/>
+  </g>
+  <g fill="#fff" stroke="#252525" stroke-width="2"><rect x="329" y="183" width="216" height="18"/><path d="M309 932 L322 908 H551 L565 932 L553 948 H322 Z"/><path d="M365 909 V948 M511 909 V948 M365 923 H511"/><rect x="395" y="917" width="84" height="8"/></g>
+  `;
 
   /* Kroki SVG'si: hem sihirbazda (etkileşimli) hem ilan detayında (salt okunur) kullanılır */
   function krokiSvg(parts, origAll, interactive) {
@@ -800,7 +775,7 @@ body:has(.wiz.open){overflow:hidden}
       const s = parts[p.id];
       const fill = origAll ? '#D1FAE5' : (s ? (s.state === 'orig' ? '#E5E7EB' : STATE_FILL[s.state]) : '#F3F4F6');
       const attr = interactive ? ` class="kp" data-pid="${p.id}"` : '';
-      return `<path${attr} d="${p.d}" fill="${fill}" stroke="#6B7280" stroke-width="1.4" stroke-linejoin="round"/>`;
+      return `<path${attr}${p.id.startsWith("r")&&["rfend","rfdoor","rrdoor","rrfend"].includes(p.id)?' transform="translate(874 0) scale(-1 1)"':""} d="${p.d}" fill="${fill}" stroke="#252525" stroke-width="2.5" stroke-linejoin="round"/>`;
     }).join('');
     const marks = PARTS.map(p => {
       if (origAll) return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="11" fill="#fff" stroke="#059669" stroke-width="2"/><path d="M${p.cx - 4.5} ${p.cy} l3 3.2 l5.5 -6.2" stroke="#059669" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
@@ -814,7 +789,13 @@ body:has(.wiz.open){overflow:hidden}
       if (!interactive) return '';
       return `<g pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="11" fill="#fff" stroke="#2563EB" stroke-width="1.8"/><path d="M${p.cx - 4.5} ${p.cy} H${p.cx + 4.5} M${p.cx} ${p.cy - 4.5} V${p.cy + 4.5}" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/></g>`;
     }).join('');
-    return `<svg class="kroki" viewBox="0 0 320 430" role="img" aria-label="${esc(t('st_damage'))}">${KROKI_STATIC}${body}${marks}</svg>`;
+    return `<svg class="kroki" viewBox="115 70 644 960" role="img" aria-label="${esc(t('st_damage'))}">${KROKI_STATIC}${body}<g pointer-events="none" stroke="#252525" stroke-width="2" stroke-linejoin="round">
+<g fill="#eaf9e9"><path d="M282 421 L323 480 Q338 505 337 565 L282 562 Z"/><path d="M282 579 L337 583 V640 Q337 663 282 698 Z"/><path d="M282 722 L329 682 L282 794 Z"/></g>
+<g transform="translate(874 0) scale(-1 1)" fill="#eaf9e9"><path d="M282 421 L323 480 Q338 505 337 565 L282 562 Z"/><path d="M282 579 L337 583 V640 Q337 663 282 698 Z"/><path d="M282 722 L329 682 L282 794 Z"/></g>
+<g fill="#ccc"><circle cx="183" cy="333" r="44"/><circle cx="183" cy="333" r="26" fill="white"/><circle cx="691" cy="333" r="44"/><circle cx="691" cy="333" r="26" fill="white"/><circle cx="183" cy="733" r="44"/><circle cx="183" cy="733" r="26" fill="white"/><circle cx="691" cy="733" r="44"/><circle cx="691" cy="733" r="26" fill="white"/></g>
+<g fill="#fff"><rect x="248" y="532" width="8" height="24" rx="3"/><rect x="248" y="680" width="8" height="24" rx="3"/><rect x="618" y="532" width="8" height="24" rx="3"/><rect x="618" y="680" width="8" height="24" rx="3"/><rect x="386" y="515" width="104" height="61" rx="18"/><rect x="331" y="95" width="20" height="10" rx="4"/><rect x="524" y="95" width="20" height="10" rx="4"/></g>
+<g fill="#fff6b9"><rect x="329" y="130" width="34" height="28"/><rect x="512" y="130" width="34" height="28"/></g><path d="M363 135 H512 M363 141 H512 M363 147 H512 M396 229 L331 407 M478 229 L544 407 M435 988 V1012" fill="none"/>
+</g>${marks}</svg>`;
   }
 
   /* ================= Araç kataloğu (örnek veri; tam katalog eklenecek) ================= */
@@ -1565,12 +1546,12 @@ function listing(w){
     const kr = e.target.closest('[data-pid]');
     if (kr) { if (!wiz.dmg.orig) openPart(kr.dataset.pid); return; }
     const trs = e.target.closest('[data-trs]');
-    if (trs) { wiz.tr.state = trs.dataset.trs; if (wiz.tr.state === 'no') { wiz.tr.amt = ''; wiz.tr.saved = false; } renderWiz(false); return; }
+    if (trs) { wiz.tr.state = trs.dataset.trs; if (wiz.tr.state === 'no') { wiz.tr.amt = ''; wiz.tr.saved = false; } const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; return; }
     const exs = e.target.closest('[data-exs]');
     if (exs) { wiz.ex.state = exs.dataset.exs; if (wiz.ex.state === 'no') { wiz.ex.file = ''; wiz.ex.saved = false; } renderWiz(false); return; }
     if (e.target.closest('#trSave')) {
       if (!Number.isSafeInteger(+wiz.tr.amt)||+wiz.tr.amt<=0||+wiz.tr.amt>1e9) { $('wizMsg').textContent = t('err_tr'); return; }
-      wiz.tr.saved = true; renderWiz(false); return;
+      wiz.tr.saved = true; const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; return;
     }
     if (e.target.closest('#exSave')) {
       if (!wiz.ex.file) { $('wizMsg').textContent = t('err_ex'); return; }
