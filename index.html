@@ -1601,11 +1601,12 @@ function listing(w){
   }
   new ResizeObserver(cmFitKroki).observe(sb);
   new MutationObserver(cmFitKroki).observe(sb,{childList:true});
-  function cmDamagePosition(selector,center=false){
+  function cmDamagePosition(selector,center=false,smooth=false){
     const el=sb.querySelector(selector);if(!el)return;
     const r=el.getBoundingClientRect(),b=sb.getBoundingClientRect();
     const target=b.top+(center?Math.max(8,(b.height-r.height)/2):Math.max(12,(b.height-r.height)*.48));
-    sb.scrollTop=Math.max(0,sb.scrollTop+r.top-target);
+    const top=Math.max(0,sb.scrollTop+r.top-target);
+    if(smooth)sb.scrollTo({top,behavior:'smooth'});else sb.scrollTop=top;
   }
   function cmAdvanceSelect(el){
     const next=cmNextField(el);
@@ -1635,7 +1636,7 @@ function listing(w){
   function cmAdvanceTramer(){
     clearTimeout(cmTrAdvance);
     if(!wiz.tr.saved)return;
-    cmTrAdvance=setTimeout(()=>{if(!sb.querySelector('[data-f="tramerAmt"]')||!$('wiz').classList.contains('open'))return;cmDamagePosition('.chips:has([data-exs])',true);},350);
+    cmTrAdvance=setTimeout(()=>{if(!sb.querySelector('[data-f="tramerAmt"]')||!$('wiz').classList.contains('open'))return;cmDamagePosition('.chips:has([data-exs])',true,true);},450);
   }
   sb.addEventListener('focusout',e=>{
     const el=e.target;clearTimeout(cmFocusTimer);
