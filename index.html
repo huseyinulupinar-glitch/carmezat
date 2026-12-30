@@ -420,6 +420,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
 #wiz.open{overscroll-behavior-x:none;touch-action:pan-y}html:has(#wiz.open){overscroll-behavior-x:none}
 #stepBody .cm-location .pbtn{background:transparent!important;color:#17694f!important;border:0!important;box-shadow:none!important;right:34px;width:32px;display:grid;place-items:center}#stepBody .cm-location input{padding-right:76px!important}#stepBody .cm-control-wrap:has(.cm-location)>.cm-field-mark{right:14px!important;pointer-events:none}
 #stepBody:has(.kroki-card){gap:10px}#stepBody:has(.kroki-card)>.wiz-crumb{margin:0;padding:0;line-height:1.35}#stepBody .kroki-card .kroki{max-height:380px!important}
+#pk.open{top:var(--pk-top,0px);bottom:auto;height:var(--pk-height,100dvh);align-items:flex-start;padding-top:12px;box-sizing:border-box;overscroll-behavior:contain}#pk .pk-sheet{height:calc(100% - 24px);max-height:none;min-height:0;border-radius:16px;box-sizing:border-box}#pk #pkSearch{font-size:16px;flex:none;scroll-margin:0}#pk .pk-head{flex:none}#pk .pk-list{overflow-y:auto;min-height:0;touch-action:pan-y}html:has(#pk.open){overscroll-behavior:none}
 </style>
 </head>
 <body>
@@ -1765,7 +1766,7 @@ function listing(w){
     if(kind==='neigh'&&!wiz.district){toast('Önce ilçe seçin.');return;}
     const seq=++cmPickSeq;pkKind=kind;pkItems=[];
     $('pkTitle').textContent=kind==='prov'?t('f_city'):kind==='dist'?t('f_district'):tr('Mahalle','Neighborhood');
-    $('pkSearch').value='';$('pkSearch').placeholder=t('pick_search');$('pk').classList.add('open');
+    $('pkSearch').value='';$('pkSearch').placeholder=t('pick_search');cmPickerScroll=$('stepBody').scrollTop;cmPending=null;clearTimeout(cmFocusTimer);$('pk').classList.add('open');cmPickerViewport();
     $('pkList').textContent='Yükleniyor…';
     try{
       if(kind==='prov')pkItems=PROVINCES;
@@ -1786,13 +1787,26 @@ function listing(w){
     $('pkList').innerHTML = pkItems.filter(x => x.toLocaleLowerCase('tr').includes(q)).map(x => `<button type="button" class="pk-item" data-pkv="${esc(x)}">${esc(x)}</button>`).join('') || '<div class="empty">—</div>';
   }
   $('pkSearch').addEventListener('input', drawPicker);
-  $('pkClose').onclick = () => $('pk').classList.remove('open');
-  $('pk').onclick = e => { if (e.target === $('pk')) $('pk').classList.remove('open'); };
+  let cmPickerScroll=0;
+  function cmPickerViewport(){
+    const p=$('pk');if(!p.classList.contains('open'))return;
+    const v=window.visualViewport;
+    p.style.setProperty('--pk-height',(v?.height||window.innerHeight)+'px');
+    p.style.setProperty('--pk-top',(v?.offsetTop||0)+'px');
+  }
+  window.visualViewport?.addEventListener('resize',cmPickerViewport);
+  window.visualViewport?.addEventListener('scroll',cmPickerViewport);
+  function closePicker(){
+    ++cmPickSeq;$('pkSearch').blur();$('pk').classList.remove('open');
+    $('stepBody').scrollTop=cmPickerScroll;
+  }
+  $('pkClose').onclick = closePicker;
+  $('pk').onclick = e => { if (e.target === $('pk')) closePicker(); };
   $('pkList').onclick = e => {
     const it = e.target.closest('[data-pkv]'); if (!it) return;
     if(pkKind==='prov'){wiz.city=it.dataset.pkv;wiz.district='';wiz.neighborhood='';}else if(pkKind==='dist'){wiz.district=it.dataset.pkv;wiz.neighborhood='';}else wiz.neighborhood=it.dataset.pkv;
-    $('pk').classList.remove('open');
-    renderWiz(false);
+    closePicker();
+    renderWiz(false);$('stepBody').scrollTop=cmPickerScroll;
   };
 
   /* Adım doğrulama */
