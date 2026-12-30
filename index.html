@@ -650,6 +650,21 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
 /* White wordmark throughout the intro; desktop logo starts closer to the viewport edge. */
 #splashLogo .seg-car,#splashLogo .seg-mezat,#splashLogo .gavel{color:#fff!important;background:transparent!important}
 @media(min-width:900px){.app-header,body.landing .app-header{padding-left:clamp(20px,2.2vw,34px)}}
+/* Desktop-only home navigation and centered information dialogs. */
+body.landing #list .cm-desktop-footer{display:none}
+@media(min-width:900px){
+  body.landing #list .intro .choices.cm-four{margin-top:clamp(72px,11svh,112px)!important}
+  body.landing #list .showroom{flex:1 0 auto}
+  body.landing #list .cm-desktop-footer{display:block;flex:none;border-top:1px solid #ffffff26;padding:24px clamp(28px,5vw,72px) 18px}
+  body.landing #list .cm-desktop-footer-inner{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,5vw,76px)}
+  body.landing #list .cm-footer-group{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+  body.landing #list .cm-footer-group h2{font:600 14px/1.5 Inter,Arial,sans-serif;color:#fff;margin:0 0 8px}
+  body.landing #list .cm-footer-group button,body.landing #list .cm-footer-group a{display:block;background:none;border:0;padding:5px 0;color:#edf9f5;font:400 13px/1.45 Inter,Arial,sans-serif;text-align:left;text-decoration:none;cursor:pointer}
+  body.landing #list .cm-footer-group button:hover,body.landing #list .cm-footer-group a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  body.landing #list .base>a{display:none}
+  .info{align-items:center;justify-content:center;padding:24px}
+  .info .info-card{width:min(100%,640px);max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);border-radius:16px;overflow-y:auto;overscroll-behavior:contain}
+}
 </style>
 </head>
 <body>
@@ -2235,7 +2250,28 @@ function listing(w){
         <div class="choices cm-four"><button data-act="list">${plus}${tr('İlan Ver','List a vehicle')}</button><button data-act="buy">${tag}${tr('Hemen Al Araçlarını İncele','Browse Buy Now vehicles')}</button><button data-act="valuation">${tag}${tr('Hemen Sat Fiyatını Öğren','Get an instant sale price')}</button><button data-act="auction">${hammer}${tr('Güncel İhaleler','Live auctions')}</button></div>
       </div>
     </section>
-    
+    <nav class="cm-desktop-footer" aria-label="${tr('Kurumsal bağlantılar','Corporate links')}">
+      <div class="cm-desktop-footer-inner">
+        <section class="cm-footer-group">
+          <h2>${tr('Kurumsal','Corporate')}</h2>
+          <button type="button" data-info="about">${t('menu_about')}</button>
+          <a href="mailto:info@carmezat.com">${tr('İletişim','Contact')}</a>
+        </section>
+        <section class="cm-footer-group">
+          <h2>${tr('İşleyiş ve destek','How it works & support')}</h2>
+          <button type="button" data-info="how">${t('menu_how')}</button>
+          <button type="button" data-info="process">${t('menu_process')}</button>
+          <button type="button" data-info="service">${t('menu_service')}</button>
+        </section>
+        <section class="cm-footer-group">
+          <h2>${tr('Yasal bilgiler','Legal information')}</h2>
+          <button type="button" data-info="kvkk">${t('menu_kvkk')}</button>
+          <button type="button" data-info="privacy">${t('menu_privacy')}</button>
+          <button type="button" data-info="terms">${t('menu_terms')}</button>
+          <button type="button" data-info="cookies">${t('menu_cookies')}</button>
+        </section>
+      </div>
+    </nav>
     <footer class="base"><span>© Carmezat · ${tr('Yerel deneme · Yenileyince sıfırlanır','Local demo · Resets on reload')}</span><a href="mailto:info@carmezat.com">info@carmezat.com</a></footer>`;
     if(splashDone)runCycle();
   }
