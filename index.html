@@ -413,6 +413,7 @@ body:has(.wiz.open){overflow:hidden}
 html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font-size:1.22rem;letter-spacing:.035em}#wiz #road,#wiz .pane-title,#wiz .wiz-title{font-family:Inter,Arial,sans-serif;font-size:17px;font-weight:600;letter-spacing:0;line-height:1.4;color:#123c30;text-align:center}#wiz #road{padding:12px 16px;background:#f3f8f5;border-bottom:1px solid #dce9e2;overflow-wrap:anywhere}#wiz .pane-head{padding:12px 16px;background:#f3f8f5}#wiz .wiz-title{padding:8px 0}#wiz .wiz-count{font-family:Inter,Arial,sans-serif;font-size:12px;font-weight:500}@media(max-width:360px){#wiz .wiz-brand{font-size:1.12rem}}
 #wiz #wizBack{display:none!important}#wiz .wiz-brand-wrap{gap:0}#wiz #road{font-size:17px;font-weight:700}#wiz .pane-title,#wiz .wiz-title{font-size:15px;font-weight:500}#wiz .pane-head{background:#fff}#wiz .wiz-stage,#wiz .step-body{touch-action:pan-y}
 #stepBody .cm-vehicle-summary{border:1px solid #d7e5df;background:#f5f9f7;border-radius:10px;padding:16px;display:grid;gap:7px;font-family:Inter,Arial,sans-serif;text-align:left}#stepBody .cm-vehicle-name{font-size:18px;font-weight:600;color:#123c30;line-height:1.4}#stepBody .cm-vehicle-trim{font-size:14px;font-weight:400;color:#405b51;line-height:1.5}#stepBody .cm-vehicle-specs{display:flex;flex-wrap:wrap;gap:8px 14px;border-top:1px solid #dce7e1;padding-top:10px;font-size:13px;font-weight:500;color:#52665e}
+#stepBody .cm-control-wrap{position:relative;width:100%;min-width:0}#stepBody .cm-control-wrap>input,#stepBody .cm-control-wrap>select,#stepBody .cm-control-wrap>textarea,#stepBody .cm-control-wrap>.ro-val{display:block;width:100%;margin:0}#stepBody .fld.cm-marked .cm-control-wrap>.cm-field-mark{top:50%;bottom:auto!important;transform:translateY(-50%);right:14px!important;line-height:20px}#stepBody .fld.cm-marked .cm-control-wrap:has(textarea)>.cm-field-mark{top:14px;transform:none}#stepBody .cm-control-wrap>.ro-val{display:flex}
 </style>
 </head>
 <body>
@@ -619,7 +620,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
       wiz_count:'Adım {n} / {total}', wiz_next:'Devam', wiz_publish:'Deneme ilanını kaydet', select:'Seç', yes:'Var', no:'Yok',
       st_form:'Temel bilgiler', st_listing:'İlan bilgileri', st_damage:'Ekspertiz krokisi', st_photos:'Fotoğraflar', st_loc:'Konum', st_price:'Satış tercihi', st_sum:'Bilgileri kontrol et',
       ff_title:'İlan başlığı', ff_desc:'Açıklama', ff_price:'Fiyat (TL)', ff_price_note:'İhale başlangıç tutarı. Hemen Al fiyatı sonraki adımda belirlenir.',
-      title_min:'En az 5 karakter', desc_min:'En az 50 karakter', desc_count:'{n} / 50 karakter (en az)',
+      title_min:'En az 5 karakter', desc_min:'En az 10 karakter', desc_count:'{n} / 10 karakter (en az)',
       ff_status:'Araç Durumu', ff_km:'KM', ff_color:'Renk', ff_service:'Servis Garantisi', ff_heavy:'Ağır Hasar Kayıtlı', ff_trade:'Takaslı',
       ff_plate_type:'Plaka / Uyruk', ff_plate:'Araç Plakası',
       ff_gear:'Vites', ff_body:'Kasa Tipi', ff_drive:'Çekiş', ph_vehicle:'Örn: 2022 BMW 320i', ph_desc:'Aracın durumu, bakım geçmişi, ek bilgiler...',
@@ -636,7 +637,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
       hemen_text:'Hemen Al, {d} TSİ itibarıyla açılır. Hafta sonları atlanır.',
       sum_cat:'Kategori', sum_vehicle:'Araç', sum_year:'Yıl / km', sum_fuel:'Yakıt / vites', sum_damage:'Hasar', sum_tramer:'Tramer', sum_ex:'Ekspertiz',
       sum_photos:'Fotoğraf sayısı', sum_loc:'Konum', sum_sale:'Satış', sum_ends:'Bitiş', sum_seller:'Satıcı tipi', sum_note:'Yalnızca örnek bilgiler kullanın. Gerçek ödeme veya satış yapılmaz.',
-      err_form:'Zorunlu alanların hepsini doldurun.', err_title:'İlan başlığı en az 5 karakter olmalı.', err_desc:'Açıklama en az 50 karakter olmalı.', err_price:'Fiyat girin.',
+      err_form:'Zorunlu alanların hepsini doldurun.', err_title:'İlan başlığı en az 5 karakter olmalı.', err_desc:'Açıklama en az 10 karakter olmalı.', err_price:'Fiyat girin.',
       err_kroki:'Krokide parça işaretleyin ya da tüm parçaların orijinal olduğunu onaylayın.',
       err_tr:'Tramer durumunu seç ve tutarı kaydet.', err_ex:'Örnek ekspertiz PDF dosyasını yükleyip kaydedin.', err_photos:'En az 5 fotoğraf ekle.',
       err_city:'Listeden şehir seçin.', err_duration:'Bir ihale süresi seç.', err_quick:'Hemen Al fiyatı girin.',
@@ -685,7 +686,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
       wiz_count:'Step {n} / {total}', wiz_next:'Continue', wiz_publish:'Save demo listing', select:'Select', yes:'Yes', no:'No',
       st_form:'Basic information', st_listing:'Listing details', st_damage:'Body diagram', st_photos:'Photos', st_loc:'Location', st_price:'Sale preference', st_sum:'Check the details',
       ff_title:'Listing title', ff_desc:'Description', ff_price:'Price (TL)', ff_price_note:'Starting price. Set Buy Now separately.',
-      title_min:'At least 5 characters', desc_min:'At least 50 characters', desc_count:'{n} / 50 characters (minimum)',
+      title_min:'At least 5 characters', desc_min:'At least 10 characters', desc_count:'{n} / 10 characters (minimum)',
       ff_status:'Vehicle condition', ff_km:'Mileage', ff_color:'Color', ff_service:'Service warranty', ff_heavy:'Heavy damage record', ff_trade:'Trade-in accepted',
       ff_plate_type:'Plate / nationality', ff_plate:'Vehicle plate',
       ff_gear:'Transmission', ff_body:'Body type', ff_drive:'Drivetrain', ph_vehicle:'e.g. 2022 BMW 320i', ph_desc:'Condition, service history, extra notes...',
@@ -702,7 +703,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
       hemen_text:'Buy Now opens {d} Istanbul time. Weekends excluded.',
       sum_cat:'Category', sum_vehicle:'Vehicle', sum_year:'Year / km', sum_fuel:'Fuel / transmission', sum_damage:'Damage', sum_tramer:'Claims',
       sum_ex:'Inspection report', sum_photos:'Photo count', sum_loc:'Location', sum_sale:'Sale', sum_ends:'Ends', sum_seller:'Seller type', sum_note:'Use sample data. No real transaction.',
-      err_form:'Fill in all required fields.', err_title:'Title must be at least 5 characters.', err_desc:'Description must be at least 50 characters.', err_price:'Enter a price.',
+      err_form:'Fill in all required fields.', err_title:'Title must be at least 5 characters.', err_desc:'Description must be at least 10 characters.', err_price:'Enter a price.',
       err_kroki:'Mark a part on the diagram or confirm that all parts are original.',
       err_tr:'Choose the claim status and save the amount.', err_ex:'Attach and save a sample PDF.', err_photos:'Add at least 5 photos.',
       err_city:'Choose a city from the list.', err_duration:'Choose an auction duration.', err_quick:'Enter Buy Now price.',
@@ -1531,10 +1532,10 @@ function listing(w){
       let ok=!!val&&(el.matches('.ro-val')||el.checkValidity());
       if(el.dataset.f==='km')ok=ok&&/^\d{1,7}$/.test(val);
       if(el.dataset.f==='tramerAmt')ok=ok&&Number.isSafeInteger(+val)&&+val>0&&+val<=1e9;
-      if(el.dataset.f==='desc')ok=ok&&val.length>=50;
+      if(el.dataset.f==='desc')ok=ok&&val.length>=10;
       if(el.dataset.f==='title')ok=ok&&val.length>=5;
       let mark=f.querySelector('.cm-field-mark');
-      if(!mark){mark=document.createElement('span');mark.className='cm-field-mark';(el.closest('.pick')||el).insertAdjacentElement('afterend',mark);}
+      if(!mark){mark=document.createElement('span');mark.className='cm-field-mark';const target=el.closest('.pick')||el;const wrap=document.createElement('div');wrap.className='cm-control-wrap';target.before(wrap);wrap.append(target,mark);}
       mark.textContent=ok?'':'*';mark.classList.toggle('cm-ok',ok);
       mark.setAttribute('aria-label',ok?'Dolduruldu':'Eksik bilgi');
       f.classList.add('cm-marked');
@@ -1757,7 +1758,7 @@ function listing(w){
       case 'form': if(!/^\d{1,7}$/.test(wiz.f.km))return 'Kilometreyi tam sayı girin.';return formMissing().length ? t('err_form') : '';
       case 'listing':
         if ((wiz.f.title || '').trim().length < 5) return t('err_title');
-        if ((wiz.f.desc || '').trim().length < 50) return t('err_desc');
+        if ((wiz.f.desc || '').trim().length < 10) return t('err_desc');
         if (!Number.isSafeInteger(+wiz.f.price)||+wiz.f.price<1||+wiz.f.price>1e9) return t('err_price');
         return '';
       case 'damage':
