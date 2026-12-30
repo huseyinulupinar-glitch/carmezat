@@ -408,6 +408,7 @@ body:has(.wiz.open){overflow:hidden}
 #stepBody .fld.cm-marked{position:relative}#stepBody .cm-field-mark{position:absolute;right:12px;bottom:12px;line-height:22px;font-size:20px;font-weight:700;color:#dc2626;pointer-events:none}#stepBody .cm-field-mark.cm-ok{color:#059669}#stepBody .fld.cm-marked input,#stepBody .fld.cm-marked textarea,#stepBody .fld.cm-marked .ro-val{padding-right:40px}#stepBody .fld.cm-marked select{padding-right:64px}#stepBody .fld.cm-marked:has(select) .cm-field-mark,#stepBody .fld.cm-marked:has(.pick) .cm-field-mark{right:36px}#stepBody .fld.cm-marked:has(textarea) .cm-field-mark{bottom:12px}
 #stepBody{overflow-anchor:none;scroll-behavior:auto!important}
 #stepBody .cm-field-mark.cm-ok{width:16px;height:16px;bottom:15px;display:flex;align-items:center;justify-content:center}#stepBody .cm-field-mark.cm-ok::after{content:'';display:block;width:6px;height:11px;border:solid #16845e;border-width:0 1.8px 1.8px 0;transform:rotate(45deg) translate(-1px,-1px)}
+#stepBody .fld.cm-marked{padding-right:0}#stepBody .fld.cm-marked .cm-field-mark,#stepBody .fld.cm-marked:has(select) .cm-field-mark,#stepBody .fld.cm-marked:has(.pick) .cm-field-mark{right:14px!important;width:16px;text-align:center}#stepBody .fld.cm-marked select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%23647870' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 40px center;padding-right:64px}
 </style>
 </head>
 <body>
@@ -1152,7 +1153,7 @@ function listing(w){
   for(const year of [2023,2024])addVehicle('Cupra','Leon',year,'1.5 eTSI',1498,150,H,'HB',A,'Standart');
   addVehicle('MG','MG4',2023,'51 kWh',null,170,'Elektrik','HB',A,'Comfort','Arkadan İtiş');
   addVehicle('MG','MG4',2023,'64 kWh',null,204,'Elektrik','HB',A,'Luxury','Arkadan İtiş');
-  const PICK=['brand','year','model','engine','trans','pack'];
+  const PICK=['brand','year','model','fuel','engine','trans','pack'];
   function candidates(key,w=wiz){
     const before=PICK.slice(0,key?PICK.indexOf(key):PICK.length);
     return catalogue.filter(v=>before.every(k=>v[k]===w[k]));
@@ -1164,7 +1165,7 @@ function listing(w){
     return out;
   }
   function buildSteps(){
-    const steps=['cat','brand','year','model','engine'];
+    const steps=['cat','brand','year','model','fuel','engine'];
     if(options('trans').length>1)steps.push('trans');
     return wiz.valuation?[...steps,'pack','form','damage','loc','valuationResult']:[...steps,'pack','form','listing','damage','photos','loc','sale','sum'];
   }
@@ -1177,10 +1178,10 @@ function listing(w){
     if(wiz.f.title===[wiz.year,vehicleTitle()].join(' '))wiz.f.title='';
     wiz[step]=val;
     for(const k of PICK.slice(PICK.indexOf(step)+1))wiz[k]='';
-    wiz.variant=null;wiz.body='';wiz.fuel='';
+    wiz.variant=null;wiz.body='';
     if(wiz.engine){
       const rows=candidates('trans');
-      wiz.body=rows[0].body;wiz.fuel=rows[0].fuel;
+      wiz.body=rows[0].body;
       const gears=options('trans');
       if(gears.length===1)wiz.trans=gears[0];
     }
@@ -1199,6 +1200,7 @@ function listing(w){
     if (wiz.brand) parts.push(wiz.brand);
     if (wiz.year) parts.push(wiz.year);
     if (wiz.model) parts.push(wiz.model);
+    if(wiz.fuel)parts.push(lbl(wiz.fuel));
     if(wiz.engine)parts.push(wiz.engine);
     if (wiz.body) parts.push(lbl(wiz.body));
     if (wiz.trans) parts.push(lbl(wiz.trans)+(options('trans').length===1?tr(' (sabit)',' (fixed)'):''));
@@ -1220,12 +1222,12 @@ function listing(w){
 
   /* ================= Sihirbaz: seçim panelleri ================= */
   function pickPane(step){
-    const titles={brand:t('f_brand'),year:t('f_year'),model:t('f_model'),engine:tr('Motor','Engine'),trans:t('f_trans'),pack:t('f_pack')};
+    const titles={brand:t('f_brand'),year:t('f_year'),model:t('f_model'),fuel:t('f_fuel'),engine:tr('Motor','Engine'),trans:t('f_trans'),pack:t('f_pack')};
     const rows=candidates(step);
     const items=options(step).map(value=>{
       const row=rows.find(v=>v[step]===value);
       const sub=step==='engine'&&!value.includes(' cc · ')?lbl(row.fuel):step==='model'?(row.body==='HB'?'Hatchback':lbl(row.body)):'';
-      return {value,label:step==='trans'?lbl(value):value,sub};
+      return {value,label:['trans','fuel'].includes(step)?lbl(value):value,sub};
     });
     if(step==='brand'){
       const available=new Set(items.map(item=>item.value));
