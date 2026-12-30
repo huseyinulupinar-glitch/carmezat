@@ -400,6 +400,8 @@ body:has(.wiz.open){overflow:hidden}
 .intro #cycle .messages{font-size:clamp(30px,5.3vw,50px);min-height:4.3em}.intro .choices.cm-four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px;margin:42px auto 0;gap:12px}.intro .choices.cm-four button{background:#087a55;color:#fff;border:1px solid #9ae6bf44;border-radius:10px;min-height:60px;padding:10px;gap:7px;font-size:14px;line-height:1.3;box-shadow:none}.intro .choices.cm-four button:hover{background:#096a4b}.intro .choices.cm-four svg{width:15px;height:15px;flex-shrink:0}@media(max-width:600px){.intro #cycle .messages{font-size:clamp(29px,8vw,39px);min-height:4.7em}.intro .choices.cm-four{margin-top:36px;gap:9px;max-width:380px}.intro .choices.cm-four button{font-size:12px;min-height:58px;padding:8px}.intro .choices.cm-four svg{width:14px;height:14px}}
 .cm-how-card{font-family:'Inter',Arial,sans-serif;-webkit-font-smoothing:antialiased}.cm-how-card h2{font-family:'Inter',Arial,sans-serif;font-size:clamp(22px,3vw,28px);font-weight:600;letter-spacing:-.02em;line-height:1.25}.cm-how-card .cm-how-lead,.cm-how-card p{font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:400;letter-spacing:0;line-height:1.7}.cm-how-columns h3{font-family:'Inter',Arial,sans-serif;font-size:15px;font-weight:600;letter-spacing:0;line-height:1.4}.intro #cycle .messages{font-family:'Inter',Arial,sans-serif;font-weight:600;letter-spacing:-.025em}.intro .choices.cm-four button{font-family:'Inter',Arial,sans-serif;font-weight:600;letter-spacing:0}
 #cmValuation{margin:auto;width:min(92vw,580px);max-height:85dvh;overflow:auto;border:1px solid #cce5d9;border-radius:16px;padding:24px;color:#12382c;background:#f4fbf7;font-family:Inter,Arial,sans-serif}#cmValuation::backdrop{background:#021e19aa}#cmValuation h2{font-size:22px;margin:8px 0 12px}#cmValuation p{font-size:14px;line-height:1.5;margin-bottom:16px}#cmValuation label{display:block;font-size:13px;font-weight:600;margin-bottom:12px}#cmValuation input,#cmValuation textarea{display:block;width:100%;border:1px solid #b6d6c8;border-radius:7px;padding:10px;margin-top:5px;font:inherit;background:white;color:#12382c}.cm-val-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.cm-val-close{float:right;border:0;background:none;font-size:26px;color:#12382c}.cm-val-submit{width:100%;padding:13px;border:0;border-radius:8px;background:#087a55;color:white;font-weight:600}#cmValResult:not(:empty){margin-top:15px;padding:12px;border:1px solid #b6d6c8;border-radius:8px;font-size:14px;line-height:1.5}
+/* Shared vehicle wizard: clearer labels and consistent controls */
+#stepBody .fld{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;min-height:0}#stepBody .fld .fl{display:block;font-family:Inter,Arial,sans-serif;font-size:15px;font-weight:600;line-height:1.4;color:#123c30;margin:0;padding:0}#stepBody .fld .ro-val,#stepBody .fld select,#stepBody .fld input:not([type=checkbox]):not([type=radio]):not([type=file]){width:100%;min-height:46px;height:auto;padding:12px 14px;border:1px solid #d7e5df;border-radius:8px;font-size:15px;line-height:1.4;box-sizing:border-box;margin:0}#stepBody .fld .ro-val{display:flex;align-items:center;background:#f3f8f5;color:#24483d;font-weight:400;box-shadow:none}#stepBody .fld select,#stepBody .fld input:not([type=checkbox]):not([type=radio]):not([type=file]){background:#fff;color:#163c30;font-size:16px}#stepBody{gap:20px}.wiz .pane-head{padding:16px 14px;background:#f3f8f5}.wiz .pane-title{font-size:18px;font-weight:600;color:#123c30}.wiz .cat-row{min-height:50px;padding:12px 16px;line-height:1.4}.wiz .cat-row.on{background:#e8f5ee}@media(max-width:600px){#stepBody{gap:18px}.wiz .pane-title{font-size:17px}}
 </style>
 </head>
 <body>
@@ -1323,14 +1325,14 @@ function listing(w){
       ${pickOrSelect('gear', t('ff_gear'), wiz.trans, TRANS_ORDER)}
       ${pickOrSelect('body', t('ff_body'), wiz.body, BODY_ORDER)}
       ${pickOrSelect('drive', t('ff_drive'), v && v.drive, DRIVES)}
-      ${sellerField}
+      ${wiz.valuation?'':sellerField}
       ${selectField('status', t('ff_status'), ['İkinci El','Sıfır'])}
       ${inputField('km', t('ff_km'), 'number', 'inputmode="numeric"')}
       ${selectField('color', t('ff_color'), COLORS)}
       ${selectField('service', t('ff_service'), ['Var','Yok'])}
       ${selectField('heavy', t('ff_heavy'), ['Evet','Hayır'])}
-      ${selectField('trade', t('ff_trade'), ['Evet','Hayır'])}
-      ${selectField('plateType', t('ff_plate_type'), ['Türk Plakası','Yabancı Plaka'])}
+      ${wiz.valuation?'':selectField('trade', t('ff_trade'), ['Evet','Hayır'])}
+      ${wiz.valuation?'':selectField('plateType', t('ff_plate_type'), ['Türk Plakası','Yabancı Plaka'])}
 `;
   }
 
@@ -1668,7 +1670,7 @@ function listing(w){
   /* Adım doğrulama */
   function formMissing() {
     const f = wiz.f, miss = [];
-    ['status','km','color','service','heavy','trade','plateType'].forEach(k => { if (!String(f[k] || '').trim()) miss.push(k); });
+    (wiz.valuation?['status','km','color','service','heavy']:['status','km','color','service','heavy','trade','plateType']).forEach(k => { if (!String(f[k] || '').trim()) miss.push(k); });
     if (!gearOf(wiz)) miss.push('gear');
     if (!bodyOf(wiz)) miss.push('body');
     if (!driveOf(wiz)) miss.push('drive');
