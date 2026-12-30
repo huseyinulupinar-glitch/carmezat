@@ -414,6 +414,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
 #wiz #wizBack{display:none!important}#wiz .wiz-brand-wrap{gap:0}#wiz #road{font-size:17px;font-weight:700}#wiz .pane-title,#wiz .wiz-title{font-size:15px;font-weight:500}#wiz .pane-head{background:#fff}#wiz .wiz-stage,#wiz .step-body{touch-action:pan-y}
 #stepBody .cm-vehicle-summary{border:1px solid #d7e5df;background:#f5f9f7;border-radius:10px;padding:16px;display:grid;gap:7px;font-family:Inter,Arial,sans-serif;text-align:left}#stepBody .cm-vehicle-name{font-size:18px;font-weight:600;color:#123c30;line-height:1.4}#stepBody .cm-vehicle-trim{font-size:14px;font-weight:400;color:#405b51;line-height:1.5}#stepBody .cm-vehicle-specs{display:flex;flex-wrap:wrap;gap:8px 14px;border-top:1px solid #dce7e1;padding-top:10px;font-size:13px;font-weight:500;color:#52665e}
 #stepBody .cm-control-wrap{position:relative;width:100%;min-width:0}#stepBody .cm-control-wrap>input,#stepBody .cm-control-wrap>select,#stepBody .cm-control-wrap>textarea,#stepBody .cm-control-wrap>.ro-val{display:block;width:100%;margin:0}#stepBody .fld.cm-marked .cm-control-wrap>.cm-field-mark{top:50%;bottom:auto!important;transform:translateY(-50%);right:14px!important;line-height:20px}#stepBody .fld.cm-marked .cm-control-wrap:has(textarea)>.cm-field-mark{top:14px;transform:none}#stepBody .cm-control-wrap>.ro-val{display:flex}
+#wiz .wiz-title{font-weight:600}#wiz .wiz-crumb{font-weight:600;color:#36574b;font-size:14px}#wiz .sum-row>span{font-weight:600;color:#36574b}#wiz .cm-vehicle-trim,#wiz .cm-vehicle-specs{font-weight:600}
 </style>
 </head>
 <body>
@@ -767,8 +768,8 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
     { id:'rrfend', tr:'Sağ arka çamurluk', en:'Rear right fender', d:'M172 664 Q216 677 239 705 Q254 736 279 714 L337 669 Q323 733 282 798 L272 854 Q266 877 253 868 L257 850 L227 846 Q229 880 207 873 L172 853 V787 A58 58 0 0 0 172 664 Z', cx:620, cy:802 }
   ];
   const partName = id => { const p = PARTS.find(x => x.id === id); return p ? (LANG === 'en' ? p.en : p.tr) : id; };
-  const STATE_FILL = { orig:'#9CA3AF', local:'#F59E0B', paint:'#2563EB', replace:'#EF4444' };
-  const STATE_LETTER = { orig:'O', local:'L', paint:'B', replace:'D' };
+  const STATE_FILL = { orig:'#9CA3AF', local:'#F59E0B', paint:'#2563EB', replace:'#EF4444', detail:'#A78BFA' };
+  const STATE_LETTER = { orig:'O', local:'L', paint:'B', replace:'D', detail:'!' };
 
   /* Kroki gövdesi: ön cam, arka cam, yan aynalar, farlar, stop lambaları, tekerlekler, kapı kolları ve jantlar */
   const KROKI_STATIC = `
@@ -1291,7 +1292,7 @@ function listing(w){
             <span><i style="background:#9CA3AF"></i>${t('st_orig')}</span>
             <span><i style="background:#F59E0B"></i>${t('st_local')}</span>
             <span><i style="background:#2563EB"></i>${t('st_paint')}</span>
-            <span><i style="background:#EF4444"></i>${t('st_replace')}</span>
+            <span><i style="background:#EF4444"></i>${t('st_replace')}</span><span><i style="background:#A78BFA"></i>${tr('Çizik / Göçük / Diğer','Scratch / Dent / Other')}</span>
           </div>
         </div>
         ${krokiSvg(wiz.dmg.parts, origAll, !origAll)}
@@ -1566,6 +1567,12 @@ function listing(w){
     const fields=[...sb.querySelectorAll(cmEditable)].filter(x=>!x.disabled&&x.getClientRects().length);
     return fields[fields.indexOf(el)+1]||null;
   }
+  function cmDamagePosition(selector,center=false){
+    const el=sb.querySelector(selector);if(!el)return;
+    const r=el.getBoundingClientRect(),b=sb.getBoundingClientRect();
+    const target=b.top+(center?Math.max(8,(b.height-r.height)/2):Math.min(90,b.height*.22));
+    sb.scrollTop=Math.max(0,sb.scrollTop+r.top-target);
+  }
   function cmAdvanceSelect(el){
     const next=cmNextField(el);
     if(!next)return;
@@ -1630,7 +1637,7 @@ function listing(w){
       if(!file||file.type!=='application/pdf'||file.size>8388608){toast('PDF · En fazla 8 MB');return}
       uploads.set('report',file);wiz.ex.file=file.name; wiz.ex.saved = false;
       e.target.value = '';
-      renderWiz(false); return;
+      const pos=sb.scrollTop;renderWiz(false);sb.scrollTop=pos;requestAnimationFrame(()=>cmDamagePosition('#exSave'));return;
     }
     if (e.target.id === 'origChk') {
       wiz.dmg.orig = e.target.checked;
@@ -1642,12 +1649,12 @@ function listing(w){
     const kr = e.target.closest('[data-pid]');
     if (kr) { if (!wiz.dmg.orig) openPart(kr.dataset.pid); return; }
     const trs = e.target.closest('[data-trs]');
-    if (trs) { wiz.tr.state = trs.dataset.trs; if (wiz.tr.state === 'no') { wiz.tr.amt = ''; wiz.tr.saved = false; } const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; return; }
+    if (trs) { wiz.tr.state = trs.dataset.trs; if (wiz.tr.state === 'no') { wiz.tr.amt = ''; wiz.tr.saved = false; } const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; if(wiz.tr.state==='yes')requestAnimationFrame(()=>cmDamagePosition('[data-f="tramerAmt"]'));else requestAnimationFrame(()=>cmDamagePosition('#expFile')); return; }
     const exs = e.target.closest('[data-exs]');
     if (exs) { wiz.ex.state = exs.dataset.exs; if (wiz.ex.state === 'no') { wiz.ex.file = ''; wiz.ex.saved = false; } renderWiz(false); return; }
     if (e.target.closest('#trSave')) {
       if (!Number.isSafeInteger(+wiz.tr.amt)||+wiz.tr.amt<=0||+wiz.tr.amt>1e9) { $('wizMsg').textContent = t('err_tr'); return; }
-      wiz.tr.saved = true; const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; return;
+      wiz.tr.saved = true; const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; requestAnimationFrame(()=>cmDamagePosition('#expFile')); return;
     }
     if (e.target.closest('#exSave')) {
       if (!wiz.ex.file) { $('wizMsg').textContent = t('err_ex'); return; }
@@ -1697,10 +1704,10 @@ function listing(w){
   $('pmClose').onclick = closePart;
   $('partModal').onclick = e => { if (e.target === $('partModal')) closePart(); };
   $('pmSave').onclick = () => {
-    if (!pmState) return;
-    wiz.dmg.parts[pmId] = { state: pmState, detail: pmDetail };
+    if (!pmState && !pmDetail) return;
+    wiz.dmg.parts[pmId] = { state: pmState || 'detail', detail: pmDetail };
     closePart();
-    renderWiz(false);
+    const pos=sb.scrollTop;renderWiz(false);sb.scrollTop=pos;requestAnimationFrame(()=>cmDamagePosition('.kroki-card',true));
   };
 
   /* İl / ilçe seçici */
