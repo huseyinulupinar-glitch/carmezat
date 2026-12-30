@@ -630,8 +630,13 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
 .detail .cm-detail-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;min-width:0}
 .detail .cm-detail-meta{display:grid;gap:6px;flex:1 1 0;min-width:0;overflow-wrap:anywhere}
 .detail .cm-detail-meta small{color:#64748b;font-size:12px;line-height:1.4}
-.detail .cm-detail-notice{flex:0 1 43%;max-width:285px;min-width:0;align-self:flex-start;display:grid;gap:5px;color:#14553d;background:#f1f8f4;border:1px solid #c0ddcd;border-radius:10px;padding:11px 12px;font-size:13px;font-weight:600;line-height:1.45;overflow-wrap:anywhere;text-align:left}
-.detail .cm-detail-notice small{font-weight:500;color:#527264;font-size:11px;line-height:1.4}
+.detail .cm-detail-notice{flex:0 1 43%;max-width:285px;min-width:0;align-self:flex-start;display:grid;gap:5px;color:var(--white);background:var(--brand);border:1px solid var(--brand);border-radius:10px;padding:11px 12px;font-size:13px;font-weight:600;line-height:1.45;overflow-wrap:anywhere;text-align:left}
+.detail .cm-detail-notice small{font-weight:500;color:var(--white);font-size:11px;line-height:1.4}
+.detail .cm-publication-title{font-weight:600;line-height:1.35}
+.detail .cm-publication-date{font-size:12px;font-weight:600;line-height:1.4;border-bottom:1px solid #ffffff55;padding-bottom:6px}
+.detail .cm-publication-countdown{font-size:clamp(17px,4.1vw,25px);font-variant-numeric:tabular-nums;letter-spacing:.015em;line-height:1.1;white-space:nowrap}
+.detail .cm-publication-state{padding-top:2px}
+
 @media(max-width:480px){.detail .cm-detail-heading{gap:9px}.detail .cm-detail-notice{flex-basis:46%;padding:8px 9px;font-size:12px}.detail .cm-detail-meta small{font-size:11px}.detail .cm-detail-meta .detail-h{font-size:1rem}}
 
 </style>
@@ -884,7 +889,7 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
       pick_dist_none:'Önce il seçin.', pick_dist_missing:'Bu il için ilçe listesi henüz yüklenmedi. Elle yazabilirsiniz.',
       f_quick:'Hemen sat fiyatı (TL)', ph_quick:'Örn: 940000', btn_suggest:'Önerilen fiyatı hesapla', f_duration:'İhale süresi',
       dur_1m:'1 ay', dur_15d:'15 gün', dur_free:'İlk üyeliklere ücretsiz', price_1m:'3.000 TL + KDV', price_15d:'2.000 TL + KDV', price_free:'Ücretsiz (kontenjan dahilinde)',
-      hemen_text:'Hemen Al, {d} TSİ itibarıyla açılır. Hafta sonları atlanır.',
+      hemen_text:'Aracınızın yayına alınma tarihi: {d}',
       sum_cat:'Kategori', sum_vehicle:'Araç', sum_year:'Yıl / km', sum_fuel:'Yakıt / vites', sum_damage:'Hasar', sum_tramer:'Tramer', sum_ex:'Ekspertiz',
       sum_photos:'Fotoğraf sayısı', sum_loc:'Konum', sum_sale:'Satış', sum_ends:'Bitiş', sum_seller:'Satıcı tipi', sum_note:'Yalnızca örnek bilgiler kullanın. Gerçek ödeme veya satış yapılmaz.',
       err_form:'Zorunlu alanların hepsini doldurun.', err_title:'İlan başlığı en az 5 karakter olmalı.', err_desc:'Açıklama en az 10 karakter olmalı.', err_price:'Fiyat girin.',
@@ -951,7 +956,7 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
       pick_dist_none:'Choose a province first.', pick_dist_missing:'The district list for this province is not loaded yet. You can type it manually.',
       f_quick:'Buy-now price (TL)', ph_quick:'e.g. 940000', btn_suggest:'Calculate suggested price', f_duration:'Auction duration',
       dur_1m:'1 month', dur_15d:'15 days', dur_free:'Free for early members', price_1m:'3,000 TL + VAT', price_15d:'2,000 TL + VAT', price_free:'Free (within the quota)',
-      hemen_text:'Buy Now opens {d} Istanbul time. Weekends excluded.',
+      hemen_text:'Your vehicle’s publication date: {d}',
       sum_cat:'Category', sum_vehicle:'Vehicle', sum_year:'Year / km', sum_fuel:'Fuel / transmission', sum_damage:'Damage', sum_tramer:'Claims',
       sum_ex:'Inspection report', sum_photos:'Photo count', sum_loc:'Location', sum_sale:'Sale', sum_ends:'Ends', sum_seller:'Seller type', sum_note:'Use sample data. No real transaction.',
       err_form:'Fill in all required fields.', err_title:'Title must be at least 5 characters.', err_desc:'Description must be at least 10 characters.', err_price:'Enter a price.',
@@ -1107,6 +1112,20 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
   function normalizePlate(value){return String(value??'').normalize('NFKC').toUpperCase().trim().replace(/\s+/g,' ');}
   function validPlate(value){const p=normalizePlate(value);return p.length<=20&&p.replace(/[^\p{L}\p{N}]/gu,'').length>=2&&/^[\p{L}\p{N}]+(?:[ .-][\p{L}\p{N}]+)*$/u.test(p);}
   function platePlaceholder(type){return type==='Türk Plakası'?tr('Örn: 06 ABC 123','e.g. 06 ABC 123'):tr('Plaka numarasını girin','Enter registration number');}
+  // Türkiye uses UTC+3 year-round. Always use the next local calendar day at 10:00.
+  function nextOpening(t){
+    const day=86400000;
+    return Math.floor((t+3*3600000)/day)*day+day+7*3600000;
+  }
+  function isScheduled(l,now=serverTime()){return l.status==='open'&&now<l.startsAt;}
+  function isLive(l,now=serverTime()){return l.status==='open'&&now>=l.startsAt&&now<l.endsAt;}
+  function publicationDate(t){
+    return new Date(t).toLocaleString(LANG==='en'?'en-GB':'tr-TR',{timeZone:'Europe/Istanbul',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false})+' TSİ';
+  }
+  function openingCountdown(start,now=serverTime()){
+    const sec=Math.max(0,Math.ceil((start-now)/1000));
+    return [Math.floor(sec/3600),Math.floor(sec/60)%60,sec%60].map(n=>String(n).padStart(2,'0')).join(':');
+  }
   async function api(path,b){
     const now=Date.now();
     function check(ok,msg='Deneme bilgilerini kontrol edin.'){if(!ok)throw Error(msg)}
@@ -1114,11 +1133,6 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
 const validKey=k=>typeof k==='string'&&/^[a-f0-9-]{36}$/.test(k);
 const money=n=>Number.isSafeInteger(n)&&n>0&&n<=1e9;
 const field=(v,min,max)=>typeof v==='string'&&v.trim().length>=min&&v.length<=max;
-function nextOpening(t){
- let v=Math.floor((t+10800000)/day)*day+day+7*3600000;
- while([0,6].includes(new Date(v).getUTCDay()))v+=day;
- return v;
-}
 function listing(w){
  const v=catalogue.find(c=>PICK.every(k=>w[k]===c[k]));
  check(v,'Araç kataloğuyla eşleşmeyen seçim.');
@@ -1165,8 +1179,8 @@ function listing(w){
       const sample=path==='sample';
       if(sample&&demo.lots.some(l=>l.sample&&l.status==='open'))return {};
       const {data,start,quick,mode}=sample?{data:{title:'2022 Fiat Egea 1.4 Fire Urban · Deneme',path:'Otomobil/Fiat',type:'owner',city:'İstanbul',km:'65.000 km',gear:'Manuel',fuel:'Benzin',year:2022,photos:[],details:{desc:'Örnek ihale, gerçek satış yapılmaz.',body:'Sedan'}},start:800000,quick:850000,mode:'ikisi'}:listing(b.w);
-      const id=++demo.seq,startsAt=sample||mode==='ihale'?now:nextOpening(now);
-      const endsAt=sample?now+300000:(mode==='hemen'?startsAt:now)+(b.w.duration==='1m'?30:15)*day;
+      const id=++demo.seq,startsAt=sample?now:nextOpening(now);
+      const endsAt=sample?now+300000:startsAt+(mode!=='hemen'&&b.w.duration==='1m'?30:15)*day;
       if(!sample)demo.plates.set(id,normalizePlate(b.w.f.plate));
       demo.lots.unshift({...data,id,mode,startsAt,endsAt,start,price:start,quick,history:[],sample,owner:!sample,status:'open',leader:false,won:false,img:demo.files.get(data.photos[0])||''});return {id,startsAt}
     }
@@ -1177,6 +1191,7 @@ function listing(w){
       if(kind==='cancel')l.status='cancel';
       else{
         check(!l.owner);
+        check(now>=l.startsAt,tr('İlan henüz yayına alınmadı.','The listing has not opened yet.'));
         if(kind==='buy'){check(l.quick&&amount===l.quick&&now>=l.startsAt);l.status='buy';l.won=true}
         else check(kind==='bid'&&!l.leader&&l.mode!=='hemen'&&amount===l.price+1000&&(!l.quick||amount<l.quick));
         l.price=amount;l.leader=true;
@@ -1225,9 +1240,9 @@ function listing(w){
       $('wizMsg').textContent='Ekspertiz raporu hazırlanıyor…';
       key=await upload(uploads.get('report'),t('err_ex'));
     }
-    const {id,startsAt}=await api('list',{token:w.token,w:{...w,photos,ex:{state:w.ex.state,key}}});
+    const {id}=await api('list',{token:w.token,w:{...w,photos,ex:{state:w.ex.state,key}}});
     w.photos.forEach(url=>URL.revokeObjectURL(url));uploads.clear();
-    closeWiz();wiz=freshWiz();try{SS?.removeItem('cm_static_draft6')}catch{}await sync();screenLots('mine');state.detail=id;setListingNotice(id,w.mode,startsAt);render();window.scrollTo(0,0);
+    closeWiz();wiz=freshWiz();try{SS?.removeItem('cm_static_draft6')}catch{}await sync();screenLots('mine');state.detail=id;render();window.scrollTo(0,0);
   }
   function screenLots(filter){
     $('keyword').value='';$('gearFilter').value='';
@@ -1237,28 +1252,37 @@ function listing(w){
     setTab('browse');render();window.scrollTo(0,0)
   }
   const price=n=>num(n)+' TL';
-  const statusText=l=>l.won?tr('Kazandınız','You won'):({cancel:tr('İptal','Cancelled'),won:tr('İhale sonuçlandı','Auction ended'),empty:tr('Teklifsiz kapandı','No bids'),buy:tr('Hemen Al ile kapandı','Buy Now completed'),open:tr('Açık','Open')})[l.status];
+  const statusText=l=>isScheduled(l)?tr('Yayın bekliyor','Awaiting publication'):l.won?tr('Kazandınız','You won'):({cancel:tr('İptal','Cancelled'),won:tr('İhale sonuçlandı','Auction ended'),empty:tr('Teklifsiz kapandı','No bids'),buy:tr('Hemen Al ile kapandı','Buy Now completed'),open:tr('Açık','Open')})[l.status];
   function tradeBox(l){
-    const active=l.status==='open'&&!offline, next=l.price+1000;
+    const available=l.status==='open'&&!offline, active=isLive(l)&&!offline, next=l.price+1000;
     return `<div class="market"><strong>${statusText(l)} · ${tr('Deneme','Test')}</strong>
     <span>${tr('Gerçek ödeme veya araç devri yapılmaz.','No real payments or vehicle transfers.')}</span>
     ${offline?'<b>Bağlantı kesildi</b>':''}
     ${active?'<div id="clock"></div>':''}
     ${l.owner?tr('Sizin ilanınız','Your listing'):l.leader&&active?tr('En yüksek teklif sizde','You are leading'):''}
     ${active&&!l.owner&&!l.leader&&l.mode!=='hemen'&&(!l.quick||next<l.quick)?`<button class="btn btn-brand" data-trade="bid" data-amount="${next}">${tr('Teklif ver','Bid')} · ${price(next)}</button>`:''}
-    ${active&&l.quick?l.owner||serverTime()<l.startsAt?`<p>${tr('Hemen Al','Buy Now')} · ${price(l.quick)} · ${fmtDate(new Date(l.startsAt))} TSİ</p>`:`<button class="btn btn-brand" data-trade="buy" data-amount="${l.quick}">${tr('Hemen Al','Buy Now')} · ${price(l.quick)}</button>`:''}
-    ${admin&&active?`<button class="btn btn-line" data-trade="cancel" data-amount="0">${tr('Deneme ilanını iptal et','Admin · Cancel listing')}</button>`:''}
+    ${available&&l.quick?l.owner||!active?`<p>${tr('Hemen Al','Buy Now')} · ${price(l.quick)} · ${fmtDate(new Date(l.startsAt))} TSİ</p>`:`<button class="btn btn-brand" data-trade="buy" data-amount="${l.quick}">${tr('Hemen Al','Buy Now')} · ${price(l.quick)}</button>`:''}
+     ${admin&&available?`<button class="btn btn-line" data-trade="cancel" data-amount="0">${tr('Deneme ilanını iptal et','Admin · Cancel listing')}</button>`:''}
     <strong>${tr('İşlem geçmişi','History')} (${l.history.length})</strong>
     <div class="history">${l.history.map(e=>`<p>${esc(fmtDate(new Date(e.at)))} · ${e.mine?tr('Siz','You'):tr('Üye','Member')} · ${e.kind==='cancel'?tr('İptal','Cancelled'):(e.kind==='buy'?'Hemen Al · ':'')+price(e.amount)}</p>`).join('')}</div>
     ${l.report?`<a href="${demo.files.get(l.report)}" download>Ekspertiz PDF</a>`:''}</div>`
   }
+  let cmScheduleKey=null;
   function updateClock(){
-    const el=$('clock'),l=lots.find(x=>x.id===state.detail);
-    if(!el||!l)return;
-    const sec=Math.max(0,Math.ceil((l.endsAt-serverTime())/1000));
+    const now=serverTime();
+    const key=lots.filter(l=>isScheduled(l,now)).map(l=>l.id).join(',');
+    const changed=cmScheduleKey!==null&&cmScheduleKey!==key;
+    cmScheduleKey=key;
+    if(changed&&(state.view!=='home'||state.detail)){drawMain();return;}
+    const l=lots.find(x=>x.id===state.detail);
+    if(!l)return;
+    const countdown=$('cmPublicationCountdown');
+    if(countdown&&isScheduled(l,now))countdown.textContent=openingCountdown(l.startsAt,now);
+    const el=$('clock');
+    if(!el)return;
+    const sec=Math.max(0,Math.ceil((l.endsAt-now)/1000));
     el.textContent=tr('Kalan süre','Time left')+' · '+Math.floor(sec/86400)+' '+tr('gün','days')+' '+[Math.floor(sec/3600)%24,Math.floor(sec/60)%60,sec%60].map(n=>String(n).padStart(2,'0')).join(':');
     if(!sec)document.querySelectorAll('[data-trade]').forEach(b=>b.disabled=true);
-    if(sec&&l.quick&&!l.owner&&serverTime()>=l.startsAt&&!document.querySelector('[data-trade="buy"]'))renderDetail()
   }
   async function trade(btn){
     const kind=btn.dataset.trade,id=state.detail,amount=Number(btn.dataset.amount);
@@ -1471,14 +1495,6 @@ function listing(w){
   function selOpts(list, cur) {
     return `<option value="">${t('select')}</option>` + list.map(v => `<option value="${esc(v)}" ${String(v) === String(cur) ? 'selected' : ''}>${esc(lbl(v))}</option>`).join('');
   }
-  function nextBusinessDay10(){
-    let t=Math.floor((serverTime()+10800000)/86400000)*86400000+111600000;
-    while([0,6].includes(new Date(t).getUTCDay()))t+=86400000;
-    return new Date(t);
-  }
-  function endsFor(mode,duration){
-    return new Date((mode==='hemen'?+nextBusinessDay10():serverTime())+(mode!=='hemen'&&duration==='1m'?30:15)*86400000)
-  }
   const fld = (label, inner, note = '') => `<label class="fld"><span class="fl">${label}</span>${inner}${note ? `<span class="opts-note">${note}</span>` : ''}</label>`;
 
   /* ================= Sihirbaz: seçim panelleri ================= */
@@ -1604,8 +1620,8 @@ function listing(w){
       <label class="origrow"><input type="checkbox" id="origChk" ${wiz.dmg.orig ? 'checked' : ''}><span>${t('orig_all')}</span></label>
       <div class="fld"><span class="fl">${t('f_tramer')}</span></div>
       <div class="chips">
-        <button type="button" class="chip-s${wiz.tr.state === 'no' ? ' on' : ''}" data-trs="no">${t('no')}</button>
         <button type="button" class="chip-s${wiz.tr.state === 'yes' ? ' on' : ''}" data-trs="yes">${t('yes')}</button>
+        <button type="button" class="chip-s${wiz.tr.state === 'no' ? ' on' : ''}" data-trs="no">${t('no')}</button>
       </div>
       ${wiz.tr.state === 'yes' ? `<div class="subbox">
         ${fld(t('tr_amt'), `<input data-f="tramerAmt" inputmode="numeric" value="${esc(wiz.tr.amt)}" placeholder="${esc(t('ph_tr'))}">`)}
@@ -1614,8 +1630,8 @@ function listing(w){
       <div class="fld"><span class="fl">${t('f_expertise')}</span></div>
       <div class="chips">
   
-        <button type="button" class="chip-s${wiz.ex.state === 'no' ? ' on' : ''}" data-exs="no">${t('no')}</button>
         <button type="button" class="chip-s${wiz.ex.state === 'yes' ? ' on' : ''}" data-exs="yes">${t('yes')}</button>
+        <button type="button" class="chip-s${wiz.ex.state === 'no' ? ' on' : ''}" data-exs="no">${t('no')}</button>
       </div>
       ${wiz.ex.state === 'yes' ? `<div class="subbox">
         <label class="upload">${t('ex_upload')}<input type="file" id="expFile" accept="application/pdf" class="sr"></label>
@@ -1641,10 +1657,9 @@ function listing(w){
   function saleHtml() {
     const showQuick = wiz.mode !== 'ihale';
     const showDur = wiz.mode !== 'hemen';
-    const explain = wiz.mode === 'hemen' || wiz.mode === 'ikisi';
     return `
       <div class="chips">${['hemen','ihale','ikisi'].map(v => `<button type="button" class="chip-s${wiz.mode === v ? ' on' : ''}" data-mode="${v}">${t('mode_' + v)}</button>`).join('')}</div>
-      ${explain ? `<div class="infobox">${esc(t('hemen_text', { d: fmtDate(nextBusinessDay10()) }))}</div>` : ''}
+      <div class="infobox">${esc(t('hemen_text', { d: publicationDate(nextOpening(serverTime())) }))}</div>
       ${showQuick ? `${fld(t('f_quick'), `<input type="text" inputmode="numeric" data-f="quick" value="${esc(wiz.quick)}" placeholder="${esc(t('ph_quick'))}">`)}
 ` : ''}
       ${showDur ? `<div class="fld"><span class="fl">${t('f_duration')}</span></div>
@@ -2137,34 +2152,25 @@ function listing(w){
     tab = name;
     document.querySelectorAll('.b-btn[data-tab]').forEach(x => x.classList.toggle('active', x.dataset.tab === name));
   }
-  let cmListingNotice=null,cmListingNoticeTimer=0;
-  function listingSavedMessage(mode){
-    if(mode==='ihale')return tr('Aracınız başarıyla ilana alınmıştır.','Your vehicle has been successfully listed.');
-    if(mode==='ikisi')return tr('Aracınız ilana alınmıştır. Hemen Al belirlenen tarihte açılacaktır.','Your vehicle has been listed. Buy Now opens on the scheduled date.');
-    return tr('Aracınız belirlenen tarihte ilana girecektir.','Your vehicle will be listed on the scheduled date.');
-  }
-  function setListingNotice(id,mode,startsAt){
-    clearTimeout(cmListingNoticeTimer);
-    cmListingNotice={id,mode,startsAt};
-    cmListingNoticeTimer=setTimeout(()=>{
-      cmListingNotice=null;
-      $('list').querySelector('.cm-detail-notice')?.remove();
-    },5000);
-  }
   function listingNoticeHtml(l){
-    const n=cmListingNotice;
-    if(!n||!l.owner||state.filter!=='mine'||n.id!==l.id)return '';
-    const date=n.mode!=='ihale'&&Number.isFinite(n.startsAt)?'<small>'+esc(fmtDate(new Date(n.startsAt)))+' TSİ</small>':'';
-    return '<aside class="cm-detail-notice" role="status" aria-live="polite" aria-atomic="true"><span>'+esc(listingSavedMessage(n.mode))+'</span>'+date+'</aside>';
+    if(!l.owner||!Number.isFinite(l.startsAt))return '';
+    const pending=isScheduled(l);
+    const title=tr('Aracınızın yayına alınma tarihi','Your vehicle’s publication date');
+    const status=pending?'':l.status==='open'?tr('Aracınız yayında','Your vehicle is live'):statusText(l);
+    return `<aside class="cm-detail-notice"><span class="cm-publication-title">${esc(title)}</span>
+      <time class="cm-publication-date" datetime="${new Date(l.startsAt).toISOString()}">${esc(publicationDate(l.startsAt))}</time>
+      ${pending?`<small>${tr('Yayına kalan süre','Time until publication')}</small><strong id="cmPublicationCountdown" class="cm-publication-countdown" role="timer" aria-live="off">${openingCountdown(l.startsAt)}</strong>`:`<small class="cm-publication-state" role="status">${esc(status)}</small>`}
+    </aside>`;
   }
   function toast(m,duration=2200) {
     const el=$('toast');clearTimeout(toast.timer);
     el.textContent=m;el.style.display='block';
     toast.timer=setTimeout(()=>{el.style.display='none';el.textContent='';},duration);
   }
-  const countFor = p => lots.filter(l => l.path === p || l.path.startsWith(p + '/')).length;
+  const publicLots=()=>lots.filter(l=>isLive(l));
+  const countFor = p => publicLots().filter(l => l.path === p || l.path.startsWith(p + '/')).length;
   const priceText = l => (l.price > 0 ? num(l.price) + ' TL' : t('price_wait'));
-  const endsText = l => l.status==='open'?`${t('ends')} ${fmtDate(new Date(l.endsAt))} TSİ`:statusText(l);
+  const endsText = l => isScheduled(l)?tr('Yayın: ','Opens: ')+publicationDate(l.startsAt):l.status==='open'?`${t('ends')} ${fmtDate(new Date(l.endsAt))} TSİ`:statusText(l);
 
   function childrenOf(path) {
     if (!path.length) return CAT_TREE;
@@ -2224,7 +2230,7 @@ function listing(w){
   }
   function renderBrowseCats(kids) {
     const allRow = state.path.length === 0
-      ? `<button type="button" class="row all" data-all="1"><span class="rname">${t('all_lots')}</span><span class="cnt">${lots.length}</span><span class="chev">›</span></button>`
+      ? `<button type="button" class="row all" data-all="1"><span class="rname">${t('all_lots')}</span><span class="cnt">${publicLots().length}</span><span class="chev">›</span></button>`
       : '';
     const rows = kids.map(k => `<button type="button" class="row" data-name="${esc(k.n)}"><span class="rname">${catName(k.n)}</span><span class="cnt">${countFor([...state.path, k.n].join('/'))}</span><span class="chev">›</span></button>`).join('');
     $('list').innerHTML = allRow + (rows || (allRow ? '' : `<div class="empty">${t('empty_cat')}</div>`));
@@ -2243,8 +2249,8 @@ function listing(w){
     rows = [...rows].sort((a, b) => state.sortAsc ? a.price - b.price : b.price - a.price);
     if(state.filter==='mine')rows=rows.filter(l=>l.owner);
     else if(state.filter==='bids')rows=rows.filter(l=>l.history.some(e=>e.mine&&e.kind!=='cancel'));
-    else if(state.filter!=='admin'&&!state.fav)rows=rows.filter(l=>l.status==='open');
-    const panel=admin&&state.filter==='admin'?`<div class="market"><strong>Deneme paneli · Özel test</strong><p>${lots.length} ilan · ${lots.filter(l=>l.status==='open').length} açık · ${lots.reduce((n,l)=>n+l.history.filter(e=>e.kind==='bid').length,0)} teklif</p><span>İptal için ilanı açın. SMS, EİDS ve tahsilat kapalıdır.</span><button class="btn btn-brand" data-sample>5 dakikalık örnek ihale aç</button></div>`:'';
+    else if(state.filter!=='admin')rows=rows.filter(l=>state.fav?!isScheduled(l):isLive(l));
+    const panel=admin&&state.filter==='admin'?`<div class="market"><strong>Deneme paneli · Özel test</strong><p>${lots.length} ilan · ${lots.filter(l=>isLive(l)).length} açık · ${lots.filter(l=>isScheduled(l)).length} yayın bekliyor · ${lots.reduce((n,l)=>n+l.history.filter(e=>e.kind==='bid').length,0)} teklif</p><span>İptal için ilanı açın. SMS, EİDS ve tahsilat kapalıdır.</span><button class="btn btn-brand" data-sample>5 dakikalık örnek ihale aç</button></div>`:'';
     const emptyDemo=admin&&state.filter==='auction'&&!rows.length&&!$('keyword').value&&!gear&&state.type==='all'?'<div class="market"><button class="btn btn-brand" data-sample>5 dakikalık örnek ihale aç</button></div>':'';
     const cards = rows.map(l => `
       <article class="lot-card" data-id="${l.id}">
@@ -2509,7 +2515,7 @@ function listing(w){
       kvkk:{title:'KVKK Aydınlatma Metni', body:['Veri sorumlusu: [Şirket unvanı]. Ad, soyad, iletişim, TCKN ve araç bilgileriniz; üyelik, EİDS doğrulaması, ilan yayını, teklif yönetimi ve yasal yükümlülüklerin yerine getirilmesi amacıyla işlenir.','Verileriniz 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, ilgili mevzuatta öngörülen süreler boyunca saklanır.','Haklarınız için info@carmezat.com adresine yazabilirsiniz.']},
       privacy:{title:'Gizlilik Politikası', body:['Platform üzerinde toplanan bilgiler yalnızca hizmetin sunulması, güvenlik ve destek amacıyla kullanılır.','Bilgileriniz yasal zorunluluklar dışında üçüncü kişilerle paylaşılmaz.']},
       terms:{title:'Kullanım Koşulları', body:['Platformu kullanarak bu koşulları kabul etmiş sayılırsınız.','İlan verenlerin, teklif verenlerin ve diğer kullanıcıların sorumlulukları ayrıca belirtilir.','Platform, uygunsuz ilanları yayından kaldırma hakkını saklı tutar.']},
-      service:{title:'Hizmet ve Aracılık Koşulları', body:['İhale ücretleri: 1 ay 3.000 TL + KDV, 15 gün 2.000 TL + KDV. İlk üyelik kontenjanında ücretsiz seçenek sunulabilir.','Hemen sat seçeneğinde araç, belirlenen fiyattan ilk teklif veren alıcıya bir sonraki iş gününde saat 10:00’da satılır.','Satış sonrası sözleşme, noter ve devir işlemleri taraflar arasında yürütülür.']},
+      service:{title:'Hizmet ve Aracılık Koşulları', body:['İhale ücretleri: 1 ay 3.000 TL + KDV, 15 gün 2.000 TL + KDV. İlk üyelik kontenjanında ücretsiz seçenek sunulabilir.','Yeni ilanlar bir sonraki takvim günü Türkiye saatiyle 10:00’da yayına alınır; teklifler ve Hemen Al bu saatten itibaren açılır.','Satış sonrası sözleşme, noter ve devir işlemleri taraflar arasında yürütülür.']},
       cookies:{title:'Çerez Politikası', body:['Sitenin düzgün çalışması ve tercihlerinizi hatırlaması için zorunlu çerezler kullanılır.','Ziyaret istatistikleri için kullanılan çerezler yalnızca onayınızla çalışır.']}
     },
     en: {
@@ -2519,7 +2525,7 @@ function listing(w){
       kvkk:{title:'KVKK Privacy Notice', body:['Data controller: [Company name]. Your name, contact, ID number and vehicle details are processed for membership, EİDS verification, listing publication, bid management and compliance with legal obligations.','Your data is retained for the periods required by Law No. 6698 on the Protection of Personal Data.','For your rights, write to info@carmezat.com.']},
       privacy:{title:'Privacy Policy', body:['Information collected on the platform is used only to provide the service, for security and for support.','Your information is not shared with third parties except where legally required.']},
       terms:{title:'Terms of Use', body:['By using the platform you accept these terms.','The responsibilities of listing sellers, bidders and other users are set out separately.','The platform reserves the right to remove improper listings.']},
-      service:{title:'Service & Brokerage Terms', body:['Auction fees: 1 month 3,000 TL + VAT, 15 days 2,000 TL + VAT. A free option may be offered within the first-member quota.','With buy now, the vehicle is sold to the first buyer who accepts the set price, on the next business day at 10:00.','Post-sale contracts, notary and transfer procedures are carried out between the parties.']},
+      service:{title:'Service & Brokerage Terms', body:['Auction fees: 1 month 3,000 TL + VAT, 15 days 2,000 TL + VAT. A free option may be offered within the first-member quota.','New listings open at 10:00 Istanbul time on the next calendar day; bids and Buy Now become available at that time.','Post-sale contracts, notary and transfer procedures are carried out between the parties.']},
       cookies:{title:'Cookie Policy', body:['Essential cookies are used so the site works properly and remembers your preferences.','Analytics cookies work only with your consent.']}
     }
   };
