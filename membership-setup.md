@@ -1,6 +1,12 @@
 # Carmezat — gerçek üyelik entegrasyonu (hazırlık)
 Mevcut üretim sitesi statik ve örnek ilanlar tarayıcı belleğinde. Bu dal ayrı geliştirme içindir. **Gerçek kayıt kapalıdır.** Onay olmadan üretim ortamına birleştirmeyin, anahtarı veya kullanıcı verisini repoya koymayın.
 
+## 30.12.2026 — Geliştirme altyapısı
+- Vercel Native üzerinden Supabase Free Plan, Frankfurt bölgesinde `carmezat-membership-dev` oluşturuldu; `carmezat-h4x8` projesine yalnız Preview ortamında Sensitive değişkenlerle bağlandı.
+- 001 üyelik şeması uygulandı. İki yapay üyeyle test transaction içinde kişisel profil izolasyonu, kayıt/audit erişim kontrolleri ve sözleşme kaydı doğrulandı; ROLLBACK sonrası profil, kabul ve etkin politika satır sayıları sıfır.
+- Gerçek yeni kayıtlar Supabase Auth ayarlarında kapalı. Google, Apple ve telefon doğrulaması henüz aktif değil. Gerçek müşteri verisi alınmıyor.
+- Vercel Native `NEXT_PUBLIC_SUPABASE_URL` ve `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` adları da destekleniyor; gizli anahtarlar kullanılmıyor.
+
 ## Gereken bağlantılar
 1. Carmezat adına Supabase projesi (önce geliştirme); maliyet ve veri saklama/aktarım bölgeleri onaylanmalı. `supabase/001_memberships.sql` göçünü geliştirmede uygula, RLS kontrollerini iki ayrı hesapla doğrula. İncelenmiş gerçek üye sözleşmesi ve KVKK metninin sürümlerini `cm_membership_policy` tablosuna ekle.
 2. Google Cloud OAuth web uygulaması: Carmezat markası, doğrulanmış alan, Supabase callback URL; Google istemci bilgileri yalnızca Supabase güvenli sağlayıcı ayarlarında.
