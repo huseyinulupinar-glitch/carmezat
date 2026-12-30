@@ -417,6 +417,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
 #wiz .wiz-title{font-weight:600}#wiz .wiz-crumb{font-weight:600;color:#36574b;font-size:14px}#wiz .sum-row>span{font-weight:600;color:#36574b}#wiz .cm-vehicle-trim,#wiz .cm-vehicle-specs{font-weight:600}
 #stepBody .kroki-card .kroki{width:auto;max-width:100%;height:min(350px,43dvh);max-height:350px;margin:0 auto}#stepBody .kroki-card{padding:10px}#stepBody .kroki-top{gap:6px}#stepBody .kroki-legend{gap:5px 9px;font-size:11px}
 #stepBody .kroki-card .kroki{width:auto!important;height:min(300px,38dvh)!important;max-height:320px!important;max-width:100%!important;flex-shrink:0}#stepBody .kroki-card{gap:8px}#stepBody .kroki-top{border-bottom:0;border-top:1px solid #e5e7eb;padding:8px 0 0}#stepBody .kroki-legend{font-size:11px;gap:5px 10px}
+#wiz.open{overscroll-behavior-x:none;touch-action:pan-y}html:has(#wiz.open){overscroll-behavior-x:none}
 </style>
 </head>
 <body>
@@ -1355,7 +1356,7 @@ function listing(w){
       </div>
       ${wiz.tr.state === 'yes' ? `<div class="subbox">
         ${fld(t('tr_amt'), `<input data-f="tramerAmt" inputmode="numeric" value="${esc(wiz.tr.amt)}" placeholder="${esc(t('ph_tr'))}">`)}
-        <button type="button" class="btn btn-line${wiz.tr.saved?' cm-saved':''}" id="trSave">${wiz.tr.saved ? t('saved') : t('save')}</button>
+
       </div>` : ''}
       <div class="fld"><span class="fl">${t('f_expertise')}</span></div>
       <div class="chips">
@@ -1464,6 +1465,7 @@ function listing(w){
     cur = 'cat';
     renderWiz(false);
     $('wiz').classList.add('open');
+    cmArmBack();
     saveUI();
   }
   function closeWiz() { saveUI();$('wiz').classList.remove('open'); }
@@ -1518,7 +1520,7 @@ function listing(w){
 
   /* Adım alanları */
   function setField(k, v) {
-    if (k === 'tramerAmt') { wiz.tr.amt = v; wiz.tr.saved = false; return; }
+    if (k === 'tramerAmt') { wiz.tr.amt = v; wiz.tr.saved = Number.isSafeInteger(+v)&&+v>0&&+v<=1e9; return; }
     if (k === 'quick') { wiz.quick = v; return; }
     if (k === 'city') { if(wiz.city!==v)wiz.district='';wiz.city = v; return; }
     if (k === 'district') { wiz.district = v; return; }
@@ -1659,13 +1661,9 @@ function listing(w){
     const kr = e.target.closest('[data-pid]');
     if (kr) { if (!wiz.dmg.orig) openPart(kr.dataset.pid); return; }
     const trs = e.target.closest('[data-trs]');
-    if (trs) { wiz.tr.state = trs.dataset.trs; if (wiz.tr.state === 'no') { wiz.tr.amt = ''; wiz.tr.saved = false; } const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; if(wiz.tr.state==='yes')requestAnimationFrame(()=>cmDamagePosition('.subbox:has(#trSave)',true));else requestAnimationFrame(()=>cmDamagePosition('.chips:has([data-exs])',true)); return; }
+    if (trs) { wiz.tr.state = trs.dataset.trs; if (wiz.tr.state === 'no') { wiz.tr.amt = ''; wiz.tr.saved = false; } const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; if(wiz.tr.state==='yes')requestAnimationFrame(()=>cmDamagePosition('.subbox:has([data-f="tramerAmt"])',true));else requestAnimationFrame(()=>cmDamagePosition('.chips:has([data-exs])',true)); return; }
     const exs = e.target.closest('[data-exs]');
     if (exs) { wiz.ex.state = exs.dataset.exs; if (wiz.ex.state === 'no') { wiz.ex.file = ''; wiz.ex.saved = false; uploads.delete('report'); } const pos=sb.scrollTop;renderWiz(false);sb.scrollTop=pos;if(wiz.ex.state==='yes')requestAnimationFrame(()=>cmDamagePosition('.subbox:has(#expFile)'));return; }
-    if (e.target.closest('#trSave')) {
-      if (!Number.isSafeInteger(+wiz.tr.amt)||+wiz.tr.amt<=0||+wiz.tr.amt>1e9) { $('wizMsg').textContent = t('err_tr'); return; }
-      wiz.tr.saved = true; const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; requestAnimationFrame(()=>cmDamagePosition('.chips:has([data-exs])',true)); return;
-    }
     if (e.target.closest('#exSave')) {
       if (!wiz.ex.file) { $('wizMsg').textContent = t('err_ex'); return; }
       wiz.ex.saved = true; const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; return;
@@ -1780,7 +1778,7 @@ function listing(w){
         return '';
       case 'damage':
         if (!(wiz.dmg.orig || Object.keys(wiz.dmg.parts).length)) return t('err_kroki');
-        if (!wiz.tr.state || (wiz.tr.state === 'yes' && !wiz.tr.saved)) return t('err_tr');
+        if (!wiz.tr.state || (wiz.tr.state === 'yes' && (!Number.isSafeInteger(+wiz.tr.amt)||+wiz.tr.amt<=0||+wiz.tr.amt>1e9))) return t('err_tr');
         if (!wiz.ex.state) return tr('Ekspertiz raporu var veya yok seçeneğini işaretleyin.','Select whether an inspection report is available.');
         if (wiz.ex.state==='yes'&&(!wiz.ex.saved||!uploads.has('report'))) return t('err_ex');
         return '';
@@ -2014,6 +2012,14 @@ function listing(w){
   $('headerBrand').addEventListener('click', goHome);
   $('wizBrand').addEventListener('click', goHome);
 
+  function cmArmBack(){if(!history.state?.cmWizard)history.pushState({...history.state,cmWizard:true},'');}
+  window.addEventListener('popstate',()=>{if($('wiz').classList.contains('open')){cmArmBack();wizBackStep();}});
+  new MutationObserver(()=>{if($('wiz').classList.contains('open'))cmArmBack();}).observe($('wiz'),{attributes:true,attributeFilter:['class']});
+  document.addEventListener('touchmove',e=>{
+    if(swStartX===null||!$('wiz').classList.contains('open')||e.touches.length!==1)return;
+    const p=e.touches[0],dx=p.clientX-swStartX,dy=Math.abs(p.clientY-swStartY);
+    if(dx>12&&dx>dy*1.5&&e.cancelable)e.preventDefault();
+  },{passive:false});
   /* Sol kenardan sağa kaydırma: bir önceki adım / sayfa */
   let swStartX = null, swStartY = null;
   document.addEventListener('touchstart', e => {
