@@ -556,6 +556,29 @@ body.landing #list .intro .choices.cm-four button[data-act="auction"] svg{color:
 #menu #menuClose{background:transparent!important;color:#fff!important;border:1px solid #ffffff80!important;width:44px;height:44px;font-size:22px}#menu .menu-top{flex-shrink:0;position:sticky;top:0;z-index:2}
 #menu.open{touch-action:pan-y;overscroll-behavior-x:none}#menu #menuClose svg{pointer-events:none}
 html,body{overscroll-behavior-x:none}#menuBrand,#headerBrand,#wizBrand{pointer-events:auto!important;cursor:pointer;touch-action:manipulation}
+/* Bigger desktop inspection diagram; keep the existing mobile fit logic. */
+@media(min-width:900px){
+  #stepBody:has(.kroki-card){max-width:720px;gap:16px}
+  #stepBody .kroki-card{padding:14px 18px;gap:12px}
+  #stepBody .kroki-card .kroki{height:clamp(470px,72dvh,680px)!important;max-height:none!important;max-width:100%!important}
+  #stepBody .kroki-legend{font-size:13px;gap:8px 14px}
+  #stepBody .kroki-stat{font-size:.95rem}
+  .detail .kroki-card .kroki{max-width:520px}
+}
+/* A single native button is the complete location picker hit area. */
+#stepBody .cm-location-control{
+  appearance:none;-webkit-appearance:none;position:relative;display:flex;align-items:center;
+  text-align:left;min-height:46px;width:100%;padding:12px 78px 12px 14px;
+  background:#fff;color:#163c30;border:1px solid #d7e5df;border-radius:8px;
+  font:400 16px/1.4 Inter,Arial,sans-serif;cursor:pointer;touch-action:manipulation;
+}
+#stepBody .cm-location-control .cm-location-value{overflow-wrap:anywhere;min-width:0}
+#stepBody .cm-location .pbtn{pointer-events:none}
+#stepBody .cm-location-control .cm-location-placeholder{color:#647870}
+#stepBody .cm-location-control:active{background:#f1f8f4}
+/* Orange icons, with a deeper orange over the already-orange listing button for contrast. */
+body.landing #list .intro .choices.cm-four button svg{color:#ff9b55!important;stroke:currentColor!important}
+body.landing #list .intro .choices.cm-four button[data-act="list"] svg{color:#71280c!important}
 </style>
 </head>
 <body>
@@ -1034,8 +1057,10 @@ function listing(w){
  const start=mode==='hemen'?+w.quick:+f.price, quick=mode==='ihale'?0:+w.quick;
  check(money(start)&&(mode==='ihale'||money(quick))&&(mode!=='ikisi'||quick>start),'Fiyatları kontrol edin. Hemen Al fiyatı başlangıçtan yüksek olmalı.');
  check(mode==='hemen'||['free','15d','1m'].includes(w.duration));
- check(field(f.title,5,80)&&field(f.desc,50,500)&&/^\d{1,7}$/.test(String(f.km)));
- check(PROVINCES.includes(w.city)&&field(w.district||'',0,60),'Listeden geçerli bir şehir seçin.');
+ check(field(f.title,5,80),'İlan başlığını kontrol edin.');
+ check(field(f.desc,10,500),'İlan açıklamasını kontrol edin.');
+ check(/^\d{1,7}$/.test(String(f.km)),'Kilometreyi kontrol edin.');
+ check(PROVINCES.includes(w.city)&&field(w.district||'',1,80)&&field(w.neighborhood||'',1,120),'Listeden geçerli il, ilçe ve mahalleyi seçin.');
  check(COLORS.includes(f.color)&&['owner','corp'].includes(f.seller)&&['İkinci El','Sıfır'].includes(f.status));
  check(['Var','Yok'].includes(f.service)&&['Evet','Hayır'].includes(f.heavy)&&['Türk Plakası','Yabancı Plaka'].includes(f.plateType));
  check(w.dmg&&typeof w.dmg.orig==='boolean');
@@ -1048,10 +1073,12 @@ function listing(w){
   check(Object.keys(parts).length);
  }
  check(['yes','no'].includes(w.tr?.state)&&(w.tr.state==='no'||money(+w.tr.amt)),'Tramer tutarını kontrol edin.');
- check(Array.isArray(w.photos)&&w.photos.length>=5&&w.photos.length<=30&&new Set(w.photos).size===w.photos.length&&w.photos.every(validKey),'5–30 fotoğraf gerekli.');
- check(w.ex?.state==='yes'&&validKey(w.ex.key),'Örnek ekspertiz PDF’si gerekli.');
- const data={path:'Otomobil/'+v.brand,title:f.title,year:+v.year,km:Number(f.km).toLocaleString('tr-TR')+' km',city:[w.city,w.district].filter(Boolean).join(' / '),type:f.seller,fuel:v.fuel,gear:v.trans,photos:w.photos,report:w.ex.key,vehicle:[v.brand,v.model,v.engine,v.pack].join(' '),
- details:{desc:f.desc,orig:w.dmg.orig,parts,tr:{state:w.tr.state,amt:w.tr.state==='yes'?+w.tr.amt:0},ex:{state:'yes',file:'Ekspertiz PDF'},body:v.body,drive:v.drive,color:f.color,status:f.status,service:f.service,heavy:f.heavy,plateType:f.plateType}};
+ check(Array.isArray(w.photos)&&w.photos.length>=5&&w.photos.length<=30&&new Set(w.photos).size===w.photos.length&&w.photos.every(k=>validKey(k)&&demo.files.has(k)),'5–30 fotoğraf gerekli.');
+ check(['yes','no'].includes(w.ex?.state),'Ekspertiz raporu durumunu seçin.');
+ const hasReport=w.ex.state==='yes';
+ check(!hasReport||(validKey(w.ex.key)&&demo.files.has(w.ex.key)),'Örnek ekspertiz PDF’si gerekli.');
+ const data={path:'Otomobil/'+v.brand,title:f.title,year:+v.year,km:Number(f.km).toLocaleString('tr-TR')+' km',city:[w.city,w.district,w.neighborhood].filter(Boolean).join(' / '),type:f.seller,fuel:v.fuel,gear:v.trans,photos:w.photos,report:hasReport?w.ex.key:'',vehicle:[v.brand,v.model,v.engine,v.pack].join(' '),
+ details:{desc:f.desc,orig:w.dmg.orig,parts,tr:{state:w.tr.state,amt:w.tr.state==='yes'?+w.tr.amt:0},ex:{state:w.ex.state,file:hasReport?'Ekspertiz PDF':''},body:v.body,drive:v.drive,color:f.color,status:f.status,service:f.service,heavy:f.heavy,plateType:f.plateType}};
  return {data,start,quick,mode};
 }
 
@@ -1106,22 +1133,27 @@ function listing(w){
       if(state.view!=='home'||state.detail)drawMain();
     }
   }
+  const cmUploadedKeys=new WeakMap();
   async function submitLot(){
     if(!loaded||offline)await sync();if(!loaded||offline)throw Error('Yerel deneme başlatılamadı.');
     const w=wiz;w.token ||=crypto.randomUUID();
     const photos=[];
-    async function upload(file){
-      if(!file)throw Error('Dosyayı tekrar seçin.');
-      if(!file.key)file.key=(await api('upload',file)).key;
-      return file.key
+    async function upload(file,missingMessage){
+      if(!file)throw Error(missingMessage);
+      let key=cmUploadedKeys.get(file);
+      if(!key||!demo.files.has(key)){key=(await api('upload',file)).key;cmUploadedKeys.set(file,key);}
+      return key;
     }
     for(const url of w.photos){
       $('wizMsg').textContent='Fotoğraf hazırlanıyor · '+(photos.length+1)+' / '+w.photos.length;
-      photos.push(await upload(uploads.get(url)))
+      photos.push(await upload(uploads.get(url),tr('Eksik fotoğrafları yeniden seçin.','Select the missing photos again.')));
     }
-    $('wizMsg').textContent='Ekspertiz raporu hazırlanıyor…';
-    const key=await upload(uploads.get('report'));
-    const {id}=await api('list',{token:w.token,w:{...w,photos,ex:{state:'yes',key}}});
+    let key='';
+    if(w.ex.state==='yes'){
+      $('wizMsg').textContent='Ekspertiz raporu hazırlanıyor…';
+      key=await upload(uploads.get('report'),t('err_ex'));
+    }
+    const {id}=await api('list',{token:w.token,w:{...w,photos,ex:{state:w.ex.state,key}}});
     w.photos.forEach(url=>URL.revokeObjectURL(url));uploads.clear();
     closeWiz();wiz=freshWiz();try{SS?.removeItem('cm_static_draft6')}catch{}await sync();screenLots('mine');state.detail=id;render();window.scrollTo(0,0)
   }
@@ -1529,7 +1561,7 @@ function listing(w){
 
   function locHtml(){
     const pin='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>';
-    const field=(label,key,kind,value,placeholder)=>fld(label,`<div class="pick cm-location"><input readonly data-f="${key}" value="${esc(value||'')}" placeholder="${esc(placeholder)}"><button type="button" class="pbtn" data-pick="${kind}" aria-label="${esc(label)}">${pin}</button></div>`);
+    const field=(label,key,kind,value,placeholder)=>`<div class="fld"><span class="fl">${esc(label)}</span><button type="button" class="pick cm-location cm-location-control" data-f="${key}" data-pick="${kind}" value="${esc(value||'')}" aria-label="${esc(label+': '+(value||placeholder))}" aria-haspopup="dialog" aria-controls="pk"><span class="cm-location-value${value?'':' cm-location-placeholder'}">${esc(value||placeholder)}</span><span class="pbtn" aria-hidden="true">${pin}</span></button></div>`;
     return field(t('f_city'),'city','prov',wiz.city,t('ph_city'))+field(t('f_district'),'district','dist',wiz.district,tr('İlçe seçin','Select district'))+field(tr('Mahalle','Neighborhood'),'neighborhood','neigh',wiz.neighborhood,tr('Mahalle seçin','Select neighborhood'));
   }
 
@@ -1561,7 +1593,7 @@ function listing(w){
       [t('sum_tramer'), wiz.tr.state === 'yes' ? num(wiz.tr.amt || 0) + ' TL' : t('no')],
       [t('sum_ex'), wiz.ex.state === 'yes' ? (wiz.ex.file || t('yes')) : t('no')],
       [t('sum_photos'), String(wiz.photos.length)],
-      [t('sum_loc'), [wiz.city, wiz.district].filter(Boolean).join(' / ')],
+      [t('sum_loc'), [wiz.city, wiz.district, wiz.neighborhood].filter(Boolean).join(' / ')],
       [t('sum_sale'), saleParts.join(' • ')],
       ...(wiz.mode==='hemen'?[]:[[tr('Başlangıç','Starting price'),price(wiz.f.price)]]),
       [t('sum_ends'), fmtDate(endsFor(wiz.mode, wiz.duration))]
@@ -1696,7 +1728,7 @@ function listing(w){
   const sb = $('stepBody');
   function cmFieldMarks(){
     sb.querySelectorAll('.fld').forEach(f=>{
-      const el=f.querySelector('input[data-f],select[data-f],textarea[data-f],.ro-val');
+      const el=f.querySelector('input[data-f],select[data-f],textarea[data-f],button.cm-location-control[data-f],.ro-val');
       if(!el)return;
       cmFormatNumeric(el);
       const val=cmNumericKeys.includes(el.dataset.f)?cmDigits(el.value):el.matches('.ro-val')?el.textContent.trim():String(el.value||'').trim();
@@ -1739,11 +1771,11 @@ function listing(w){
   }
   function cmFitKroki(){
     const svg=sb.querySelector('.kroki-card .kroki');if(!svg)return;
-    const crumb=sb.querySelector('.wiz-crumb');
-    const card=svg.closest('.kroki-card');
     const offset=svg.getBoundingClientRect().top-sb.getBoundingClientRect().top+sb.scrollTop;
     const available=sb.clientHeight-Math.max(24,offset)-10;
-    svg.style.setProperty('height',Math.max(100,Math.min(380,available))+'px','important');
+    const desktop=matchMedia('(min-width:900px)').matches;
+    const height=desktop?Math.max(470,Math.min(680,available)):Math.max(100,Math.min(380,available));
+    svg.style.setProperty('height',height+'px','important');
   }
   new ResizeObserver(cmFitKroki).observe(sb);
   new MutationObserver(cmFitKroki).observe(sb,{childList:true});
@@ -1842,14 +1874,13 @@ function listing(w){
     const exs = e.target.closest('[data-exs]');
     if (exs) { clearTimeout(cmTrAdvance);cmPending=null;clearTimeout(cmFocusTimer);wiz.ex.state=exs.dataset.exs;if(wiz.ex.state==='no'){wiz.ex.file='';wiz.ex.saved=false;uploads.delete('report');sb.querySelectorAll('[data-exs]').forEach(b=>b.classList.toggle('on',b.dataset.exs==='no'));const box=sb.querySelector('.subbox:has(#expFile)');if(box)box.remove();saveUIDebounced();return;}const pos=sb.scrollTop;renderWiz(false);sb.scrollTop=pos;requestAnimationFrame(()=>cmDamagePosition('.subbox:has(#expFile)'));return; }
     if (e.target.closest('#exSave')) {
-      if (!wiz.ex.file) { $('wizMsg').textContent = t('err_ex'); return; }
+      if (!wiz.ex.file||!uploads.has('report')) { $('wizMsg').textContent = t('err_ex'); return; }
       wiz.ex.saved = true; const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; return;
     }
     const mode = e.target.closest('[data-mode]');
     if (mode) { wiz.mode = mode.dataset.mode;if(wiz.mode==='hemen'&&!wiz.quick)wiz.quick=wiz.f.price; renderWiz(false); return; }
     const dur = e.target.closest('[data-dur]');
     if (dur) { wiz.duration = dur.dataset.dur; renderWiz(false); return; }
-    if(e.target.dataset.f==='city'){openPicker('prov');return}
     const pk = e.target.closest('[data-pick]');
     if (pk) { openPicker(pk.dataset.pick); return; }
     const rm = e.target.closest('[data-rm]');
@@ -1977,7 +2008,9 @@ function listing(w){
         if (!wiz.ex.state) return tr('Ekspertiz raporu var veya yok seçeneğini işaretleyin.','Select whether an inspection report is available.');
         if (wiz.ex.state==='yes'&&(!wiz.ex.saved||!uploads.has('report'))) return t('err_ex');
         return '';
-      case 'photos': return wiz.photos.length < 5 ? t('err_photos') : '';
+      case 'photos':
+        if(wiz.photos.some(url=>!uploads.has(url)))return tr('Eksik fotoğrafları yeniden seçin.','Select the missing photos again.');
+        return wiz.photos.length < 5 ? t('err_photos') : '';
       case 'loc': return !PROVINCES.includes(wiz.city) ? t('err_city') : !wiz.district||!wiz.neighborhood ? tr('İlçe ve mahalle seçin.','Select district and neighborhood.') : '';
       case 'sale':
         if(wiz.mode==='ikisi'&&+wiz.quick<=+wiz.f.price)return 'Hemen Al fiyatı başlangıçtan yüksek olmalı.';
@@ -1995,6 +2028,14 @@ function listing(w){
     if (err) { $('wizMsg').textContent = err; return; }
     if (cur === 'sum') {
       if(!candidates().length){$('wizMsg').textContent=tr('Araç seçimini kontrol edin.','Check your selection.');return;}
+      for(const step of ['form','listing','damage','photos','loc','sale']){
+        const issue=validate(step);
+        if(issue){
+          if(step==='photos')wiz.photos=wiz.photos.filter(url=>uploads.has(url));
+          if(step==='damage'&&wiz.ex.state==='yes'&&!uploads.has('report')){wiz.ex.file='';wiz.ex.saved=false;}
+          cur=step;renderWiz(false);$('wizMsg').textContent=issue;return;
+        }
+      }
       const buttons=['wizNext','wizBack','wizClose'].map($);
       buttons.forEach(b=>b.disabled=true);
       try{await submitLot()}catch(e){$('wizMsg').textContent=e.message}
@@ -2235,7 +2276,7 @@ function listing(w){
   function saveUIDebounced(){clearTimeout(saveTimer);saveTimer=setTimeout(saveUI,200)}
   function saveUI(){
     if(wiz.valuation||!wiz.token||cur==='cat'||!$('wiz').classList.contains('open'))return;
-    writeJSON(SS,'cm_static_draft6',{cur,w:{...wiz,photos:[],ex:{state:'yes',saved:false,file:''}}})
+    writeJSON(SS,'cm_static_draft6',{cur,w:{...wiz,photos:[],ex:{state:wiz.ex.state,saved:false,file:''}}})
   }
   window.addEventListener('pagehide',saveUI);
   /* ================= Dil ================= */
