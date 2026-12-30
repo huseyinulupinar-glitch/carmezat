@@ -626,7 +626,14 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
 .cm-photo-bottom{height:max(10px,env(safe-area-inset-bottom,0px))}
 #cmPlateField{min-width:0}
 @media(max-width:480px){.cm-photo-control{width:44px;height:44px}.cm-photo-arrow{width:48px;height:64px}.cm-photo-top{min-height:54px}#cmPhotoPrev{left:max(16px,env(safe-area-inset-left,0px))}#cmPhotoNext{right:max(16px,env(safe-area-inset-right,0px))}}
-#toast.cm-listing-notice{top:max(76px,calc(env(safe-area-inset-top,0px) + 56px));width:max-content;max-width:min(90vw,520px);padding:14px 18px;font-size:15px;line-height:1.5;border-radius:10px;pointer-events:none;box-shadow:0 5px 22px #032e2533}
+/* Contextual listing confirmation: next to the vehicle heading, not the header. */
+.detail .cm-detail-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;min-width:0}
+.detail .cm-detail-meta{display:grid;gap:6px;flex:1 1 0;min-width:0;overflow-wrap:anywhere}
+.detail .cm-detail-meta small{color:#64748b;font-size:12px;line-height:1.4}
+.detail .cm-detail-notice{flex:0 1 43%;max-width:285px;min-width:0;align-self:flex-start;display:grid;gap:5px;color:#14553d;background:#f1f8f4;border:1px solid #c0ddcd;border-radius:10px;padding:11px 12px;font-size:13px;font-weight:600;line-height:1.45;overflow-wrap:anywhere;text-align:left}
+.detail .cm-detail-notice small{font-weight:500;color:#527264;font-size:11px;line-height:1.4}
+@media(max-width:480px){.detail .cm-detail-heading{gap:9px}.detail .cm-detail-notice{flex-basis:46%;padding:8px 9px;font-size:12px}.detail .cm-detail-meta small{font-size:11px}.detail .cm-detail-meta .detail-h{font-size:1rem}}
+
 </style>
 </head>
 <body>
@@ -861,7 +868,7 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
       cat_title:'Araç kategorisi', current:'Güncel', f_brand:'Marka', f_model:'Model', f_fuel:'Yakıt', f_body:'Kasa tipi',
       f_trans:'Vites / Şanzıman', f_pack:'Paket / Donanım', f_year:'Model yılı', f_seller:'Satıcı tipi',
       wiz_count:'Adım {n} / {total}', wiz_next:'Devam', wiz_publish:'İlanı kaydet', select:'Seç', yes:'Var', no:'Yok',
-      st_form:'Temel bilgiler', st_listing:'İlan bilgileri', st_damage:'Ekspertiz krokisi', st_photos:'Fotoğraflar', st_loc:'Konum', st_price:'Satış tercihi', st_sum:'Bilgileri kontrol et',
+      st_form:'Temel bilgiler', st_listing:'İlan bilgileri', st_damage:'Ekspertiz krokisi', st_photos:'Fotoğraflar', st_loc:'Konum', st_price:'Satış tercihi',
       ff_title:'İlan başlığı', ff_desc:'Açıklama', ff_price:'Fiyat (TL)', ff_price_note:'İhale başlangıç tutarı. Hemen Al fiyatı sonraki adımda belirlenir.',
       title_min:'En az 5 karakter', desc_min:'En az 10 karakter', desc_count:'{n} / 10 karakter (en az)',
       ff_status:'Araç Durumu', ff_km:'KM', ff_color:'Renk', ff_service:'Servis Garantisi', ff_heavy:'Ağır Hasar Kayıtlı', ff_trade:'Takaslı',
@@ -928,7 +935,7 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
       cat_title:'Vehicle category', current:'Current', f_brand:'Brand', f_model:'Model', f_fuel:'Fuel', f_body:'Body type',
       f_trans:'Transmission', f_pack:'Package / trim', f_year:'Model year', f_seller:'Seller type',
       wiz_count:'Step {n} / {total}', wiz_next:'Continue', wiz_publish:'Save listing', select:'Select', yes:'Yes', no:'No',
-      st_form:'Basic information', st_listing:'Listing details', st_damage:'Body diagram', st_photos:'Photos', st_loc:'Location', st_price:'Sale preference', st_sum:'Check the details',
+      st_form:'Basic information', st_listing:'Listing details', st_damage:'Body diagram', st_photos:'Photos', st_loc:'Location', st_price:'Sale preference',
       ff_title:'Listing title', ff_desc:'Description', ff_price:'Price (TL)', ff_price_note:'Starting price. Set Buy Now separately.',
       title_min:'At least 5 characters', desc_min:'At least 10 characters', desc_count:'{n} / 10 characters (minimum)',
       ff_status:'Vehicle condition', ff_km:'Mileage', ff_color:'Color', ff_service:'Service warranty', ff_heavy:'Heavy damage record', ff_trade:'Trade-in accepted',
@@ -1220,8 +1227,7 @@ function listing(w){
     }
     const {id,startsAt}=await api('list',{token:w.token,w:{...w,photos,ex:{state:w.ex.state,key}}});
     w.photos.forEach(url=>URL.revokeObjectURL(url));uploads.clear();
-    closeWiz();wiz=freshWiz();try{SS?.removeItem('cm_static_draft6')}catch{}await sync();screenLots('mine');state.detail=id;render();window.scrollTo(0,0);
-    toast(listingSavedMessage(w.mode,startsAt),5000,true);
+    closeWiz();wiz=freshWiz();try{SS?.removeItem('cm_static_draft6')}catch{}await sync();screenLots('mine');state.detail=id;setListingNotice(id,w.mode,startsAt);render();window.scrollTo(0,0);
   }
   function screenLots(filter){
     $('keyword').value='';$('gearFilter').value='';
@@ -1422,7 +1428,7 @@ function listing(w){
   function buildSteps(){
     const steps=['cat','brand','year','model','fuel','engine'];
     if(options('trans').length>1)steps.push('trans');
-    return wiz.valuation?[...steps,'pack','form','damage','valuationResult']:[...steps,'pack','form','listing','damage','photos','loc','sale','sum'];
+    return wiz.valuation?[...steps,'pack','form','damage','valuationResult']:[...steps,'pack','form','listing','damage','photos','loc','sale'];
   }
   function clearPicks(){
     for(const k of [...PICK,'body','fuel'])wiz[k]='';
@@ -1645,33 +1651,7 @@ function listing(w){
         ${[{k:'1m',p:'price_1m'},{k:'15d',p:'price_15d'},{k:'free',p:'price_free'}].filter(d=>d.k!=='free'||free).map(d => `<button type="button" class="dcard${wiz.duration === d.k ? ' on' : ''}" data-dur="${d.k}"><span>${t('dur_' + d.k)}</span><small>${t(d.p)}</small></button>`).join('')}` : ''}`;
   }
 
-  function sumHtml() {
-    const dmgText = wiz.dmg.orig ? t('dmg_orig') : `${Object.keys(wiz.dmg.parts).length}/${PARTS.length}`;
-    const saleParts = [t('mode_' + wiz.mode)];
-    if (wiz.mode !== 'ihale' && wiz.quick) saleParts.push(num(wiz.quick) + ' TL');
-    if (wiz.mode !== 'hemen' && wiz.duration) saleParts.push(t('dur_' + wiz.duration));
-    const rows = [
-      [t('sum_cat'), catName(wiz.catPath[0])],
-      [t('sum_vehicle'), vehicleTitle()],
-      [t('sum_year'), `${wiz.year} • ${num(wiz.f.km || 0)} km`],
-      [t('sum_fuel'), `${lbl(wiz.fuel)} • ${lbl(gearOf(wiz) || '')}`],
-      [t('sum_seller'), sellerLbl(wiz.f.seller)],
-      [t('ff_plate_type'),lbl(wiz.f.plateType)],
-      [t('ff_plate'),normalizePlate(wiz.f.plate)],
-      [t('sum_damage'), dmgText],
-      [t('sum_tramer'), wiz.tr.state === 'yes' ? num(wiz.tr.amt || 0) + ' TL' : t('no')],
-      [t('sum_ex'), wiz.ex.state === 'yes' ? (wiz.ex.file || t('yes')) : t('no')],
-      [t('sum_photos'), String(wiz.photos.length)],
-      [t('sum_loc'), [wiz.city, wiz.district, wiz.neighborhood].filter(Boolean).join(' / ')],
-      [t('sum_sale'), saleParts.join(' • ')],
-      ...(wiz.mode==='hemen'?[]:[[tr('Başlangıç','Starting price'),price(wiz.f.price)]]),
-      [t('sum_ends'), fmtDate(endsFor(wiz.mode, wiz.duration))]
-    ];
-    return `<div class="sum">${rows.map(([k, v]) => `<div class="sum-row"><span>${k}</span><b>${esc(v)}</b></div>`).join('')}</div>
-      <p class="note">${t('sum_note')}</p>`;
-  }
-
-  const STEP_TITLE = { form:'st_form', listing:'st_listing', damage:'st_damage', photos:'st_photos', loc:'st_loc', sale:'st_price', sum:'st_sum' };
+  const STEP_TITLE = { form:'st_form', listing:'st_listing', damage:'st_damage', photos:'st_photos', loc:'st_loc', sale:'st_price' };
   function stepHtml(step) {
     switch (step) {
       case 'form': return formHtml();
@@ -1680,7 +1660,6 @@ function listing(w){
       case 'photos': return photosHtml();
       case 'loc': return locHtml();
       case 'sale': return saleHtml();
-      case 'sum': return sumHtml();
     }
     return '';
   }
@@ -1689,8 +1668,8 @@ function listing(w){
     const steps = buildSteps();
     if (!steps.includes(cur)) cur = steps[0];
     const idx = steps.indexOf(cur);
-    const phases=wiz.valuation?tr(['Araç seçimi','Araç bilgileri','Hasar ve ekspertiz','Değerleme sonucu'],['Vehicle','Vehicle details','Condition','Valuation result']):tr(['Araç seçimi','İlan bilgileri','Hasar ve ekspertiz','Fotoğraf ve konum','Satış yöntemi','Önizleme'],['Vehicle','Details','Condition','Photos and location','Sale method','Review']);
-    const phase=({form:1,listing:1,damage:2,photos:3,loc:3,sale:4,sum:5,valuationResult:3})[cur]||0;
+    const phases=wiz.valuation?tr(['Araç seçimi','Araç bilgileri','Hasar ve ekspertiz','Değerleme sonucu'],['Vehicle','Vehicle details','Condition','Valuation result']):tr(['Araç seçimi','İlan bilgileri','Hasar ve ekspertiz','Fotoğraf ve konum','Satış yöntemi'],['Vehicle','Details','Condition','Photos and location','Sale method']);
+    const phase=({form:1,listing:1,damage:2,photos:3,loc:3,sale:4,valuationResult:3})[cur]||0;
     const selection=[wiz.brand,wiz.year,wiz.model,wiz.engine].filter(Boolean).join(' · ');
     $('road').textContent=phase===0&&selection?selection:phases[phase];
     $('stepBody').scrollTop=0;
@@ -1703,9 +1682,9 @@ function listing(w){
     $('wizFoot').hidden = isPick;
     if (isPick) { renderStage(anim, steps, idx); return; }
     if(cur==='valuationResult'){ $('stepBody').innerHTML='<div class="wiz-title">'+tr('Hemen Sat fiyatınız','Your instant sale price')+'</div><div class="wiz-crumb">'+esc(vehicleTitle())+'</div><section class="cm-valuation-result" role="status"><strong>'+tr('Fiyat şu anda hesaplanamıyor','Price currently unavailable')+'</strong><p>'+tr('Doğrulanmış piyasa fiyatı verisi henüz mevcut değil. Güvenilir bir fiyat oluştuğunda burada gösterilecek.','Verified market pricing data is not available yet. A reliable price will be displayed here when available.')+'</p></section>'; $('wizNext').textContent=tr('Kapat','Close');$('wizMsg').textContent='';return; }
-    $('stepBody').innerHTML = `${cur==='damage'?'':`<div class="wiz-title">${t(STEP_TITLE[cur])}</div>`}${cur==='form'||cur==='sum'?'':'<div class="wiz-crumb">'+esc(vehicleTitle())+'</div>'}${stepHtml(cur)}`;
+    $('stepBody').innerHTML = `${cur==='damage'?'':`<div class="wiz-title">${t(STEP_TITLE[cur])}</div>`}${cur==='form'?'':'<div class="wiz-crumb">'+esc(vehicleTitle())+'</div>'}${stepHtml(cur)}`;
     if(cur==='damage'&&!$('stepBody').querySelector('.wiz-title')){cmFitKroki();$('stepBody').scrollTop=0;}
-    $('wizNext').textContent = cur === 'sum' ? t('wiz_publish') : t('wiz_next');
+    $('wizNext').textContent = cur === 'sale' ? t('wiz_publish') : t('wiz_next');
     $('wizMsg').textContent = '';
   }
   function renderWiz(anim = false) { drawWiz(anim); saveUIDebounced(); }
@@ -2123,6 +2102,7 @@ function listing(w){
   }
 
   $('wizNext').onclick = async () => {
+    if($('wizNext').disabled)return;
     if(cur==='valuationResult'){closeWiz();return;}
     const err = validate(cur);
     if (err) {
@@ -2130,7 +2110,7 @@ function listing(w){
       if(cur==='form'&&err===t('err_plate')){const plate=sb.querySelector('input[data-f="plate"]');if(plate){plate.focus({preventScroll:true});cmReveal(plate);}}
       return;
     }
-    if (cur === 'sum') {
+    if (cur === 'sale') {
       if(!candidates().length){$('wizMsg').textContent=tr('Araç seçimini kontrol edin.','Check your selection.');return;}
       for(const step of ['form','listing','damage','photos','loc','sale']){
         const issue=validate(step);
@@ -2157,16 +2137,30 @@ function listing(w){
     tab = name;
     document.querySelectorAll('.b-btn[data-tab]').forEach(x => x.classList.toggle('active', x.dataset.tab === name));
   }
-  function listingSavedMessage(mode,startsAt){
+  let cmListingNotice=null,cmListingNoticeTimer=0;
+  function listingSavedMessage(mode){
     if(mode==='ihale')return tr('Aracınız başarıyla ilana alınmıştır.','Your vehicle has been successfully listed.');
-    const scheduled=Number.isFinite(startsAt)?' · '+fmtDate(new Date(startsAt))+' TSİ':'';
-    if(mode==='ikisi')return tr('Aracınız ilana alınmıştır. Hemen Al belirlenen tarihte açılacaktır.','Your vehicle has been listed. Buy Now opens on the scheduled date.')+scheduled;
-    return tr('Aracınız belirlenen tarihte ilana alınacaktır.','Your vehicle will be listed on the scheduled date.')+scheduled;
+    if(mode==='ikisi')return tr('Aracınız ilana alınmıştır. Hemen Al belirlenen tarihte açılacaktır.','Your vehicle has been listed. Buy Now opens on the scheduled date.');
+    return tr('Aracınız belirlenen tarihte ilana girecektir.','Your vehicle will be listed on the scheduled date.');
   }
-  function toast(m,duration=2200,listingNotice=false) {
+  function setListingNotice(id,mode,startsAt){
+    clearTimeout(cmListingNoticeTimer);
+    cmListingNotice={id,mode,startsAt};
+    cmListingNoticeTimer=setTimeout(()=>{
+      cmListingNotice=null;
+      $('list').querySelector('.cm-detail-notice')?.remove();
+    },5000);
+  }
+  function listingNoticeHtml(l){
+    const n=cmListingNotice;
+    if(!n||!l.owner||state.filter!=='mine'||n.id!==l.id)return '';
+    const date=n.mode!=='ihale'&&Number.isFinite(n.startsAt)?'<small>'+esc(fmtDate(new Date(n.startsAt)))+' TSİ</small>':'';
+    return '<aside class="cm-detail-notice" role="status" aria-live="polite" aria-atomic="true"><span>'+esc(listingSavedMessage(n.mode))+'</span>'+date+'</aside>';
+  }
+  function toast(m,duration=2200) {
     const el=$('toast');clearTimeout(toast.timer);
-    el.classList.toggle('cm-listing-notice',listingNotice);el.textContent=m;el.style.display='block';
-    toast.timer=setTimeout(()=>{el.style.display='none';el.textContent='';el.classList.remove('cm-listing-notice');},duration);
+    el.textContent=m;el.style.display='block';
+    toast.timer=setTimeout(()=>{el.style.display='none';el.textContent='';},duration);
   }
   const countFor = p => lots.filter(l => l.path === p || l.path.startsWith(p + '/')).length;
   const priceText = l => (l.price > 0 ? num(l.price) + ' TL' : t('price_wait'));
@@ -2375,9 +2369,16 @@ function listing(w){
     ];
     $('list').innerHTML = `
       <section class="detail">
-        ${l.photos.length?`<div class="gallery" data-lot-id="${l.id}" aria-label="${tr('Araç fotoğrafları','Vehicle photos')}">${l.photos.map((k,i)=>`<button type="button" class="cm-gallery-slide" data-photo-index="${i}" aria-label="${esc(tr('Fotoğrafı büyüt','Enlarge photo')+' '+(i+1))}"><img src="${esc(demo.files.get(k))}" alt="${esc(l.title)} · ${tr('Fotoğraf','Photo')} ${i+1}" loading="${i===0?'eager':'lazy'}" draggable="false"></button>`).join('')}</div><small>${l.photos.length} ${tr('fotoğraf · Büyütmek için dokunun','photos · Tap to enlarge')}</small>`:'<div class="notice">5 dakikalık örnek ihale</div>'}
-        <div class="detail-h">${esc(l.title)}</div>
-        <div class="detail-price">${priceText(l)}</div>${tradeBox(l)}
+        ${l.photos.length?`<div class="gallery" data-lot-id="${l.id}" aria-label="${tr('Araç fotoğrafları','Vehicle photos')}">${l.photos.map((k,i)=>`<button type="button" class="cm-gallery-slide" data-photo-index="${i}" aria-label="${esc(tr('Fotoğrafı büyüt','Enlarge photo')+' '+(i+1))}"><img src="${esc(demo.files.get(k))}" alt="${esc(l.title)} · ${tr('Fotoğraf','Photo')} ${i+1}" loading="${i===0?'eager':'lazy'}" draggable="false"></button>`).join('')}</div>`:'<div class="notice">5 dakikalık örnek ihale</div>'}
+        <div class="cm-detail-heading">
+          <div class="cm-detail-meta">
+            ${l.photos.length?`<small>${l.photos.length} ${tr('fotoğraf · Büyütmek için dokunun','photos · Tap to enlarge')}</small>`:''}
+            <div class="detail-h">${esc(l.title)}</div>
+            <div class="detail-price">${priceText(l)}</div>
+          </div>
+          ${listingNoticeHtml(l)}
+        </div>
+        ${tradeBox(l)}
         <div class="sum">${rows.map(([k, v]) => `<div class="sum-row"><span>${k}</span><b>${esc(String(v))}</b></div>`).join('')}</div>
         ${d.desc ? `<div class="sum"><div class="detail-desc">${esc(d.desc)}</div></div>` : ''}
         <div class="fld"><span class="fl">${t('st_damage')}</span></div>
