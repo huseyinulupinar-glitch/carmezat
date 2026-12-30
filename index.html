@@ -484,6 +484,7 @@ body.landing #list .intro .choices.cm-four button[data-act="auction"] svg{color:
 .brand-word .seg-car,.brand-word .seg-mezat{padding:0!important;margin:0!important;gap:0!important;color:#fff!important;background:transparent!important;opacity:1!important;font-size:inherit!important;font-weight:inherit!important;letter-spacing:inherit!important;line-height:1!important}
 .brand-word .gavel{color:#fff!important;opacity:1!important}
 #menu #menuClose{background:transparent!important;color:#fff!important;border:1px solid #ffffff80!important;width:44px;height:44px;font-size:22px}#menu .menu-top{flex-shrink:0;position:sticky;top:0;z-index:2}
+#menu.open{touch-action:pan-y;overscroll-behavior-x:none}#menu #menuClose svg{pointer-events:none}
 </style>
 </head>
 <body>
@@ -554,7 +555,7 @@ body.landing #list .intro .choices.cm-four button[data-act="auction"] svg{color:
   <div class="menu" id="menu" role="dialog" aria-modal="true">
     <div class="menu-top">
       <span class="brand-word brand-link" id="menuBrand" role="link" tabindex="0"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
-      <button type="button" class="close-btn" id="menuClose" aria-label="Close">✕</button>
+      <button type="button" class="close-btn" id="menuClose" aria-label="Menüyü kapat" style="background:#062b29!important;color:#fff!important;border:1px solid #ffffff80!important;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     </div>
     <div class="menu-list"><p id="connection">…</p><button class="menu-item" id="control" hidden>Deneme paneli</button><button class="menu-item" id="myBids">Tekliflerim ve sonuçlar</button>
       <button type="button" class="menu-item" data-info="how"><span data-i18n="menu_how">Nasıl çalışır?</span> <span class="ic">›</span></button>
@@ -2112,7 +2113,7 @@ function listing(w){
   $('wizBrand').addEventListener('click', goHome);
   $('menuBrand').addEventListener('click', goHome);
 
-  function cmArmBack(){if(!history.state?.cmWizard)history.pushState({...history.state,cmWizard:true},'');}
+  function cmArmBack(){if(!history.state?.cmWizard){history.pushState({...history.state,cmWizard:true},'',location.href);}}
   window.addEventListener('popstate',()=>{if($('info').classList.contains('open')){closeInfo();cmArmBack();return;}if($('menu').classList.contains('open')){$('menu').classList.remove('open');cmArmBack();return;}if($('wiz').classList.contains('open')){cmArmBack();wizBackStep();}});
   new MutationObserver(()=>{if($('wiz').classList.contains('open'))cmArmBack();}).observe($('wiz'),{attributes:true,attributeFilter:['class']});
   document.addEventListener('touchmove',e=>{
@@ -2212,7 +2213,7 @@ function listing(w){
   function closeInfo() { $('info').classList.remove('open'); infoKey = null; }
 
   /* ================= Menü ve gezinme olayları ================= */
-  $('menuBtn').onclick = () => {cmArmBack();$('menu').classList.add('open');};
+  $('menuBtn').onclick = () => {history.pushState({...history.state,cmWizard:true,cmMenu:true},'',location.href);$('menu').classList.add('open');};
   $('menuClose').onclick = () => $('menu').classList.remove('open');
   $('infoClose').onclick = closeInfo;
   $('info').onclick = e => { if (e.target === $('info')) closeInfo(); };
