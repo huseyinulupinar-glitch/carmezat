@@ -3,8 +3,8 @@
 const flag = (name) => process.env[name] === 'true';
 function config() {
   const origin = process.env.CM_SITE_ORIGIN || 'https://www.carmezat.com';
-  const url = process.env.CM_SUPABASE_URL || process.env.SUPABASE_URL || '';
-  const key = process.env.CM_SUPABASE_PUBLISHABLE_KEY || process.env.SUPABASE_PUBLISHABLE_KEY || '';
+  const url = process.env.CM_SUPABASE_URL || process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || '';
+  const key = process.env.CM_SUPABASE_PUBLISHABLE_KEY || process.env.SUPABASE_PUBLISHABLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || '';
   const terms = process.env.CM_TERMS_URL || '', privacy = process.env.CM_KVKK_URL || '';
   const termsVersion=process.env.CM_TERMS_VERSION||'', kvkkVersion=process.env.CM_KVKK_VERSION||'';
   const legalURL = (value) => {try { return new URL(value).protocol==='https:' && new URL(value).origin===origin; } catch {return false;}};
