@@ -416,9 +416,10 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
 #stepBody .cm-control-wrap{position:relative;width:100%;min-width:0}#stepBody .cm-control-wrap>input,#stepBody .cm-control-wrap>select,#stepBody .cm-control-wrap>textarea,#stepBody .cm-control-wrap>.ro-val{display:block;width:100%;margin:0}#stepBody .fld.cm-marked .cm-control-wrap>.cm-field-mark{top:50%;bottom:auto!important;transform:translateY(-50%);right:14px!important;line-height:20px}#stepBody .fld.cm-marked .cm-control-wrap:has(textarea)>.cm-field-mark{top:14px;transform:none}#stepBody .cm-control-wrap>.ro-val{display:flex}
 #wiz .wiz-title{font-weight:600}#wiz .wiz-crumb{font-weight:600;color:#36574b;font-size:14px}#wiz .sum-row>span{font-weight:600;color:#36574b}#wiz .cm-vehicle-trim,#wiz .cm-vehicle-specs{font-weight:600}
 #stepBody .kroki-card .kroki{width:auto;max-width:100%;height:min(350px,43dvh);max-height:350px;margin:0 auto}#stepBody .kroki-card{padding:10px}#stepBody .kroki-top{gap:6px}#stepBody .kroki-legend{gap:5px 9px;font-size:11px}
-#stepBody .kroki-card .kroki{width:auto!important;height:min(300px,38dvh)!important;max-height:355px!important;max-width:100%!important;flex-shrink:0}#stepBody .kroki-card{gap:8px}#stepBody .kroki-top{border-bottom:0;border-top:1px solid #e5e7eb;padding:8px 0 0}#stepBody .kroki-legend{font-size:11px;gap:5px 10px}
+#stepBody .kroki-card .kroki{width:auto!important;height:min(300px,38dvh)!important;max-height:380px!important;max-width:100%!important;flex-shrink:0}#stepBody .kroki-card{gap:8px}#stepBody .kroki-top{border-bottom:0;border-top:1px solid #e5e7eb;padding:8px 0 0}#stepBody .kroki-legend{font-size:11px;gap:5px 10px}
 #wiz.open{overscroll-behavior-x:none;touch-action:pan-y}html:has(#wiz.open){overscroll-behavior-x:none}
 #stepBody .cm-location .pbtn{background:transparent!important;color:#17694f!important;border:0!important;box-shadow:none!important;right:34px;width:32px;display:grid;place-items:center}#stepBody .cm-location input{padding-right:76px!important}#stepBody .cm-control-wrap:has(.cm-location)>.cm-field-mark{right:14px!important;pointer-events:none}
+#stepBody:has(.kroki-card){gap:10px}#stepBody:has(.kroki-card)>.wiz-crumb{margin:0;padding:0;line-height:1.35}#stepBody .kroki-card .kroki{max-height:380px!important}
 </style>
 </head>
 <body>
@@ -1455,7 +1456,8 @@ function listing(w){
     $('wizFoot').hidden = isPick;
     if (isPick) { renderStage(anim, steps, idx); return; }
     if(cur==='valuationResult'){ $('stepBody').innerHTML='<div class="wiz-title">'+tr('Hemen Sat fiyatınız','Your instant sale price')+'</div><div class="wiz-crumb">'+esc(vehicleTitle())+'</div><p style="padding:16px;line-height:1.6">'+tr('Doğrulanmış emsal verisi henüz bağlı değil. Şu anda güvenilir bir fiyat hesaplanamıyor. İlanınız yayımlanmadı.','Verified comparable data is not connected yet. No reliable price can be calculated. No listing was published.')+'</p>'; $('wizNext').textContent=tr('Kapat','Close');$('wizMsg').textContent='';return; }
-    $('stepBody').innerHTML = `<div class="wiz-title">${t(STEP_TITLE[cur])}</div>${cur==='form'||cur==='sum'?'':'<div class="wiz-crumb">'+esc(vehicleTitle())+'</div>'}${stepHtml(cur)}`;
+    $('stepBody').innerHTML = `${cur==='damage'?'':`<div class="wiz-title">${t(STEP_TITLE[cur])}</div>`}${cur==='form'||cur==='sum'?'':'<div class="wiz-crumb">'+esc(vehicleTitle())+'</div>'}${stepHtml(cur)}`;
+    if(cur==='damage'&&!$('stepBody').querySelector('.wiz-title')){cmFitKroki();$('stepBody').scrollTop=0;}
     $('wizNext').textContent = cur === 'sum' ? t('wiz_publish') : (wiz.valuation&&cur==='loc'?tr('Fiyatı öğren','Get price'):t('wiz_next'));
     $('wizMsg').textContent = '';
   }
@@ -1591,7 +1593,11 @@ function listing(w){
   }
   function cmFitKroki(){
     const svg=sb.querySelector('.kroki-card .kroki');if(!svg)return;
-    svg.style.setProperty('height',Math.max(120,Math.min(355,sb.clientHeight-24))+'px','important');
+    const crumb=sb.querySelector('.wiz-crumb');
+    const card=svg.closest('.kroki-card');
+    const offset=svg.getBoundingClientRect().top-sb.getBoundingClientRect().top+sb.scrollTop;
+    const available=sb.clientHeight-Math.max(24,offset)-10;
+    svg.style.setProperty('height',Math.max(100,Math.min(380,available))+'px','important');
   }
   new ResizeObserver(cmFitKroki).observe(sb);
   new MutationObserver(cmFitKroki).observe(sb,{childList:true});
