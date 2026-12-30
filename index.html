@@ -556,7 +556,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
       <label class="fld" style="margin-top:12px;"><span class="fl" id="pmDetailLbl"></span><select id="pmDetail"></select></label>
       <div class="pm-foot">
         <button type="button" class="btn btn-line" id="pmCancel"></button>
-        <button type="button" class="btn btn-brand" id="pmSave"></button>
+
       </div>
     </div>
   </div>
@@ -1727,7 +1727,7 @@ function listing(w){
     $('pmTitle').textContent = partName(pmId);
     $('pmDetailLbl').textContent = t('pm_detail');
     $('pmCancel').textContent = t('pm_cancel');
-    $('pmSave').textContent = t('pm_save');
+
     const states = ['orig','local','paint','replace'];
     $('pmOpts').innerHTML = states.map(s => `<button type="button" class="ro${pmState === s ? ' on' : ''}" data-st="${s}"><span class="rdot"></span>${t('st_' + s)}</button>`).join('');
     $('pmDetail').innerHTML = `<option value="">${t('select')}</option>` + DETAILS.map(d => `<option value="${d}" ${pmDetail === d ? 'selected' : ''}>${esc(lbl(d))}</option>`).join('');
@@ -1735,14 +1735,14 @@ function listing(w){
   function closePart() { $('partModal').classList.remove('open'); pmId = null; }
   $('pmOpts').addEventListener('click', e => {
     const b = e.target.closest('[data-st]'); if (!b) return;
-    pmState = b.dataset.st; drawPart();
+    pmState = b.dataset.st; commitPart();
   });
-  $('pmDetail').addEventListener('change', e => { pmDetail = e.target.value; });
+  $('pmDetail').addEventListener('change', e => { pmDetail = e.target.value; if(pmDetail)commitPart(); });
   $('pmCancel').onclick = closePart;
   $('pmClose').onclick = closePart;
   $('partModal').onclick = e => { if (e.target === $('partModal')) closePart(); };
-  $('pmSave').onclick = () => {
-    if (!pmState && !pmDetail) return;
+  function commitPart() {
+    if (!pmId || (!pmState && !pmDetail)) return;
     wiz.dmg.parts[pmId] = { state: pmState || 'detail', detail: pmDetail };
     closePart();
     renderWiz(false);requestAnimationFrame(()=>{cmFitKroki();requestAnimationFrame(()=>cmDamagePosition('.kroki-card .kroki',true));});
