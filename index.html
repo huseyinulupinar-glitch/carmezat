@@ -397,6 +397,7 @@ body:has(.wiz.open){overflow:hidden}
 .cm-presentation{background:linear-gradient(180deg,#02593d 0%,#064d3b 46%,#04382e 100%);color:#f2fbf7}.cm-presentation h2{font-family:'Inter',sans-serif;font-weight:600;font-size:clamp(21px,3vw,30px);letter-spacing:-.025em;line-height:1.3}.cm-benefits article{background:#ffffff09;border-color:#a7e8ca29;box-shadow:none}.cm-benefits svg{color:#9ae6bf}.cm-benefits h3{color:#f1fbf6;font-weight:600}.cm-benefits p{color:#c0dfd1}.cm-process{border-top-color:#a7e8ca29}.cm-steps strong{color:#91e1b7}.cm-steps span{color:#e0f3e9}.showroom{background:radial-gradient(ellipse 85% 79% at 105% 106%,#13855e 0%,#09694e88 42%,transparent 76%),radial-gradient(ellipse 88% 84% at -15% 104%,#0b704e 0%,#06503d99 50%,transparent 85%),linear-gradient(158deg,#021e19 2%,#00382e 55%,#02593d 100%)}.showroom:before,.showroom:after{opacity:.55}
 .showroom .intro{padding-top:clamp(76px,12svh,170px)}.intro #cycle .messages{min-height:3.9em;align-items:center;text-align:center}@media(max-width:600px){.showroom .intro{padding-top:clamp(72px,11svh,110px)}}
 .intro .choices{margin-top:26px}.cm-how-card{max-width:850px;margin:auto;text-align:left;border:1px solid #a7e8ca30;border-radius:14px;background:#ffffff08;padding:clamp(20px,4vw,36px)}.cm-how-card h2{text-align:center;margin-bottom:16px}.cm-how-card p{font-size:14px;line-height:1.75;color:#cce5d9}.cm-how-card .cm-how-lead{text-align:center;max-width:680px;margin:auto;font-size:15px}.cm-how-columns{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px;padding-top:22px;border-top:1px solid #a7e8ca29}.cm-how-columns h3{font-size:16px;font-weight:600;color:#f1fbf6;margin-bottom:8px}@media(max-width:600px){.intro .choices{margin-top:22px}.cm-how-columns{grid-template-columns:1fr;gap:18px}.cm-how-card{padding:20px}.cm-how-card .cm-how-lead{text-align:left}}
+.intro #cycle .messages{font-size:clamp(30px,5.3vw,50px);min-height:4.3em}.intro .choices.cm-four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px;margin:42px auto 0;gap:12px}.intro .choices.cm-four button{background:#087a55;color:#fff;border:1px solid #9ae6bf44;border-radius:10px;min-height:60px;padding:10px;gap:7px;font-size:14px;line-height:1.3;box-shadow:none}.intro .choices.cm-four button:hover{background:#096a4b}.intro .choices.cm-four svg{width:15px;height:15px;flex-shrink:0}@media(max-width:600px){.intro #cycle .messages{font-size:clamp(29px,8vw,39px);min-height:4.7em}.intro .choices.cm-four{margin-top:36px;gap:9px;max-width:380px}.intro .choices.cm-four button{font-size:12px;min-height:58px;padding:8px}.intro .choices.cm-four svg{width:14px;height:14px}}
 </style>
 </head>
 <body>
@@ -1756,21 +1757,20 @@ function listing(w){
     let animation=0;
     function show(i){n=i;const id=++animation;slides.forEach((s,j)=>{s.hidden=j!==i;dots[j].setAttribute('aria-pressed',j===i)});
       if(paused)return;
-      setTimeout(()=>{if(id!==animation||token!==cycleToken||!frame.isConnected)return;slides[i].hidden=true;setTimeout(()=>{if(id===animation&&token===cycleToken&&frame.isConnected)show((n+1)%slides.length)},1100)},3700);
+      setTimeout(()=>{if(id!==animation||token!==cycleToken||!frame.isConnected)return;slides[i].hidden=true;setTimeout(()=>{if(id===animation&&token===cycleToken&&frame.isConnected)show((n+1)%slides.length)},1100)},3200);
     }
     dots.forEach((b,i)=>b.onclick=()=>{paused=true;show(i)});
     show(0);
   }
   function renderHome(){
-    const copy=tr(['Araç alım satımında yepyeni bir dönem!','CARMEZAT','Aracını ihale ile sat','Dilersen belirlediğin Hemen Sat fiyatıyla hemen sat','Hemen sat veya hemen al','Burada mezatlar herkese açık','İster mezat ile al, istersen sat'],['A new era in vehicle trading!','CARMEZAT','Sell your vehicle at auction','Sell instantly at your chosen price','Sell now or buy now','Auctions are open to everyone','Buy or sell at auction']);
+    const copy=tr(['Aracınızı ihale ile satışa çıkarın','Hedef fiyattan hemen alın veya hemen satın','İhale ile alın, ihale ile satın','EİDS doğrulaması hedeflenen, erişilebilir ihale oturumlarında alın, satın'],['List your vehicle for auction','Buy or sell instantly at your target price','Buy and sell at auction','Buy and sell in accessible auction sessions with planned EİDS verification']);
     $('list').innerHTML=`
     <section class="showroom">
 
       <div class="intro">
         <div id="cycle"><div class="messages">${copy.map((x,i)=>'<p '+(i?'hidden':'')+'>'+x+'</p>').join('')}</div>
         <div class="pages">${copy.map((x,i)=>'<button aria-label="'+tr('Mesaj ','Message ')+(i+1)+'" aria-pressed="'+(!i)+'"></button>').join('')}</div></div>
-        <div class="choices"><button data-act="list">${plus}${tr('İlan Gir','List a vehicle')}</button><button data-act="auction">${hammer}${tr('Güncel İhaleler','Live auctions')}</button></div>
-        <button class="shortcut" data-act="buy">${tag}${tr('Hemen Al ilanlarını incele','Browse Buy Now listings')}</button>
+        <div class="choices cm-four"><button data-act="list">${plus}${tr('İlan Gir','List a vehicle')}</button><button data-act="buy">${tag}${tr('Hemen Al Araçlarını İncele','Browse Buy Now vehicles')}</button><button data-act="valuation">${tag}${tr('Hemen Sat Fiyatını Öğren','Get an instant sale price')}</button><button data-act="auction">${hammer}${tr('Güncel İhaleler','Live auctions')}</button></div>
       </div>
     </section>
     <section class="cm-presentation">
@@ -2014,6 +2014,7 @@ function listing(w){
     const act = e.target.closest('[data-act]');
     if (act) {
       const a = act.dataset.act;
+      if(a==='valuation'){toast(tr('Hemen Sat fiyat teklifi hizmeti henüz aktif değil.','Instant sale valuation is not available yet.'));return;}
       if (a === 'list' || a === 'sell') { startListing(); return; }
       if (a === 'track') { toast(t('toast_track')); return; }
       if(a==='buy'||a==='auction'){state.showAll=false;state.type='all';document.querySelectorAll('.chip[data-type]').forEach(b=>b.classList.toggle('active',b.dataset.type==='all'));window.scrollTo(0,0)}
