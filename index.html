@@ -150,6 +150,30 @@
       -webkit-tap-highlight-color:rgba(6,95,70,.10);
     }
     #menu.open { display:flex; }
+    #menu .cm-menu-shell { display:contents; }
+    #menu .menu-item[hidden] { display:none; }
+    /* Masaüstü: tam ekran mobil menü yerine sağda bağımsız panel. */
+    @media (min-width:900px) {
+      #menu { align-items:flex-end; justify-content:flex-start; padding:20px 24px;
+        background:rgba(5,24,27,.38); overflow:hidden; touch-action:auto; }
+      #menu .cm-menu-shell { display:flex; flex-direction:column; width:440px;
+        max-width:100%; min-height:0; max-height:calc(100vh - 40px);
+        max-height:calc(100dvh - 40px); overflow-y:auto; overflow-x:hidden;
+        overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:#a7bdb3 transparent;
+        background:#f5f8f6; border:1px solid #d4e1db; border-radius:14px;
+        box-shadow:0 20px 65px rgba(5,29,25,.28); }
+      #menu .menu-top { padding:12px 0; }
+      #menu .menu-top-inner { padding:0 22px; }
+      #menu .menu-list,#menu .menu-foot { padding-left:22px; padding-right:22px; }
+      #menu .menu-list { gap:16px; padding-top:16px; padding-bottom:16px; }
+      #menu .menu-heading { font-size:.79rem; letter-spacing:.015em; color:#405d53; }
+      #menu .menu-panel { border-radius:9px; }
+      #menu .menu-item { min-height:44px; padding:10px 15px; font-size:.91rem; }
+      #menu .menu-foot { padding-bottom:16px; }
+      #menu .menu-foot-inner { padding-top:12px; }
+      #menu .menu-link { min-height:36px; font-size:.81rem; }
+      #menu .menu-copyright { margin-top:9px; }
+    }
     #menu .menu-top {
       position:sticky; top:0; z-index:2; flex-shrink:0; display:block;
       padding:calc(10px + env(safe-area-inset-top,0px)) 0 10px;
@@ -653,7 +677,8 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
 /* Desktop-only home navigation and centered information dialogs. */
 body.landing #list .cm-desktop-footer{display:none}
 @media(min-width:900px){
-  body.landing #list .intro .choices.cm-four{margin-top:clamp(72px,11svh,112px)!important}
+  body.landing #list .showroom .intro{padding-top:clamp(38px,7svh,70px)!important}
+  body.landing #list .intro .choices.cm-four{margin-top:clamp(80px,12svh,122px)!important}
   body.landing #list .showroom{flex:1 0 auto}
   body.landing #list .cm-desktop-footer{display:block;flex:none;border-top:1px solid #ffffff26;padding:24px clamp(28px,5vw,72px) 18px}
   body.landing #list .cm-desktop-footer-inner{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,5vw,76px)}
@@ -665,6 +690,18 @@ body.landing #list .cm-desktop-footer{display:none}
   .info{align-items:center;justify-content:center;padding:24px}
   .info .info-card{width:min(100%,640px);max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);border-radius:16px;overflow-y:auto;overscroll-behavior:contain}
 }
+/* Center the label independently of its left icon, at every screen width. */
+body.landing #list .intro .choices.cm-four button[data-act="list"]{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;column-gap:7px;text-align:center}
+body.landing #list .intro .choices.cm-four button[data-act="list"] svg{grid-column:1;grid-row:1;justify-self:end}
+body.landing #list .intro .choices.cm-four button[data-act="list"] .cm-action-label{grid-column:2;grid-row:1;justify-self:center;text-align:center}
+/* A notice is informational, not a request for consent. */
+#stepBody .cm-privacy-disclosure{border:1px solid #d9e7df;background:#f6faf8;border-radius:8px;padding:9px 11px;color:#415e53;font:400 12px/1.5 Inter,Arial,sans-serif}
+#stepBody .cm-privacy-disclosure button{display:inline;background:none;border:0;color:var(--deep);font:600 12px/1.5 Inter,Arial,sans-serif;text-decoration:underline;text-underline-offset:2px;cursor:pointer;padding:2px 0}
+#infoBody .cm-kvkk{font-family:Inter,Arial,sans-serif}
+#infoBody .cm-kvkk-draft{padding:12px;background:#f2f8f5;border:1px solid #d9e7df;border-radius:8px;font-weight:500}
+#infoBody .cm-kvkk h3{font-size:15px;line-height:1.4;font-weight:600;color:var(--deep);margin:17px 0 6px}
+#infoBody .cm-kvkk p{font-size:14px;line-height:1.65;margin-bottom:9px}
+#infoBody .cm-kvkk a{color:var(--deep);text-decoration:underline}
 </style>
 </head>
 <body>
@@ -709,7 +746,7 @@ body.landing #list .cm-desktop-footer{display:none}
           <span class="lang-sep">·</span>
           <button type="button" class="lang-btn" data-lang="en">EN</button>
         </div>
-        <button type="button" class="icon-btn burger" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+        <button type="button" class="icon-btn burger" id="menuBtn" aria-label="Menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
       </div>
     </div>
   </header>
@@ -733,6 +770,7 @@ body.landing #list .cm-desktop-footer{display:none}
   </nav>
 
   <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menü" data-i18n-aria="menu_label">
+    <div class="cm-menu-shell">
     <div class="menu-top">
       <div class="menu-top-inner">
         <span class="brand-word brand-link" id="menuBrand" role="link" tabindex="0"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
@@ -773,9 +811,10 @@ body.landing #list .cm-desktop-footer{display:none}
         <p class="menu-copyright" data-i18n="menu_footer">© 2026 Carmezat. Tüm hakları saklıdır.</p>
       </div>
     </footer>
+    </div>
   </div>
 
-  <div class="info" id="info" role="dialog" aria-modal="true">
+  <div class="info" id="info" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
     <div class="info-card">
       <div class="info-head">
         <span class="info-title" id="infoTitle"></span>
@@ -1272,7 +1311,7 @@ function listing(w){
   }
   function screenLots(filter){
     $('keyword').value='';$('gearFilter').value='';
-    $('menu').classList.remove('open');
+    setSiteMenu(false);
     Object.assign(state,{view:'browse',detail:null,path:[],fav:false,showAll:false,filter,type:'all'});
     document.querySelectorAll('.chip[data-type]').forEach(b=>b.classList.toggle('active',b.dataset.type==='all'));
     setTab('browse');render();window.scrollTo(0,0)
@@ -1705,6 +1744,9 @@ function listing(w){
     return '';
   }
 
+  function privacyDisclosure(){
+    return `<aside class="cm-privacy-disclosure">${tr('Bilgi girmeden veya dosya yüklemeden önce lütfen inceleyin:','Before entering information or adding files, please review:')} <button type="button" data-kvkk-notice>${t('menu_kvkk')}</button></aside>`;
+  }
   function drawWiz(anim) {
     const steps = buildSteps();
     if (!steps.includes(cur)) cur = steps[0];
@@ -1723,7 +1765,7 @@ function listing(w){
     $('wizFoot').hidden = isPick;
     if (isPick) { renderStage(anim, steps, idx); return; }
     if(cur==='valuationResult'){ $('stepBody').innerHTML='<div class="wiz-title">'+tr('Hemen Sat fiyatınız','Your instant sale price')+'</div><div class="wiz-crumb">'+esc(vehicleTitle())+'</div><section class="cm-valuation-result" role="status"><strong>'+tr('Fiyat şu anda hesaplanamıyor','Price currently unavailable')+'</strong><p>'+tr('Doğrulanmış piyasa fiyatı verisi henüz mevcut değil. Güvenilir bir fiyat oluştuğunda burada gösterilecek.','Verified market pricing data is not available yet. A reliable price will be displayed here when available.')+'</p></section>'; $('wizNext').textContent=tr('Kapat','Close');$('wizMsg').textContent='';return; }
-    $('stepBody').innerHTML = `${cur==='damage'?'':`<div class="wiz-title">${t(STEP_TITLE[cur])}</div>`}${cur==='form'?'':'<div class="wiz-crumb">'+esc(vehicleTitle())+'</div>'}${stepHtml(cur)}`;
+    $('stepBody').innerHTML = `${cur==='damage'?'':`<div class="wiz-title">${t(STEP_TITLE[cur])}</div>`}${cur==='form'?'':'<div class="wiz-crumb">'+esc(vehicleTitle())+'</div>'}${['form','photos'].includes(cur)?privacyDisclosure():''}${stepHtml(cur)}`;
     if(cur==='damage'&&!$('stepBody').querySelector('.wiz-title')){cmFitKroki();$('stepBody').scrollTop=0;}
     $('wizNext').textContent = cur === 'sale' ? t('wiz_publish') : t('wiz_next');
     $('wizMsg').textContent = '';
@@ -1967,6 +2009,7 @@ function listing(w){
     }
   });
   sb.addEventListener('click', e => {
+    if(e.target.closest('[data-kvkk-notice]')){openInfo('kvkk');return;}
     const kr = e.target.closest('[data-pid]');
     if (kr) { if (!wiz.dmg.orig) openPart(kr.dataset.pid); return; }
     const trs = e.target.closest('[data-trs]');
@@ -2247,7 +2290,7 @@ function listing(w){
       <div class="intro">
         <div id="cycle"><div class="messages">${copy.map((x,i)=>'<p '+(i?'hidden':'')+'>'+x+'</p>').join('')}</div>
         <div class="pages">${copy.map((x,i)=>'<button aria-label="'+tr('Mesaj ','Message ')+(i+1)+'" aria-pressed="'+(!i)+'"></button>').join('')}</div></div>
-        <div class="choices cm-four"><button data-act="list">${plus}${tr('İlan Ver','List a vehicle')}</button><button data-act="buy">${tag}${tr('Hemen Al Araçlarını İncele','Browse Buy Now vehicles')}</button><button data-act="valuation">${tag}${tr('Hemen Sat Fiyatını Öğren','Get an instant sale price')}</button><button data-act="auction">${hammer}${tr('Güncel İhaleler','Live auctions')}</button></div>
+        <div class="choices cm-four"><button data-act="list">${plus}<span class="cm-action-label">${tr('İlan Ver','List a vehicle')}</span></button><button data-act="buy">${tag}${tr('Hemen Al Araçlarını İncele','Browse Buy Now vehicles')}</button><button data-act="valuation">${tag}${tr('Hemen Sat Fiyatını Öğren','Get an instant sale price')}</button><button data-act="auction">${hammer}${tr('Güncel İhaleler','Live auctions')}</button></div>
       </div>
     </section>
     <nav class="cm-desktop-footer" aria-label="${tr('Kurumsal bağlantılar','Corporate links')}">
@@ -2482,7 +2525,7 @@ function listing(w){
     closeWiz();
 
     closeInfo();
-    $('menu').classList.remove('open');
+    setSiteMenu(false);
     $('partModal').classList.remove('open');
     $('pk').classList.remove('open');
     state.view = 'home'; state.path = []; state.fav = false; state.filter = 'all'; state.showAll = false; state.detail = null;
@@ -2501,7 +2544,7 @@ function listing(w){
     if($('pk').classList.contains('open')){backPicker();return;}
     if($('partModal').classList.contains('open')){$('partModal').classList.remove('open');return;}
     if($('info').classList.contains('open')){closeInfo();return;}
-    if($('menu').classList.contains('open')){$('menu').classList.remove('open');return;}
+    if($('menu').classList.contains('open')){setSiteMenu(false);return;}
     if($('wiz').classList.contains('open')){if(cur==='cat'&&!wiz.catPath.length)closeWiz();else wizBackStep();return;}
     if(state.detail||state.path.length||state.showAll||state.fav){$('backBtn').click();return;}
     if(state.view!=='home')goHome();
@@ -2559,7 +2602,16 @@ function listing(w){
       how:{title:'Nasıl çalışır?', body:['Carmezat’ta aracınız şeffaf ihale kurgusuyla satışa çıkar; kendi belirlediğiniz fiyattan hemen satılabilir. Süre sonunda satış gerçekleşmezse aracınız, sizin onayınız doğrultusunda yeniden ihaleye dahil edilebilir.','İhale seçerseniz belirlediğiniz süre boyunca Türkiye genelinden EİDS onaylı esnaf ve şahıslar teklif verir.','Hemen sat seçerseniz belirlediğiniz fiyattan alıcı çıktığında araç satılır. Her iki durumda da satış EİDS doğrulaması yapılmış taraflar arasında gerçekleşir.']},
       process:{title:'İşleyiş ve süreç', body:['1. Beyan ve ilan girişi: İlanda paylaştığınız araç bilgileri, ekspertiz ve tramer beyanları esas alınır.','2. Teklif takibi: Alıcı çıktığında teklifleri tek ekrandan görürsünüz.','3. İletişim: Taraflar satıştan önce ve sonra platform üzerinden mesajlaşabilir.']},
       about:{title:'Hakkımızda', body:['Carmezat, araç sahiplerinin aracını ihale ya da hemen satış yoluyla satabildiği bir platformdur.','Amacımız, ilanlarda uzun süre satılmayan araçlar için şeffaf ve hızlı bir alternatif sunmaktır.']},
-      kvkk:{title:'KVKK Aydınlatma Metni', body:['Veri sorumlusu: [Şirket unvanı]. Ad, soyad, iletişim, TCKN ve araç bilgileriniz; üyelik, EİDS doğrulaması, ilan yayını, teklif yönetimi ve yasal yükümlülüklerin yerine getirilmesi amacıyla işlenir.','Verileriniz 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, ilgili mevzuatta öngörülen süreler boyunca saklanır.','Haklarınız için info@carmezat.com adresine yazabilirsiniz.']},
+      kvkk:{title:'KVKK Aydınlatma Metni', draft:'Taslak — Bu bilgilendirme mevcut deneme sürümü içindir. Gerçek kişi bilgileri, kimlik bilgileri, gerçek plaka, kişisel veri içeren fotoğraf ve belgeler yüklenmemelidir. Üyelik, EİDS, gerçek satış ve ödeme işlemleri henüz devrede değildir.', sections:[
+        ['Veri sorumlusunun kimliği','Carmezat markasını işleten şahıs işletmesinin resmî ticari unvanı ve tebligat adresi teyit beklemektedir. Genel iletişim: info@carmezat.com. Bu bilgiler doğrulanıp başvuru kanalları kesinleştirilinceye kadar metin nihai aydınlatma değildir.'],
+        ['Veriler ve işleme amaçları','Deneme formunda araç özellikleri, fiyat, konum, hasar ve ekspertiz beyanları, örnek plaka, fotoğraf ve PDF bilgileri kullanılarak ilan verme, değerleme, teklif ve ilan takibi ekranları denenir. Kullanıcı tercihleri ve örnek form taslağı oturumda tutulabilir. Siteye erişim sırasında IP adresi ve tarayıcı istek bilgileri, sayfanın sunulması ve güvenliği için hizmet sağlayıcıları tarafından işlenebilir.'],
+        ['Toplama yöntemi ve hukuki sebep','Örnek form bilgileri kullanıcı tarafından elektronik ortamda girilir; teknik erişim bilgileri siteye bağlantı sırasında oluşur. Gerçek kişisel verilerin toplanması bu denemenin amacı değildir. Teknik erişim ve güvenlik için Kanun’un 5/2-f maddesi uyarınca meşru menfaat değerlendirmesi, zorunlu hukuki yükümlülükler varsa 5/2-ç maddesi gündeme gelebilir. İlgili hukuki sebepler, veri envanteri ve gerekli denge değerlendirmesi kesinleştirilmeden gerçek kişisel veri işleme süreçleri başlatılmamalıdır. Aydınlatma bir açık rıza talebi değildir.'],
+        ['Verilerin aktarılması','İlan formundaki örnek dosyalar ve teklifler mevcut kodda tarayıcı içinde işlenir; ilan sunucusuna gönderilmez. Siteye erişim için Vercel ve Cloudflare; yazı tipleri için Google Fonts; il, ilçe ve mahalle listeleri için Türkiye API kullanılmaktadır. Bu hizmetlere yapılan ağ isteklerinde teknik bağlantı ve ilgili servis istek bilgileri iletilebilir. Sağlayıcıların veri işleme rolleri, saklama yerleri ve varsa yurt dışı aktarım şartları Kanun’un 8 ve 9. maddelerine göre doğrulanarak nihai metinde belirtilecektir.'],
+        ['Saklama ve silme','Deneme ilanları, dosyalar ve teklifler sayfa yenilendiğinde bellekten sıfırlanır. Oturum bazlı form taslağı tarayıcının oturum depolamasında kalabilir; plaka, fotoğraflar ve belge dosyası bu taslağa yazılmaz. Yeni ilan başlatıldığında veya kayıt tamamlandığında form taslağı kaldırılır. Hizmet sağlayıcılarının teknik günlük kayıtlarına ilişkin süreler henüz doğrulanmamıştır.'],
+        ['İlgili kişinin hakları','6698 sayılı Kanun’un 11. maddesi kapsamında verinizin işlenip işlenmediğini ve işleniyorsa ayrıntılarını öğrenme; amacını ve uygun kullanımını sorgulama; yurt içi ve yurt dışındaki aktarım alıcılarını bilme; yanlış veya eksik bilgileri düzelttirme; Kanun’un 7. maddesindeki koşullarda silme veya yok etme isteme; bu düzeltme ve silme işlemlerinin alıcılara bildirilmesini talep etme; yalnız otomatik analizden doğan aleyhinize sonuca itiraz etme ve hukuka aykırı işleme nedeniyle meydana gelen zararınızın giderilmesini isteme haklarınız vardır.'],
+        ['Başvuru yöntemi','Kanun’un 13. maddesi ve Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ uyarınca talepler veri sorumlusuna yazılı olarak veya mevzuatta sayılan uygun elektronik yöntemlerle iletilebilir. Başvurular kural olarak en geç 30 gün içinde sonuçlandırılır. Resmî başvuru adresi ve kullanılabilir elektronik başvuru kanalları veri sorumlusu tarafından teyit edilip ilan edilecektir. Genel iletişim için info@carmezat.com adresi kullanılabilir; bu adrese kimlik belgesi veya kimlik numarası göndermeyin.'],
+        ['Nihai metne geçiş','Gerçek üyelik, ilan yayını, EİDS doğrulaması, teklif yönetimi, güvenli ödeme ve satış süreçleri devreye alınmadan önce bunlara ilişkin ayrı veri işleme amaçları, hukuki sebepler, aktarım alıcıları, saklama ve başvuru bilgileri tespit edilerek aydınlatma güncellenecektir.']
+      ]},
       privacy:{title:'Gizlilik Politikası', body:['Platform üzerinde toplanan bilgiler yalnızca hizmetin sunulması, güvenlik ve destek amacıyla kullanılır.','Bilgileriniz yasal zorunluluklar dışında üçüncü kişilerle paylaşılmaz.']},
       terms:{title:'Kullanım Koşulları', body:['Platformu kullanarak bu koşulları kabul etmiş sayılırsınız.','İlan verenlerin, teklif verenlerin ve diğer kullanıcıların sorumlulukları ayrıca belirtilir.','Platform, uygunsuz ilanları yayından kaldırma hakkını saklı tutar.']},
       service:{title:'Hizmet ve Aracılık Koşulları', body:['İhale ücretleri: 1 ay 3.000 TL + KDV, 15 gün 2.000 TL + KDV. İlk üyelik kontenjanında ücretsiz seçenek sunulabilir.','Yeni ilanlar bir sonraki takvim günü Türkiye saatiyle 10:00’da yayına alınır; teklifler ve Hemen Al bu saatten itibaren açılır.','Satış sonrası sözleşme, noter ve devir işlemleri taraflar arasında yürütülür.']},
@@ -2569,20 +2621,30 @@ function listing(w){
       how:{title:'How it works', body:['On Carmezat, your vehicle enters a transparent auction and can sell immediately at your set price. If it is not sold in time, it can re-enter auction with your approval.','With an auction, EİDS-verified dealers and individuals from across Turkey bid for the period you choose.','With buy now, the vehicle is sold as soon as a buyer accepts your price; in both cases, verification runs through EİDS.']},
       process:{title:'Process & flow', body:['1. Declarations & listing: Your vehicle details, inspection and claim declarations are used as provided.','2. Offer tracking: Once buyers appear, you see their offers on one screen.','3. Communication: Parties can message each other on the platform before and after the sale.']},
       about:{title:'About us', body:['Carmezat is a platform where vehicle owners can sell through an auction or a buy-now price.','Our goal is to offer a transparent and fast alternative for vehicles that remain unsold in listings for a long time.']},
-      kvkk:{title:'KVKK Privacy Notice', body:['Data controller: [Company name]. Your name, contact, ID number and vehicle details are processed for membership, EİDS verification, listing publication, bid management and compliance with legal obligations.','Your data is retained for the periods required by Law No. 6698 on the Protection of Personal Data.','For your rights, write to info@carmezat.com.']},
+      kvkk:{title:'KVKK Privacy Notice', draft:'Draft — This information concerns the current test version. Do not enter real personal information, identity details, registration numbers, or photos and documents containing personal data. Real membership, EİDS, sales and payments are not active.', sections:[
+        ['Data controller','The registered commercial name and official service address of the sole proprietorship operating the Carmezat brand remain to be confirmed. General contact: info@carmezat.com. This is not the final notice until those details and the application channels are verified.'],
+        ['Data and purposes','Sample vehicle specifications, prices, location, damage and inspection declarations, registration numbers, photos and PDFs are used to demonstrate listing, valuation, bidding and tracking screens. Sample form drafts and preferences may remain in session storage. Technical connection details such as IP addresses and browser requests may be processed by service providers for delivery and security.'],
+        ['Collection method and legal basis','Sample form information is entered electronically; technical request data is generated when the website is accessed. Collecting real personal information is not the purpose of this test. Legitimate interests under Article 5(2)(f) and, where applicable, a legal obligation under Article 5(2)(ç) may be relevant to technical access and security. The applicable grounds, inventory and balancing assessment must be confirmed before real personal data processing starts. This notice does not request consent.'],
+        ['Transfers','Sample listing files and bids are processed in the browser under the current code and are not sent to a listing server. Vercel and Cloudflare provide website access, Google Fonts provides typefaces, and Türkiye API provides location lists. Requests to these services may include technical connection and service request information. Provider roles, data locations and any international transfers must be verified under Articles 8 and 9 for the final notice.'],
+        ['Retention and deletion','Demo listings, files and bids reset from memory on refresh. The session form draft may remain in browser session storage; registration numbers, photos and report files are excluded from that draft. Starting a new listing or completing the save clears it. Technical log retention by providers remains unverified.'],
+        ['Data subject rights','Under Article 11 of Law No. 6698, you can ask whether and how your data is processed, its purposes and use, and the domestic or international recipients; request correction, deletion or destruction where the statutory conditions apply, and notification to recipients; object to an adverse result based solely on automated analysis; and request compensation for harm arising from unlawful processing.'],
+        ['Applications','Under Article 13 and the Communiqué on applications to data controllers, requests may be submitted in writing or by an appropriate statutory electronic method. Requests are normally resolved within 30 days at the latest. The official application address and available electronic channels must be confirmed by the controller. For general inquiries use info@carmezat.com; do not send identity documents or ID numbers to this address.'],
+        ['Final notice','Before real membership, publication, EİDS verification, bid management, secure payments and sales are activated, the purposes, grounds, recipients, retention and application details for those processes will be identified and the notice updated.']
+      ]},
       privacy:{title:'Privacy Policy', body:['Information collected on the platform is used only to provide the service, for security and for support.','Your information is not shared with third parties except where legally required.']},
       terms:{title:'Terms of Use', body:['By using the platform you accept these terms.','The responsibilities of listing sellers, bidders and other users are set out separately.','The platform reserves the right to remove improper listings.']},
       service:{title:'Service & Brokerage Terms', body:['Auction fees: 1 month 3,000 TL + VAT, 15 days 2,000 TL + VAT. A free option may be offered within the first-member quota.','New listings open at 10:00 Istanbul time on the next calendar day; bids and Buy Now become available at that time.','Post-sale contracts, notary and transfer procedures are carried out between the parties.']},
       cookies:{title:'Cookie Policy', body:['Essential cookies are used so the site works properly and remembers your preferences.','Analytics cookies work only with your consent.']}
     }
   };
-  let infoKey = null;
+  let infoKey = null, infoReturnFocus=null;
   function openInfo(key) {
     const d = INFO[LANG][key] || INFO.tr[key]; if (!d) return;
+    if(!$('info').classList.contains('open')) infoReturnFocus=document.activeElement;
     infoKey = key;
     $('infoTitle').textContent = d.title;
-    const copy=({how:['İlan Gir ile araç bilgilerini, örnek fotoğrafları ve ekspertiz PDF’sini ekleyin. Açık artırmada teklifler 1.000 TL artar. Süre sonunda en yüksek teklif kazanır. Hemen Al işlemi ilanı kapatır.'],process:['Deneme panelinde 5 dakikalık örnek ihale açabilirsiniz. Bu sürümde teklifler ve sonuçlar sadece deneme amaçlıdır.'],kvkk:['Bu özel testte yalnızca örnek veri kullanın. Form taslağı bu sekmede saklanır. İlanlar ve teklifler yenilemede silinir. Gerçek kişi bilgisi veya belge yüklemeyin.'],terms:['Test ortamında gerçek satış, ödeme veya devir yapılmaz.'],service:['İlan ücretleri örnek olarak gösterilir. Tahsilat kapalıdır.'],privacy:['Örnek fotoğraf ve belgeler bu sekmede işlenir. Kişisel bilgi paylaşmayın.']})[key]||d.body;
-    $('infoBody').innerHTML = copy.map(p => `<p>${esc(p)}</p>`).join('') + `<p class="info-note">${t('info_note')}</p>`;
+    const copy=({how:['İlan Gir ile araç bilgilerini, örnek fotoğrafları ve ekspertiz PDF’sini ekleyin. Açık artırmada teklifler 1.000 TL artar. Süre sonunda en yüksek teklif kazanır. Hemen Al işlemi ilanı kapatır.'],process:['Deneme panelinde 5 dakikalık örnek ihale açabilirsiniz. Bu sürümde teklifler ve sonuçlar sadece deneme amaçlıdır.'],terms:['Test ortamında gerçek satış, ödeme veya devir yapılmaz.'],service:['İlan ücretleri örnek olarak gösterilir. Tahsilat kapalıdır.'],privacy:['Örnek fotoğraf ve belgeler bu sekmede işlenir. Kişisel bilgi paylaşmayın.']})[key]||d.body;
+    $('infoBody').innerHTML = key==='kvkk'? `<article class="cm-kvkk"><p class="cm-kvkk-draft">${esc(d.draft)}</p>${d.sections.map(([heading,body])=>`<section><h3>${esc(heading)}</h3><p>${esc(body)}</p></section>`).join('')}<p class="info-note">${t('info_note')}</p><p><a href="https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu-" target="_blank" rel="noopener noreferrer">${tr('KVKK Kurumu — Aydınlatma yükümlülüğü','KVKK Authority — Obligation to inform')}</a></p></article>`:copy.map(p => `<p>${esc(p)}</p>`).join('') + `<p class="info-note">${t('info_note')}</p>`;
     if(key==='how')$('infoBody').insertAdjacentHTML('afterbegin',`<p class="cm-how-lead">${tr('Carmezat, bireysel kullanıcıları, otomotiv sektöründe faaliyet gösteren esnaf ve işletmeleri, kurumsal alıcı ve satıcıları aynı platformda buluşturan yeni nesil bir araç alım satım platformudur. Açık artırma ve doğrudan satış seçenekleriyle kullanıcılarına alternatif ticaret yöntemleri sunar.','Carmezat is a next-generation vehicle trading platform bringing together private individuals, automotive dealers and businesses, and corporate buyers and sellers. It offers auction and direct-sale options.')}</p>
         <div class="cm-how-columns">
           <div><h3>${tr('Satıcılar için','For sellers')}</h3><p>${tr('Aracınızın bilgilerini ve fotoğraflarını ekleyin. İhale başlangıç fiyatını ve süresini belirleyerek aracınızı satışa sunun. Gelen teklifleri canlı takip edin veya belirlediğiniz Hemen Sat fiyatıyla doğrudan satış gerçekleştirin.','Add vehicle details and photos. Set the auction starting price and duration, follow incoming bids live, or sell directly at your chosen fixed price.')}</p></div>
@@ -2590,17 +2652,47 @@ function listing(w){
         </div>
       `);
     $('info').classList.add('open');
+    $('info').querySelector('.info-card').scrollTop=0;
+    if(window.matchMedia('(min-width:900px)').matches) $('infoClose').focus({preventScroll:true});
   }
-  function closeInfo() { $('info').classList.remove('open'); infoKey = null; }
+  function closeInfo() { const wasOpen=$('info').classList.contains('open'); $('info').classList.remove('open'); infoKey = null; if(wasOpen && window.matchMedia('(min-width:900px)').matches && infoReturnFocus?.isConnected)infoReturnFocus.focus({preventScroll:true}); infoReturnFocus=null; }
 
   /* ================= Menü ve gezinme olayları ================= */
-  $('menuBtn').onclick = () => {cmArmBack();$('menu').classList.add('open');};
-  $('menuClose').onclick = () => $('menu').classList.remove('open');
+  function setSiteMenu(open, restoreFocus=false) {
+    const menu=$('menu'), wasOpen=menu.classList.contains('open');
+    menu.classList.toggle('open',open);
+    $('menuBtn').setAttribute('aria-expanded',String(open));
+    if(open && !wasOpen && window.matchMedia('(min-width:900px)').matches) {
+      menu.querySelector('.cm-menu-shell').scrollTop=0;
+      $('menuClose').focus({preventScroll:true});
+    } else if(!open && wasOpen && restoreFocus) {
+      $('menuBtn').focus({preventScroll:true});
+    }
+  }
+  $('menuBtn').onclick = () => {cmArmBack();setSiteMenu(true);};
+  $('menuClose').onclick = () => setSiteMenu(false,true);
+  $('menu').addEventListener('click',e=>{
+    if(e.target===$('menu') && window.matchMedia('(min-width:900px)').matches) setSiteMenu(false,true);
+  });
+  document.addEventListener('keydown',e=>{
+    if(e.defaultPrevented || isPhotoViewerOpen())return;
+    if(e.key==='Escape'){
+      if($('info').classList.contains('open')){e.preventDefault();closeInfo();return;}
+      if($('menu').classList.contains('open')){e.preventDefault();setSiteMenu(false,true);return;}
+    }
+    if(e.key==='Tab' && $('menu').classList.contains('open') && !$('info').classList.contains('open')) {
+      const items=Array.from($('menu').querySelectorAll('button:not([disabled]):not([hidden]),a[href],[tabindex="0"]')).filter(el=>el.getClientRects().length);
+      if(!items.length)return;
+      const first=items[0],last=items[items.length-1],current=document.activeElement;
+      if(e.shiftKey && (current===first || !$('menu').contains(current))) {e.preventDefault();last.focus();}
+      else if(!e.shiftKey && (current===last || !$('menu').contains(current))) {e.preventDefault();first.focus();}
+    }
+  });
   $('infoClose').onclick = closeInfo;
   $('info').onclick = e => { if (e.target === $('info')) closeInfo(); };
   document.querySelectorAll('#menu [data-info]').forEach(b => b.onclick = () => openInfo(b.dataset.info));
 
-  $('menuSeller').onclick = () => { $('menu').classList.remove('open'); startListing(); };
+  $('menuSeller').onclick = () => { setSiteMenu(false); startListing(); };
 
   $('list').onclick = async e => {
     const photo=e.target.closest('[data-photo-index]');
