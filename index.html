@@ -415,6 +415,7 @@ html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font
 #stepBody .cm-vehicle-summary{border:1px solid #d7e5df;background:#f5f9f7;border-radius:10px;padding:16px;display:grid;gap:7px;font-family:Inter,Arial,sans-serif;text-align:left}#stepBody .cm-vehicle-name{font-size:18px;font-weight:600;color:#123c30;line-height:1.4}#stepBody .cm-vehicle-trim{font-size:14px;font-weight:400;color:#405b51;line-height:1.5}#stepBody .cm-vehicle-specs{display:flex;flex-wrap:wrap;gap:8px 14px;border-top:1px solid #dce7e1;padding-top:10px;font-size:13px;font-weight:500;color:#52665e}
 #stepBody .cm-control-wrap{position:relative;width:100%;min-width:0}#stepBody .cm-control-wrap>input,#stepBody .cm-control-wrap>select,#stepBody .cm-control-wrap>textarea,#stepBody .cm-control-wrap>.ro-val{display:block;width:100%;margin:0}#stepBody .fld.cm-marked .cm-control-wrap>.cm-field-mark{top:50%;bottom:auto!important;transform:translateY(-50%);right:14px!important;line-height:20px}#stepBody .fld.cm-marked .cm-control-wrap:has(textarea)>.cm-field-mark{top:14px;transform:none}#stepBody .cm-control-wrap>.ro-val{display:flex}
 #wiz .wiz-title{font-weight:600}#wiz .wiz-crumb{font-weight:600;color:#36574b;font-size:14px}#wiz .sum-row>span{font-weight:600;color:#36574b}#wiz .cm-vehicle-trim,#wiz .cm-vehicle-specs{font-weight:600}
+#stepBody .kroki-card .kroki{width:auto;max-width:100%;height:min(350px,43dvh);max-height:350px;margin:0 auto}#stepBody .kroki-card{padding:10px}#stepBody .kroki-top{gap:6px}#stepBody .kroki-legend{gap:5px 9px;font-size:11px}
 </style>
 </head>
 <body>
@@ -1035,7 +1036,7 @@ function listing(w){
       catPath:[], vehicle:false, year:'', brand:'', model:'', fuel:'', body:'', trans:'', pack:'', variant:null,
       f:{ title:'', desc:'', price:'', status:'', km:'', color:'', service:'', heavy:'', trade:'', plateType:'', plate:'', model:'', gear:'', body:'', drive:'', seller:'' },
       dmg:{ orig:false, parts:{} },
-      tr:{ state:'', amt:'', saved:false }, ex:{ state:'yes', file:'', saved:false },
+      tr:{ state:'', amt:'', saved:false }, ex:{ state:'', file:'', saved:false },
       photos:[], city:'', district:'', mode:'ihale', quick:'', duration:''
     };
   }
@@ -1357,6 +1358,7 @@ function listing(w){
       <div class="fld"><span class="fl">${t('f_expertise')}</span></div>
       <div class="chips">
   
+        <button type="button" class="chip-s${wiz.ex.state === 'no' ? ' on' : ''}" data-exs="no">${t('no')}</button>
         <button type="button" class="chip-s${wiz.ex.state === 'yes' ? ' on' : ''}" data-exs="yes">${t('yes')}</button>
       </div>
       ${wiz.ex.state === 'yes' ? `<div class="subbox">
@@ -1651,7 +1653,7 @@ function listing(w){
     const trs = e.target.closest('[data-trs]');
     if (trs) { wiz.tr.state = trs.dataset.trs; if (wiz.tr.state === 'no') { wiz.tr.amt = ''; wiz.tr.saved = false; } const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; if(wiz.tr.state==='yes')requestAnimationFrame(()=>cmDamagePosition('[data-f="tramerAmt"]'));else requestAnimationFrame(()=>cmDamagePosition('#expFile')); return; }
     const exs = e.target.closest('[data-exs]');
-    if (exs) { wiz.ex.state = exs.dataset.exs; if (wiz.ex.state === 'no') { wiz.ex.file = ''; wiz.ex.saved = false; } renderWiz(false); return; }
+    if (exs) { wiz.ex.state = exs.dataset.exs; if (wiz.ex.state === 'no') { wiz.ex.file = ''; wiz.ex.saved = false; uploads.delete('report'); } const pos=sb.scrollTop;renderWiz(false);sb.scrollTop=pos;if(wiz.ex.state==='yes')requestAnimationFrame(()=>cmDamagePosition('.subbox:has(#expFile)'));return; }
     if (e.target.closest('#trSave')) {
       if (!Number.isSafeInteger(+wiz.tr.amt)||+wiz.tr.amt<=0||+wiz.tr.amt>1e9) { $('wizMsg').textContent = t('err_tr'); return; }
       wiz.tr.saved = true; const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; requestAnimationFrame(()=>cmDamagePosition('#expFile')); return;
@@ -1707,7 +1709,7 @@ function listing(w){
     if (!pmState && !pmDetail) return;
     wiz.dmg.parts[pmId] = { state: pmState || 'detail', detail: pmDetail };
     closePart();
-    const pos=sb.scrollTop;renderWiz(false);sb.scrollTop=pos;requestAnimationFrame(()=>cmDamagePosition('.kroki-card',true));
+    renderWiz(false);sb.scrollTop=0;requestAnimationFrame(()=>{sb.scrollTop=0;requestAnimationFrame(()=>{sb.scrollTop=0;});});
   };
 
   /* İl / ilçe seçici */
@@ -1771,7 +1773,8 @@ function listing(w){
       case 'damage':
         if (!(wiz.dmg.orig || Object.keys(wiz.dmg.parts).length)) return t('err_kroki');
         if (!wiz.tr.state || (wiz.tr.state === 'yes' && !wiz.tr.saved)) return t('err_tr');
-        if (!wiz.valuation&&(wiz.ex.state!=='yes'||!wiz.ex.saved||!uploads.has('report'))) return t('err_ex');
+        if (!wiz.ex.state) return tr('Ekspertiz raporu var veya yok seçeneğini işaretleyin.','Select whether an inspection report is available.');
+        if (wiz.ex.state==='yes'&&(!wiz.ex.saved||!uploads.has('report'))) return t('err_ex');
         return '';
       case 'photos': return wiz.photos.length < 5 ? t('err_photos') : '';
       case 'loc': return !PROVINCES.includes(wiz.city) ? t('err_city') : '';
