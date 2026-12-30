@@ -1544,7 +1544,7 @@ function listing(w){
     const top=Math.max(b.top,vv?vv.offsetTop:0)+12;
     const bottom=Math.min(b.bottom,vv?vv.offsetTop+vv.height:window.innerHeight)-18;
     if(bottom<=top)return;
-    const desired=top+Math.max(0,Math.min((bottom-top)*0.60,(bottom-top)-r.height-8));
+    const desired=el.dataset.f==='km'?top+8:top+Math.max(0,Math.min((bottom-top)*0.60,(bottom-top)-r.height-8));
     sb.scrollTo({top:Math.max(0,sb.scrollTop+r.top-desired),behavior:smooth&&!matchMedia('(prefers-reduced-motion: reduce)').matches?'smooth':'instant'});
   }
   function cmNextField(el){
@@ -1555,7 +1555,7 @@ function listing(w){
   sb.addEventListener('focusin',e=>{
     const el=e.target;if(!el.matches(cmEditable))return;
     clearTimeout(cmFocusTimer);cmReveal(el,false);
-    cmFocusTimer=setTimeout(()=>{if(document.activeElement===el)cmReveal(el,false)},320);
+    cmFocusTimer=setTimeout(()=>{if(document.activeElement===el)cmReveal(el,false)},320);if(el.dataset.f==='km')setTimeout(()=>{if(document.activeElement===el)cmReveal(el,false)},650);
   });
   window.visualViewport?.addEventListener('resize',()=>{
     const el=document.activeElement;
