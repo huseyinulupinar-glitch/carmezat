@@ -485,6 +485,7 @@ body.landing #list .intro .choices.cm-four button[data-act="auction"] svg{color:
 .brand-word .gavel{color:#fff!important;opacity:1!important}
 #menu #menuClose{background:transparent!important;color:#fff!important;border:1px solid #ffffff80!important;width:44px;height:44px;font-size:22px}#menu .menu-top{flex-shrink:0;position:sticky;top:0;z-index:2}
 #menu.open{touch-action:pan-y;overscroll-behavior-x:none}#menu #menuClose svg{pointer-events:none}
+html,body{overscroll-behavior-x:none}#menuBrand,#headerBrand,#wizBrand{pointer-events:auto!important;cursor:pointer;touch-action:manipulation}
 </style>
 </head>
 <body>
@@ -2112,35 +2113,34 @@ function listing(w){
   $('headerBrand').addEventListener('click', goHome);
   $('wizBrand').addEventListener('click', goHome);
   $('menuBrand').addEventListener('click', goHome);
+  document.addEventListener('click',e=>{if(e.target.closest('#menuBrand,#headerBrand,#wizBrand')){e.preventDefault();e.stopPropagation();goHome();}},{capture:true});
 
-  function cmArmBack(){if(!history.state?.cmWizard){history.pushState({...history.state,cmWizard:true},'',location.href);}}
-  window.addEventListener('popstate',()=>{if($('info').classList.contains('open')){closeInfo();cmArmBack();return;}if($('menu').classList.contains('open')){$('menu').classList.remove('open');cmArmBack();return;}if($('wiz').classList.contains('open')){cmArmBack();wizBackStep();}});
-  new MutationObserver(()=>{if($('wiz').classList.contains('open'))cmArmBack();}).observe($('wiz'),{attributes:true,attributeFilter:['class']});
+  function cmArmBack(){if(!history.state?.cmWizard)history.pushState({...history.state,cmWizard:true},'',location.href);}
+  function cmBack(){
+    if($('pk').classList.contains('open')){closePicker();return;}
+    if($('partModal').classList.contains('open')){$('partModal').classList.remove('open');return;}
+    if($('info').classList.contains('open')){closeInfo();return;}
+    if($('menu').classList.contains('open')){$('menu').classList.remove('open');return;}
+    if($('wiz').classList.contains('open')){if(cur==='cat'&&!wiz.catPath.length)closeWiz();else wizBackStep();return;}
+    if(state.detail||state.path.length||state.showAll||state.fav){$('backBtn').click();return;}
+    if(state.view!=='home')goHome();
+  }
+  window.addEventListener('popstate',()=>{cmBack();cmArmBack();});
+  document.addEventListener('click',()=>cmArmBack(),{capture:true});
+  let swStartX=null,swStartY=null;
+  document.addEventListener('touchstart',e=>{
+    const p=e.touches[0];swStartX=e.touches.length===1&&!e.target.closest('input,textarea,select,[contenteditable]')?p.clientX:null;swStartY=p.clientY;
+  },{passive:true});
   document.addEventListener('touchmove',e=>{
-    if(swStartX===null||!($('wiz').classList.contains('open')||$('menu').classList.contains('open'))||e.touches.length!==1)return;
+    if(swStartX===null||e.touches.length!==1)return;
     const p=e.touches[0],dx=p.clientX-swStartX,dy=Math.abs(p.clientY-swStartY);
     if(dx>12&&dx>dy*1.5&&e.cancelable)e.preventDefault();
   },{passive:false});
-  /* Sol kenardan sağa kaydırma: bir önceki adım / sayfa */
-  let swStartX = null, swStartY = null;
-  document.addEventListener('touchstart', e => {
-    const tch = e.touches[0];
-    swStartX = ($('wiz').classList.contains('open')||$('menu').classList.contains('open')) ? (e.touches.length===1&&!e.target.closest('input,textarea,select,[contenteditable],.modal-bg')&&tch.clientX<window.innerWidth*0.65?tch.clientX:null) : (tch.clientX<28?tch.clientX:null);
-    swStartY = tch.clientY;
-  }, { passive:true });
   document.addEventListener('touchcancel',()=>{swStartX=null},{passive:true});
-  document.addEventListener('touchend', e => {
-    if (swStartX === null) return;
-    const tch = e.changedTouches[0];
-    const dx = tch.clientX - swStartX, dy = Math.abs(tch.clientY - swStartY);
-    swStartX = null;
-    if (dx < 85 || dy > 55 || dx < dy*2) return;
-    if ($('info').classList.contains('open')) { closeInfo(); return; }
-    if ($('menu').classList.contains('open')) { $('menu').classList.remove('open'); return; }
-    if ($('wiz').classList.contains('open')) { wizBackStep(); return; }
-    if ($('backBtn').style.display !== 'none') $('backBtn').click();
-  }, { passive:true });
-
+  document.addEventListener('touchend',e=>{
+    if(swStartX===null)return;const p=e.changedTouches[0],dx=p.clientX-swStartX,dy=Math.abs(p.clientY-swStartY);swStartX=null;
+    if(dx>85&&dy<55&&dx>dy*2)cmBack();
+  },{passive:true});
   /* Oturum durumu: sayfadan çıkıp dönünce kaldığı yerden devam eder */
   let saveTimer;
   function saveUIDebounced(){clearTimeout(saveTimer);saveTimer=setTimeout(saveUI,200)}
@@ -2213,7 +2213,7 @@ function listing(w){
   function closeInfo() { $('info').classList.remove('open'); infoKey = null; }
 
   /* ================= Menü ve gezinme olayları ================= */
-  $('menuBtn').onclick = () => {history.pushState({...history.state,cmWizard:true,cmMenu:true},'',location.href);$('menu').classList.add('open');};
+  $('menuBtn').onclick = () => {cmArmBack();$('menu').classList.add('open');};
   $('menuClose').onclick = () => $('menu').classList.remove('open');
   $('infoClose').onclick = closeInfo;
   $('info').onclick = e => { if (e.target === $('info')) closeInfo(); };
