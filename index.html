@@ -403,6 +403,7 @@ body:has(.wiz.open){overflow:hidden}
 /* Shared vehicle wizard: clearer labels and consistent controls */
 #stepBody .fld{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;min-height:0}#stepBody .fld .fl{display:block;font-family:Inter,Arial,sans-serif;font-size:15px;font-weight:600;line-height:1.4;color:#123c30;margin:0;padding:0}#stepBody .fld .ro-val,#stepBody .fld select,#stepBody .fld input:not([type=checkbox]):not([type=radio]):not([type=file]){width:100%;min-height:46px;height:auto;padding:12px 14px;border:1px solid #d7e5df;border-radius:8px;font-size:15px;line-height:1.4;box-sizing:border-box;margin:0}#stepBody .fld .ro-val{display:flex;align-items:center;background:#f3f8f5;color:#24483d;font-weight:400;box-shadow:none}#stepBody .fld select,#stepBody .fld input:not([type=checkbox]):not([type=radio]):not([type=file]){background:#fff;color:#163c30;font-size:16px}#stepBody{gap:20px}.wiz .pane-head{padding:16px 14px;background:#f3f8f5}.wiz .pane-title{font-size:18px;font-weight:600;color:#123c30}.wiz .cat-row{min-height:50px;padding:12px 16px;line-height:1.4}.wiz .cat-row.on{background:#e8f5ee}@media(max-width:600px){#stepBody{gap:18px}.wiz .pane-title{font-size:17px}}
 .kroki-card .kroki{width:100%;max-width:430px;height:auto;max-height:none;display:block;margin:0 auto}.kroki .kp{cursor:pointer}#stepBody{overflow-anchor:none}#stepBody .subbox{padding:16px;display:grid;gap:12px;border-radius:10px}
+#stepBody .btn.cm-saved{background:#059669!important;border-color:#059669!important;color:#fff!important;font-weight:600}#stepBody .btn.cm-saved:hover{background:#047857!important}
 </style>
 </head>
 <body>
@@ -1337,7 +1338,7 @@ function listing(w){
       </div>
       ${wiz.tr.state === 'yes' ? `<div class="subbox">
         ${fld(t('tr_amt'), `<input data-f="tramerAmt" inputmode="numeric" value="${esc(wiz.tr.amt)}" placeholder="${esc(t('ph_tr'))}">`)}
-        <button type="button" class="btn btn-line" id="trSave">${wiz.tr.saved ? t('saved') : t('save')}</button>
+        <button type="button" class="btn btn-line${wiz.tr.saved?' cm-saved':''}" id="trSave">${wiz.tr.saved ? t('saved') : t('save')}</button>
       </div>` : ''}
       <div class="fld"><span class="fl">${t('f_expertise')}</span></div>
       <div class="chips">
@@ -1347,7 +1348,7 @@ function listing(w){
       ${wiz.ex.state === 'yes' ? `<div class="subbox">
         <label class="upload">${t('ex_upload')}<input type="file" id="expFile" accept="application/pdf" class="sr"></label>
         <div class="opts-note">${wiz.ex.file ? esc(wiz.ex.file) : t('ex_none')}</div>
-        <button type="button" class="btn btn-line" id="exSave">${wiz.ex.saved ? t('saved') : t('save')}</button>
+        <button type="button" class="btn btn-line${wiz.ex.saved?' cm-saved':''}" id="exSave">${wiz.ex.saved ? t('saved') : t('save')}</button>
       </div>` : ''}`;
   }
 
@@ -1555,7 +1556,7 @@ function listing(w){
     }
     if (e.target.closest('#exSave')) {
       if (!wiz.ex.file) { $('wizMsg').textContent = t('err_ex'); return; }
-      wiz.ex.saved = true; renderWiz(false); return;
+      wiz.ex.saved = true; const pos=$('stepBody').scrollTop; renderWiz(false); $('stepBody').scrollTop=pos; return;
     }
     const mode = e.target.closest('[data-mode]');
     if (mode) { wiz.mode = mode.dataset.mode;if(wiz.mode==='hemen'&&!wiz.quick)wiz.quick=wiz.f.price; renderWiz(false); return; }
