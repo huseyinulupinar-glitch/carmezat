@@ -3,16 +3,17 @@
 const flag = (name) => process.env[name] === 'true';
 function config() {
   const origin = process.env.CM_SITE_ORIGIN || 'https://www.carmezat.com';
-  const url = process.env.CM_SUPABASE_URL || '';
-  const key = process.env.CM_SUPABASE_PUBLISHABLE_KEY || '';
+  const url = process.env.CM_SUPABASE_URL || process.env.SUPABASE_URL || '';
+  const key = process.env.CM_SUPABASE_PUBLISHABLE_KEY || process.env.SUPABASE_PUBLISHABLE_KEY || '';
   const terms = process.env.CM_TERMS_URL || '', privacy = process.env.CM_KVKK_URL || '';
   const termsVersion=process.env.CM_TERMS_VERSION||'', kvkkVersion=process.env.CM_KVKK_VERSION||'';
   const legalURL = (value) => {try { return new URL(value).protocol==='https:' && new URL(value).origin===origin; } catch {return false;}};
   const validOrigin = (()=>{try{return new URL(origin).origin===origin && origin.startsWith('https://');}catch{return false;}})();
   const validProvider = (()=>{try{return new URL(url).origin===url && url.startsWith('https://');}catch{return false;}})();
-  const enabled = flag('CM_MEMBERSHIP_ENABLED') && validOrigin && validProvider &&
+  const methods={google:flag('CM_AUTH_GOOGLE'),apple:flag('CM_AUTH_APPLE'),sms:flag('CM_AUTH_SMS'),email:flag('CM_AUTH_EMAIL')};
+  const enabled = Object.values(methods).some(Boolean) && flag('CM_MEMBERSHIP_ENABLED') && validOrigin && validProvider &&
     key.startsWith('sb_publishable_') && legalURL(terms) && legalURL(privacy) && !!termsVersion && !!kvkkVersion;
-  return {enabled,origin,url,key,terms,privacy,termsVersion,kvkkVersion,methods:{google:flag('CM_AUTH_GOOGLE'),apple:flag('CM_AUTH_APPLE'),sms:flag('CM_AUTH_SMS'),email:flag('CM_AUTH_EMAIL')}};
+  return {enabled,origin,url,key,terms,privacy,termsVersion,kvkkVersion,methods};
 }
 function cookieJar(req,res){
   const cookies=new Map();
