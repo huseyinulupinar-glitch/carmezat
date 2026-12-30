@@ -407,6 +407,7 @@ body:has(.wiz.open){overflow:hidden}
 #stepBody{scroll-padding-block:16px;overscroll-behavior-y:contain}#stepBody .fld{scroll-margin-block:16px}#stepBody input[data-f],#stepBody textarea[data-f],#stepBody select[data-f]{scroll-margin-block:24px}
 #stepBody .fld.cm-marked{position:relative}#stepBody .cm-field-mark{position:absolute;right:12px;bottom:12px;line-height:22px;font-size:20px;font-weight:700;color:#dc2626;pointer-events:none}#stepBody .cm-field-mark.cm-ok{color:#059669}#stepBody .fld.cm-marked input,#stepBody .fld.cm-marked textarea,#stepBody .fld.cm-marked .ro-val{padding-right:40px}#stepBody .fld.cm-marked select{padding-right:64px}#stepBody .fld.cm-marked:has(select) .cm-field-mark,#stepBody .fld.cm-marked:has(.pick) .cm-field-mark{right:36px}#stepBody .fld.cm-marked:has(textarea) .cm-field-mark{bottom:12px}
 #stepBody{overflow-anchor:none;scroll-behavior:auto!important}
+#stepBody .cm-field-mark.cm-ok{width:16px;height:16px;bottom:15px;display:flex;align-items:center;justify-content:center}#stepBody .cm-field-mark.cm-ok::after{content:'';display:block;width:6px;height:11px;border:solid #16845e;border-width:0 1.8px 1.8px 0;transform:rotate(45deg) translate(-1px,-1px)}
 </style>
 </head>
 <body>
@@ -1526,7 +1527,7 @@ function listing(w){
       if(el.dataset.f==='title')ok=ok&&val.length>=5;
       let mark=f.querySelector('.cm-field-mark');
       if(!mark){mark=document.createElement('span');mark.className='cm-field-mark';(el.closest('.pick')||el).insertAdjacentElement('afterend',mark);}
-      mark.textContent=ok?'✓':'*';mark.classList.toggle('cm-ok',ok);
+      mark.textContent=ok?'':'*';mark.classList.toggle('cm-ok',ok);
       mark.setAttribute('aria-label',ok?'Dolduruldu':'Eksik bilgi');
       f.classList.add('cm-marked');
     });
@@ -1545,7 +1546,12 @@ function listing(w){
     const bottom=Math.min(b.bottom,vv?vv.offsetTop+vv.height:window.innerHeight)-24;
     if(bottom<=top)return;
     const desired=Math.max(top,bottom-r.height);
-    sb.scrollTop=Math.max(0,sb.scrollTop+r.top-desired);
+    if(el.dataset.f==='km'){
+      const delta=Math.max(0,r.bottom-bottom);
+      if(delta>0)sb.scrollTop+=delta+12;
+      return;
+    }
+    if(r.bottom>bottom||r.top<top)sb.scrollTop=Math.max(0,sb.scrollTop+r.top-desired);
   }
   function cmNextField(el){
     const fields=[...sb.querySelectorAll(cmEditable)].filter(x=>!x.disabled&&x.getClientRects().length);
@@ -1568,12 +1574,13 @@ function listing(w){
     const el=e.target;clearTimeout(cmFocusTimer);
     if(!el.matches(cmEditable)||el.tagName==='SELECT'||!el.value.trim()||!el.checkValidity())return;
     if(e.relatedTarget&&sb.contains(e.relatedTarget))return;
-    cmPending=cmNextField(el);
+    cmPending=el.dataset.f==='km'?null:cmNextField(el);
     // Do not scroll on keyboard dismissal; preserve the current position.
   });
   sb.addEventListener('keydown',e=>{
     const el=e.target;if(e.key!=='Enter'||e.isComposing||!el.matches('input[data-f]:not([readonly])')||!el.value.trim()||!el.checkValidity())return;
     e.preventDefault();
+    if(el.dataset.f==='km'){cmPending=null;el.blur();return;}
     const next=cmNextField(el);
     if(next&&next.tagName!=='SELECT'){next.focus({preventScroll:true});cmSchedule(next);}
     else {el.blur();cmPending=next;if(next)cmSchedule(next);}
