@@ -606,10 +606,9 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] svg{color:#71
 .detail .gallery .cm-gallery-slide{display:block;position:relative;flex:0 0 100%;width:100%;height:100%;min-width:0;min-height:0;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always;border:0;padding:0;margin:0;background:#fff;cursor:zoom-in}
 .detail .gallery .cm-gallery-slide img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#fff;pointer-events:none}
 .detail .gallery .cm-gallery-slide:focus-visible{outline:3px solid #008353;outline-offset:-3px}
-#cmPhotoViewer{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;background:#090c0d;color:#fff;overflow:hidden;box-sizing:border-box;overscroll-behavior:contain}
-#cmPhotoViewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
-#cmPhotoViewer::backdrop{background:#090c0d}
-body:has(#cmPhotoViewer[open]){overflow:hidden}
+#cmPhotoViewer{position:fixed;inset:0;z-index:1200;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;background:#090c0d;color:#fff;overflow:hidden;box-sizing:border-box;overscroll-behavior:contain;isolation:isolate;touch-action:pan-y pinch-zoom}
+#cmPhotoViewer:not([hidden]){display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){overflow:hidden;overscroll-behavior:none}
 .cm-photo-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;min-height:60px;padding:calc(6px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 6px max(12px,env(safe-area-inset-left,0px))}
 #cmPhotoCount{grid-column:2;font-size:14px;font-weight:650;letter-spacing:.025em}
 #cmPhotoClose{justify-self:end;grid-column:3}
@@ -618,13 +617,16 @@ body:has(#cmPhotoViewer[open]){overflow:hidden}
 .cm-photo-control{display:grid;place-items:center;width:48px;height:48px;padding:0;border:1px solid #ffffff65;border-radius:50%;background:#161a1cd9;color:#fff;box-shadow:0 2px 12px #0004;cursor:pointer;touch-action:manipulation}
 .cm-photo-control svg{width:25px;height:25px;pointer-events:none}
 .cm-photo-control:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.cm-photo-arrow{position:absolute;z-index:1;top:50%;transform:translateY(-50%)}
-#cmPhotoPrev{left:max(12px,env(safe-area-inset-left,0px))}
-#cmPhotoNext{right:max(12px,env(safe-area-inset-right,0px))}
+.cm-photo-arrow{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:54px;height:72px;min-height:44px;background:transparent!important;border:0!important;border-radius:0;box-shadow:none!important;color:#fff!important;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.cm-photo-arrow svg{width:32px;height:32px;filter:drop-shadow(0 1px 2px #0009);stroke-width:2.5}
+.cm-photo-arrow:active,.cm-photo-arrow:hover{background:transparent!important}
+#cmPhotoPrev{left:max(18px,env(safe-area-inset-left,0px))}
+#cmPhotoNext{right:max(18px,env(safe-area-inset-right,0px))}
 .cm-photo-control:disabled{opacity:.4;cursor:default}
 .cm-photo-bottom{height:max(10px,env(safe-area-inset-bottom,0px))}
 #cmPlateField{min-width:0}
-@media(max-width:480px){.cm-photo-control{width:44px;height:44px}.cm-photo-top{min-height:54px}#cmPhotoPrev{left:max(7px,env(safe-area-inset-left,0px))}#cmPhotoNext{right:max(7px,env(safe-area-inset-right,0px))}}
+@media(max-width:480px){.cm-photo-control{width:44px;height:44px}.cm-photo-arrow{width:48px;height:64px}.cm-photo-top{min-height:54px}#cmPhotoPrev{left:max(16px,env(safe-area-inset-left,0px))}#cmPhotoNext{right:max(16px,env(safe-area-inset-right,0px))}}
+#toast.cm-listing-notice{top:max(76px,calc(env(safe-area-inset-top,0px) + 56px));width:max-content;max-width:min(90vw,520px);padding:14px 18px;font-size:15px;line-height:1.5;border-radius:10px;pointer-events:none;box-shadow:0 5px 22px #032e2533}
 </style>
 </head>
 <body>
@@ -654,7 +656,7 @@ body:has(#cmPhotoViewer[open]){overflow:hidden}
     <span class="seg-car"><span class="ch" style="--i:0">C</span><span class="ch" style="--i:1">A</span><span class="ch" style="--i:2">R</span></span><span class="seg-mezat"><span class="ch" style="--i:3">M</span><span class="ch" style="--i:4">E</span><span class="ch" style="--i:5">Z</span><span class="ch" style="--i:6">A</span><span class="ch" style="--i:7"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
   </div>
 
-  <div class="toast" id="toast"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
   <header class="app-header">
     <div class="header-row">
@@ -783,10 +785,10 @@ body:has(#cmPhotoViewer[open]){overflow:hidden}
     </div>
   </div>
 
-<dialog id="cmPhotoViewer" aria-label="Araç fotoğrafları" aria-modal="true">
+<div id="cmPhotoViewer" role="dialog" aria-label="Araç fotoğrafları" aria-modal="true" tabindex="-1" hidden>
   <div class="cm-photo-top">
     <span id="cmPhotoCount" aria-live="polite"></span>
-    <button type="button" class="cm-photo-control" id="cmPhotoClose" aria-label="Fotoğrafı kapat" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    <button type="button" class="cm-photo-control" id="cmPhotoClose" aria-label="Fotoğrafı kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
   </div>
   <div class="cm-photo-stage" id="cmPhotoStage">
     <img id="cmPhotoImage" alt="" draggable="false">
@@ -794,7 +796,7 @@ body:has(#cmPhotoViewer[open]){overflow:hidden}
     <button type="button" class="cm-photo-control cm-photo-arrow" id="cmPhotoNext" aria-label="Sonraki fotoğraf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
   </div>
   <div class="cm-photo-bottom"></div>
-</dialog>
+</div>
 <dialog id="confirmation"><form method="dialog" class="market"><strong id="confirmLabel"></strong><p>Bu bir deneme işlemidir. Ödeme veya araç devri yapılmaz.</p><button class="btn btn-line" value="no" autofocus>Vazgeç</button><button class="btn btn-brand" value="yes">Denemeyi onayla</button></form></dialog>  <script>
   window.addEventListener('error', function (e) {
     var box = document.getElementById('jsError');
@@ -1159,7 +1161,7 @@ function listing(w){
       const id=++demo.seq,startsAt=sample||mode==='ihale'?now:nextOpening(now);
       const endsAt=sample?now+300000:(mode==='hemen'?startsAt:now)+(b.w.duration==='1m'?30:15)*day;
       if(!sample)demo.plates.set(id,normalizePlate(b.w.f.plate));
-      demo.lots.unshift({...data,id,mode,startsAt,endsAt,start,price:start,quick,history:[],sample,owner:!sample,status:'open',leader:false,won:false,img:demo.files.get(data.photos[0])||''});return {id}
+      demo.lots.unshift({...data,id,mode,startsAt,endsAt,start,price:start,quick,history:[],sample,owner:!sample,status:'open',leader:false,won:false,img:demo.files.get(data.photos[0])||''});return {id,startsAt}
     }
     if(path==='action'){
       const l=demo.lots.find(x=>x.id===b.id);
@@ -1216,9 +1218,10 @@ function listing(w){
       $('wizMsg').textContent='Ekspertiz raporu hazırlanıyor…';
       key=await upload(uploads.get('report'),t('err_ex'));
     }
-    const {id}=await api('list',{token:w.token,w:{...w,photos,ex:{state:w.ex.state,key}}});
+    const {id,startsAt}=await api('list',{token:w.token,w:{...w,photos,ex:{state:w.ex.state,key}}});
     w.photos.forEach(url=>URL.revokeObjectURL(url));uploads.clear();
-    closeWiz();wiz=freshWiz();try{SS?.removeItem('cm_static_draft6')}catch{}await sync();screenLots('mine');state.detail=id;render();window.scrollTo(0,0)
+    closeWiz();wiz=freshWiz();try{SS?.removeItem('cm_static_draft6')}catch{}await sync();screenLots('mine');state.detail=id;render();window.scrollTo(0,0);
+    toast(listingSavedMessage(w.mode,startsAt),5000,true);
   }
   function screenLots(filter){
     $('keyword').value='';$('gearFilter').value='';
@@ -2154,9 +2157,16 @@ function listing(w){
     tab = name;
     document.querySelectorAll('.b-btn[data-tab]').forEach(x => x.classList.toggle('active', x.dataset.tab === name));
   }
-  function toast(m) {
-    const el = $('toast'); el.textContent = m; el.style.display = 'block';
-    clearTimeout(toast.timer); toast.timer = setTimeout(() => { el.style.display = 'none'; }, 2200);
+  function listingSavedMessage(mode,startsAt){
+    if(mode==='ihale')return tr('Aracınız başarıyla ilana alınmıştır.','Your vehicle has been successfully listed.');
+    const scheduled=Number.isFinite(startsAt)?' · '+fmtDate(new Date(startsAt))+' TSİ':'';
+    if(mode==='ikisi')return tr('Aracınız ilana alınmıştır. Hemen Al belirlenen tarihte açılacaktır.','Your vehicle has been listed. Buy Now opens on the scheduled date.')+scheduled;
+    return tr('Aracınız belirlenen tarihte ilana alınacaktır.','Your vehicle will be listed on the scheduled date.')+scheduled;
+  }
+  function toast(m,duration=2200,listingNotice=false) {
+    const el=$('toast');clearTimeout(toast.timer);
+    el.classList.toggle('cm-listing-notice',listingNotice);el.textContent=m;el.style.display='block';
+    toast.timer=setTimeout(()=>{el.style.display='none';el.textContent='';el.classList.remove('cm-listing-notice');},duration);
   }
   const countFor = p => lots.filter(l => l.path === p || l.path.startsWith(p + '/')).length;
   const priceText = l => (l.price > 0 ? num(l.price) + ' TL' : t('price_wait'));
@@ -2252,7 +2262,8 @@ function listing(w){
   }
 
   /* Full-screen image viewer: use exactly the stored original object URLs. */
-  let cmPhotoLotId=null,cmPhotoIndex=0,cmPhotoSources=[],cmPhotoTitle='',cmPhotoTouch=null;
+  let cmPhotoLotId=null,cmPhotoIndex=0,cmPhotoSources=[],cmPhotoTitle='',cmPhotoTouch=null,cmPhotoInert=[];
+  function isPhotoViewerOpen(){return !$('cmPhotoViewer').hidden;}
   function drawPhotoViewer(){
     if(!cmPhotoSources.length)return;
     const photo=$('cmPhotoImage');
@@ -2273,21 +2284,27 @@ function listing(w){
     cmPhotoLotId=l.id;cmPhotoSources=sources;cmPhotoTitle=l.title;cmPhotoIndex=index;
     drawPhotoViewer();
     const viewer=$('cmPhotoViewer');
-    if(!viewer.open)viewer.showModal();
-    $('cmPhotoClose').focus({preventScroll:true});
+    if(!isPhotoViewerOpen()){
+      viewer.hidden=false;
+      $('cmPhotoClose').focus({preventScroll:true});
+      cmPhotoInert=[];
+      for(const el of document.body.children){
+        if(el!==viewer&&el instanceof HTMLElement&&!el.inert&&!['SCRIPT','STYLE','LINK'].includes(el.tagName)){
+          el.inert=true;cmPhotoInert.push(el);
+        }
+      }
+    }
   }
   function stepPhotoViewer(direction){
-    if(!$('cmPhotoViewer').open||cmPhotoSources.length<2)return;
+    if(!isPhotoViewerOpen()||cmPhotoSources.length<2)return;
     cmPhotoIndex=(cmPhotoIndex+direction+cmPhotoSources.length)%cmPhotoSources.length;
     drawPhotoViewer();
   }
-  function closePhotoViewer(){if($('cmPhotoViewer').open)$('cmPhotoViewer').close();}
-  $('cmPhotoClose').onclick=closePhotoViewer;
-  $('cmPhotoPrev').onclick=()=>stepPhotoViewer(-1);
-  $('cmPhotoNext').onclick=()=>stepPhotoViewer(1);
-  $('cmPhotoViewer').addEventListener('cancel',e=>{e.preventDefault();closePhotoViewer();});
-  $('cmPhotoViewer').addEventListener('close',()=>{
-    if($('cmPhotoViewer').open)return;
+  function closePhotoViewer(){
+    if(!isPhotoViewerOpen())return;
+    $('cmPhotoViewer').hidden=true;
+    for(const el of cmPhotoInert)el.inert=false;
+    cmPhotoInert=[];
     const gallery=$('list').querySelector('.gallery');
     if(gallery&&gallery.dataset.lotId===String(cmPhotoLotId)){
       gallery.scrollLeft=cmPhotoIndex*gallery.clientWidth;
@@ -2295,9 +2312,21 @@ function listing(w){
     }
     $('cmPhotoImage').removeAttribute('src');
     cmPhotoLotId=null;cmPhotoIndex=0;cmPhotoSources=[];cmPhotoTitle='';cmPhotoTouch=null;
-  });
+  }
+  function photoControl(e,action){e.preventDefault();e.stopPropagation();cmPhotoTouch=null;action();}
+  $('cmPhotoClose').onclick=e=>photoControl(e,closePhotoViewer);
+  $('cmPhotoPrev').onclick=e=>photoControl(e,()=>stepPhotoViewer(-1));
+  $('cmPhotoNext').onclick=e=>photoControl(e,()=>stepPhotoViewer(1));
+  $('cmPhotoViewer').addEventListener('click',e=>e.stopPropagation());
   $('cmPhotoViewer').addEventListener('keydown',e=>{
-    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();stepPhotoViewer(e.key==='ArrowLeft'?-1:1);}
+    if(e.key==='Escape'){photoControl(e,closePhotoViewer);return;}
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){photoControl(e,()=>stepPhotoViewer(e.key==='ArrowLeft'?-1:1));return;}
+    if(e.key==='Tab'){
+      const controls=[$('cmPhotoClose'),$('cmPhotoPrev'),$('cmPhotoNext')].filter(b=>!b.disabled);
+      let i=controls.indexOf(document.activeElement);
+      e.preventDefault();e.stopPropagation();
+      controls[(i+(e.shiftKey?-1:1)+controls.length)%controls.length].focus({preventScroll:true});
+    }
   });
   $('cmPhotoStage').addEventListener('touchstart',e=>{
     cmPhotoTouch=e.touches.length===1&&!e.target.closest('button')?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null;
@@ -2361,7 +2390,7 @@ function listing(w){
   }
 
   function drawMain() {
-    if($('cmPhotoViewer').open&&cmPhotoLotId!==state.detail)closePhotoViewer();
+    if(isPhotoViewerOpen()&&cmPhotoLotId!==state.detail)closePhotoViewer();
     document.body.classList.toggle('landing',state.view==='home'&&!state.detail&&!state.fav);
     if (state.detail) {
       const dl = lots.find(x => x.id === state.detail);
@@ -2414,7 +2443,7 @@ function listing(w){
 
   function cmArmBack(){if(!history.state?.cmWizard)history.pushState({...history.state,cmWizard:true},'',location.href);}
   function cmBack(){
-    if($('cmPhotoViewer').open){closePhotoViewer();return;}
+    if(isPhotoViewerOpen()){closePhotoViewer();return;}
     if($('pk').classList.contains('open')){backPicker();return;}
     if($('partModal').classList.contains('open')){$('partModal').classList.remove('open');return;}
     if($('info').classList.contains('open')){closeInfo();return;}
@@ -2424,19 +2453,19 @@ function listing(w){
     if(state.view!=='home')goHome();
   }
   window.addEventListener('popstate',()=>{cmBack();cmArmBack();});
-  document.addEventListener('click',()=>cmArmBack(),{capture:true});
+  document.addEventListener('click',()=>{if(!isPhotoViewerOpen())cmArmBack();},{capture:true});
   let swStartX=null,swStartY=null;
   document.addEventListener('touchstart',e=>{
-    const p=e.touches[0];swStartX=e.touches.length===1&&!e.target.closest('input,textarea,select,[contenteditable],.gallery,#cmPhotoViewer')?p.clientX:null;swStartY=p.clientY;
+    const p=e.touches[0];swStartX=!isPhotoViewerOpen()&&e.touches.length===1&&!e.target.closest('input,textarea,select,[contenteditable],.gallery,#cmPhotoViewer')?p.clientX:null;swStartY=p.clientY;
   },{passive:true});
   document.addEventListener('touchmove',e=>{
-    if(swStartX===null||e.touches.length!==1)return;
+    if(isPhotoViewerOpen()||swStartX===null||e.touches.length!==1)return;
     const p=e.touches[0],dx=p.clientX-swStartX,dy=Math.abs(p.clientY-swStartY);
     if(dx>12&&dx>dy*1.5&&e.cancelable)e.preventDefault();
   },{passive:false});
   document.addEventListener('touchcancel',()=>{swStartX=null},{passive:true});
   document.addEventListener('touchend',e=>{
-    if(swStartX===null)return;const p=e.changedTouches[0],dx=p.clientX-swStartX,dy=Math.abs(p.clientY-swStartY);swStartX=null;
+    if(isPhotoViewerOpen()){swStartX=null;return;}if(swStartX===null)return;const p=e.changedTouches[0],dx=p.clientX-swStartX,dy=Math.abs(p.clientY-swStartY);swStartX=null;
     if(dx>85&&dy<55&&dx>dy*2)cmBack();
   },{passive:true});
   /* Oturum durumu: sayfadan çıkıp dönünce kaldığı yerden devam eder */
