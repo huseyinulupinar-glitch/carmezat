@@ -399,6 +399,7 @@ body:has(.wiz.open){overflow:hidden}
 .intro .choices{margin-top:26px}.cm-how-card{max-width:850px;margin:auto;text-align:left;border:1px solid #a7e8ca30;border-radius:14px;background:#ffffff08;padding:clamp(20px,4vw,36px)}.cm-how-card h2{text-align:center;margin-bottom:16px}.cm-how-card p{font-size:14px;line-height:1.75;color:#cce5d9}.cm-how-card .cm-how-lead{text-align:center;max-width:680px;margin:auto;font-size:15px}.cm-how-columns{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px;padding-top:22px;border-top:1px solid #a7e8ca29}.cm-how-columns h3{font-size:16px;font-weight:600;color:#f1fbf6;margin-bottom:8px}@media(max-width:600px){.intro .choices{margin-top:22px}.cm-how-columns{grid-template-columns:1fr;gap:18px}.cm-how-card{padding:20px}.cm-how-card .cm-how-lead{text-align:left}}
 .intro #cycle .messages{font-size:clamp(30px,5.3vw,50px);min-height:4.3em}.intro .choices.cm-four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px;margin:42px auto 0;gap:12px}.intro .choices.cm-four button{background:#087a55;color:#fff;border:1px solid #9ae6bf44;border-radius:10px;min-height:60px;padding:10px;gap:7px;font-size:14px;line-height:1.3;box-shadow:none}.intro .choices.cm-four button:hover{background:#096a4b}.intro .choices.cm-four svg{width:15px;height:15px;flex-shrink:0}@media(max-width:600px){.intro #cycle .messages{font-size:clamp(29px,8vw,39px);min-height:4.7em}.intro .choices.cm-four{margin-top:36px;gap:9px;max-width:380px}.intro .choices.cm-four button{font-size:12px;min-height:58px;padding:8px}.intro .choices.cm-four svg{width:14px;height:14px}}
 .cm-how-card{font-family:'Inter',Arial,sans-serif;-webkit-font-smoothing:antialiased}.cm-how-card h2{font-family:'Inter',Arial,sans-serif;font-size:clamp(22px,3vw,28px);font-weight:600;letter-spacing:-.02em;line-height:1.25}.cm-how-card .cm-how-lead,.cm-how-card p{font-family:'Inter',Arial,sans-serif;font-size:14px;font-weight:400;letter-spacing:0;line-height:1.7}.cm-how-columns h3{font-family:'Inter',Arial,sans-serif;font-size:15px;font-weight:600;letter-spacing:0;line-height:1.4}.intro #cycle .messages{font-family:'Inter',Arial,sans-serif;font-weight:600;letter-spacing:-.025em}.intro .choices.cm-four button{font-family:'Inter',Arial,sans-serif;font-weight:600;letter-spacing:0}
+#cmValuation{margin:auto;width:min(92vw,580px);max-height:85dvh;overflow:auto;border:1px solid #cce5d9;border-radius:16px;padding:24px;color:#12382c;background:#f4fbf7;font-family:Inter,Arial,sans-serif}#cmValuation::backdrop{background:#021e19aa}#cmValuation h2{font-size:22px;margin:8px 0 12px}#cmValuation p{font-size:14px;line-height:1.5;margin-bottom:16px}#cmValuation label{display:block;font-size:13px;font-weight:600;margin-bottom:12px}#cmValuation input,#cmValuation textarea{display:block;width:100%;border:1px solid #b6d6c8;border-radius:7px;padding:10px;margin-top:5px;font:inherit;background:white;color:#12382c}.cm-val-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.cm-val-close{float:right;border:0;background:none;font-size:26px;color:#12382c}.cm-val-submit{width:100%;padding:13px;border:0;border-radius:8px;background:#087a55;color:white;font-weight:600}#cmValResult:not(:empty){margin-top:15px;padding:12px;border:1px solid #b6d6c8;border-radius:8px;font-size:14px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -1763,6 +1764,16 @@ function listing(w){
     dots.forEach((b,i)=>b.onclick=()=>{paused=true;show(i)});
     show(0);
   }
+  function openCMValuation(){
+    let d=document.getElementById('cmValuation');
+    if(!d){
+      d=document.createElement('dialog');d.id='cmValuation';
+      d.innerHTML='<form method="dialog"><button class="cm-val-close" aria-label="Kapat">×</button></form><h2>Hemen Sat Fiyatını Öğren</h2><p>Aracınızın bilgilerini girin. Bu hizmet satın alma teklifi değildir.</p><form id="cmValForm"><div class="cm-val-grid">'+['Marka','Model','Motor / yakıt','Şanzıman','Donanım paketi'].map((x,i)=>'<label>'+x+'<input name="v'+i+'" required maxlength="100"></label>').join('')+'<label>Model yılı<input name="year" type="number" min="1900" max="'+(new Date().getFullYear()+1)+'" required></label><label>Kilometre<input name="km" type="number" min="0" max="2000000" required></label><label>Hasar kaydı (TL)<input name="damage" type="number" min="0" required></label></div><label>Boya ve değişen bilgileri<textarea name="condition" required maxlength="1000"></textarea></label><button class="cm-val-submit">Değerle</button></form><div id="cmValResult" role="status"></div>';
+      document.body.appendChild(d);
+      d.querySelector('#cmValForm').addEventListener('submit',e=>{e.preventDefault();d.querySelector('#cmValResult').textContent='Şu anda doğrulanmış emsal veri kaynağı bağlı değil. Güvenilir bir fiyat hesaplanamadı. Herhangi bir satın alma teklifi oluşturulmadı.';});
+    }
+    d.querySelector('#cmValResult').textContent='';d.showModal();
+  }
   function renderHome(){
     const copy=tr(['Araç ticaretinde yeni nesil ihale altyapısı','Aracınızı ihale ile satışa çıkarın','İster alın, ister satın','Tekliflerinizi canlı takip edin','Tek ilanla hem bireysel hem de kurumsal alıcı ve satıcılara ulaşın','Acil mi? Hedef fiyattan hemen satın veya alın','Aracınızı EİDS onaylı katılımcılarla teklife sunun'],['Next-generation auction infrastructure for vehicle trading','List your vehicle for auction','Buy or sell','Track your bids live','Reach individual and corporate buyers and sellers with a single listing','In a hurry? Sell or buy instantly at your target price','Offer your vehicle for bids with EİDS-approved participants']);
     $('list').innerHTML=`
@@ -2015,7 +2026,7 @@ function listing(w){
     const act = e.target.closest('[data-act]');
     if (act) {
       const a = act.dataset.act;
-      if(a==='valuation'){toast(tr('Hemen Sat fiyat teklifi hizmeti henüz aktif değil.','Instant sale valuation is not available yet.'));return;}
+      if(a==='valuation'){openCMValuation();return;}
       if (a === 'list' || a === 'sell') { startListing(); return; }
       if (a === 'track') { toast(t('toast_track')); return; }
       if(a==='buy'||a==='auction'){state.showAll=false;state.type='all';document.querySelectorAll('.chip[data-type]').forEach(b=>b.classList.toggle('active',b.dataset.type==='all'));window.scrollTo(0,0)}
