@@ -467,6 +467,11 @@ body.landing #list .base{background:#13866d!important;position:relative;padding-
 body.landing #list .base::after{content:"";position:absolute;top:100%;left:0;right:0;height:env(safe-area-inset-bottom);background:#13866d;pointer-events:none}
 html:has(body.landing){color-scheme:dark}
 body.landing{color-scheme:normal}
+/* Safari samples opaque viewport-edge surfaces where supported. */
+html:has(body.landing){background:#13866d!important}
+body.landing{background:linear-gradient(180deg,#062b29 0%,#083e39 20%,#07554b 46%,#08715d 73%,#13866d 100%)!important;background-attachment:scroll!important;min-height:100svh}
+body.landing .app-header{background:#062b29!important}
+body.landing::after{content:"";position:fixed;z-index:0;pointer-events:none;left:0;right:0;bottom:0;height:max(2px,env(safe-area-inset-bottom));background:#13866d}
 </style>
 </head>
 <body>
