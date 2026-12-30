@@ -626,19 +626,27 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
 .cm-photo-bottom{height:max(10px,env(safe-area-inset-bottom,0px))}
 #cmPlateField{min-width:0}
 @media(max-width:480px){.cm-photo-control{width:44px;height:44px}.cm-photo-arrow{width:48px;height:64px}.cm-photo-top{min-height:54px}#cmPhotoPrev{left:max(16px,env(safe-area-inset-left,0px))}#cmPhotoNext{right:max(16px,env(safe-area-inset-right,0px))}}
-/* Contextual listing confirmation: next to the vehicle heading, not the header. */
-.detail .cm-detail-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;min-width:0}
-.detail .cm-detail-meta{display:grid;gap:6px;flex:1 1 0;min-width:0;overflow-wrap:anywhere}
-.detail .cm-detail-meta small{color:#64748b;font-size:12px;line-height:1.4}
-.detail .cm-detail-notice{flex:0 1 43%;max-width:285px;min-width:0;align-self:flex-start;display:grid;gap:5px;color:var(--white);background:var(--brand);border:1px solid var(--brand);border-radius:10px;padding:11px 12px;font-size:13px;font-weight:600;line-height:1.45;overflow-wrap:anywhere;text-align:left}
-.detail .cm-detail-notice small{font-weight:500;color:var(--white);font-size:11px;line-height:1.4}
-.detail .cm-publication-title{font-weight:600;line-height:1.35}
-.detail .cm-publication-date{font-size:12px;font-weight:600;line-height:1.4;border-bottom:1px solid #ffffff55;padding-bottom:6px}
-.detail .cm-publication-countdown{font-size:clamp(17px,4.1vw,25px);font-variant-numeric:tabular-nums;letter-spacing:.015em;line-height:1.1;white-space:nowrap}
+/* Listing detail typography and compact, centered publication card. */
+.detail{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.detail .detail-h{font-family:inherit;font-weight:600;font-size:clamp(18px,2.4vw,20px);letter-spacing:-.015em;line-height:1.4;color:#123c30}
+.detail .detail-price{font-family:inherit;font-weight:600;font-size:clamp(20px,2.6vw,23px);letter-spacing:-.025em;line-height:1.35;color:var(--deep)}
+.detail .detail-desc{font-family:inherit;font-size:15.5px;line-height:1.65;font-weight:400}
+.detail .sum-row{font-family:inherit;font-size:15.5px;line-height:1.5;gap:12px}
+.detail .sum-row>span{font-weight:400;color:#52665e}
+.detail .sum-row>b{font-weight:500;color:#123c30}
+.detail .market{font-family:inherit;font-size:15px}
+.detail .market strong{font-weight:600}
+.detail .cm-detail-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;min-width:0}
+.detail .cm-detail-meta{display:grid;gap:5px;flex:1 1 0;min-width:0;overflow-wrap:anywhere}
+.detail .cm-detail-meta small{color:#64748b;font-size:12px;font-weight:400;line-height:1.4}
+.detail .cm-detail-notice{flex:0 1 auto;width:max-content;max-width:min(43%,190px);min-width:0;align-self:center;display:grid;justify-items:center;align-content:center;gap:3px;color:var(--white);background:var(--brand);border:1px solid var(--brand);border-radius:8px;padding:7px 9px;font-family:inherit;font-size:12px;font-weight:500;line-height:1.35;overflow-wrap:anywhere;text-align:center}
+.detail .cm-detail-notice small{font-weight:400;color:var(--white);font-size:11px;line-height:1.3}
+.detail .cm-publication-title{font-weight:500;font-size:12.5px;line-height:1.35;text-align:center;text-wrap:balance}
+.detail .cm-publication-date{display:block;font-size:12px;font-weight:500;line-height:1.35;text-align:center;text-wrap:balance}
+.detail .cm-publication-countdown{font-size:clamp(18px,4.1vw,20px);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.025em;line-height:1.15;white-space:nowrap;text-align:center}
 .detail .cm-publication-state{padding-top:2px}
-
-@media(max-width:480px){.detail .cm-detail-heading{gap:9px}.detail .cm-detail-notice{flex-basis:46%;padding:8px 9px;font-size:12px}.detail .cm-detail-meta small{font-size:11px}.detail .cm-detail-meta .detail-h{font-size:1rem}}
-
+@media(max-width:480px){.detail .cm-detail-heading{gap:10px}.detail .cm-detail-notice{max-width:min(44%,156px);padding:6px 7px;gap:3px}.detail .cm-publication-title{font-size:12px}.detail .cm-publication-date{font-size:11.5px}.detail .cm-detail-meta small{font-size:11px}.detail .sum-row{font-size:15px}}
+@media(max-width:340px){.detail .cm-detail-heading{gap:8px}.detail .cm-detail-notice{max-width:45%;padding:6px}.detail .cm-publication-countdown{font-size:16px;letter-spacing:0}}
 </style>
 </head>
 <body>
