@@ -483,20 +483,7 @@ body.landing #list .intro .choices.cm-four button[data-act="auction"] svg{color:
 .brand-word{gap:0!important;color:#fff!important;opacity:1!important}
 .brand-word .seg-car,.brand-word .seg-mezat{padding:0!important;margin:0!important;gap:0!important;color:#fff!important;background:transparent!important;opacity:1!important;font-size:inherit!important;font-weight:inherit!important;letter-spacing:inherit!important;line-height:1!important}
 .brand-word .gavel{color:#fff!important;opacity:1!important}
-/* Corporate orange: primary actions and active wizard progress only */
-#wiz .wiz-prog i{background:#E9782E!important}
-#wiz .wiz-count{color:#FFAA70!important}
-#wiz #wizNext:not(:disabled){background:#C65B19!important;border-color:#C65B19!important;color:#fff!important}
-#wiz #stepBody input:not([readonly]):focus,#wiz #stepBody select:focus,#wiz #stepBody textarea:focus{border-color:#E9782E!important;outline-color:#E9782E!important;box-shadow:0 0 0 2px #e9782e22!important}
-/* Visible orange accents from the first selection screen onward */
-#wiz.open .wiz-prog{height:5px;background:#e5e7eb}
-#wiz.open #wizProg{background:#E9782E!important}
-#wiz.open #wizCount{color:#FFAA70!important}
-#wiz.open #catStage .cat-row:not(:disabled) .chev{color:#C65B19!important}
-#wiz.open #catStage .cat-row.on{box-shadow:inset 4px 0 0 #E9782E!important}
-#wiz.open #catStage .searchpick:focus{border-color:#E9782E!important;outline-color:#E9782E!important}
-#wiz.open #road{border-bottom:2px solid #E9782E!important}
-#wiz.open #wizNext{background:#C65B19!important;color:#fff!important;border-color:#C65B19!important}
+#menu #menuClose{background:transparent!important;color:#fff!important;border:1px solid #ffffff80!important;width:44px;height:44px;font-size:22px}#menu .menu-top{flex-shrink:0;position:sticky;top:0;z-index:2}
 </style>
 </head>
 <body>
@@ -566,7 +553,7 @@ body.landing #list .intro .choices.cm-four button[data-act="auction"] svg{color:
 
   <div class="menu" id="menu" role="dialog" aria-modal="true">
     <div class="menu-top">
-      <span class="brand-word"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
+      <span class="brand-word brand-link" id="menuBrand" role="link" tabindex="0"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
       <button type="button" class="close-btn" id="menuClose" aria-label="Close">✕</button>
     </div>
     <div class="menu-list"><p id="connection">…</p><button class="menu-item" id="control" hidden>Deneme paneli</button><button class="menu-item" id="myBids">Tekliflerim ve sonuçlar</button>
@@ -614,15 +601,15 @@ body.landing #list .intro .choices.cm-four button[data-act="auction"] svg{color:
         <button type="button" class="icon-btn" id="wizBack" aria-label="Back">‹</button>
         <span class="brand-word brand-link wiz-brand" id="wizBrand" role="link" tabindex="0"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
       </div>
-      <span class="wiz-count" id="wizCount" style="color:#FFAA70!important"></span>
+      <span class="wiz-count" id="wizCount"></span>
       <button type="button" class="icon-btn" id="wizClose" aria-label="Close">✕</button>
     </div>
-    <div class="wiz-prog"><i id="wizProg" style="background:#E9782E!important"></i></div>
-    <div id="road" style="border-bottom:2px solid #E9782E!important"></div><div class="wiz-stage" id="catStage"></div>
+    <div class="wiz-prog"><i id="wizProg"></i></div>
+    <div id="road"></div><div class="wiz-stage" id="catStage"></div>
     <div class="step-body" id="stepBody" hidden></div>
     <div class="wiz-foot" id="wizFoot" hidden>
       <div class="msg" id="wizMsg"></div>
-      <button type="button" class="btn btn-brand" id="wizNext" style="background:#C65B19!important;color:#fff!important;border-color:#C65B19!important" data-i18n="wiz_next">Devam</button>
+      <button type="button" class="btn btn-brand" id="wizNext" data-i18n="wiz_next">Devam</button>
     </div>
   </div>
 
@@ -2109,7 +2096,7 @@ function listing(w){
   function render() { drawMain(); saveUI(); }
 
   function goHome() {
-    if($('wizNext').disabled)return;
+    if($('wiz').classList.contains('open')&&$('wizNext').disabled)return;
     closeWiz();
 
     closeInfo();
@@ -2123,12 +2110,13 @@ function listing(w){
   }
   $('headerBrand').addEventListener('click', goHome);
   $('wizBrand').addEventListener('click', goHome);
+  $('menuBrand').addEventListener('click', goHome);
 
   function cmArmBack(){if(!history.state?.cmWizard)history.pushState({...history.state,cmWizard:true},'');}
-  window.addEventListener('popstate',()=>{if($('wiz').classList.contains('open')){cmArmBack();wizBackStep();}});
+  window.addEventListener('popstate',()=>{if($('info').classList.contains('open')){closeInfo();cmArmBack();return;}if($('menu').classList.contains('open')){$('menu').classList.remove('open');cmArmBack();return;}if($('wiz').classList.contains('open')){cmArmBack();wizBackStep();}});
   new MutationObserver(()=>{if($('wiz').classList.contains('open'))cmArmBack();}).observe($('wiz'),{attributes:true,attributeFilter:['class']});
   document.addEventListener('touchmove',e=>{
-    if(swStartX===null||!$('wiz').classList.contains('open')||e.touches.length!==1)return;
+    if(swStartX===null||!($('wiz').classList.contains('open')||$('menu').classList.contains('open'))||e.touches.length!==1)return;
     const p=e.touches[0],dx=p.clientX-swStartX,dy=Math.abs(p.clientY-swStartY);
     if(dx>12&&dx>dy*1.5&&e.cancelable)e.preventDefault();
   },{passive:false});
@@ -2136,7 +2124,7 @@ function listing(w){
   let swStartX = null, swStartY = null;
   document.addEventListener('touchstart', e => {
     const tch = e.touches[0];
-    swStartX = $('wiz').classList.contains('open') ? (e.touches.length===1&&!e.target.closest('input,textarea,select,[contenteditable],.modal-bg')&&tch.clientX<window.innerWidth*0.65?tch.clientX:null) : (tch.clientX<28?tch.clientX:null);
+    swStartX = ($('wiz').classList.contains('open')||$('menu').classList.contains('open')) ? (e.touches.length===1&&!e.target.closest('input,textarea,select,[contenteditable],.modal-bg')&&tch.clientX<window.innerWidth*0.65?tch.clientX:null) : (tch.clientX<28?tch.clientX:null);
     swStartY = tch.clientY;
   }, { passive:true });
   document.addEventListener('touchcancel',()=>{swStartX=null},{passive:true});
@@ -2146,6 +2134,8 @@ function listing(w){
     const dx = tch.clientX - swStartX, dy = Math.abs(tch.clientY - swStartY);
     swStartX = null;
     if (dx < 85 || dy > 55 || dx < dy*2) return;
+    if ($('info').classList.contains('open')) { closeInfo(); return; }
+    if ($('menu').classList.contains('open')) { $('menu').classList.remove('open'); return; }
     if ($('wiz').classList.contains('open')) { wizBackStep(); return; }
     if ($('backBtn').style.display !== 'none') $('backBtn').click();
   }, { passive:true });
@@ -2222,7 +2212,7 @@ function listing(w){
   function closeInfo() { $('info').classList.remove('open'); infoKey = null; }
 
   /* ================= Menü ve gezinme olayları ================= */
-  $('menuBtn').onclick = () => $('menu').classList.add('open');
+  $('menuBtn').onclick = () => {cmArmBack();$('menu').classList.add('open');};
   $('menuClose').onclick = () => $('menu').classList.remove('open');
   $('infoClose').onclick = closeInfo;
   $('info').onclick = e => { if (e.target === $('info')) closeInfo(); };
