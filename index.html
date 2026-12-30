@@ -350,7 +350,7 @@ body.landing{padding-bottom:0}
 .landing .bottom-nav,body:not(.landing) .toplinks{display:none}
 .landing .list-wrap{max-width:none}
 .landing .app-header{position:absolute;inset:0 0 auto;background:none;border:0;padding:28px 4%;color:white}
-.landing .header-brand .seg-car,.splash-logo .seg-car{background:none;color:#88f3c2;padding-right:.04em}
+.landing .header-brand .seg-car,.splash-logo .seg-car{background:none;color:#fff;padding-right:.04em}
 .landing .header-brand .seg-mezat,.landing .header-brand .gavel{color:#fff}
 .splash-backdrop{background:#021e19;transition:opacity .72s ease .12s,visibility 0s .88s}
 .landing .toplinks{gap:26px;padding-right:26px;border-right:1px solid #ffffff40;margin:0}
@@ -647,6 +647,9 @@ html:has(#cmPhotoViewer:not([hidden])),body:has(#cmPhotoViewer:not([hidden])){ov
 .detail .cm-publication-state{padding-top:2px}
 @media(max-width:480px){.detail .cm-detail-heading{gap:10px}.detail .cm-detail-notice{max-width:min(44%,156px);padding:6px 7px;gap:3px}.detail .cm-publication-title{font-size:12px}.detail .cm-publication-date{font-size:11.5px}.detail .cm-detail-meta small{font-size:11px}.detail .sum-row{font-size:15px}}
 @media(max-width:340px){.detail .cm-detail-heading{gap:8px}.detail .cm-detail-notice{max-width:45%;padding:6px}.detail .cm-publication-countdown{font-size:16px;letter-spacing:0}}
+/* White wordmark throughout the intro; desktop logo starts closer to the viewport edge. */
+#splashLogo .seg-car,#splashLogo .seg-mezat,#splashLogo .gavel{color:#fff!important;background:transparent!important}
+@media(min-width:900px){.app-header,body.landing .app-header{padding-left:clamp(20px,2.2vw,34px)}}
 </style>
 </head>
 <body>
