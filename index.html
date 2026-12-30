@@ -412,6 +412,7 @@ body:has(.wiz.open){overflow:hidden}
 #stepBody .fld.cm-marked{padding-right:0}#stepBody .fld.cm-marked .cm-field-mark,#stepBody .fld.cm-marked:has(select) .cm-field-mark,#stepBody .fld.cm-marked:has(.pick) .cm-field-mark{right:14px!important;width:16px;text-align:center}#stepBody .fld.cm-marked select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%23647870' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 40px center;padding-right:64px}
 html{background:#052c24}body:has(.intro){background:#052c24}#wiz .wiz-brand{font-size:1.22rem;letter-spacing:.035em}#wiz #road,#wiz .pane-title,#wiz .wiz-title{font-family:Inter,Arial,sans-serif;font-size:17px;font-weight:600;letter-spacing:0;line-height:1.4;color:#123c30;text-align:center}#wiz #road{padding:12px 16px;background:#f3f8f5;border-bottom:1px solid #dce9e2;overflow-wrap:anywhere}#wiz .pane-head{padding:12px 16px;background:#f3f8f5}#wiz .wiz-title{padding:8px 0}#wiz .wiz-count{font-family:Inter,Arial,sans-serif;font-size:12px;font-weight:500}@media(max-width:360px){#wiz .wiz-brand{font-size:1.12rem}}
 #wiz #wizBack{display:none!important}#wiz .wiz-brand-wrap{gap:0}#wiz #road{font-size:17px;font-weight:700}#wiz .pane-title,#wiz .wiz-title{font-size:15px;font-weight:500}#wiz .pane-head{background:#fff}#wiz .wiz-stage,#wiz .step-body{touch-action:pan-y}
+#stepBody .cm-vehicle-summary{border:1px solid #d7e5df;background:#f5f9f7;border-radius:10px;padding:16px;display:grid;gap:7px;font-family:Inter,Arial,sans-serif;text-align:left}#stepBody .cm-vehicle-name{font-size:18px;font-weight:600;color:#123c30;line-height:1.4}#stepBody .cm-vehicle-trim{font-size:14px;font-weight:400;color:#405b51;line-height:1.5}#stepBody .cm-vehicle-specs{display:flex;flex-wrap:wrap;gap:8px 14px;border-top:1px solid #dce7e1;padding-top:10px;font-size:13px;font-weight:500;color:#52665e}
 </style>
 </head>
 <body>
@@ -1030,7 +1031,7 @@ function listing(w){
   function freshWiz() {
     return {
       catPath:[], vehicle:false, year:'', brand:'', model:'', fuel:'', body:'', trans:'', pack:'', variant:null,
-      f:{ title:'', desc:'', price:'', status:'', km:'', color:'', service:'', heavy:'', trade:'', plateType:'', plate:'', model:'', gear:'', body:'', drive:'', seller:'owner' },
+      f:{ title:'', desc:'', price:'', status:'', km:'', color:'', service:'', heavy:'', trade:'', plateType:'', plate:'', model:'', gear:'', body:'', drive:'', seller:'' },
       dmg:{ orig:false, parts:{} },
       tr:{ state:'', amt:'', saved:false }, ex:{ state:'yes', file:'', saved:false },
       photos:[], city:'', district:'', mode:'ihale', quick:'', duration:''
@@ -1305,13 +1306,15 @@ function listing(w){
     const inputField = (key, label, type, extra = '') => fld(label, `<input type="${type}" data-f="${key}" value="${esc(wiz.f[key])}" ${extra}>`);
     const selectField = (key, label, opts) => fld(label, `<select data-f="${key}">${selOpts(opts, wiz.f[key])}</select>`);
     const sellerField = fld(t('f_seller'), `<select data-f="seller">
-      <option value="owner" ${wiz.f.seller !== 'corp' ? 'selected' : ''}>${t('seller_owner')}</option>
+      <option value="">${t('select')}</option>
+      <option value="owner" ${wiz.f.seller === 'owner' ? 'selected' : ''}>${t('seller_owner')}</option>
       <option value="corp" ${wiz.f.seller === 'corp' ? 'selected' : ''}>${t('seller_corp')}</option>
     </select>`);
     return `
-      <div class="sum">
-        <div class="sum-row"><span>${t('sum_vehicle')}</span><b>${esc(vehicleTitle())}</b></div>
-        <div class="sum-row"><span>${t('f_year')}</span><b>${esc(info)}</b></div>
+      <div class="cm-vehicle-summary">
+        <div class="cm-vehicle-name">${esc([wiz.brand,wiz.model].filter(Boolean).join(' '))}</div>
+        <div class="cm-vehicle-trim">${esc([wiz.engine&&!wiz.engine.includes(' cc · ')?wiz.engine:'',wiz.pack].filter(Boolean).join(' · '))}</div>
+        <div class="cm-vehicle-specs"><span>${esc(wiz.year)}</span>${v?.cc?'<span>'+esc(v.cc)+' cc</span>':''}${v?.hp?'<span>'+esc(v.hp)+' HP</span>':''}${wiz.fuel?'<span>'+esc(lbl(wiz.fuel))+'</span>':''}</div>
       </div>
       ${pickOrSelect('gear', t('ff_gear'), wiz.trans, TRANS_ORDER)}
       ${pickOrSelect('body', t('ff_body'), wiz.body, BODY_ORDER)}
@@ -1562,6 +1565,17 @@ function listing(w){
     const fields=[...sb.querySelectorAll(cmEditable)].filter(x=>!x.disabled&&x.getClientRects().length);
     return fields[fields.indexOf(el)+1]||null;
   }
+  function cmAdvanceSelect(el){
+    const next=cmNextField(el);
+    if(!next)return;
+    const r=(next.closest('.fld')||next).getBoundingClientRect(),b=sb.getBoundingClientRect();
+    const target=b.top+Math.max(16,Math.min(110,b.height*0.25));
+    if(r.top>target)sb.scrollTo({top:sb.scrollTop+r.top-target,behavior:'smooth'});
+  }
+  sb.addEventListener('change',e=>{
+    const el=e.target;
+    if(el.matches('select[data-f]')&&el.value&&el.dataset.f!=='city')requestAnimationFrame(()=>{if(el.isConnected)cmAdvanceSelect(el)});
+  });
   function cmSchedule(el){
     clearTimeout(cmFocusTimer);
     cmFocusTimer=setTimeout(()=>{if(document.activeElement===el||cmPending===el)cmReveal(el)},100);
@@ -1732,7 +1746,7 @@ function listing(w){
   /* Adım doğrulama */
   function formMissing() {
     const f = wiz.f, miss = [];
-    (wiz.valuation?['status','km','color','service','heavy']:['status','km','color','service','heavy','trade','plateType']).forEach(k => { if (!String(f[k] || '').trim()) miss.push(k); });
+    (wiz.valuation?['status','km','color','service','heavy']:['seller','status','km','color','service','heavy','trade','plateType']).forEach(k => { if (!String(f[k] || '').trim()) miss.push(k); });
     if (!gearOf(wiz)) miss.push('gear');
     if (!bodyOf(wiz)) miss.push('body');
     if (!driveOf(wiz)) miss.push('drive');
