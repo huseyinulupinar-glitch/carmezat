@@ -41,3 +41,14 @@ test('Year, engine, transmission and trim remain tied to the same record',()=>{
   assert.equal(chr.length,3);
   assert(chr.every(v=>v.trans==='Otomatik'&&v.fuel==='Hibrit'));
 });
+
+test('2025 VW additions preserve exact model-specific drivetrains and packages',()=>{
+  const vw=model=>rows.filter(v=>v.brand==='Volkswagen'&&v.year==='2025'&&v.model===model);
+  const taigo=vw('Taigo'); assert.equal(taigo.length,6); assert.deepEqual(taigo.filter(v=>v.trans==='Manuel').map(v=>v.pack),['Life']);
+  assert(taigo.filter(v=>v.hp===150).every(v=>v.trans==='Otomatik'&&v.pack!=='Life'));
+  const tiguan=vw('Tiguan'); assert.equal(tiguan.length,5); assert(tiguan.filter(v=>v.fuel==='Dizel').every(v=>v.drive==='4x4'&&v.pack!=='Life'));
+  const tayron=vw('Tayron'); assert.equal(tayron.length,6); assert.equal(tayron.filter(v=>v.pack.includes('7 Koltuk')).length,3); assert(tayron.every(v=>v.trans==='Otomatik'&&v.fuel==='Hibrit'));
+  const passat=vw('Passat'); assert.equal(passat.length,7); assert(passat.every(v=>v.body==='Station Wagon')); assert(passat.filter(v=>v.hp===193||v.hp===265).every(v=>v.drive==='4x4'));
+  for(const model of ['ID.4','ID.7']) {const ev=vw(model); assert.equal(ev.length,1); assert(ev.every(v=>v.cc===null&&v.fuel==='Elektrik'&&v.drive==='Arkadan İtiş'));}
+  assert.equal(vw('Golf GTI').length,1); assert.equal(vw('Golf R').length,1); assert.equal(vw('Touareg').length,2);
+});

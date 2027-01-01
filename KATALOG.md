@@ -5,13 +5,13 @@ Türkiye pazarına özel otomobil kataloğu, `index.html` içindeki
 Bir kayıt **tek bir model yılına** ve mevcut seçim akışındaki tek bir kombinasyona
 karşılık gelir. Otomatik yıl aralığı çoğaltma artık kullanılmaz.
 
-## Kapsam (01.01.2027)
+## Kapsam (02.01.2027)
 
-- 347 farklı seçilebilir kombinasyon; 33 marka, 46 marka/model çifti.
+- 377 farklı seçilebilir kombinasyon; 33 marka, 54 marka/model çifti.
 - 310 eski pilot kayıt işlevsel alanları değişmeden taşındı. `legacy` olarak
   işaretlendiler: her satırın model yılı ve teknik bilgisi yeniden doğrulanmamıştır.
   Önceki verinin geçmişi: commit 99c05477d5f20e9065cea93f7c1e4916208ebefd.
-- 37 kaynakla doğrulanan kayıt: 2024 Megane Sedan (7), 2025 Golf (5), 2024 C-HR (3), 2025 Polo (4), 2025 T-Cross (4), 2025 T-Roc (3), 2024 Corolla Cross (5), 2024 Yaris Cross (4), 2024 Yaris (2).
+- 67 kaynakla doğrulanan kayıt: önceki 37 kayıt ( 2024 Megane Sedan (7), 2025 Golf (5), 2024 C-HR (3), 2025 Polo (4), 2025 T-Cross (4), 2025 T-Roc (3), 2024 Corolla Cross (5), 2024 Yaris Cross (4), 2024 Yaris (2)) ve 30 yeni Volkswagen 2025 model yılı kaydı (Taigo 6, Tiguan 5, Tayron 6, Passat 7, Golf GTI 1, Golf R 1, Touareg 2, ID.4 1, ID.7 1).
   Her kayıtta Türkiye'ye ait model yılı fiyat listesi ve teknik doküman adresleri
   bulunur. `verified` işareti yapı denetimini ve editörün kaynak kontrolünü ifade
   eder; otomatik dış doğruluk garantisi değildir.
@@ -55,3 +55,5 @@ sunucu tarafında filtreleme ve lisansın izin verdiği yedekleme/taşınabilirl
 tasarlanacak; bu dosya biçimi taşıma için başlangıç noktasıdır.
 
 01.01.2027 ekleme: Volkswagen için 11.03.2025 model yılı fiyat listesi ve üretici teknik katalogları; Toyota için 01.02.2025 yayın tarihli 2024 model yılı fiyat listesi ve Toyota teknik dokümanları kullanıldı. Ücretli servis/otomatik tahmin yok. T-Cross 85 kW güç değeri, 2025 fiyat listesindeki 116 PS adıyla saklandı.
+
+02.01.2027 ekleme: 24.07.2025 tarihli Doğuş Oto 2025 model yılı listesinde kalan 30 kombinasyon, üretici teknik belgeleri ve model sayfalarıyla karşılaştırılarak eklendi. Golf GTI ve Golf R fiyat listesindeki ayrı model adlarıyla saklandı; Tayron'un 7 koltuklu opsiyonu paket adında parantezle ayrıldı. Passat 2025 kasa tipi Station Wagon; ID.7 üreticinin Türkiye etiketine göre Sedan. Elektrikli modellerde motor hacmi null; motor adında kW, PS ve net batarya kapasitesi yer alır. Polo, T-Cross ve T-Roc kayıtlarının 11.03.2025 tarihli artık açılmayan kaynak bağlantıları, aynı kombinasyonları doğrulayan 24.07.2025 tarihli listeyle değiştirildi. Diğer pilot kayıtlar henüz yeniden doğrulanmadı.
