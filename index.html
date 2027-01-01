@@ -368,6 +368,7 @@ button{font-family:inherit;cursor:pointer}
 .header-brand{font-size:1.55rem}
 .brand-word,.splash-logo{letter-spacing:.015em}
 .splash-logo.fly{transition:transform .9s cubic-bezier(.3,0,.2,1)}
+#headerBrand .ch{display:inline-block}
 .header-actions{gap:22px}
 .icon-btn{border:1px solid var(--line)}
 .toplinks,.choices,.routes,.base,.pages,.signature,.routes button,.choices button{display:flex;align-items:center}
@@ -619,8 +620,8 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] svg{color:#71
 #stepBody .fld :is(input,select,textarea,button):focus-visible,#wiz .searchpick:focus-visible,#pk #pkSearch:focus-visible{border-color:#008353;outline:2px solid #008353;outline-offset:1px}
 #stepBody .origrow,#stepBody .chip-s,#stepBody .dcard{border-width:2px}
 #stepBody .origrow{border-color:#a5bcb2}#wiz .searchpick{width:calc(100% - 20px)}#stepBody .sum{border:2px solid #a5bcb2}
-.kroki-legend i.cm-orig-tick{width:15px;height:15px;border-radius:50%;background:#fff;border:1.5px solid #07884d;position:relative;flex:none}
-.kroki-legend i.cm-orig-tick::after{content:"";position:absolute;left:4px;top:1px;width:4px;height:7px;border:solid #07884d;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.kroki-legend i.cm-orig-tick{width:15px;height:15px;border-radius:0;background:transparent;border:0;position:relative;flex:none}
+.kroki-legend i.cm-orig-tick::after{content:"";position:absolute;left:4px;top:0;width:7px;height:12px;border:solid #07884d;border-width:0 3px 3px 0;transform:rotate(45deg)}
 #pk .pk-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px}
 #pkTitle{text-align:center;overflow-wrap:anywhere}
 #pkBack{display:inline-flex;align-items:center;gap:6px;min-height:44px;border:1.5px solid #a5bcb2;border-radius:9px;background:#fff;color:#064635;padding:8px 12px;font-size:14px;font-weight:650;white-space:nowrap;touch-action:manipulation}
@@ -772,7 +773,7 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] .cm-action-la
   </svg>
 
   <div class="splash-backdrop" id="splashBackdrop"></div>
-  <div class="splash-logo" id="splashLogo">
+  <div class="splash-logo brand-word" id="splashLogo">
     <span class="seg-car"><span class="ch" style="--i:0">C</span><span class="ch" style="--i:1">A</span><span class="ch" style="--i:2">R</span></span><span class="seg-mezat"><span class="ch" style="--i:3">M</span><span class="ch" style="--i:4">E</span><span class="ch" style="--i:5">Z</span><span class="ch" style="--i:6">A</span><span class="ch" style="--i:7"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" id="splashGavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
   </div>
 
@@ -782,7 +783,7 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] .cm-action-la
     <div class="header-row">
       <div class="header-left">
         <button type="button" class="icon-btn back-btn" id="backBtn" aria-label="Back">‹</button>
-        <span class="brand-word brand-link header-brand pending" id="headerBrand" role="link" tabindex="0"><span class="seg-car">CAR</span><span class="seg-mezat">MEZA<span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span>
+        <span class="brand-word brand-link header-brand pending" id="headerBrand" role="link" tabindex="0"><span class="seg-car"><span class="ch">C</span><span class="ch">A</span><span class="ch">R</span></span><span class="seg-mezat"><span class="ch">M</span><span class="ch">E</span><span class="ch">Z</span><span class="ch">A</span><span class="ch"><span class="gavel-wrap" role="img" aria-label="T"><svg class="gavel" viewBox="0 0 48 48"><use href="#gavel"/></svg></span></span></span></span>
       </div>
       <div class="sub" id="sub"></div>
       <div class="header-actions"><div class="toplinks" id="links"></div>
@@ -1157,7 +1158,7 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] .cm-action-la
     }).join('');
     const marks = PARTS.map(p => {
       const s = parts[p.id];
-      if (origAll || s?.state === 'orig') return `<g class="kp-original-mark" pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="15" fill="#fff" stroke="#07884d" stroke-width="2.5"/><path d="M${p.cx - 7} ${p.cy} l4.8 5.4 l9.2 -10.5" stroke="#07884d" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+      if (origAll || s?.state === 'orig') return `<g class="kp-original-mark" pointer-events="none"><path d="M${p.cx - 16} ${p.cy} l10 10 l22 -22" stroke="#07884d" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
       if (s) {
         const detail = s.detail && s.state !== 'orig'
           ? `<text x="${p.cx}" y="${p.cy + 23}" text-anchor="middle" font-size="9" font-weight="700" fill="#111827">${esc(lbl(s.detail))}</text>`
@@ -1969,7 +1970,9 @@ function listing(w){
     const next=cmNextField(el);
     if(!next)return;
     const r=(next.closest('.fld')||next).getBoundingClientRect(),b=sb.getBoundingClientRect();
-    const target=b.top+Math.max(16,Math.min(110,b.height*0.25));
+    // Leave more context above the next field after choosing the seller type.
+    const offset=el.dataset.f==='seller'?Math.max(16,Math.min(220,b.height*.43,b.height-r.height-16)):Math.max(16,Math.min(110,b.height*0.25));
+    const target=b.top+offset;
     if(r.top>target)sb.scrollTo({top:sb.scrollTop+r.top-target,behavior:'smooth'});
   }
   sb.addEventListener('change',e=>{
@@ -2909,19 +2912,26 @@ function listing(w){
       try {
         const fromRect = splashLogo.getBoundingClientRect();
         const toRect = headerBrand.getBoundingClientRect();
-        const scale = toRect.width / Math.max(fromRect.width, 1);
+        if (!toRect.width || !toRect.height) { finishSplash(); return; }
+        const scaleX = toRect.width / Math.max(fromRect.width, 1);
+        const scaleY = toRect.height / Math.max(fromRect.height, 1);
         splashLogo.style.left = fromRect.left + 'px';
         splashLogo.style.top = fromRect.top + 'px';
         splashLogo.style.transform = 'none';
         void splashLogo.offsetWidth;
         const dx = toRect.left - fromRect.left;
         const dy = toRect.top - fromRect.top;
-        splashGavel.classList.remove('strike');
-        splashGavel.classList.add('fly-back');
-        splashLogo.classList.add('fly');
-        requestAnimationFrame(() => { splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scale})`; });
-        splashBackdrop.classList.add('hide');
-        setTimeout(finishSplash, 900);
+        // Only reveal the matching header wordmark once the flight has finished.
+        splashLogo.addEventListener('transitionend', e => {
+          if (e.target === splashLogo && e.propertyName === 'transform') finishSplash();
+        });
+        requestAnimationFrame(() => {
+          splashGavel.classList.remove('strike');
+          splashGavel.classList.add('fly-back');
+          splashLogo.classList.add('fly');
+          splashLogo.style.transform = `translate(${dx}px, ${dy}px) scale(${scaleX}, ${scaleY})`;
+          splashBackdrop.classList.add('hide');
+        });
       } catch (_) {
         finishSplash();
       }
