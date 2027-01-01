@@ -2049,9 +2049,26 @@ function listing(w){
       const pos=sb.scrollTop;renderWiz(false);sb.scrollTop=pos;requestAnimationFrame(()=>cmDamagePosition('#exSave'));return;
     }
     if (e.target.id === 'origChk') {
+      const previousScroll = sb.scrollTop;
       wiz.dmg.orig = e.target.checked;
       if (wiz.dmg.orig) wiz.dmg.parts = {};
-      renderWiz(false);
+      // Update only the damage diagram, preserving the checkbox, fields and scroll.
+      const card = sb.querySelector('.kroki-card');
+      if (card) {
+        card.outerHTML = krokiHtml();
+        cmFitKroki();
+        sb.scrollTop = previousScroll;
+      }
+      saveUIDebounced();
+      if (wiz.dmg.orig) requestAnimationFrame(() => {
+        if (cur !== 'damage' || !wiz.dmg.orig || !$('wiz').classList.contains('open')) return;
+        const tramerHeading = sb.querySelector('.chips:has([data-trs])')?.previousElementSibling;
+        if (!tramerHeading) return;
+        const target = sb.scrollTop + tramerHeading.getBoundingClientRect().top - sb.getBoundingClientRect().top - 24;
+        const bottom = Math.max(0, sb.scrollHeight - sb.clientHeight);
+        const next = Math.min(bottom, Math.max(sb.scrollTop, target));
+        if (next > sb.scrollTop + 1) sb.scrollTo({top: next, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+      });
     }
   });
   sb.addEventListener('click', e => {
