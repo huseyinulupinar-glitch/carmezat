@@ -620,8 +620,8 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] svg{color:#71
 #stepBody .fld :is(input,select,textarea,button):focus-visible,#wiz .searchpick:focus-visible,#pk #pkSearch:focus-visible{border-color:#008353;outline:2px solid #008353;outline-offset:1px}
 #stepBody .origrow,#stepBody .chip-s,#stepBody .dcard{border-width:2px}
 #stepBody .origrow{border-color:#a5bcb2}#wiz .searchpick{width:calc(100% - 20px)}#stepBody .sum{border:2px solid #a5bcb2}
-.kroki-legend i.cm-orig-tick{width:15px;height:15px;border-radius:0;background:transparent;border:0;position:relative;flex:none}
-.kroki-legend i.cm-orig-tick::after{content:"";position:absolute;left:4px;top:0;width:7px;height:12px;border:solid #07884d;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.kroki-legend i.cm-orig-tick{width:15px;height:15px;border-radius:50%;background:#fff;border:1.3px solid #07884d;position:relative;flex:none}
+.kroki-legend i.cm-orig-tick::after{content:"";position:absolute;left:4px;top:1px;width:4.5px;height:7.5px;border:solid #07884d;border-width:0 2px 2px 0;transform:rotate(45deg)}
 #pk .pk-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px}
 #pkTitle{text-align:center;overflow-wrap:anywhere}
 #pkBack{display:inline-flex;align-items:center;gap:6px;min-height:44px;border:1.5px solid #a5bcb2;border-radius:9px;background:#fff;color:#064635;padding:8px 12px;font-size:14px;font-weight:650;white-space:nowrap;touch-action:manipulation}
@@ -1158,7 +1158,7 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] .cm-action-la
     }).join('');
     const marks = PARTS.map(p => {
       const s = parts[p.id];
-      if (origAll || s?.state === 'orig') return `<g class="kp-original-mark" pointer-events="none"><path d="M${p.cx - 16} ${p.cy} l10 10 l22 -22" stroke="#07884d" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+      if (origAll || s?.state === 'orig') return `<g class="kp-original-mark" pointer-events="none"><circle cx="${p.cx}" cy="${p.cy}" r="15" fill="#fff" stroke="#07884d" stroke-width="2.3"/><path d="M${p.cx - 8} ${p.cy} l5.5 5.5 l10.5 -11" stroke="#07884d" stroke-width="4.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
       if (s) {
         const detail = s.detail && s.state !== 'orig'
           ? `<text x="${p.cx}" y="${p.cy + 23}" text-anchor="middle" font-size="9" font-weight="700" fill="#111827">${esc(lbl(s.detail))}</text>`
