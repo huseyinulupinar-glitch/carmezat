@@ -1187,22 +1187,7 @@ body.landing #list .intro .choices.cm-four button[data-act="list"] .cm-action-la
   const brandsOto = ["Abarth","Aion","Alfa Romeo","Alpine","Anadol","Arora","Aston Martin","Audi","Bajaj","Bentley","BMW","Buick","BYD","Cadillac","Chery","Chevrolet","Chrysler","Citroen","Cupra","Dacia","Daewoo","Daihatsu","Dodge","DS Automobiles","Eagle","Ferrari","Fiat","Ford","Geely","Honda","Hyundai","I-GO","Ikco","Infiniti","Jaguar","Jinpeng","Kia","Kuba","Lada","Lamborghini","Lancia","Leapmotor","Lexus","Lincoln","Lotus","Luqi","Marcos","Maserati","Mazda","McLaren","Mercedes-Benz","Mercury","MG","Micro","Mini","Mitsubishi","Morgan","Motolux","Nieve","Niğmer","Nissan","Opel","Ortimobil","Peugeot","Plymouth","Polestar","Pontiac","Porsche","Proton","Rainwoll","Reeder","Regal Raptor","Relive","Renault","RKS","Rolls-Royce","Rover","Saab","Seat","Skoda","Smart","Subaru","Suzuki","Tata","Tesla","The London Taxi","Tofaş","TOGG","Toyota","Vanderhall","Volkswagen","Volta","Volvo","XEV","Yuki","Zlin Motors"];
   const brandsArazi = ['Audi','BMW','BYD','Chery','Chevrolet','Citroen','Cupra','Jeep','Land Rover','Mercedes-Benz','Nissan','Renault','Toyota','Volkswagen'];
 
-  /* from/to: üretim yılı aralığı. Her satır bir paket kaydıdır. */
-  const VARIANTS = [
-    { brand:'BMW', model:'3 Serisi', from:2019, to:2026, fuel:'Benzin', body:'Sedan', trans:'Otomatik', pack:'320i Luxury Line', cc:1597, hp:170, drive:'Arkadan İtiş' },
-    { brand:'BMW', model:'3 Serisi', from:2019, to:2026, fuel:'Benzin', body:'Sedan', trans:'Otomatik', pack:'320i Sport Line', cc:1597, hp:170, drive:'Arkadan İtiş' },
-    { brand:'BMW', model:'3 Serisi', from:2019, to:2026, fuel:'Dizel', body:'Sedan', trans:'Otomatik', pack:'320d xDrive', cc:1995, hp:190, drive:'4x4' },
-    { brand:'Honda', model:'City', from:2014, to:2026, fuel:'Benzin', body:'Sedan', trans:'Otomatik', pack:'1.5 i-VTEC Executive', cc:1498, hp:120, drive:'Önden Çekiş' },
-    { brand:'Honda', model:'City', from:2014, to:2026, fuel:'Benzin', body:'Sedan', trans:'Manuel', pack:'1.5 i-VTEC Elegance', cc:1498, hp:120, drive:'Önden Çekiş' },
-    { brand:'Volkswagen', model:'Passat', from:2015, to:2024, fuel:'Dizel', body:'Sedan', trans:'Otomatik', pack:'1.6 TDI Comfortline', cc:1598, hp:120, drive:'Önden Çekiş' },
-    { brand:'Volkswagen', model:'Passat', from:2015, to:2024, fuel:'Benzin', body:'Sedan', trans:'Otomatik', pack:'1.5 TSI ACT Highline', cc:1498, hp:150, drive:'Önden Çekiş' },
-    { brand:'Renault', model:'Clio', from:2019, to:2026, fuel:'Benzin', body:'HB', trans:'Manuel', pack:'1.0 TCe Joy', cc:999, hp:100, drive:'Önden Çekiş' },
-    { brand:'Renault', model:'Clio', from:2019, to:2026, fuel:'Benzin', body:'HB', trans:'Otomatik', pack:'1.3 TCe EDC Icon', cc:1333, hp:130, drive:'Önden Çekiş' },
-    { brand:'Toyota', model:'Corolla', from:2019, to:2026, fuel:'Hibrit', body:'Sedan', trans:'Otomatik', pack:'1.8 Hybrid Flame', cc:1798, hp:122, drive:'Önden Çekiş' },
-    { brand:'Audi', model:'A4', from:2016, to:2026, fuel:'Benzin', body:'Sedan', trans:'Otomatik', pack:'35 TFSI Advanced', cc:1984, hp:150, drive:'Önden Çekiş' },
-    { brand:'Audi', model:'A4', from:2016, to:2026, fuel:'Dizel', body:'Sedan', trans:'Otomatik', pack:'35 TDI Design', cc:1968, hp:163, drive:'Önden Çekiş' }
-  ];
-
+  // Katalog: doğrulanmış yeni kayıtlar model yılı bazında eklenir (KATALOG.md).
   const CAT_TREE = [
     { n:'Otomobil', vehicle:true, brands:brandsOto },
     { n:'Arazi, SUV & Pickup', vehicle:true, brands:brandsArazi },
@@ -1451,131 +1436,335 @@ function listing(w){
   let curPanes = [];
   let pending = null;
   let pmId = null, pmState = '', pmDetail = '';
-  // Türkiye, Aralık 2022 Egea Sedan fiyat listesi
-  // https://www.arabahabercisi.com/fiat-egea-sedan-fiyatlari-aralik-2022/
-  const egea=[
-    ['1.4 Fire 95 HP',1368,95,'Benzin','Manuel',['Easy','Easy Plus','Urban','Lounge']],
-    ['1.3 Multijet 95 HP',1248,95,'Dizel','Manuel',['Easy','Easy Plus','Urban','Lounge']],
-    ['1.6 Multijet 130 HP',1598,130,'Dizel','Manuel',['Urban']],
-    ['1.6 Multijet 130 HP',1598,130,'Dizel','Otomatik',['Easy','Urban','Lounge']],
-    ['1.5 T4 Hibrit 130 HP',1469,130,'Hibrit','Otomatik',['Easy','Urban','Lounge']]
+  /* CM_CATALOGUE_DATA_START */
+  const catalogue = [
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy Plus","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Easy Plus","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Otomatik","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Otomatik","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Hibrit","engine":"1.5 T4 Hibrit 130 HP","trans":"Otomatik","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1469,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Hibrit","engine":"1.5 T4 Hibrit 130 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1469,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2022","model":"Egea","fuel":"Hibrit","engine":"1.5 T4 Hibrit 130 HP","trans":"Otomatik","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1469,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2019","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Luxury Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2020","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Luxury Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2021","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Luxury Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2022","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Luxury Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2023","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Luxury Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2024","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Luxury Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2025","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Luxury Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2026","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Luxury Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2019","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Sport Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2020","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Sport Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2021","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Sport Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2022","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Sport Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2023","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Sport Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2024","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Sport Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2025","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Sport Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2026","model":"3 Serisi","fuel":"Benzin","engine":"1597 cc · 170 HP · Benzin","trans":"Otomatik","pack":"320i Sport Line","body":"Sedan","drive":"Arkadan İtiş","cc":1597,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2019","model":"3 Serisi","fuel":"Dizel","engine":"1995 cc · 190 HP · Dizel","trans":"Otomatik","pack":"320d xDrive","body":"Sedan","drive":"4x4","cc":1995,"hp":190,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2020","model":"3 Serisi","fuel":"Dizel","engine":"1995 cc · 190 HP · Dizel","trans":"Otomatik","pack":"320d xDrive","body":"Sedan","drive":"4x4","cc":1995,"hp":190,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2021","model":"3 Serisi","fuel":"Dizel","engine":"1995 cc · 190 HP · Dizel","trans":"Otomatik","pack":"320d xDrive","body":"Sedan","drive":"4x4","cc":1995,"hp":190,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2022","model":"3 Serisi","fuel":"Dizel","engine":"1995 cc · 190 HP · Dizel","trans":"Otomatik","pack":"320d xDrive","body":"Sedan","drive":"4x4","cc":1995,"hp":190,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2023","model":"3 Serisi","fuel":"Dizel","engine":"1995 cc · 190 HP · Dizel","trans":"Otomatik","pack":"320d xDrive","body":"Sedan","drive":"4x4","cc":1995,"hp":190,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2024","model":"3 Serisi","fuel":"Dizel","engine":"1995 cc · 190 HP · Dizel","trans":"Otomatik","pack":"320d xDrive","body":"Sedan","drive":"4x4","cc":1995,"hp":190,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2025","model":"3 Serisi","fuel":"Dizel","engine":"1995 cc · 190 HP · Dizel","trans":"Otomatik","pack":"320d xDrive","body":"Sedan","drive":"4x4","cc":1995,"hp":190,"sourceStatus":"legacy"},
+    {"brand":"BMW","year":"2026","model":"3 Serisi","fuel":"Dizel","engine":"1995 cc · 190 HP · Dizel","trans":"Otomatik","pack":"320d xDrive","body":"Sedan","drive":"4x4","cc":1995,"hp":190,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2014","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2015","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2016","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2017","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2018","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2019","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2020","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2021","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2022","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2023","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2024","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2025","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2026","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Otomatik","pack":"1.5 i-VTEC Executive","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2014","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2015","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2016","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2017","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2018","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2019","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2020","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2021","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2022","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2023","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2024","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2025","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Honda","year":"2026","model":"City","fuel":"Benzin","engine":"1498 cc · 120 HP · Benzin","trans":"Manuel","pack":"1.5 i-VTEC Elegance","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2015","model":"Passat","fuel":"Dizel","engine":"1598 cc · 120 HP · Dizel","trans":"Otomatik","pack":"1.6 TDI Comfortline","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2016","model":"Passat","fuel":"Dizel","engine":"1598 cc · 120 HP · Dizel","trans":"Otomatik","pack":"1.6 TDI Comfortline","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2017","model":"Passat","fuel":"Dizel","engine":"1598 cc · 120 HP · Dizel","trans":"Otomatik","pack":"1.6 TDI Comfortline","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2018","model":"Passat","fuel":"Dizel","engine":"1598 cc · 120 HP · Dizel","trans":"Otomatik","pack":"1.6 TDI Comfortline","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2019","model":"Passat","fuel":"Dizel","engine":"1598 cc · 120 HP · Dizel","trans":"Otomatik","pack":"1.6 TDI Comfortline","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2020","model":"Passat","fuel":"Dizel","engine":"1598 cc · 120 HP · Dizel","trans":"Otomatik","pack":"1.6 TDI Comfortline","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2021","model":"Passat","fuel":"Dizel","engine":"1598 cc · 120 HP · Dizel","trans":"Otomatik","pack":"1.6 TDI Comfortline","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2022","model":"Passat","fuel":"Dizel","engine":"1598 cc · 120 HP · Dizel","trans":"Otomatik","pack":"1.6 TDI Comfortline","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2023","model":"Passat","fuel":"Dizel","engine":"1598 cc · 120 HP · Dizel","trans":"Otomatik","pack":"1.6 TDI Comfortline","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2024","model":"Passat","fuel":"Dizel","engine":"1598 cc · 120 HP · Dizel","trans":"Otomatik","pack":"1.6 TDI Comfortline","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2015","model":"Passat","fuel":"Benzin","engine":"1498 cc · 150 HP · Benzin","trans":"Otomatik","pack":"1.5 TSI ACT Highline","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2016","model":"Passat","fuel":"Benzin","engine":"1498 cc · 150 HP · Benzin","trans":"Otomatik","pack":"1.5 TSI ACT Highline","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2017","model":"Passat","fuel":"Benzin","engine":"1498 cc · 150 HP · Benzin","trans":"Otomatik","pack":"1.5 TSI ACT Highline","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2018","model":"Passat","fuel":"Benzin","engine":"1498 cc · 150 HP · Benzin","trans":"Otomatik","pack":"1.5 TSI ACT Highline","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2019","model":"Passat","fuel":"Benzin","engine":"1498 cc · 150 HP · Benzin","trans":"Otomatik","pack":"1.5 TSI ACT Highline","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2020","model":"Passat","fuel":"Benzin","engine":"1498 cc · 150 HP · Benzin","trans":"Otomatik","pack":"1.5 TSI ACT Highline","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2021","model":"Passat","fuel":"Benzin","engine":"1498 cc · 150 HP · Benzin","trans":"Otomatik","pack":"1.5 TSI ACT Highline","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2022","model":"Passat","fuel":"Benzin","engine":"1498 cc · 150 HP · Benzin","trans":"Otomatik","pack":"1.5 TSI ACT Highline","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2023","model":"Passat","fuel":"Benzin","engine":"1498 cc · 150 HP · Benzin","trans":"Otomatik","pack":"1.5 TSI ACT Highline","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Volkswagen","year":"2024","model":"Passat","fuel":"Benzin","engine":"1498 cc · 150 HP · Benzin","trans":"Otomatik","pack":"1.5 TSI ACT Highline","body":"Sedan","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2019","model":"Clio","fuel":"Benzin","engine":"999 cc · 100 HP · Benzin","trans":"Manuel","pack":"1.0 TCe Joy","body":"HB","drive":"Önden Çekiş","cc":999,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2020","model":"Clio","fuel":"Benzin","engine":"999 cc · 100 HP · Benzin","trans":"Manuel","pack":"1.0 TCe Joy","body":"HB","drive":"Önden Çekiş","cc":999,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2021","model":"Clio","fuel":"Benzin","engine":"999 cc · 100 HP · Benzin","trans":"Manuel","pack":"1.0 TCe Joy","body":"HB","drive":"Önden Çekiş","cc":999,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2022","model":"Clio","fuel":"Benzin","engine":"999 cc · 100 HP · Benzin","trans":"Manuel","pack":"1.0 TCe Joy","body":"HB","drive":"Önden Çekiş","cc":999,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2023","model":"Clio","fuel":"Benzin","engine":"999 cc · 100 HP · Benzin","trans":"Manuel","pack":"1.0 TCe Joy","body":"HB","drive":"Önden Çekiş","cc":999,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2024","model":"Clio","fuel":"Benzin","engine":"999 cc · 100 HP · Benzin","trans":"Manuel","pack":"1.0 TCe Joy","body":"HB","drive":"Önden Çekiş","cc":999,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2025","model":"Clio","fuel":"Benzin","engine":"999 cc · 100 HP · Benzin","trans":"Manuel","pack":"1.0 TCe Joy","body":"HB","drive":"Önden Çekiş","cc":999,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2026","model":"Clio","fuel":"Benzin","engine":"999 cc · 100 HP · Benzin","trans":"Manuel","pack":"1.0 TCe Joy","body":"HB","drive":"Önden Çekiş","cc":999,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2019","model":"Clio","fuel":"Benzin","engine":"1333 cc · 130 HP · Benzin","trans":"Otomatik","pack":"1.3 TCe EDC Icon","body":"HB","drive":"Önden Çekiş","cc":1333,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2020","model":"Clio","fuel":"Benzin","engine":"1333 cc · 130 HP · Benzin","trans":"Otomatik","pack":"1.3 TCe EDC Icon","body":"HB","drive":"Önden Çekiş","cc":1333,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2021","model":"Clio","fuel":"Benzin","engine":"1333 cc · 130 HP · Benzin","trans":"Otomatik","pack":"1.3 TCe EDC Icon","body":"HB","drive":"Önden Çekiş","cc":1333,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2022","model":"Clio","fuel":"Benzin","engine":"1333 cc · 130 HP · Benzin","trans":"Otomatik","pack":"1.3 TCe EDC Icon","body":"HB","drive":"Önden Çekiş","cc":1333,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2023","model":"Clio","fuel":"Benzin","engine":"1333 cc · 130 HP · Benzin","trans":"Otomatik","pack":"1.3 TCe EDC Icon","body":"HB","drive":"Önden Çekiş","cc":1333,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2024","model":"Clio","fuel":"Benzin","engine":"1333 cc · 130 HP · Benzin","trans":"Otomatik","pack":"1.3 TCe EDC Icon","body":"HB","drive":"Önden Çekiş","cc":1333,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2025","model":"Clio","fuel":"Benzin","engine":"1333 cc · 130 HP · Benzin","trans":"Otomatik","pack":"1.3 TCe EDC Icon","body":"HB","drive":"Önden Çekiş","cc":1333,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2026","model":"Clio","fuel":"Benzin","engine":"1333 cc · 130 HP · Benzin","trans":"Otomatik","pack":"1.3 TCe EDC Icon","body":"HB","drive":"Önden Çekiş","cc":1333,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Toyota","year":"2019","model":"Corolla","fuel":"Hibrit","engine":"1798 cc · 122 HP · Hibrit","trans":"Otomatik","pack":"1.8 Hybrid Flame","body":"Sedan","drive":"Önden Çekiş","cc":1798,"hp":122,"sourceStatus":"legacy"},
+    {"brand":"Toyota","year":"2020","model":"Corolla","fuel":"Hibrit","engine":"1798 cc · 122 HP · Hibrit","trans":"Otomatik","pack":"1.8 Hybrid Flame","body":"Sedan","drive":"Önden Çekiş","cc":1798,"hp":122,"sourceStatus":"legacy"},
+    {"brand":"Toyota","year":"2021","model":"Corolla","fuel":"Hibrit","engine":"1798 cc · 122 HP · Hibrit","trans":"Otomatik","pack":"1.8 Hybrid Flame","body":"Sedan","drive":"Önden Çekiş","cc":1798,"hp":122,"sourceStatus":"legacy"},
+    {"brand":"Toyota","year":"2022","model":"Corolla","fuel":"Hibrit","engine":"1798 cc · 122 HP · Hibrit","trans":"Otomatik","pack":"1.8 Hybrid Flame","body":"Sedan","drive":"Önden Çekiş","cc":1798,"hp":122,"sourceStatus":"legacy"},
+    {"brand":"Toyota","year":"2023","model":"Corolla","fuel":"Hibrit","engine":"1798 cc · 122 HP · Hibrit","trans":"Otomatik","pack":"1.8 Hybrid Flame","body":"Sedan","drive":"Önden Çekiş","cc":1798,"hp":122,"sourceStatus":"legacy"},
+    {"brand":"Toyota","year":"2024","model":"Corolla","fuel":"Hibrit","engine":"1798 cc · 122 HP · Hibrit","trans":"Otomatik","pack":"1.8 Hybrid Flame","body":"Sedan","drive":"Önden Çekiş","cc":1798,"hp":122,"sourceStatus":"legacy"},
+    {"brand":"Toyota","year":"2025","model":"Corolla","fuel":"Hibrit","engine":"1798 cc · 122 HP · Hibrit","trans":"Otomatik","pack":"1.8 Hybrid Flame","body":"Sedan","drive":"Önden Çekiş","cc":1798,"hp":122,"sourceStatus":"legacy"},
+    {"brand":"Toyota","year":"2026","model":"Corolla","fuel":"Hibrit","engine":"1798 cc · 122 HP · Hibrit","trans":"Otomatik","pack":"1.8 Hybrid Flame","body":"Sedan","drive":"Önden Çekiş","cc":1798,"hp":122,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2016","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2017","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2018","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2019","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2020","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2021","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2022","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2023","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2024","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2025","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2026","model":"A4","fuel":"Benzin","engine":"1984 cc · 150 HP · Benzin","trans":"Otomatik","pack":"35 TFSI Advanced","body":"Sedan","drive":"Önden Çekiş","cc":1984,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2016","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2017","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2018","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2019","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2020","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2021","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2022","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2023","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2024","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2025","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Audi","year":"2026","model":"A4","fuel":"Dizel","engine":"1968 cc · 163 HP · Dizel","trans":"Otomatik","pack":"35 TDI Design","body":"Sedan","drive":"Önden Çekiş","cc":1968,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2016","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2016","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Mirror","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban Plus","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Mirror","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2021","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2021","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2021","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2016","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2016","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Mirror","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Urban Plus","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Mirror","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2021","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2021","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2021","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2016","model":"Egea","fuel":"Benzin","engine":"1.6 E-Torq 110 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2016","model":"Egea","fuel":"Benzin","engine":"1.6 E-Torq 110 HP","trans":"Otomatik","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2016","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2016","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Benzin","engine":"1.6 E-Torq 110 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Benzin","engine":"1.6 E-Torq 110 HP","trans":"Otomatik","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Benzin","engine":"1.6 E-Torq 110 HP","trans":"Otomatik","pack":"Lounge Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Lounge Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Comfort","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2017","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Lounge Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Benzin","engine":"1.6 E-Torq 110 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Benzin","engine":"1.6 E-Torq 110 HP","trans":"Otomatik","pack":"Mirror","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Benzin","engine":"1.6 E-Torq 110 HP","trans":"Otomatik","pack":"Lounge Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Benzin","engine":"1.6 E-Torq 110 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Benzin","engine":"1.6 E-Torq 110 HP","trans":"Otomatik","pack":"Urban Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Mirror","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Lounge Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Mirror","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2018","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Lounge Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Urban Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Mirror","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Manuel","pack":"Lounge Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Urban Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Mirror","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2019","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Lounge Plus","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2020","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2020","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2020","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban Plus","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2020","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2020","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2020","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 120 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2021","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2021","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2021","model":"Egea","fuel":"Benzin","engine":"1.0 Firefly 100 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":999,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2021","model":"Egea","fuel":"Benzin","engine":"1.0 Firefly 100 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":999,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy Plus","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Otomatik","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Otomatik","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Hibrit","engine":"1.5 T4 Hibrit 130 HP","trans":"Otomatik","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1469,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Hibrit","engine":"1.5 T4 Hibrit 130 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1469,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2023","model":"Egea","fuel":"Hibrit","engine":"1.5 T4 Hibrit 130 HP","trans":"Otomatik","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1469,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Limited","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Dizel","engine":"1.3 Multijet 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1248,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Otomatik","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Otomatik","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Dizel","engine":"1.6 Multijet 130 HP","trans":"Otomatik","pack":"Limited","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Hibrit","engine":"1.5 T4 Hibrit 130 HP","trans":"Otomatik","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1469,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Hibrit","engine":"1.5 T4 Hibrit 130 HP","trans":"Otomatik","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1469,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Hibrit","engine":"1.5 T4 Hibrit 130 HP","trans":"Otomatik","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1469,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2024","model":"Egea","fuel":"Hibrit","engine":"1.5 T4 Hibrit 130 HP","trans":"Otomatik","pack":"Limited","body":"Sedan","drive":"Önden Çekiş","cc":1469,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2025","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Easy","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2025","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Urban","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2025","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Lounge","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Fiat","year":"2025","model":"Egea","fuel":"Benzin","engine":"1.4 Fire 95 HP","trans":"Manuel","pack":"Limited","body":"Sedan","drive":"Önden Çekiş","cc":1368,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Hyundai","year":"2022","model":"i20","fuel":"Benzin","engine":"1.4 MPI 100 HP","trans":"Manuel","pack":"Jump","body":"HB","drive":"Önden Çekiş","cc":1368,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Hyundai","year":"2022","model":"i20","fuel":"Benzin","engine":"1.4 MPI 100 HP","trans":"Otomatik","pack":"Jump","body":"HB","drive":"Önden Çekiş","cc":1368,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Hyundai","year":"2022","model":"i20","fuel":"Benzin","engine":"1.4 MPI 100 HP","trans":"Otomatik","pack":"Style","body":"HB","drive":"Önden Çekiş","cc":1368,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Hyundai","year":"2022","model":"i20","fuel":"Benzin","engine":"1.4 MPI 100 HP","trans":"Otomatik","pack":"Style Plus","body":"HB","drive":"Önden Çekiş","cc":1368,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Hyundai","year":"2022","model":"i20","fuel":"Benzin","engine":"1.4 MPI 100 HP","trans":"Otomatik","pack":"Elite","body":"HB","drive":"Önden Çekiş","cc":1368,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Hyundai","year":"2022","model":"i20","fuel":"Benzin","engine":"1.0 T-GDI 100 HP","trans":"Otomatik","pack":"Style","body":"HB","drive":"Önden Çekiş","cc":998,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Hyundai","year":"2022","model":"i10","fuel":"Benzin","engine":"1.0 MPI 67 HP","trans":"Manuel","pack":"Jump","body":"HB","drive":"Önden Çekiş","cc":998,"hp":67,"sourceStatus":"legacy"},
+    {"brand":"Hyundai","year":"2022","model":"i10","fuel":"Benzin","engine":"1.0 MPI 67 HP","trans":"Yarı otomatik","pack":"Jump","body":"HB","drive":"Önden Çekiş","cc":998,"hp":67,"sourceStatus":"legacy"},
+    {"brand":"Hyundai","year":"2022","model":"i10","fuel":"Benzin","engine":"1.2 MPI 84 HP","trans":"Yarı otomatik","pack":"Style","body":"HB","drive":"Önden Çekiş","cc":1197,"hp":84,"sourceStatus":"legacy"},
+    {"brand":"Hyundai","year":"2022","model":"i10","fuel":"Benzin","engine":"1.2 MPI 84 HP","trans":"Yarı otomatik","pack":"Elite Çift Renk","body":"HB","drive":"Önden Çekiş","cc":1197,"hp":84,"sourceStatus":"legacy"},
+    {"brand":"Ford","year":"2022","model":"Focus","fuel":"Benzin","engine":"1.5 Ti-VCT 123 HP","trans":"Manuel","pack":"Trend X","body":"Sedan","drive":"Önden Çekiş","cc":1496,"hp":123,"sourceStatus":"legacy"},
+    {"brand":"Ford","year":"2022","model":"Focus","fuel":"Benzin","engine":"1.5 Ti-VCT 123 HP","trans":"Otomatik","pack":"Trend X","body":"Sedan","drive":"Önden Çekiş","cc":1496,"hp":123,"sourceStatus":"legacy"},
+    {"brand":"Ford","year":"2022","model":"Focus","fuel":"Benzin","engine":"1.5 Ti-VCT 123 HP","trans":"Otomatik","pack":"Titanium","body":"Sedan","drive":"Önden Çekiş","cc":1496,"hp":123,"sourceStatus":"legacy"},
+    {"brand":"Ford","year":"2022","model":"Focus","fuel":"Dizel","engine":"1.5 EcoBlue 120 HP","trans":"Otomatik","pack":"Trend X","body":"Sedan","drive":"Önden Çekiş","cc":1499,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Ford","year":"2022","model":"Focus","fuel":"Dizel","engine":"1.5 EcoBlue 120 HP","trans":"Otomatik","pack":"Titanium","body":"Sedan","drive":"Önden Çekiş","cc":1499,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"Peugeot","year":"2022","model":"208","fuel":"Benzin","engine":"1.2 PureTech 75 HP","trans":"Manuel","pack":"Active","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":75,"sourceStatus":"legacy"},
+    {"brand":"Peugeot","year":"2022","model":"208","fuel":"Benzin","engine":"1.2 PureTech 75 HP","trans":"Manuel","pack":"Active Prime","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":75,"sourceStatus":"legacy"},
+    {"brand":"Peugeot","year":"2022","model":"208","fuel":"Benzin","engine":"1.2 PureTech 100 HP","trans":"Otomatik","pack":"Prime Selection","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Peugeot","year":"2022","model":"208","fuel":"Benzin","engine":"1.2 PureTech 100 HP","trans":"Otomatik","pack":"Active Prime","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Peugeot","year":"2022","model":"208","fuel":"Benzin","engine":"1.2 PureTech 130 HP","trans":"Otomatik","pack":"Allure Selection","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Peugeot","year":"2022","model":"208","fuel":"Benzin","engine":"1.2 PureTech 130 HP","trans":"Otomatik","pack":"GT","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Opel","year":"2022","model":"Corsa","fuel":"Benzin","engine":"1.2 75 HP","trans":"Manuel","pack":"Elegance","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":75,"sourceStatus":"legacy"},
+    {"brand":"Opel","year":"2022","model":"Corsa","fuel":"Benzin","engine":"1.2 Turbo 100 HP","trans":"Otomatik","pack":"Edition","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Opel","year":"2022","model":"Corsa","fuel":"Benzin","engine":"1.2 Turbo 100 HP","trans":"Otomatik","pack":"Elegance","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Opel","year":"2022","model":"Corsa","fuel":"Benzin","engine":"1.2 Turbo 130 HP","trans":"Otomatik","pack":"Ultimate","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Citroen","year":"2022","model":"C3","fuel":"Benzin","engine":"1.2 PureTech 83 HP","trans":"Manuel","pack":"Feel","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":83,"sourceStatus":"legacy"},
+    {"brand":"Citroen","year":"2022","model":"C3","fuel":"Benzin","engine":"1.2 PureTech 110 HP","trans":"Otomatik","pack":"Feel Bold","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Citroen","year":"2022","model":"C3","fuel":"Benzin","engine":"1.2 PureTech 110 HP","trans":"Otomatik","pack":"Shine Business","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Citroen","year":"2022","model":"C3","fuel":"Benzin","engine":"1.2 PureTech 110 HP","trans":"Otomatik","pack":"Shine","body":"HB","drive":"Önden Çekiş","cc":1199,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Skoda","year":"2022","model":"Fabia","fuel":"Benzin","engine":"1.0 TSI 95 HP","trans":"Manuel","pack":"Elite","body":"HB","drive":"Önden Çekiş","cc":999,"hp":95,"sourceStatus":"legacy"},
+    {"brand":"Skoda","year":"2022","model":"Fabia","fuel":"Benzin","engine":"1.0 TSI 110 HP","trans":"Otomatik","pack":"Elite","body":"HB","drive":"Önden Çekiş","cc":999,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Skoda","year":"2022","model":"Fabia","fuel":"Benzin","engine":"1.0 TSI 110 HP","trans":"Otomatik","pack":"Premium","body":"HB","drive":"Önden Çekiş","cc":999,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Seat","year":"2022","model":"Ibiza","fuel":"Benzin","engine":"1.0 Evo 80 HP","trans":"Manuel","pack":"Style","body":"HB","drive":"Önden Çekiş","cc":999,"hp":80,"sourceStatus":"legacy"},
+    {"brand":"Seat","year":"2022","model":"Ibiza","fuel":"Benzin","engine":"1.0 EcoTSI 110 HP","trans":"Otomatik","pack":"Style","body":"HB","drive":"Önden Çekiş","cc":999,"hp":110,"sourceStatus":"legacy"},
+    {"brand":"Seat","year":"2022","model":"Ibiza","fuel":"Benzin","engine":"1.5 EcoTSI ACT 150 HP","trans":"Otomatik","pack":"FR","body":"HB","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Kia","year":"2022","model":"Picanto","fuel":"Benzin","engine":"1.0 MPI 67 HP","trans":"Yarı otomatik","pack":"Cool","body":"HB","drive":"Önden Çekiş","cc":998,"hp":67,"sourceStatus":"legacy"},
+    {"brand":"Kia","year":"2022","model":"Rio","fuel":"Benzin","engine":"1.4 CVVT 100 HP","trans":"Otomatik","pack":"Elegance Konfor","body":"HB","drive":"Önden Çekiş","cc":1368,"hp":100,"sourceStatus":"legacy"},
+    {"brand":"Dacia","year":"2022","model":"Sandero","fuel":"Benzin","engine":"1.0 TCe 90 HP","trans":"Otomatik","pack":"Essential","body":"HB","drive":"Önden Çekiş","cc":999,"hp":90,"sourceStatus":"legacy"},
+    {"brand":"Dacia","year":"2022","model":"Sandero Stepway","fuel":"Benzin","engine":"1.0 TCe 90 HP","trans":"Manuel","pack":"Essential","body":"HB","drive":"Önden Çekiş","cc":999,"hp":90,"sourceStatus":"legacy"},
+    {"brand":"Dacia","year":"2022","model":"Sandero Stepway","fuel":"Benzin","engine":"1.0 TCe 90 HP","trans":"Manuel","pack":"Comfort","body":"HB","drive":"Önden Çekiş","cc":999,"hp":90,"sourceStatus":"legacy"},
+    {"brand":"Dacia","year":"2022","model":"Sandero Stepway","fuel":"Benzin","engine":"1.0 TCe 90 HP","trans":"Otomatik","pack":"Essential","body":"HB","drive":"Önden Çekiş","cc":999,"hp":90,"sourceStatus":"legacy"},
+    {"brand":"Dacia","year":"2022","model":"Sandero Stepway","fuel":"Benzin","engine":"1.0 TCe 90 HP","trans":"Otomatik","pack":"Expression","body":"HB","drive":"Önden Çekiş","cc":999,"hp":90,"sourceStatus":"legacy"},
+    {"brand":"Dacia","year":"2022","model":"Sandero Stepway","fuel":"Benzin","engine":"1.0 TCe 90 HP","trans":"Otomatik","pack":"Prestige","body":"HB","drive":"Önden Çekiş","cc":999,"hp":90,"sourceStatus":"legacy"},
+    {"brand":"Nissan","year":"2022","model":"Micra","fuel":"Benzin","engine":"1.0 IG-T 92 HP","trans":"Manuel","pack":"Visia","body":"HB","drive":"Önden Çekiş","cc":999,"hp":92,"sourceStatus":"legacy"},
+    {"brand":"Nissan","year":"2022","model":"Micra","fuel":"Benzin","engine":"1.0 IG-T 92 HP","trans":"Otomatik","pack":"Visia","body":"HB","drive":"Önden Çekiş","cc":999,"hp":92,"sourceStatus":"legacy"},
+    {"brand":"Nissan","year":"2022","model":"Micra","fuel":"Benzin","engine":"1.0 IG-T 92 HP","trans":"Otomatik","pack":"Tekna","body":"HB","drive":"Önden Çekiş","cc":999,"hp":92,"sourceStatus":"legacy"},
+    {"brand":"Suzuki","year":"2022","model":"Swift","fuel":"Hibrit","engine":"1.2 MHEV 83 HP","trans":"Otomatik","pack":"GL Techno","body":"HB","drive":"Önden Çekiş","cc":1197,"hp":83,"sourceStatus":"legacy"},
+    {"brand":"Suzuki","year":"2022","model":"Swift","fuel":"Hibrit","engine":"1.2 MHEV 83 HP","trans":"Otomatik","pack":"GLX Premium","body":"HB","drive":"Önden Çekiş","cc":1197,"hp":83,"sourceStatus":"legacy"},
+    {"brand":"Mercedes-Benz","year":"2022","model":"A Serisi","fuel":"Benzin","engine":"A 200 163 HP","trans":"Otomatik","pack":"AMG+","body":"Sedan","drive":"Önden Çekiş","cc":1332,"hp":163,"sourceStatus":"legacy"},
+    {"brand":"Volvo","year":"2022","model":"S60","fuel":"Hibrit","engine":"B5 AWD 250 HP","trans":"Otomatik","pack":"Inscription","body":"Sedan","drive":"4x4","cc":1969,"hp":250,"sourceStatus":"legacy"},
+    {"brand":"Mazda","year":"2017","model":"3","fuel":"Benzin","engine":"1.5 Skyactiv-G 120 HP","trans":"Otomatik","pack":"Power Sense","body":"Sedan","drive":"Önden Çekiş","cc":1496,"hp":120,"sourceStatus":"legacy"},
+    {"brand":"DS Automobiles","year":"2022","model":"DS4","fuel":"Dizel","engine":"1.5 BlueHDi 130 HP","trans":"Otomatik","pack":"Trocadero","body":"HB","drive":"Önden Çekiş","cc":1499,"hp":130,"sourceStatus":"legacy"},
+    {"brand":"Mini","year":"2022","model":"Cooper","fuel":"Benzin","engine":"1.5 136 HP","trans":"Otomatik","pack":"Signature","body":"HB","drive":"Önden Çekiş","cc":1499,"hp":136,"sourceStatus":"legacy"},
+    {"brand":"Mitsubishi","year":"2022","model":"Space Star","fuel":"Benzin","engine":"1.2 MIVEC 71 HP","trans":"Otomatik","pack":"Intense","body":"HB","drive":"Önden Çekiş","cc":1193,"hp":71,"sourceStatus":"legacy"},
+    {"brand":"Tofaş","year":"1994","model":"Şahin","fuel":"Benzin","engine":"1.6 80 HP","trans":"Manuel","pack":"5 Vites","body":"Sedan","drive":"Arkadan İtiş","cc":1581,"hp":80,"sourceStatus":"legacy"},
+    {"brand":"Chevrolet","year":"2011","model":"Cruze","fuel":"Benzin","engine":"1.6 124 HP","trans":"Manuel","pack":"LS","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":124,"sourceStatus":"legacy"},
+    {"brand":"Chevrolet","year":"2011","model":"Cruze","fuel":"Benzin","engine":"1.6 124 HP","trans":"Otomatik","pack":"LS","body":"Sedan","drive":"Önden Çekiş","cc":1598,"hp":124,"sourceStatus":"legacy"},
+    {"brand":"Alfa Romeo","year":"2013","model":"Giulietta","fuel":"Dizel","engine":"1.6 JTD 105 HP","trans":"Manuel","pack":"Distinctive","body":"HB","drive":"Önden Çekiş","cc":1598,"hp":105,"sourceStatus":"legacy"},
+    {"brand":"Alfa Romeo","year":"2015","model":"Giulietta","fuel":"Dizel","engine":"1.6 JTD 105 HP","trans":"Manuel","pack":"Distinctive","body":"HB","drive":"Önden Çekiş","cc":1598,"hp":105,"sourceStatus":"legacy"},
+    {"brand":"Alfa Romeo","year":"2022","model":"Giulia","fuel":"Benzin","engine":"2.0 T Q4 280 HP","trans":"Otomatik","pack":"Veloce","body":"Sedan","drive":"4x4","cc":1995,"hp":280,"sourceStatus":"legacy"},
+    {"brand":"Alfa Romeo","year":"2023","model":"Giulia","fuel":"Benzin","engine":"2.0 T Q4 280 HP","trans":"Otomatik","pack":"Competizione","body":"Sedan","drive":"4x4","cc":1995,"hp":280,"sourceStatus":"legacy"},
+    {"brand":"Cupra","year":"2023","model":"Leon","fuel":"Hibrit","engine":"1.5 eTSI 150 HP","trans":"Otomatik","pack":"Standart","body":"HB","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"Cupra","year":"2024","model":"Leon","fuel":"Hibrit","engine":"1.5 eTSI 150 HP","trans":"Otomatik","pack":"Standart","body":"HB","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"legacy"},
+    {"brand":"MG","year":"2023","model":"MG4","fuel":"Elektrik","engine":"51 kWh 170 HP","trans":"Otomatik","pack":"Comfort","body":"HB","drive":"Arkadan İtiş","cc":null,"hp":170,"sourceStatus":"legacy"},
+    {"brand":"MG","year":"2023","model":"MG4","fuel":"Elektrik","engine":"64 kWh 204 HP","trans":"Otomatik","pack":"Luxury","body":"HB","drive":"Arkadan İtiş","cc":null,"hp":204,"sourceStatus":"legacy"},
+    {"brand":"TOGG","year":"2025","model":"T10X","fuel":"Elektrik","engine":"160 kW 218 HP","trans":"Otomatik","pack":"V1 RWD Standart Menzil","body":"SUV","drive":"Arkadan İtiş","cc":null,"hp":218,"sourceStatus":"legacy"},
+    {"brand":"TOGG","year":"2025","model":"T10X","fuel":"Elektrik","engine":"160 kW 218 HP","trans":"Otomatik","pack":"V1 RWD Uzun Menzil","body":"SUV","drive":"Arkadan İtiş","cc":null,"hp":218,"sourceStatus":"legacy"},
+    {"brand":"TOGG","year":"2025","model":"T10X","fuel":"Elektrik","engine":"160 kW 218 HP","trans":"Otomatik","pack":"V2 RWD Uzun Menzil","body":"SUV","drive":"Arkadan İtiş","cc":null,"hp":218,"sourceStatus":"legacy"},
+    {"brand":"TOGG","year":"2025","model":"T10X","fuel":"Elektrik","engine":"320 kW 435 HP","trans":"Otomatik","pack":"V2 4More Obsidiyen","body":"SUV","drive":"4x4","cc":null,"hp":435,"sourceStatus":"legacy"},
+    {"brand":"Tesla","year":"2025","model":"Model Y","fuel":"Elektrik","engine":"159 kW 213 HP","trans":"Otomatik","pack":"Premium Standart Menzil","body":"SUV","drive":"Arkadan İtiş","cc":null,"hp":213,"sourceStatus":"legacy"},
+    {"brand":"BYD","year":"2025","model":"Atto 3","fuel":"Elektrik","engine":"150 kW 204 HP","trans":"Otomatik","pack":"Design","body":"SUV","drive":"Önden Çekiş","cc":null,"hp":204,"sourceStatus":"legacy"},
+    {"brand":"Chery","year":"2024","model":"Tiggo 7 Pro Max","fuel":"Benzin","engine":"1.6 TGDI 145 HP","trans":"Otomatik","pack":"Intelligent","body":"SUV","drive":"Önden Çekiş","cc":1598,"hp":145,"sourceStatus":"legacy"},
+    {"brand":"Chery","year":"2024","model":"Tiggo 7 Pro Max","fuel":"Benzin","engine":"1.6 TGDI 145 HP","trans":"Otomatik","pack":"Exceptional","body":"SUV","drive":"Önden Çekiş","cc":1598,"hp":145,"sourceStatus":"legacy"},
+    {"brand":"Renault","year":"2024","model":"Megane Sedan","fuel":"Benzin","engine":"1.3 TCe 140 HP","trans":"Manuel","pack":"Joy","body":"Sedan","drive":"Önden Çekiş","cc":1332,"hp":140,"sourceStatus":"verified","sources":["https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-2024-fiyat-listesi_llvy8c13dn.pdf","https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-02022024.pdf.asset.pdf/7dfc7afd1c.pdf"]},
+    {"brand":"Renault","year":"2024","model":"Megane Sedan","fuel":"Benzin","engine":"1.3 TCe 140 HP","trans":"Otomatik","pack":"Joy","body":"Sedan","drive":"Önden Çekiş","cc":1332,"hp":140,"sourceStatus":"verified","sources":["https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-2024-fiyat-listesi_llvy8c13dn.pdf","https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-02022024.pdf.asset.pdf/7dfc7afd1c.pdf"]},
+    {"brand":"Renault","year":"2024","model":"Megane Sedan","fuel":"Benzin","engine":"1.3 TCe 140 HP","trans":"Otomatik","pack":"Joy Comfort","body":"Sedan","drive":"Önden Çekiş","cc":1332,"hp":140,"sourceStatus":"verified","sources":["https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-2024-fiyat-listesi_llvy8c13dn.pdf","https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-02022024.pdf.asset.pdf/7dfc7afd1c.pdf"]},
+    {"brand":"Renault","year":"2024","model":"Megane Sedan","fuel":"Benzin","engine":"1.3 TCe 140 HP","trans":"Otomatik","pack":"Touch","body":"Sedan","drive":"Önden Çekiş","cc":1332,"hp":140,"sourceStatus":"verified","sources":["https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-2024-fiyat-listesi_llvy8c13dn.pdf","https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-02022024.pdf.asset.pdf/7dfc7afd1c.pdf"]},
+    {"brand":"Renault","year":"2024","model":"Megane Sedan","fuel":"Benzin","engine":"1.3 TCe 140 HP","trans":"Otomatik","pack":"Icon","body":"Sedan","drive":"Önden Çekiş","cc":1332,"hp":140,"sourceStatus":"verified","sources":["https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-2024-fiyat-listesi_llvy8c13dn.pdf","https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-02022024.pdf.asset.pdf/7dfc7afd1c.pdf"]},
+    {"brand":"Renault","year":"2024","model":"Megane Sedan","fuel":"Dizel","engine":"1.5 Blue dCi 115 HP","trans":"Otomatik","pack":"Touch","body":"Sedan","drive":"Önden Çekiş","cc":1461,"hp":115,"sourceStatus":"verified","sources":["https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-2024-fiyat-listesi_llvy8c13dn.pdf","https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-02022024.pdf.asset.pdf/7dfc7afd1c.pdf"]},
+    {"brand":"Renault","year":"2024","model":"Megane Sedan","fuel":"Dizel","engine":"1.5 Blue dCi 115 HP","trans":"Otomatik","pack":"Icon","body":"Sedan","drive":"Önden Çekiş","cc":1461,"hp":115,"sourceStatus":"verified","sources":["https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-2024-fiyat-listesi_llvy8c13dn.pdf","https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-02022024.pdf.asset.pdf/7dfc7afd1c.pdf"]},
+    {"brand":"Volkswagen","year":"2025","model":"Golf","fuel":"Benzin","engine":"1.5 TSI 116 HP","trans":"Manuel","pack":"Impression","body":"HB","drive":"Önden Çekiş","cc":1498,"hp":116,"sourceStatus":"verified","sources":["https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-11-24072025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf","https://www.eskihisarotomotiv.com.tr/images/araclar/500b67a9c2ba4b1.pdf"]},
+    {"brand":"Volkswagen","year":"2025","model":"Golf","fuel":"Hibrit","engine":"1.5 eTSI 116 HP","trans":"Otomatik","pack":"Life","body":"HB","drive":"Önden Çekiş","cc":1498,"hp":116,"sourceStatus":"verified","sources":["https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-11-24072025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf","https://www.eskihisarotomotiv.com.tr/images/araclar/500b67a9c2ba4b1.pdf"]},
+    {"brand":"Volkswagen","year":"2025","model":"Golf","fuel":"Hibrit","engine":"1.5 eTSI 116 HP","trans":"Otomatik","pack":"Style","body":"HB","drive":"Önden Çekiş","cc":1498,"hp":116,"sourceStatus":"verified","sources":["https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-11-24072025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf","https://www.eskihisarotomotiv.com.tr/images/araclar/500b67a9c2ba4b1.pdf"]},
+    {"brand":"Volkswagen","year":"2025","model":"Golf","fuel":"Hibrit","engine":"1.5 eTSI 150 HP","trans":"Otomatik","pack":"Style","body":"HB","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"verified","sources":["https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-11-24072025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf","https://www.eskihisarotomotiv.com.tr/images/araclar/500b67a9c2ba4b1.pdf"]},
+    {"brand":"Volkswagen","year":"2025","model":"Golf","fuel":"Hibrit","engine":"1.5 eTSI 150 HP","trans":"Otomatik","pack":"R-Line","body":"HB","drive":"Önden Çekiş","cc":1498,"hp":150,"sourceStatus":"verified","sources":["https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-11-24072025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf","https://www.eskihisarotomotiv.com.tr/images/araclar/500b67a9c2ba4b1.pdf"]},
+    {"brand":"Toyota","year":"2024","model":"C-HR","fuel":"Hibrit","engine":"1.8 Hybrid 140 HP","trans":"Otomatik","pack":"Passion","body":"SUV","drive":"Önden Çekiş","cc":1798,"hp":140,"sourceStatus":"verified","sources":["https://cdn.cetas.com.tr/Delivery/Public/File/toyota-fiyat-listesi_gn6hw3osl1.pdf","https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/toyota-c-hr/ng24/Yeni%20Toyota%20C-HR%20Bro%C5%9F%C3%BCr%20ve%20Teknik%20Donan%C4%B1m%20Tablosu.pdf"]},
+    {"brand":"Toyota","year":"2024","model":"C-HR","fuel":"Hibrit","engine":"1.8 Hybrid 140 HP","trans":"Otomatik","pack":"Passion X-Sport","body":"SUV","drive":"Önden Çekiş","cc":1798,"hp":140,"sourceStatus":"verified","sources":["https://cdn.cetas.com.tr/Delivery/Public/File/toyota-fiyat-listesi_gn6hw3osl1.pdf","https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/toyota-c-hr/ng24/Yeni%20Toyota%20C-HR%20Bro%C5%9F%C3%BCr%20ve%20Teknik%20Donan%C4%B1m%20Tablosu.pdf"]},
+    {"brand":"Toyota","year":"2024","model":"C-HR","fuel":"Hibrit","engine":"1.8 Hybrid 140 HP","trans":"Otomatik","pack":"Passion X-Style","body":"SUV","drive":"Önden Çekiş","cc":1798,"hp":140,"sourceStatus":"verified","sources":["https://cdn.cetas.com.tr/Delivery/Public/File/toyota-fiyat-listesi_gn6hw3osl1.pdf","https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/toyota-c-hr/ng24/Yeni%20Toyota%20C-HR%20Bro%C5%9F%C3%BCr%20ve%20Teknik%20Donan%C4%B1m%20Tablosu.pdf"]}
   ];
-  const catalogue=egea.flatMap(([engine,cc,hp,fuel,trans,packs])=>packs.map(pack=>({
-    brand:'Fiat',model:'Egea',year:'2022',engine,cc,hp,fuel,trans,pack,body:'Sedan',drive:'Önden Çekiş'
-  })));
-  for(const v of VARIANTS){
-    for(let y=v.from;y<=Math.min(v.to,CUR_YEAR);y++){
-      catalogue.push({...v,year:String(y),engine:v.cc+' cc · '+v.hp+' HP · '+v.fuel});
-    }
-  }
-  // Türkiye pazarı. Kaynaklar ve kapsam KATALOG.md dosyasında.
-  function addVehicle(brand,model,year,engine,cc,hp,fuel,body,trans,packs,drive='Önden Çekiş'){
-    for(const pack of packs.split('|')){
-      catalogue.push({brand,model,year:String(year),engine:engine+' '+hp+' HP',cc,hp,fuel,body,trans,pack,drive});
-    }
-  }
-  const M='Manuel', A='Otomatik', AMT='Yarı otomatik', B='Benzin', D='Dizel', H='Hibrit';
-  const sedanEngines={
-    fire:['1.4 Fire',1368,95,B], mj13:['1.3 Multijet',1248,95,D],
-    mj120:['1.6 Multijet',1598,120,D], mj130:['1.6 Multijet',1598,130,D],
-    torq:['1.6 E-Torq',1598,110,B], fly:['1.0 Firefly',999,100,B], hybrid:['1.5 T4 Hibrit',1469,130,H]
-  };
-  function addSedan(year,key,trans,packs){
-    addVehicle('Fiat','Egea',year,...sedanEngines[key],'Sedan',trans,packs);
-  }
-  for(const key of ['fire','mj13']){
-    addSedan(2016,key,M,'Easy|Urban');
-    addSedan(2017,key,M,'Easy|Urban|Lounge');
-    addSedan(2018,key,M,'Easy|Urban|Mirror');
-    addSedan(2019,key,M,'Easy|Urban Plus|Mirror');
-    addSedan(2021,key,M,'Easy|Urban|Lounge');
-  }
-  for(const year of [2016,2017]){
-    addSedan(year,'torq',A,year===2016?'Urban|Lounge':'Urban|Lounge|Lounge Plus');
-    addSedan(year,'mj120',M,year===2016?'Urban|Lounge':'Urban|Lounge|Lounge Plus');
-  }
-  addSedan(2017,'mj120',A,'Comfort|Urban|Lounge|Lounge Plus');
-  addSedan(2018,'torq',A,'Urban|Mirror|Lounge Plus');
-  addSedan(2019,'torq',A,'Urban|Urban Plus');
-  addSedan(2019,'fire',M,'Urban');
-  for(const year of [2018,2019]){
-    const trims=year===2018?'Urban|Mirror|Lounge Plus':'Urban Plus|Mirror|Lounge Plus';
-    addSedan(year,'mj120',M,trims);
-    addSedan(year,'mj120',A,'Easy|'+trims);
-  }
-  addSedan(2020,'fire',M,'Easy|Urban|Urban Plus');
-  addSedan(2020,'mj13',M,'Easy');
-  addSedan(2020,'mj120',A,'Easy|Urban');
-  addSedan(2021,'mj130',M,'Urban|Lounge');
-  addSedan(2021,'fly',M,'Urban|Lounge');
-  for(const year of [2023,2024]){
-    const trims=year===2023?'Easy|Urban|Lounge':'Easy|Urban|Lounge|Limited';
-    addSedan(year,'fire',M,year===2023?'Easy|Easy Plus|Urban|Lounge':trims);
-    addSedan(year,'mj13',M,'Easy|Urban|Lounge');
-    addSedan(year,'mj130',M,'Urban');
-    addSedan(year,'mj130',A,trims);
-    addSedan(year,'hybrid',A,trims);
-  }
-  addSedan(2025,'fire',M,'Easy|Urban|Lounge|Limited');
-
-  function hatch(brand,model,engine,cc,hp,trans,packs,fuel=B){
-    addVehicle(brand,model,2022,engine,cc,hp,fuel,'HB',trans,packs);
-  }
-  hatch('Hyundai','i20','1.4 MPI',1368,100,M,'Jump');
-  hatch('Hyundai','i20','1.4 MPI',1368,100,A,'Jump|Style|Style Plus|Elite');
-  hatch('Hyundai','i20','1.0 T-GDI',998,100,A,'Style');
-  hatch('Hyundai','i10','1.0 MPI',998,67,M,'Jump');
-  hatch('Hyundai','i10','1.0 MPI',998,67,AMT,'Jump');
-  hatch('Hyundai','i10','1.2 MPI',1197,84,AMT,'Style|Elite Çift Renk');
-  addVehicle('Ford','Focus',2022,'1.5 Ti-VCT',1496,123,B,'Sedan',M,'Trend X');
-  addVehicle('Ford','Focus',2022,'1.5 Ti-VCT',1496,123,B,'Sedan',A,'Trend X|Titanium');
-  addVehicle('Ford','Focus',2022,'1.5 EcoBlue',1499,120,D,'Sedan',A,'Trend X|Titanium');
-  hatch('Peugeot','208','1.2 PureTech',1199,75,M,'Active|Active Prime');
-  hatch('Peugeot','208','1.2 PureTech',1199,100,A,'Prime Selection|Active Prime');
-  hatch('Peugeot','208','1.2 PureTech',1199,130,A,'Allure Selection|GT');
-  hatch('Opel','Corsa','1.2',1199,75,M,'Elegance');
-  hatch('Opel','Corsa','1.2 Turbo',1199,100,A,'Edition|Elegance');
-  hatch('Opel','Corsa','1.2 Turbo',1199,130,A,'Ultimate');
-  hatch('Citroen','C3','1.2 PureTech',1199,83,M,'Feel');
-  hatch('Citroen','C3','1.2 PureTech',1199,110,A,'Feel Bold|Shine Business|Shine');
-  hatch('Skoda','Fabia','1.0 TSI',999,95,M,'Elite');
-  hatch('Skoda','Fabia','1.0 TSI',999,110,A,'Elite|Premium');
-  hatch('Seat','Ibiza','1.0 Evo',999,80,M,'Style');
-  hatch('Seat','Ibiza','1.0 EcoTSI',999,110,A,'Style');
-  hatch('Seat','Ibiza','1.5 EcoTSI ACT',1498,150,A,'FR');
-  hatch('Kia','Picanto','1.0 MPI',998,67,AMT,'Cool');
-  hatch('Kia','Rio','1.4 CVVT',1368,100,A,'Elegance Konfor');
-  hatch('Dacia','Sandero','1.0 TCe',999,90,A,'Essential');
-  hatch('Dacia','Sandero Stepway','1.0 TCe',999,90,M,'Essential|Comfort');
-  hatch('Dacia','Sandero Stepway','1.0 TCe',999,90,A,'Essential|Expression|Prestige');
-  hatch('Nissan','Micra','1.0 IG-T',999,92,M,'Visia');
-  hatch('Nissan','Micra','1.0 IG-T',999,92,A,'Visia|Tekna');
-  hatch('Suzuki','Swift','1.2 MHEV',1197,83,A,'GL Techno|GLX Premium',H);
-  addVehicle('Mercedes-Benz','A Serisi',2022,'A 200',1332,163,B,'Sedan',A,'AMG+');
-  addVehicle('Volvo','S60',2022,'B5 AWD',1969,250,H,'Sedan',A,'Inscription','4x4');
-  addVehicle('Mazda','3',2017,'1.5 Skyactiv-G',1496,120,B,'Sedan',A,'Power Sense');
-  hatch('DS Automobiles','DS4','1.5 BlueHDi',1499,130,A,'Trocadero',D);
-  hatch('Mini','Cooper','1.5',1499,136,A,'Signature');
-  hatch('Mitsubishi','Space Star','1.2 MIVEC',1193,71,A,'Intense');
-  // Kaynaklar KATALOG.md. Her satır tek bir model yılı içindir.
-  addVehicle('Tofaş','Şahin',1994,'1.6',1581,80,B,'Sedan',M,'5 Vites','Arkadan İtiş');
-  for(const gear of [M,A])addVehicle('Chevrolet','Cruze',2011,'1.6',1598,124,B,'Sedan',gear,'LS');
-  for(const year of [2013,2015])addVehicle('Alfa Romeo','Giulietta',year,'1.6 JTD',1598,105,D,'HB',M,'Distinctive');
-  addVehicle('Alfa Romeo','Giulia',2022,'2.0 T Q4',1995,280,B,'Sedan',A,'Veloce','4x4');
-  addVehicle('Alfa Romeo','Giulia',2023,'2.0 T Q4',1995,280,B,'Sedan',A,'Competizione','4x4');
-  for(const year of [2023,2024])addVehicle('Cupra','Leon',year,'1.5 eTSI',1498,150,H,'HB',A,'Standart');
-  addVehicle('MG','MG4',2023,'51 kWh',null,170,'Elektrik','HB',A,'Comfort','Arkadan İtiş');
-  addVehicle('MG','MG4',2023,'64 kWh',null,204,'Elektrik','HB',A,'Luxury','Arkadan İtiş');
-  // Model-year-specific additions, verified against manufacturer technical sheets and Turkish market references.
-  // Togg September 2025 catalogue: https://trumore-cdn.togg.cloud/EU/TOGG_T10X_0825_CTG_TR.pdf
-  addVehicle('TOGG','T10X',2025,'160 kW',null,218,'Elektrik','SUV',A,'V1 RWD Standart Menzil|V1 RWD Uzun Menzil|V2 RWD Uzun Menzil','Arkadan İtiş');
-  addVehicle('TOGG','T10X',2025,'320 kW',null,435,'Elektrik','SUV',A,'V2 4More Obsidiyen','4x4');
-  // https://www.tesla.com/tr_TR/support/power-consumption ; https://www.epey.com/araba/2025-tesla-model-y-213-hp-premium-standart-menzil-4x2.html
-  addVehicle('Tesla','Model Y',2025,'159 kW',null,213,'Elektrik','SUV',A,'Premium Standart Menzil','Arkadan İtiş');
-  // https://www.bydauto.com.tr/atto3 ; https://www.arabalar.com.tr/byd/atto-3/2025/design
-  addVehicle('BYD','Atto 3',2025,'150 kW',null,204,'Elektrik','SUV',A,'Design');
-  // https://cherytr.com/application/files/5917/2362/8681/TIGGO7_PRO_MAX_teknik-spec-2.pdf ; 2024 Turkish price list.
-  addVehicle('Chery','Tiggo 7 Pro Max',2024,'1.6 TGDI',1598,145,B,'SUV',A,'Intelligent|Exceptional');
+  /* CM_CATALOGUE_DATA_END */
   const PICK=['brand','year','model','fuel','engine','trans','pack'];
   function candidates(key,w=wiz){
     const before=PICK.slice(0,key?PICK.indexOf(key):PICK.length);

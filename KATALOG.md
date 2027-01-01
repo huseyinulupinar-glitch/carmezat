@@ -1,0 +1,55 @@
+# Carmezat araç kataloğu — veri şeması 1
+
+Türkiye pazarına özel otomobil kataloğu, `index.html` içindeki
+`CM_CATALOGUE_DATA_START` / `CM_CATALOGUE_DATA_END` işaretleri arasında tutulur.
+Bir kayıt **tek bir model yılına** ve mevcut seçim akışındaki tek bir kombinasyona
+karşılık gelir. Otomatik yıl aralığı çoğaltma artık kullanılmaz.
+
+## Kapsam (01.01.2027)
+
+- 325 farklı seçilebilir kombinasyon; 33 marka, 40 marka/model çifti.
+- 310 eski pilot kayıt işlevsel alanları değişmeden taşındı. `legacy` olarak
+  işaretlendiler: her satırın model yılı ve teknik bilgisi yeniden doğrulanmamıştır.
+  Önceki verinin geçmişi: commit 99c05477d5f20e9065cea93f7c1e4916208ebefd.
+- 15 yeni kayıt: 2024 Megane Sedan (7), 2025 Golf (5), 2024 C-HR (3).
+  Her kayıtta Türkiye'ye ait model yılı fiyat listesi ve teknik doküman adresleri
+  bulunur. `verified` işareti yapı denetimini ve editörün kaynak kontrolünü ifade
+  eder; otomatik dış doğruluk garantisi değildir.
+- Halen kapsamlı Türkiye kataloğu değildir. Eksik kombinasyonlar türetilmez.
+  DSG ve EDC gibi otomatik sürüş sağlayan şanzımanlar mevcut UI uyumu için
+  Otomatik kategorisine dahildir. eTSI mild hybrid, Hibrit olarak sınıflandırılır.
+- Kasa türü aynı seçim zincirinde çakışırsa otomatik birleştirme yapılmaz:
+  kasa seçimi eklenmeden o kombinasyonların ayrıştırılması mümkün değildir.
+
+## Yetkili veri aktarımı
+
+Node.js (18+) ile, depo kökünde:
+
+```bash
+node scripts/catalogue.mjs audit
+node --test scripts/catalogue.test.mjs
+node scripts/catalogue.mjs export ./carmezat-katalog-yedek.json
+node scripts/catalogue.mjs import ./yeni-veriler.json
+node scripts/catalogue.mjs import ./yeni-veriler.json --write
+node --test scripts/catalogue.test.mjs
+```
+
+İçe aktarma varsayılan olarak yalnızca denetim yapar; `--write` açıkça verilirse
+yeni benzersiz kayıtları ekler. Var olan kombinasyonun teknik değerlerinde
+çakışma varsa hiçbir kayıt yazılmaz. Yanlış tarih, boş alan, bilinmeyen marka,
+eksik kaynak ve geçersiz teknik değerler reddedilir. Dışa aktarım mevcut dosyayı
+ezmez. Eski kayıtlardaki düzeltmeler kaynak kontrolüyle, ayrı bir değişiklik
+olarak yapılmalıdır (kasıtlı olarak otomatik üzerine yazma yapılmaz).
+
+JSON üst düzeyi: `{"schemaVersion":1,"market":"TR","vehicles":[...]}`.
+Kayıt alanları: brand, year, model, fuel, engine, trans, pack, cc, hp, body,
+drive, sourceStatus, sources. year dört haneli model yılı (metin); cc tam sayı
+veya elektriklide null; hp tam sayı; sources https kaynak URL listesi.
+
+Kaynak adresi varlığı veri lisansı yerine geçmez. Yeni kayıtlar yalnızca
+Türkiye pazarında tam eşleşmesi doğrulanmış ve Carmezat'ın kullanım/yayın hakkı
+olan verilerden oluşturulmalıdır. Araç seçimi sırasında HTML istemciye
+gönderildiği için lisanslı toplu verinin ham dosyası, sözleşme veya özel erişim
+anahtarları buraya konmamalıdır. Tam katalog için kalıcı sunucu veritabanı,
+sunucu tarafında filtreleme ve lisansın izin verdiği yedekleme/taşınabilirlik
+tasarlanacak; bu dosya biçimi taşıma için başlangıç noktasıdır.
