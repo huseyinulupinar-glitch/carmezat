@@ -61,3 +61,9 @@ Yukarıdaki 347 kayıt ilk pilot/üretim durumudur. Bu dal 96 kaynak doğrulamal
 yeni kayıt ekleyerek 443 kombinasyona, 33 markaya, 68 marka/model çiftine ve
 133 doğrulanmış kombinasyona ulaşır. Detaylar: `catalogue/2025-tr-expansion.md`.
 310 legacy kayıt değiştirilmedi.
+
+## Türkiye kaynaklı genişletme (02.01.2027)
+107 yeni konfigürasyon ve 9 birebir legacy satır doğrulaması: 550 kombinasyon,
+33 marka, 78 marka/model çifti; 249 verified, 301 legacy. Bu sayılar geliştirme
+dalındaki dosyayı ifade eder. 96 marka adından 63'ü henüz veri içermez.
+Bkz. `catalogue/2024-2026-tr-expansion.md`. Diğer modüller katalog tamamlanana kadar beklemede.

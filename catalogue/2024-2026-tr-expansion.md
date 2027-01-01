@@ -1,0 +1,10 @@
+# Türkiye araç kataloğu — 02.01.2027
+107 yeni kayıt, 9 mevcut satırın kaynak doğrulaması. Geliştirme dalı hedefi 550 kombinasyon; 33 marka, 78 marka/model çifti, 249 verified, 301 legacy. Bu tüm Türkiye kataloğu değildir.
+- Fiat: 20 ek, 9 doğrulama. 2024 ve 2025 model yılı açıkça belirtilen Nisan 2025 Fiat Egea Sedan/Cross satış dokümanı (üreticinin dokümanının kamuya açık üçüncü taraf kopyası) ve Fiat teknik belgeleri. Cross, şemadaki SUV/crossover sınıfıyla ayrı model; Sedan mevcut Egea adı altında korunur. Easy Plus gibi özel opsiyonlar ayrı donanım olarak türetilmedi. 2024 stok listesinde görünmeyen eski kayıtlar silinmedi veya doğrulanmış ilan edilmedi.
+- Opel: 33 ek. Mart/Aralık 2026 Opel Türkiye model-yılı sütunları ve Opel/Stellantis teknik dokümanları. Hibrit güçleri toplam sistem gücüdür (110/145 HP). Frontera batarya alternatifleri ayrı motor seçimi. Astra dizel motor hacmi kaynaklarda 1498/1499 tutarsızlığı nedeniyle beklemede. Ticari modeller bu partiye dahil değil.
+- Seat: 8 ek. Doğuş Oto Ekim 2025 MY25 listesi ve SEAT teknik belgeleri.
+- Cupra: 11 ek. Doğuş Oto Mayıs/Kasım 2025 MY25 listeleri ve CUPRA teknik belgeleri.
+- Volkswagen: 35 ek. Doğuş Oto 05.11.2026 MY26 listesinde birebir bulunan motor/şanzıman/paketler, teknik üretici/bayi katalogları; Golf GTI/R, yeni T-Roc ve Tayron Life dahil. Opsiyonel koltuk sayısı ayrı donanım yapılmadı.
+Her satır kaynak adreslerini taşır. Fiyat tutarları, görseller, tanıtım metinleri kopyalanmadı. Çıkarımlar sadece açık listelenen konfigürasyonlarla sınırlı.
+## Sonraki katalog işleri
+96 marka adının 33'ünde kayıt var; 63 markada katalog yok. Bunlar marka/model/yıl kapsamının eksiksiz olduğu anlamına gelmez. 301 legacy kayıt tek tek kontrol edilecek; örneğin Corolla 122 HP model yılı ve Astra motor hacmi. 2027 ve eski yıllar dahil diğer kombinasyonlar üretici/distribütör belgelerinden kademeli doldurulacak. Ücretli hizmet yok. Her parti test ve kaynak incelemesinden sonra dev veritabanına aktarılır. Üretim yayını ve diğer modüllere geçiş yok.

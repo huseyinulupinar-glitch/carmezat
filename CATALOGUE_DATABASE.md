@@ -26,3 +26,13 @@ BMW vb. eski satırlar ancak kaynakla doğrulanarak düzeltilecektir. Tam katalo
 `005_verified_expansion_2025.sql` pilot 347 satır üzerine güvenli ekleme yapar;
 `006_expansion_checks.sql` 443 satırı ve seçim/gizlilik kontrollerini doğrular.
 Ayrıntılar `catalogue/2025-tr-expansion.md` belgesinde. 004 yalnızca ilk pilot aktarımı kontrol eder.
+
+## 02.01.2027 doğrulanmış genişletme
+`catalogue/2024-2026-tr-expansion.json`: 107 yeni kombinasyon ve mevcut
+9 legacy satırın yalnızca kaynak/doğrulama meta verisinin güncellenmesi.
+`node scripts/verified-batch.mjs` denetim; `--write` HTML ve 007 SQL üretir.
+`supabase/007_verified_catalogue_batch.sql` atomik aktarım; herhangi bir
+teknik çakışma, eksik doğrulama hedefi veya pasif kayıt tüm işlemi iptal eder.
+`supabase/008_catalogue_batch_checks.sql`: 550 toplam, 249 verified ve 301 legacy;
+seçim zinciri ve erişim kontrolleri. Yalnız geliştirme veritabanı için.
+`node --test scripts/*.test.*` ile regresyon kontrolleri.

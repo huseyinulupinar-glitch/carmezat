@@ -1,0 +1,2119 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "cc": 1368,
+      "hp": 95,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "cc": 1368,
+      "hp": 95,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "cc": 1598,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "cc": 1598,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Easy",
+      "cc": 1598,
+      "hp": 130,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "cc": 1598,
+      "hp": 130,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "cc": 1598,
+      "hp": 130,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Limited",
+      "cc": 1598,
+      "hp": 130,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "cc": 1598,
+      "hp": 130,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "cc": 1598,
+      "hp": 130,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "cc": 1598,
+      "hp": 130,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Manuel",
+      "pack": "Limited",
+      "cc": 1598,
+      "hp": 130,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea Cross",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Street",
+      "cc": 1368,
+      "hp": 95,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea Cross",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "cc": 1368,
+      "hp": 95,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea Cross",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "cc": 1368,
+      "hp": 95,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea Cross",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Limited",
+      "cc": 1368,
+      "hp": 95,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea Cross",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Street",
+      "cc": 1598,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea Cross",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "cc": 1598,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea Cross",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "cc": 1598,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea Cross",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Limited",
+      "cc": 1598,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/modeller/egea/cross",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Corsa",
+      "fuel": "Benzin",
+      "engine": "1.2 Turbo 100 HP",
+      "trans": "Otomatik",
+      "pack": "Edition",
+      "cc": 1199,
+      "hp": 100,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Corsa",
+      "fuel": "Benzin",
+      "engine": "1.2 Turbo 100 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 100,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Corsa",
+      "fuel": "Benzin",
+      "engine": "1.2 Turbo 100 HP",
+      "trans": "Manuel",
+      "pack": "Edition",
+      "cc": 1199,
+      "hp": 100,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Corsa",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 110 HP",
+      "trans": "Otomatik",
+      "pack": "Edition",
+      "cc": 1199,
+      "hp": 110,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Corsa",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 110 HP",
+      "trans": "Otomatik",
+      "pack": "Edition",
+      "cc": 1199,
+      "hp": 110,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Corsa",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 145,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Corsa",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 145,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Corsa",
+      "fuel": "Elektrik",
+      "engine": "100 kW 136 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": null,
+      "hp": 136,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Corsa",
+      "fuel": "Elektrik",
+      "engine": "100 kW 136 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": null,
+      "hp": 136,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Frontera",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "Edition",
+      "cc": 1199,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Frontera",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Frontera",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "Edition",
+      "cc": 1199,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Frontera",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Frontera",
+      "fuel": "Elektrik",
+      "engine": "44 kWh 113 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": null,
+      "hp": 113,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.de/content/dam/opel/germany/fahrzeuge/frontera/PreislisteFronteraC2-260211.pdf"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Frontera",
+      "fuel": "Elektrik",
+      "engine": "44 kWh 113 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": null,
+      "hp": 113,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.de/content/dam/opel/germany/fahrzeuge/frontera/PreislisteFronteraC2-260211.pdf"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Frontera",
+      "fuel": "Elektrik",
+      "engine": "54 kWh 113 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": null,
+      "hp": 113,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.de/content/dam/opel/germany/fahrzeuge/frontera/PreislisteFronteraC2-260211.pdf"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Frontera",
+      "fuel": "Elektrik",
+      "engine": "54 kWh 113 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": null,
+      "hp": 113,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.de/content/dam/opel/germany/fahrzeuge/frontera/PreislisteFronteraC2-260211.pdf"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Mokka",
+      "fuel": "Benzin",
+      "engine": "1.2 Turbo 130 HP",
+      "trans": "Otomatik",
+      "pack": "Edition",
+      "cc": 1199,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Mokka",
+      "fuel": "Benzin",
+      "engine": "1.2 Turbo 130 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Mokka",
+      "fuel": "Benzin",
+      "engine": "1.2 Turbo 136 HP",
+      "trans": "Manuel",
+      "pack": "Edition",
+      "cc": 1199,
+      "hp": 136,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Mokka",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Mokka",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Mokka",
+      "fuel": "Elektrik",
+      "engine": "207 kW 281 HP",
+      "trans": "Otomatik",
+      "pack": "GSE",
+      "cc": null,
+      "hp": 281,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi10.12.2026.pdf",
+        "https://www.opel.com.tr/araclar/mokka-ailesi/mokka-gse/genel-bakis.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Astra",
+      "fuel": "Benzin",
+      "engine": "1.2 Turbo 130 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 130,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://neskaropel.neskar.com/uploads/content-detail/pdf/618fc6dafe2f130459c5940f420c977a1730312023.pdf"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Astra",
+      "fuel": "Elektrik",
+      "engine": "115 kW 156 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": null,
+      "hp": 156,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.media.stellantis.com/me-tr/opel/press/turkey-opel-astra-elektrik-tuerkiye-de-satisa-sunuldu"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Grandland",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "Edition",
+      "cc": 1199,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Grandland",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Grandland",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "Edition",
+      "cc": 1199,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Grandland",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": 1199,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.opel.com.tr/opel-hakkinda/cevre-yakit-ekonomisi-emisyon-bilgileri.html"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Grandland",
+      "fuel": "Elektrik",
+      "engine": "157 kW 213 HP",
+      "trans": "Otomatik",
+      "pack": "Edition",
+      "cc": null,
+      "hp": 213,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.media.stellantis.com/em-en/opel/press/to-the-power-of-four-opel-grandland-electric-awd-ready-to-order-now"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2025",
+      "model": "Grandland",
+      "fuel": "Elektrik",
+      "engine": "157 kW 213 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": null,
+      "hp": 213,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.media.stellantis.com/em-en/opel/press/to-the-power-of-four-opel-grandland-electric-awd-ready-to-order-now"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Grandland",
+      "fuel": "Elektrik",
+      "engine": "157 kW 213 HP",
+      "trans": "Otomatik",
+      "pack": "Edition",
+      "cc": null,
+      "hp": 213,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi5.3.2026_13.03.pdf",
+        "https://www.media.stellantis.com/em-en/opel/press/to-the-power-of-four-opel-grandland-electric-awd-ready-to-order-now"
+      ]
+    },
+    {
+      "brand": "Opel",
+      "year": "2026",
+      "model": "Grandland",
+      "fuel": "Elektrik",
+      "engine": "239 kW 325 HP",
+      "trans": "Otomatik",
+      "pack": "GS",
+      "cc": null,
+      "hp": 325,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiyatlisteleri.opel.com.tr/Assets/files/Opel_Tum_Modeller_Fiyat_Listesi10.12.2026.pdf",
+        "https://www.media.stellantis.com/em-en/opel/press/to-the-power-of-four-opel-grandland-electric-awd-ready-to-order-now"
+      ]
+    },
+    {
+      "brand": "Seat",
+      "year": "2025",
+      "model": "Ibiza",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoTSI 115 HP",
+      "trans": "Otomatik",
+      "pack": "Style",
+      "cc": 999,
+      "hp": 115,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Seat/seat-03-ekm-2025-my25-13-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.seat.com.tr/modeller/ibiza2025/teknik-ozellikler/style"
+      ]
+    },
+    {
+      "brand": "Seat",
+      "year": "2025",
+      "model": "Ibiza",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoTSI 115 HP",
+      "trans": "Otomatik",
+      "pack": "FR",
+      "cc": 999,
+      "hp": 115,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Seat/seat-03-ekm-2025-my25-13-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.seat.com.tr/modeller/ibiza2025/teknik-ozellikler/style"
+      ]
+    },
+    {
+      "brand": "Seat",
+      "year": "2025",
+      "model": "Arona",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoTSI 115 HP",
+      "trans": "Otomatik",
+      "pack": "Style",
+      "cc": 999,
+      "hp": 115,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Seat/seat-03-ekm-2025-my25-13-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.seat.com.tr/modeller/arona2025/teknik-ozellikler/fr"
+      ]
+    },
+    {
+      "brand": "Seat",
+      "year": "2025",
+      "model": "Arona",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoTSI 115 HP",
+      "trans": "Otomatik",
+      "pack": "FR",
+      "cc": 999,
+      "hp": 115,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Seat/seat-03-ekm-2025-my25-13-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.seat.com.tr/modeller/arona2025/teknik-ozellikler/fr"
+      ]
+    },
+    {
+      "brand": "Seat",
+      "year": "2025",
+      "model": "Ateca",
+      "fuel": "Benzin",
+      "engine": "1.5 EcoTSI ACT 150 HP",
+      "trans": "Otomatik",
+      "pack": "Xperience",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Seat/seat-03-ekm-2025-my25-13-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://fs.seat.com.tr/seatweb_files/20212316320298_YENI_SEAT_ATECA_KATALOG_2021_WEB.pdf"
+      ]
+    },
+    {
+      "brand": "Seat",
+      "year": "2025",
+      "model": "Ateca",
+      "fuel": "Benzin",
+      "engine": "1.5 EcoTSI ACT 150 HP",
+      "trans": "Otomatik",
+      "pack": "FR Dark Edition",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Seat/seat-03-ekm-2025-my25-13-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://fs.seat.com.tr/seatweb_files/20212316320298_YENI_SEAT_ATECA_KATALOG_2021_WEB.pdf"
+      ]
+    },
+    {
+      "brand": "Seat",
+      "year": "2025",
+      "model": "Leon",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "FR",
+      "cc": 1498,
+      "hp": 116,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Seat/seat-03-ekm-2025-my25-13-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.seat.com/content/dam/countries/de/seat-website/download/pdf/autos/modelle/preisliste/leon/cars-models-pricelist-KL1-NA-NA-NA.pdf"
+      ]
+    },
+    {
+      "brand": "Seat",
+      "year": "2025",
+      "model": "Leon",
+      "fuel": "Hibrit",
+      "engine": "1.5 eHybrid 204 HP",
+      "trans": "Otomatik",
+      "pack": "FR",
+      "cc": 1498,
+      "hp": 204,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Seat/seat-03-ekm-2025-my25-13-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.seat.com/content/dam/countries/de/seat-website/download/pdf/autos/modelle/preisliste/leon/cars-models-pricelist-KL1-NA-NA-NA.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Leon",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "VZ-Line",
+      "cc": 1498,
+      "hp": 150,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/ie/cupra-website/brochure/leon/20250509-cupra-ireland-product-guide-leon-pa.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Leon",
+      "fuel": "Benzin",
+      "engine": "2.0 TSI 300 HP",
+      "trans": "Otomatik",
+      "pack": "VZ",
+      "cc": 1984,
+      "hp": 300,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/ie/cupra-website/brochure/leon/20250509-cupra-ireland-product-guide-leon-pa.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Formentor",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Impulse",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/ie/cupra-website/product-guide/new-formentor/20250630-cupra-ireland-product-guide-formentor-pa.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Formentor",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Supreme",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/ie/cupra-website/product-guide/new-formentor/20250630-cupra-ireland-product-guide-formentor-pa.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Formentor",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "VZ-Line",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/ie/cupra-website/product-guide/new-formentor/20250630-cupra-ireland-product-guide-formentor-pa.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Formentor",
+      "fuel": "Hibrit",
+      "engine": "1.5 eHybrid 204 HP",
+      "trans": "Otomatik",
+      "pack": "Supreme",
+      "cc": 1498,
+      "hp": 204,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/ie/cupra-website/product-guide/new-formentor/20250630-cupra-ireland-product-guide-formentor-pa.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Formentor",
+      "fuel": "Hibrit",
+      "engine": "1.5 eHybrid 272 HP",
+      "trans": "Otomatik",
+      "pack": "VZ",
+      "cc": 1498,
+      "hp": 272,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/ie/cupra-website/product-guide/new-formentor/20250630-cupra-ireland-product-guide-formentor-pa.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Formentor",
+      "fuel": "Benzin",
+      "engine": "2.0 TSI 333 HP",
+      "trans": "Otomatik",
+      "pack": "VZ",
+      "cc": 1984,
+      "hp": 333,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/ie/cupra-website/product-guide/new-formentor/20250630-cupra-ireland-product-guide-formentor-pa.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Terramar",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Impulse",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/gb/cupra-website/download-documents/2025/v1-cupra-terramar-price-list-08-2025.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Terramar",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Supreme",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/gb/cupra-website/download-documents/2025/v1-cupra-terramar-price-list-08-2025.pdf"
+      ]
+    },
+    {
+      "brand": "Cupra",
+      "year": "2025",
+      "model": "Terramar",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "VZ-Line",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-05-mayis-2025-my25-07-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Cupra/cupra-01-kasim-2025-my25-15-25-nolu-tavsiye-edilen-anahtar-teslim-fiyat-listesi.pdf",
+        "https://www.cupra.com/content/dam/countries/gb/cupra-website/download-documents/2025/v1-cupra-terramar-price-list-08-2025.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Golf",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 116 HP",
+      "trans": "Manuel",
+      "pack": "Impression",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 116,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/500b67a9c2ba4b1.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Golf",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "Life",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 116,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/500b67a9c2ba4b1.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Golf",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 116,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/500b67a9c2ba4b1.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Golf",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/500b67a9c2ba4b1.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Golf",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/500b67a9c2ba4b1.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "T-Cross",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 116 HP",
+      "trans": "Manuel",
+      "pack": "Life",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 116,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/12/VW-T-Cross-2024-TR.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "T-Cross",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "Life",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 116,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/12/VW-T-Cross-2024-TR.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "T-Cross",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "Style",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 116,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/12/VW-T-Cross-2024-TR.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "T-Cross",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 116,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/12/VW-T-Cross-2024-TR.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 95 HP",
+      "trans": "Manuel",
+      "pack": "Life",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "Life",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 116,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "Style",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 116,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 116,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Style",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Tiguan",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Life",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/f2ecc8a60c0ee2e.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Tiguan",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/f2ecc8a60c0ee2e.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Tiguan",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/f2ecc8a60c0ee2e.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Tiguan",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "body": "SUV",
+      "drive": "4x4",
+      "cc": 1968,
+      "hp": 193,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/f2ecc8a60c0ee2e.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Tiguan",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "body": "SUV",
+      "drive": "4x4",
+      "cc": 1968,
+      "hp": 193,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/f2ecc8a60c0ee2e.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Tayron",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/yeni-tayron.html/__cslider/Fonksiyonel%20%C4%B0%C3%A7%20Mek%C3%A2n/contentslidersection/2.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Tayron",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Life",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/yeni-tayron.html/__cslider/Fonksiyonel%20%C4%B0%C3%A7%20Mek%C3%A2n/contentslidersection/2.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Tayron",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/yeni-tayron.html/__cslider/Fonksiyonel%20%C4%B0%C3%A7%20Mek%C3%A2n/contentslidersection/2.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Passat",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Impression",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Passat",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Business",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Passat",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Passat",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1498,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Passat",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "body": "Station Wagon",
+      "drive": "4x4",
+      "cc": 1968,
+      "hp": 193,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Passat",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "body": "Station Wagon",
+      "drive": "4x4",
+      "cc": 1968,
+      "hp": 193,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Passat",
+      "fuel": "Benzin",
+      "engine": "2.0 TSI 265 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "body": "Station Wagon",
+      "drive": "4x4",
+      "cc": 1984,
+      "hp": 265,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "T-Roc",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Life",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.volkswagen-newsroom.com/en/the-new-t-roc-international-media-drive-19983/drive-systems-19984"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "T-Roc",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Style",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.volkswagen-newsroom.com/en/the-new-t-roc-international-media-drive-19983/drive-systems-19984"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "T-Roc",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.volkswagen-newsroom.com/en/the-new-t-roc-international-media-drive-19983/drive-systems-19984"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Golf",
+      "fuel": "Benzin",
+      "engine": "2.0 TSI 265 HP",
+      "trans": "Otomatik",
+      "pack": "GTI",
+      "cc": 1984,
+      "hp": 265,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.volkswagen-newsroom.com/en/the-new-golf-gti-and-golf-gti-clubsport-18404/the-legendary-gti-turbocharged-engine-in-two-output-levels-18408"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2026",
+      "model": "Golf",
+      "fuel": "Benzin",
+      "engine": "2.0 TSI 333 HP",
+      "trans": "Otomatik",
+      "pack": "R",
+      "cc": 1984,
+      "hp": 333,
+      "body": "HB",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2026/2026-bnk-tl-26-09-05112026-volkswagen-2026-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.volkswagen-newsroom.com/en/the-new-golf-r-and-golf-r-variant-world-premiere-18466/the-turbocharged-engine-superior-333-ps-and-420-nm-18473"
+      ]
+    }
+  ],
+  "verifiedExisting": [
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "cc": 1368,
+      "hp": 95,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "cc": 1368,
+      "hp": 95,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Limited",
+      "cc": 1368,
+      "hp": 95,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Easy",
+      "cc": 1598,
+      "hp": 130,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "cc": 1598,
+      "hp": 130,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "cc": 1368,
+      "hp": 95,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "cc": 1368,
+      "hp": 95,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "cc": 1368,
+      "hp": 95,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2025",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Limited",
+      "cc": 1368,
+      "hp": 95,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/Fiat%20Egea%20Sedan%20fiyat%20listesi%20-%20Fiat%20Egea%20Cros.pdf",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/egea/2024/egea-sedan-kullanim-kilavuzu-agustos-aralik-2024.pdf"
+      ]
+    }
+  ]
+}
