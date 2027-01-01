@@ -52,3 +52,32 @@ test('2025 VW additions preserve exact model-specific drivetrains and packages',
   for(const model of ['ID.4','ID.7']) {const ev=vw(model); assert.equal(ev.length,1); assert(ev.every(v=>v.cc===null&&v.fuel==='Elektrik'&&v.drive==='Arkadan İtiş'));}
   assert.equal(vw('Golf GTI').length,1); assert.equal(vw('Golf R').length,1); assert.equal(vw('Touareg').length,2);
 });
+
+test('2024/2025 Fiat verified variants maintain year, engine and transmission exclusions',()=>{
+ const list=(model,year)=>rows.filter(v=>v.brand==='Fiat'&&v.model===model&&v.year===year&&v.sourceStatus==='verified');
+ const s=list('Egea','2025'),c=list('Egea Cross','2025');
+ assert.equal(s.length,12); assert.equal(c.length,8);
+ assert(s.filter(v=>v.hp===95).every(v=>v.trans==='Manuel'));
+ assert(s.filter(v=>v.hp===130).length===8);
+ assert(c.filter(v=>v.hp===130).every(v=>v.trans==='Otomatik'&&v.fuel==='Dizel'));
+ assert(!c.some(v=>v.pack==='Easy')); assert(!s.some(v=>v.pack==='Street'));
+ assert.equal(list('Egea','2024').length,5); assert.equal(list('Egea Cross','2024').length,4);
+});
+test('Renault verified 2024 and 2025 configurations do not invent automatic LPG or 2WD mild hybrid Duster',()=>{
+ const ren=(model,year)=>rows.filter(v=>v.brand==='Renault'&&v.model===model&&v.year===year&&v.sourceStatus==='verified');
+ for(const y of ['2024','2025']){
+  const d=ren('Duster',y); assert.equal(d.length,5);
+  assert(d.filter(v=>v.hp===100).every(v=>v.fuel==='Benzin & LPG'&&v.trans==='Manuel'&&v.pack==='Evolution'&&v.drive==='Önden Çekiş'));
+  assert(d.filter(v=>v.hp===130).every(v=>v.fuel==='Hibrit'&&v.trans==='Manuel'&&v.drive==='4x4'&&v.cc===1199));
+  assert(d.filter(v=>v.hp===145).every(v=>v.trans==='Otomatik'&&v.drive==='Önden Çekiş'));
+ }
+ const cl=ren('Clio','2025'); assert.equal(cl.length,3); assert(cl.every(v=>v.trans==='Otomatik'));
+ assert.equal(ren('Captur','2024').length,4); assert.equal(ren('Captur','2025').length,2);
+ assert.equal(ren('Megane Sedan','2025').length,4); assert(ren('Megane Sedan','2025').every(v=>v.trans==='Otomatik'));
+});
+test('2026 Hyundai transmissions and drivetrain remain package-specific',()=>{
+ const cars=(model,year='2026')=>rows.filter(v=>v.brand==='Hyundai'&&v.model===model&&v.year===year&&v.sourceStatus==='verified');
+ for(const model of ['i20','Bayon']){const list=cars(model);assert.equal(list.length,4);assert.deepEqual(list.filter(v=>v.trans==='Manuel').map(v=>v.pack),['Jump']);assert(list.every(v=>v.hp===90&&v.cc===998));}
+ const tuc=cars('Tucson'); assert.equal(tuc.length,4); assert(tuc.filter(v=>v.pack==='Elite Plus').every(v=>v.drive==='4x4'));assert(tuc.filter(v=>v.pack!=='Elite Plus').every(v=>v.drive==='Önden Çekiş'));assert.equal(cars('Tucson','2025').length,1);
+ assert.equal(cars('i30').length,2);assert.equal(cars('Kona').length,1);
+});
