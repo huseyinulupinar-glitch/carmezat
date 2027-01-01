@@ -7,11 +7,11 @@ karşılık gelir. Otomatik yıl aralığı çoğaltma artık kullanılmaz.
 
 ## Kapsam (01.01.2027)
 
-- 325 farklı seçilebilir kombinasyon; 33 marka, 40 marka/model çifti.
+- 347 farklı seçilebilir kombinasyon; 33 marka, 46 marka/model çifti.
 - 310 eski pilot kayıt işlevsel alanları değişmeden taşındı. `legacy` olarak
   işaretlendiler: her satırın model yılı ve teknik bilgisi yeniden doğrulanmamıştır.
   Önceki verinin geçmişi: commit 99c05477d5f20e9065cea93f7c1e4916208ebefd.
-- 15 yeni kayıt: 2024 Megane Sedan (7), 2025 Golf (5), 2024 C-HR (3).
+- 37 kaynakla doğrulanan kayıt: 2024 Megane Sedan (7), 2025 Golf (5), 2024 C-HR (3), 2025 Polo (4), 2025 T-Cross (4), 2025 T-Roc (3), 2024 Corolla Cross (5), 2024 Yaris Cross (4), 2024 Yaris (2).
   Her kayıtta Türkiye'ye ait model yılı fiyat listesi ve teknik doküman adresleri
   bulunur. `verified` işareti yapı denetimini ve editörün kaynak kontrolünü ifade
   eder; otomatik dış doğruluk garantisi değildir.
@@ -53,3 +53,5 @@ gönderildiği için lisanslı toplu verinin ham dosyası, sözleşme veya özel
 anahtarları buraya konmamalıdır. Tam katalog için kalıcı sunucu veritabanı,
 sunucu tarafında filtreleme ve lisansın izin verdiği yedekleme/taşınabilirlik
 tasarlanacak; bu dosya biçimi taşıma için başlangıç noktasıdır.
+
+01.01.2027 ekleme: Volkswagen için 11.03.2025 model yılı fiyat listesi ve üretici teknik katalogları; Toyota için 01.02.2025 yayın tarihli 2024 model yılı fiyat listesi ve Toyota teknik dokümanları kullanıldı. Ücretli servis/otomatik tahmin yok. T-Cross 85 kW güç değeri, 2025 fiyat listesindeki 116 PS adıyla saklandı.
