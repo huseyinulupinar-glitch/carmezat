@@ -41,3 +41,18 @@ test('Year, engine, transmission and trim remain tied to the same record',()=>{
   assert.equal(chr.length,3);
   assert(chr.every(v=>v.trans==='Otomatik'&&v.fuel==='Hibrit'));
 });
+
+test('Source-backed expansion retains exact year and correct engine, gearbox, trim',()=>{
+  const t=rows.filter(v=>v.model==='Taigo'&&v.brand==='Volkswagen'&&v.year==='2025');
+  assert.equal(t.length,6);
+  assert.deepEqual(t.filter(v=>v.engine==='1.0 TSI 95 HP').map(v=>[v.trans,v.pack]),[['Manuel','Life']]);
+  const d=rows.filter(v=>v.model==='Duster'&&v.brand==='Renault'&&v.year==='2025');
+  assert.equal(d.length,5);
+  assert(d.filter(v=>v.engine==='1.2 Mild Hybrid 130 HP').every(v=>v.trans==='Manuel'&&v.drive==='4x4'));
+  const o=rows.filter(v=>v.model==='Octavia'&&v.brand==='Skoda'&&v.year==='2025');
+  assert.equal(o.length,5);
+  assert(o.every(v=>v.trans==='Otomatik'));
+  const e=rows.filter(v=>v.model==='Enyaq'&&v.year==='2025');
+  assert.equal(e.length,2);
+  assert(e.every(v=>v.fuel==='Elektrik'&&v.cc===null&&v.drive==='Arkadan İtiş'));
+});

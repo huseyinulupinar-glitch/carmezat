@@ -55,3 +55,9 @@ sunucu tarafında filtreleme ve lisansın izin verdiği yedekleme/taşınabilirl
 tasarlanacak; bu dosya biçimi taşıma için başlangıç noktasıdır.
 
 01.01.2027 ekleme: Volkswagen için 11.03.2025 model yılı fiyat listesi ve üretici teknik katalogları; Toyota için 01.02.2025 yayın tarihli 2024 model yılı fiyat listesi ve Toyota teknik dokümanları kullanıldı. Ücretli servis/otomatik tahmin yok. T-Cross 85 kW güç değeri, 2025 fiyat listesindeki 116 PS adıyla saklandı.
+
+## Genişletme (geliştirme dalı, 01.01.2027)
+Yukarıdaki 347 kayıt ilk pilot/üretim durumudur. Bu dal 96 kaynak doğrulamalı
+yeni kayıt ekleyerek 443 kombinasyona, 33 markaya, 68 marka/model çiftine ve
+133 doğrulanmış kombinasyona ulaşır. Detaylar: `catalogue/2025-tr-expansion.md`.
+310 legacy kayıt değiştirilmedi.

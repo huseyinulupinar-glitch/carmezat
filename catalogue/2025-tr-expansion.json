@@ -1,0 +1,1760 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 95 HP",
+      "trans": "Manuel",
+      "pack": "Life",
+      "cc": 999,
+      "hp": 95,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "Life",
+      "cc": 999,
+      "hp": 116,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "Style",
+      "cc": 999,
+      "hp": 116,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 116 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "cc": 999,
+      "hp": 116,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Style",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Taigo",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/taigo.html/__cslider/Yar%C4%B1%20Otonom%20S%C3%BCr%C3%BC%C5%9F%20Asistan%C4%B1%20%22Travel%20Assist%22/contentslidersection/15.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Tiguan",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Life",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/f2ecc8a60c0ee2e.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Tiguan",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/f2ecc8a60c0ee2e.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Tiguan",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/f2ecc8a60c0ee2e.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Tiguan",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "cc": 1968,
+      "hp": 193,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/f2ecc8a60c0ee2e.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Tiguan",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "cc": 1968,
+      "hp": 193,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/f2ecc8a60c0ee2e.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Tayron",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/yeni-tayron.html/__cslider/Fonksiyonel%20%C4%B0%C3%A7%20Mek%C3%A2n/contentslidersection/2.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Tayron",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://binekarac.vw.com.tr/tr/modeller-fiyatlar/arac-modelleri/yeni-tayron.html/__cslider/Fonksiyonel%20%C4%B0%C3%A7%20Mek%C3%A2n/contentslidersection/2.cslider"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Passat",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Impression",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Passat",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Business",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Passat",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Passat",
+      "fuel": "Hibrit",
+      "engine": "1.5 eTSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Passat",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "cc": 1968,
+      "hp": 193,
+      "body": "Station Wagon",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Passat",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "cc": 1968,
+      "hp": 193,
+      "body": "Station Wagon",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "year": "2025",
+      "model": "Passat",
+      "fuel": "Benzin",
+      "engine": "2.0 TSI 265 HP",
+      "trans": "Otomatik",
+      "pack": "R-Line",
+      "cc": 1984,
+      "hp": 265,
+      "body": "Station Wagon",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/VW-Binek/2025-bnk-tl-25-05-17042025-volkswagen-2025-model-tavsiye-edilen-fiyat-listeleri.pdf",
+        "https://www.eskihisarotomotiv.com.tr/images/araclar/02217414f0aae9a.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Clio",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "cc": 999,
+      "hp": 90,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-temmuz-2025_rjgef753eg.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja-ph2/CLIO-E-TECH-TEKNIK-BROSUR-17122025.pdf.asset.pdf/9123447299.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Clio",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "trans": "Otomatik",
+      "pack": "Techno Esprit Alpine",
+      "cc": 999,
+      "hp": 90,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-temmuz-2025_rjgef753eg.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja-ph2/CLIO-E-TECH-TEKNIK-BROSUR-17122025.pdf.asset.pdf/9123447299.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Taliant",
+      "fuel": "Benzin",
+      "engine": "1.0 Turbo 90 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "cc": 999,
+      "hp": 90,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "cc": 1332,
+      "hp": 160,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph2/CAPTUR-HJB-PH2-TEKNIK-BROSUR-26082025.pdf.asset.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "cc": 1332,
+      "hp": 160,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph2/CAPTUR-HJB-PH2-TEKNIK-BROSUR-26082025.pdf.asset.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "cc": 1332,
+      "hp": 160,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph2/CAPTUR-HJB-PH2-TEKNIK-BROSUR-26082025.pdf.asset.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.6 E-Tech 145 HP",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "cc": 1598,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph2/CAPTUR-HJB-PH2-TEKNIK-BROSUR-26082025.pdf.asset.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "cc": 1332,
+      "hp": 160,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-temmuz-2025_rjgef753eg.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph2/CAPTUR-HJB-PH2-TEKNIK-BROSUR-26082025.pdf.asset.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "cc": 1332,
+      "hp": 160,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-temmuz-2025_rjgef753eg.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph2/CAPTUR-HJB-PH2-TEKNIK-BROSUR-26082025.pdf.asset.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Duster",
+      "fuel": "Benzin & LPG",
+      "engine": "1.0 Eco-G 100 HP",
+      "trans": "Manuel",
+      "pack": "Evolution",
+      "cc": 999,
+      "hp": 100,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-BROSUR-16102024.pdf.asset.pdf/b1d26251b4.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.6 E-Tech 145 HP",
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "cc": 1598,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-BROSUR-16102024.pdf.asset.pdf/b1d26251b4.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.6 E-Tech 145 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "cc": 1598,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-BROSUR-16102024.pdf.asset.pdf/b1d26251b4.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.2 Mild Hybrid 130 HP",
+      "trans": "Manuel",
+      "pack": "Evolution",
+      "cc": 1199,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-BROSUR-16102024.pdf.asset.pdf/b1d26251b4.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.2 Mild Hybrid 130 HP",
+      "trans": "Manuel",
+      "pack": "Techno",
+      "cc": 1199,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-BROSUR-16102024.pdf.asset.pdf/b1d26251b4.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Duster",
+      "fuel": "Benzin & LPG",
+      "engine": "1.0 Eco-G 100 HP",
+      "trans": "Manuel",
+      "pack": "Evolution",
+      "cc": 999,
+      "hp": 100,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-BROSUR-16102024.pdf.asset.pdf/b1d26251b4.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.6 E-Tech 145 HP",
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "cc": 1598,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-BROSUR-16102024.pdf.asset.pdf/b1d26251b4.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.6 E-Tech 145 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "cc": 1598,
+      "hp": 145,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-BROSUR-16102024.pdf.asset.pdf/b1d26251b4.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.2 Mild Hybrid 130 HP",
+      "trans": "Manuel",
+      "pack": "Evolution",
+      "cc": 1199,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-BROSUR-16102024.pdf.asset.pdf/b1d26251b4.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.2 Mild Hybrid 130 HP",
+      "trans": "Manuel",
+      "pack": "Techno",
+      "cc": 1199,
+      "hp": 130,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-BROSUR-16102024.pdf.asset.pdf/b1d26251b4.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Austral",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "cc": 1332,
+      "hp": 160,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/austral-hhn-ph1/AUSTRAL-HHN-PH1-TEKNIK-BROSUR-21102024.pdf.asset.pdf/82fcc730df.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Austral",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Techno Esprit Alpine",
+      "cc": 1332,
+      "hp": 160,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/austral-hhn-ph1/AUSTRAL-HHN-PH1-TEKNIK-BROSUR-21102024.pdf.asset.pdf/82fcc730df.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Austral",
+      "fuel": "Hibrit",
+      "engine": "1.2 E-Tech 200 HP",
+      "trans": "Otomatik",
+      "pack": "Techno Esprit Alpine",
+      "cc": 1199,
+      "hp": 200,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/austral-hhn-ph1/AUSTRAL-HHN-PH1-TEKNIK-BROSUR-21102024.pdf.asset.pdf/82fcc730df.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Austral",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "cc": 1332,
+      "hp": 160,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-temmuz-2025_rjgef753eg.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/austral-hhn-ph1/AUSTRAL-HHN-PH1-TEKNIK-BROSUR-08042025.pdf.asset.pdf/ea5e5fc23e.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Austral",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Techno Esprit Alpine",
+      "cc": 1332,
+      "hp": 160,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-temmuz-2025_rjgef753eg.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/austral-hhn-ph1/AUSTRAL-HHN-PH1-TEKNIK-BROSUR-08042025.pdf.asset.pdf/ea5e5fc23e.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Austral",
+      "fuel": "Hibrit",
+      "engine": "1.2 E-Tech 200 HP",
+      "trans": "Otomatik",
+      "pack": "Techno Esprit Alpine",
+      "cc": 1199,
+      "hp": 200,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-temmuz-2025_rjgef753eg.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/austral-hhn-ph1/AUSTRAL-HHN-PH1-TEKNIK-BROSUR-08042025.pdf.asset.pdf/ea5e5fc23e.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Megane Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "cc": 1332,
+      "hp": 140,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-20082025.pdf.asset.pdf/fb7c35d5e8.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Megane Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "cc": 1332,
+      "hp": 140,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-20082025.pdf.asset.pdf/fb7c35d5e8.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Megane Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "cc": 1461,
+      "hp": 115,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-20082025.pdf.asset.pdf/fb7c35d5e8.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Megane Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "cc": 1461,
+      "hp": 115,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/MEGANE-SEDAN-LFF-PH2-BROSUR-20082025.pdf.asset.pdf/fb7c35d5e8.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Rafale",
+      "fuel": "Hibrit",
+      "engine": "1.2 E-Tech 200 HP",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "cc": 1199,
+      "hp": 200,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-temmuz-2025_rjgef753eg.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/rafale-dhn-ph1/RENAULT-RAFALE-TEKNIK-BROSUR-30102024.pdf.asset.pdf/6e494048ac.pdf",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "R5 E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV40 120 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "cc": null,
+      "hp": 120,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-temmuz-2025_rjgef753eg.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/renault5-htb-ph1/RENAULT5-HTB-PH1-TEKNIK-BROSUR-25062025.pdf.asset.pdf/008f23f273.pdf",
+        "https://www.renault.com.tr/elektrikli-araclar/r5-e-tech-elektrikli/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "R5 E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV52 150 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "cc": null,
+      "hp": 150,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-temmuz-2025_rjgef753eg.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/renault5-htb-ph1/RENAULT5-HTB-PH1-TEKNIK-BROSUR-25062025.pdf.asset.pdf/008f23f273.pdf",
+        "https://www.renault.com.tr/elektrikli-araclar/r5-e-tech-elektrikli/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Megane E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV60 220 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "cc": null,
+      "hp": 220,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-bcb-ph1/MEGANE-E-TECH-BCB-PH1-BROSUR-19032024.pdf.asset.pdf/71619d11a1.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Megane E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV60 220 HP",
+      "trans": "Otomatik",
+      "pack": "Iconic",
+      "cc": null,
+      "hp": 220,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-mart_21uwvyv8e7.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-bcb-ph1/MEGANE-E-TECH-BCB-PH1-BROSUR-19032024.pdf.asset.pdf/71619d11a1.pdf"
+      ]
+    },
+    {
+      "brand": "Dacia",
+      "year": "2025",
+      "model": "Sandero Stepway",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "trans": "Otomatik",
+      "pack": "Expression",
+      "cc": 999,
+      "hp": 90,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/fiyat-listesi12-_1rb6wyj80a.pdf",
+        "https://cdn.group.renault.com/dac/tr/dacia-brochures/sandero-stepway/SANDERO-STEPWAY-BJI-STW-PH1-BROSUR-03012025.pdf.asset.pdf/d1debfdfb1.pdf"
+      ]
+    },
+    {
+      "brand": "Dacia",
+      "year": "2025",
+      "model": "Sandero Stepway",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "trans": "Otomatik",
+      "pack": "Extreme",
+      "cc": 999,
+      "hp": 90,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/fiyat-listesi12-_1rb6wyj80a.pdf",
+        "https://cdn.group.renault.com/dac/tr/dacia-brochures/sandero-stepway/SANDERO-STEPWAY-BJI-STW-PH1-BROSUR-03012025.pdf.asset.pdf/d1debfdfb1.pdf"
+      ]
+    },
+    {
+      "brand": "Dacia",
+      "year": "2025",
+      "model": "Jogger",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 110 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "cc": 999,
+      "hp": 110,
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/fiyat-listesi12-_1rb6wyj80a.pdf",
+        "https://cdn.group.renault.com/dac/tr/dacia-brochures/jogger-rji-ph1/JOGGER-RJI-PH1-BROSUR-25092025.pdf.asset.pdf/e873d64ed1.pdf"
+      ]
+    },
+    {
+      "brand": "Dacia",
+      "year": "2025",
+      "model": "Jogger",
+      "fuel": "Benzin & LPG",
+      "engine": "1.0 Eco-G 100 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "cc": 999,
+      "hp": 100,
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/fiyat-listesi12-_1rb6wyj80a.pdf",
+        "https://cdn.group.renault.com/dac/tr/dacia-brochures/jogger-rji-ph1/JOGGER-RJI-PH1-BROSUR-25092025.pdf.asset.pdf/e873d64ed1.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Fabia",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 115 HP",
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "cc": 999,
+      "hp": 115,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/fabia"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Fabia",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Monte Carlo",
+      "cc": 1498,
+      "hp": 150,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda-media.de/model_motor/genpdf/27013",
+        "https://sertepe.com/assets/pdf/skoda/fabia_2023_model_katalogu.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Scala",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 115 HP",
+      "trans": "Otomatik",
+      "pack": "Elite",
+      "cc": 999,
+      "hp": 115,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/scala/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Scala",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 115 HP",
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "cc": 999,
+      "hp": 115,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/scala/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Scala",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "cc": 1498,
+      "hp": 150,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/scala/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Scala",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Monte Carlo",
+      "cc": 1498,
+      "hp": 150,
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/scala/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Kamiq",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 115 HP",
+      "trans": "Otomatik",
+      "pack": "Elite",
+      "cc": 999,
+      "hp": 115,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/kamiq"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Kamiq",
+      "fuel": "Benzin",
+      "engine": "1.0 TSI 115 HP",
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "cc": 999,
+      "hp": 115,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/kamiq"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Kamiq",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/kamiq"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Kamiq",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Monte Carlo",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/kamiq"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Octavia",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Elite",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/octavia/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Octavia",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/octavia/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Octavia",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Prestige",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/octavia/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Octavia",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Sportline",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/octavia/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Octavia",
+      "fuel": "Benzin",
+      "engine": "2.0 TSI 265 HP",
+      "trans": "Otomatik",
+      "pack": "RS",
+      "cc": 1984,
+      "hp": 265,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/octavia/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Octavia Combi",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Sportline",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://skoda.neskar.com/uploads/content-detail/pdf/73995450a70534a8c5c24f7af3cb62ea1729692036.pdf",
+        "https://www.skoda.com.tr/modeller/octavia/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Octavia Combi",
+      "fuel": "Benzin",
+      "engine": "2.0 TSI 265 HP",
+      "trans": "Otomatik",
+      "pack": "RS",
+      "cc": 1984,
+      "hp": 265,
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://skoda.neskar.com/uploads/content-detail/pdf/73995450a70534a8c5c24f7af3cb62ea1729692036.pdf",
+        "https://www.skoda.com.tr/modeller/octavia/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Karoq",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/karoq/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Karoq",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Prestige",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/karoq/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Karoq",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI 150 HP",
+      "trans": "Otomatik",
+      "pack": "Sportline",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda.com.tr/modeller/karoq/yakit-ekonomisi-ve-co2-emisyonu"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Kodiaq",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://cdn.skoda-storyboard.com/2025/02/Kodiaq_EN_fd56751c.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Kodiaq",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Prestige",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://cdn.skoda-storyboard.com/2025/02/Kodiaq_EN_fd56751c.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Kodiaq",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Sportline",
+      "cc": 1498,
+      "hp": 150,
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://cdn.skoda-storyboard.com/2025/02/Kodiaq_EN_fd56751c.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Kodiaq",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "Prestige",
+      "cc": 1968,
+      "hp": 193,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://cdn.skoda-storyboard.com/2025/02/Kodiaq_EN_fd56751c.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Kodiaq",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "Sportline",
+      "cc": 1968,
+      "hp": 193,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://cdn.skoda-storyboard.com/2025/02/Kodiaq_EN_fd56751c.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Kodiaq",
+      "fuel": "Benzin",
+      "engine": "2.0 TSI 265 HP",
+      "trans": "Otomatik",
+      "pack": "RS",
+      "cc": 1984,
+      "hp": 265,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://cdn.skoda-storyboard.com/2025/02/Kodiaq_EN_fd56751c.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Superb",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda-auto.com/_doc/55b04606-f411-4f3f-bf89-a1827cd4b8eb",
+        "https://cdn.skoda-storyboard.com/2024/05/Superb_Powertrains_163bf4e1.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Superb",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Prestige",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda-auto.com/_doc/55b04606-f411-4f3f-bf89-a1827cd4b8eb",
+        "https://cdn.skoda-storyboard.com/2024/05/Superb_Powertrains_163bf4e1.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Superb",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Laurin & Klement Crystal",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda-auto.com/_doc/55b04606-f411-4f3f-bf89-a1827cd4b8eb",
+        "https://cdn.skoda-storyboard.com/2024/05/Superb_Powertrains_163bf4e1.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Superb",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "Laurin & Klement Crystal",
+      "cc": 1968,
+      "hp": 193,
+      "body": "Sedan",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda-auto.com/_doc/55b04606-f411-4f3f-bf89-a1827cd4b8eb",
+        "https://cdn.skoda-storyboard.com/2024/05/Superb_Powertrains_163bf4e1.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Superb Combi",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Prestige",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda-auto.com/_doc/55b04606-f411-4f3f-bf89-a1827cd4b8eb",
+        "https://cdn.skoda-storyboard.com/2024/05/Superb_Powertrains_163bf4e1.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Superb Combi",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI mHEV 150 HP",
+      "trans": "Otomatik",
+      "pack": "Laurin & Klement Crystal",
+      "cc": 1498,
+      "hp": 150,
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda-auto.com/_doc/55b04606-f411-4f3f-bf89-a1827cd4b8eb",
+        "https://cdn.skoda-storyboard.com/2024/05/Superb_Powertrains_163bf4e1.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Superb Combi",
+      "fuel": "Hibrit",
+      "engine": "1.5 TSI PHEV 204 HP",
+      "trans": "Otomatik",
+      "pack": "e-Sportline",
+      "cc": 1498,
+      "hp": 204,
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda-auto.com/_doc/55b04606-f411-4f3f-bf89-a1827cd4b8eb",
+        "https://cdn.skoda-storyboard.com/2024/05/Superb_Powertrains_163bf4e1.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Superb Combi",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 193 HP",
+      "trans": "Otomatik",
+      "pack": "Laurin & Klement Crystal",
+      "cc": 1968,
+      "hp": 193,
+      "body": "Station Wagon",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda-auto.com/_doc/55b04606-f411-4f3f-bf89-a1827cd4b8eb",
+        "https://cdn.skoda-storyboard.com/2024/05/Superb_Powertrains_163bf4e1.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Elroq",
+      "fuel": "Elektrik",
+      "engine": "60 204 HP",
+      "trans": "Otomatik",
+      "pack": "e-Prestige",
+      "cc": null,
+      "hp": 204,
+      "body": "SUV",
+      "drive": "Arkadan İtiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://www.skoda-storyboard.com/en/press-kits/skoda-elroq-press-kit/batteries-and-powertrains-long-range-and-reduced-charging-times-for-an-even-better-customer-experience/"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Enyaq",
+      "fuel": "Elektrik",
+      "engine": "60 204 HP",
+      "trans": "Otomatik",
+      "pack": "e-Prestige",
+      "cc": null,
+      "hp": 204,
+      "body": "SUV",
+      "drive": "Arkadan İtiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://cdn.skoda-storyboard.com/2025/01/TD-Enyaq-en_1fba4bab.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Enyaq",
+      "fuel": "Elektrik",
+      "engine": "60 204 HP",
+      "trans": "Otomatik",
+      "pack": "e-Sportline",
+      "cc": null,
+      "hp": 204,
+      "body": "SUV",
+      "drive": "Arkadan İtiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://cdn.skoda-storyboard.com/2025/01/TD-Enyaq-en_1fba4bab.pdf"
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "year": "2025",
+      "model": "Enyaq Coupe",
+      "fuel": "Elektrik",
+      "engine": "85x 285 HP",
+      "trans": "Otomatik",
+      "pack": "e-Sportline",
+      "cc": null,
+      "hp": 285,
+      "body": "SUV",
+      "drive": "4x4",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.dogusoto.com.tr/Dosyalar/fiyat-listesi/Skoda/1-haziran-2025-my-2025-azami-anahtar-teslim-fiyat-listesi-tek-sayfa.pdf",
+        "https://cdn.skoda-storyboard.com/2025/01/TD-Enyaq-en_1fba4bab.pdf"
+      ]
+    }
+  ]
+}

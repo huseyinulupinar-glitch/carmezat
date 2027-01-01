@@ -20,3 +20,9 @@ BMW vb. eski satırlar ancak kaynakla doğrulanarak düzeltilecektir. Tam katalo
 - Yönetici aktarımı işlemseldir: çakışan teknik bilgiler işlemi iptal eder. Özel dosya ve sözleşmeleri repoya koyma.
 - Ücretsiz üretici kaynaklarından doğrulanan küçük yeni kayıtların eklenmesi için `catalogue.mjs import`, veritabanı aktarımı için `catalogue-to-sql.mjs import <input.json> <output.sql>`. Yeni satırları eklemeden önce kaynak ve marka/model yılı/teknik uygunluğu doğrula. Sözleşmesiz ücretli veri aktarma.
 - Harici hizmet satın alınmadı. 2027-01-01 itibarıyla ücretsiz üretici belgelerine dayalı kademeli katalog geliştirme seçildi.
+
+## Katalog genişletme paketi (2024/2025)
+`catalogue/2025-tr-expansion.json` dosyasında 96 yeni kaynak doğrulamalı satır.
+`005_verified_expansion_2025.sql` pilot 347 satır üzerine güvenli ekleme yapar;
+`006_expansion_checks.sql` 443 satırı ve seçim/gizlilik kontrollerini doğrular.
+Ayrıntılar `catalogue/2025-tr-expansion.md` belgesinde. 004 yalnızca ilk pilot aktarımı kontrol eder.
