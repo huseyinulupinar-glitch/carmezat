@@ -81,3 +81,23 @@ test('2026 Hyundai transmissions and drivetrain remain package-specific',()=>{
  const tuc=cars('Tucson'); assert.equal(tuc.length,4); assert(tuc.filter(v=>v.pack==='Elite Plus').every(v=>v.drive==='4x4'));assert(tuc.filter(v=>v.pack!=='Elite Plus').every(v=>v.drive==='Önden Çekiş'));assert.equal(cars('Tucson','2025').length,1);
  assert.equal(cars('i30').length,2);assert.equal(cars('Kona').length,1);
 });
+
+test('2025 Škoda, Seat, Cupra and Dacia exact fuel, engine and drivetrain choices',()=>{
+ const cars=(brand,model,year='2025')=>rows.filter(v=>v.brand===brand&&v.model===model&&v.year===year&&v.sourceStatus==='verified');
+ assert.equal(rows.filter(v=>v.brand==='Skoda'&&v.year==='2025'&&v.sourceStatus==='verified').length,40);
+ const kod=cars('Skoda','Kodiaq');assert.equal(kod.length,6);assert(kod.filter(v=>v.hp===193||v.hp===265).every(v=>v.drive==='4x4'));assert(kod.filter(v=>v.hp===150).every(v=>v.drive==='Önden Çekiş'));
+ const en=cars('Skoda','Enyaq Coupé');assert.equal(en.length,2);assert(en.find(v=>v.hp===285).drive==='4x4');assert(en.find(v=>v.hp===204).drive==='Arkadan İtiş');
+ const seat=cars('Seat','Leon');assert.equal(seat.length,2);assert(seat.every(v=>v.fuel==='Hibrit'&&v.trans==='Otomatik'));
+ const formentor=cars('Cupra','Formentor');assert.equal(formentor.length,5);assert.equal(formentor.find(v=>v.hp===333).drive,'4x4');assert(formentor.filter(v=>v.hp!==333).every(v=>v.drive==='Önden Çekiş'));
+ const jog=cars('Dacia','Jogger');assert.equal(jog.length,2);assert(jog.every(v=>v.trans==='Manuel'));
+});
+test('New selectable brands and 2026 Jeep and Land Rover drivetrains',()=>{
+ assert(brands.includes('Jeep')&&brands.includes('Land Rover'));
+ const j=rows.filter(v=>v.brand==='Jeep'&&v.year==='2026');assert.equal(j.length,5);
+ assert.equal(j.find(v=>v.model==='Avenger'&&v.hp===145).drive,'4x4');
+ assert(j.filter(v=>v.model==='Compass').every(v=>v.hp===145&&v.drive==='Önden Çekiş'));
+ const lr=rows.filter(v=>v.brand==='Land Rover'&&v.year==='2026');assert.equal(lr.length,27);
+ assert(lr.every(v=>v.fuel==='Hibrit'&&v.trans==='Otomatik'));assert(lr.filter(v=>v.model==='Range Rover Evoque'&&v.hp===160).every(v=>v.drive==='Önden Çekiş'));
+ assert(lr.filter(v=>v.model==='Range Rover Evoque'&&v.hp===269).every(v=>v.drive==='4x4'));
+ assert(lr.filter(v=>v.model!=='Range Rover Evoque').every(v=>v.drive==='4x4'));
+});
