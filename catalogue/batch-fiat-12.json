@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/500-ailesi/fiat-500-ailesi-500-1-2-benzin",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.1 54 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1108,
+      "hp": 54,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/panda/2008/1-1-active",
+        "https://www.acikkaput.com/tr/analiz/fiat/panda-12-fire-169",
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-panda?searchtext=otomobil"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 60 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/panda/2008/1-1-active",
+        "https://www.acikkaput.com/tr/analiz/fiat/panda-12-fire-169",
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-panda?maxprice=500000"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.1 54 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1108,
+      "hp": 54,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/panda/2010/1-1-active",
+        "https://www.acikkaput.com/tr/analiz/fiat/panda-12-fire-169",
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-panda?searchtext=otomobil"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 60 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/panda/2010/1-1-active",
+        "https://www.acikkaput.com/tr/analiz/fiat/panda-12-fire-169",
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-panda?maxprice=500000"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 60 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.acikkaput.com/tr/analiz/fiat/panda-12-fire-169",
+        "https://arabamyeni.com/sifir/fiat/panda/2010/1-1-active"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.acikkaput.com/tr/analiz/fiat/panda-12-fire-169",
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-panda-1-2-sahibinden?minyear=2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-panda?minyear=2008&page=3",
+        "https://www.otomobil.com.tr/yeni-2013-fiat-panda-fiyati-aciklandi/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1999",
+      "model": "Palio Weekend",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-palio-1-4-el-weekend?_sgm_action=click&_sgm_campaign=scn_68605135a6000&_sgm_source=12857853",
+        "https://www.auto-data.net/tr/fiat-palio-178-1.4-i-71hp-6855",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2001",
+      "model": "Palio Weekend",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-palio-1-4-el-weekend?_sgm_action=click&_sgm_campaign=scn_68605135a6000&_sgm_source=12857853",
+        "https://www.auto-data.net/tr/fiat-palio-178-1.4-i-71hp-6855",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1999",
+      "model": "Palio Weekend",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ilan/sahibinden-satilik-fiat-palio-1-6-hl-weekend/fiat-palio-1-6-16v-hl-manuel-1999-model/46570172",
+        "https://aftermarket.federalmogulpowertrain.com.tr/wp-content/uploads/2022/04/CATGT1001.pdf#page=269"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "500C",
+      "fuel": "Hibrit",
+      "engine": "1.0 Hybrid 70 HP",
+      "trans": "Manuel",
+      "pack": "Dolcevita",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/500c",
+        "https://www.kap.org.tr/en/api/file/download/4028328c950ba8c801954dccd24446ce#page=48",
+        "https://www.gursesoto.com.tr/brosur/Fiat-500-katalog.pdf#page=3"
+      ]
+    }
+  ]
+}
