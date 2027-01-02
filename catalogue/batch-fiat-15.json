@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.otosor.com.tr/aracimi-satmak-istiyorum",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.otosor.com.tr/aracimi-satmak-istiyorum",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Otomatik",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.otosor.com.tr/aracimi-satmak-istiyorum",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.otosor.com.tr/aracimi-satmak-istiyorum",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.otosor.com.tr/aracimi-satmak-istiyorum",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    }
+  ]
+}
