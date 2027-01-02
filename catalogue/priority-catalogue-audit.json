@@ -5,8 +5,8 @@
     {
       "brand": "Fiat",
       "models": 44,
-      "records": 1344,
-      "sourced": 1341,
+      "records": 1356,
+      "sourced": 1353,
       "legacy": 3,
       "coverage": "incomplete-or-not-proven",
       "modelCoverage": [
@@ -31,13 +31,14 @@
         },
         {
           "model": "500",
-          "combinations": 50,
-          "verified": 50,
+          "combinations": 51,
+          "verified": 51,
           "years": [
             2009,
             2010,
             2011,
             2012,
+            2013,
             2014,
             2015,
             2016,
@@ -49,14 +50,12 @@
             2022,
             2023
           ],
-          "gapsInsideRecordedRange": [
-            2013
-          ]
+          "gapsInsideRecordedRange": []
         },
         {
           "model": "500C",
-          "combinations": 22,
-          "verified": 22,
+          "combinations": 23,
+          "verified": 23,
           "years": [
             2010,
             2012,
@@ -70,7 +69,8 @@
             2020,
             2021,
             2022,
-            2023
+            2023,
+            2024
           ],
           "gapsInsideRecordedRange": [
             2011
@@ -448,23 +448,29 @@
         },
         {
           "model": "Palio Weekend",
-          "combinations": 2,
-          "verified": 2,
+          "combinations": 5,
+          "verified": 5,
           "years": [
-            2000
+            1999,
+            2000,
+            2001
           ],
           "gapsInsideRecordedRange": []
         },
         {
           "model": "Panda",
-          "combinations": 43,
-          "verified": 43,
+          "combinations": 50,
+          "verified": 50,
           "years": [
             2004,
             2005,
             2006,
             2007,
+            2008,
+            2009,
+            2010,
             2011,
+            2012,
             2013,
             2014,
             2015,
@@ -477,12 +483,7 @@
             2022,
             2023
           ],
-          "gapsInsideRecordedRange": [
-            2008,
-            2009,
-            2010,
-            2012
-          ]
+          "gapsInsideRecordedRange": []
         },
         {
           "model": "Punto",
@@ -639,9 +640,9 @@
     },
     {
       "brand": "Renault",
-      "models": 16,
-      "records": 464,
-      "sourced": 448,
+      "models": 21,
+      "records": 750,
+      "sourced": 734,
       "legacy": 16,
       "coverage": "incomplete-or-not-proven",
       "modelCoverage": [
@@ -658,25 +659,24 @@
         },
         {
           "model": "Captur",
-          "combinations": 58,
-          "verified": 58,
+          "combinations": 85,
+          "verified": 85,
           "years": [
             2013,
             2014,
             2015,
             2016,
             2017,
-            2023,
-            2024,
-            2025
-          ],
-          "gapsInsideRecordedRange": [
             2018,
             2019,
             2020,
             2021,
-            2022
-          ]
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
         },
         {
           "model": "Clio",
@@ -702,16 +702,19 @@
         },
         {
           "model": "Clio Sport Tourer",
-          "combinations": 29,
-          "verified": 29,
+          "combinations": 31,
+          "verified": 31,
           "years": [
             2013,
             2014,
             2015,
             2016,
-            2017
+            2017,
+            2019
           ],
-          "gapsInsideRecordedRange": []
+          "gapsInsideRecordedRange": [
+            2018
+          ]
         },
         {
           "model": "Duster",
@@ -725,31 +728,84 @@
         },
         {
           "model": "Fluence",
-          "combinations": 12,
-          "verified": 12,
+          "combinations": 103,
+          "verified": 103,
           "years": [
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
             2015,
             2016
           ],
           "gapsInsideRecordedRange": []
         },
         {
+          "model": "Grand Scenic",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2012,
+            2013
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
           "model": "Kadjar",
-          "combinations": 22,
-          "verified": 22,
+          "combinations": 36,
+          "verified": 36,
           "years": [
             2015,
             2016,
-            2017
+            2017,
+            2018,
+            2019
           ],
           "gapsInsideRecordedRange": []
         },
         {
           "model": "Koleos",
-          "combinations": 1,
-          "verified": 1,
+          "combinations": 3,
+          "verified": 3,
           "years": [
+            2018,
             2023
+          ],
+          "gapsInsideRecordedRange": [
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        },
+        {
+          "model": "Latitude",
+          "combinations": 10,
+          "verified": 10,
+          "years": [
+            2012,
+            2013
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Megane Cabriolet",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2012,
+            2013
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Megane Coupe",
+          "combinations": 10,
+          "verified": 10,
+          "years": [
+            2012,
+            2013
           ],
           "gapsInsideRecordedRange": []
         },
@@ -764,12 +820,17 @@
         },
         {
           "model": "Megane Hatchback",
-          "combinations": 39,
-          "verified": 39,
+          "combinations": 104,
+          "verified": 104,
           "years": [
+            2012,
+            2013,
+            2014,
             2015,
             2016,
-            2017
+            2017,
+            2018,
+            2019
           ],
           "gapsInsideRecordedRange": []
         },
@@ -794,23 +855,41 @@
         },
         {
           "model": "Megane Sport Tourer",
-          "combinations": 3,
-          "verified": 3,
+          "combinations": 24,
+          "verified": 24,
           "years": [
+            2012,
+            2013,
+            2014,
             2015
           ],
           "gapsInsideRecordedRange": []
         },
         {
-          "model": "Symbol",
-          "combinations": 28,
-          "verified": 28,
+          "model": "Scenic",
+          "combinations": 10,
+          "verified": 10,
           "years": [
+            2012,
+            2013,
+            2014
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Symbol",
+          "combinations": 53,
+          "verified": 53,
+          "years": [
+            2011,
+            2012,
             2013,
             2014,
             2015,
             2016,
-            2017
+            2017,
+            2018,
+            2019
           ],
           "gapsInsideRecordedRange": []
         },
@@ -826,11 +905,12 @@
         },
         {
           "model": "Talisman",
-          "combinations": 14,
-          "verified": 14,
+          "combinations": 17,
+          "verified": 17,
           "years": [
             2016,
-            2017
+            2017,
+            2018
           ],
           "gapsInsideRecordedRange": []
         },
