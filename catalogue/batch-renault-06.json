@@ -1,0 +1,998 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Clio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/renault-clio-4-guncel-fiyat-listesi.43352/",
+        "https://www.otomobil.com.tr/yeni-2013-clio-4-iv-turkiye-fiyat-motor-donanim/",
+        "https://www.user-manual.renault.com/sites/renault/files/Clio_4_Ph1_-_955-7_TRK.pdf#page=236",
+        "https://www.otoplus.com/renault/clio/clio-hb-joy-1.2-16v-75/bilgi"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Clio",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 75 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/renault-clio-4-guncel-fiyat-listesi.43352/",
+        "https://www.otomobil.com.tr/yeni-2013-clio-4-iv-turkiye-fiyat-motor-donanim/",
+        "https://www.user-manual.renault.com/sites/renault/files/Clio_4_Ph1_-_955-7_TRK.pdf#page=236"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Clio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/renault-clio-4-guncel-fiyat-listesi.43352/",
+        "https://www.otomobil.com.tr/yeni-2013-clio-4-iv-turkiye-fiyat-motor-donanim/",
+        "https://www.user-manual.renault.com/sites/renault/files/Clio_4_Ph1_-_955-7_TRK.pdf#page=236",
+        "https://www.otoplus.com/renault/clio/clio-hb-touch-1.2-16v-75/bilgi"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Clio",
+      "fuel": "Benzin",
+      "engine": "0.9 TCe 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 898,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/renault-clio-4-guncel-fiyat-listesi.43352/",
+        "https://www.otomobil.com.tr/yeni-2013-clio-4-iv-turkiye-fiyat-motor-donanim/",
+        "https://www.user-manual.renault.com/sites/renault/files/Clio_4_Ph1_-_955-7_TRK.pdf#page=236"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Clio",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 75 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/renault-clio-4-guncel-fiyat-listesi.43352/",
+        "https://www.otomobil.com.tr/yeni-2013-clio-4-iv-turkiye-fiyat-motor-donanim/",
+        "https://www.user-manual.renault.com/sites/renault/files/Clio_4_Ph1_-_955-7_TRK.pdf#page=236"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Clio",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/renault-clio-4-guncel-fiyat-listesi.43352/",
+        "https://www.otomobil.com.tr/yeni-2013-clio-4-iv-turkiye-fiyat-motor-donanim/",
+        "https://www.user-manual.renault.com/sites/renault/files/Clio_4_Ph1_-_955-7_TRK.pdf#page=236"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Clio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/renault-clio-4-guncel-fiyat-listesi.43352/",
+        "https://www.otomobil.com.tr/yeni-2013-clio-4-iv-turkiye-fiyat-motor-donanim/",
+        "https://www.user-manual.renault.com/sites/renault/files/Clio_4_Ph1_-_955-7_TRK.pdf#page=236"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Clio",
+      "fuel": "Benzin",
+      "engine": "0.9 TCe 90 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 898,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/renault-clio-4-guncel-fiyat-listesi.43352/",
+        "https://www.otomobil.com.tr/yeni-2013-clio-4-iv-turkiye-fiyat-motor-donanim/",
+        "https://www.user-manual.renault.com/sites/renault/files/Clio_4_Ph1_-_955-7_TRK.pdf#page=236"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Clio",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 75 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/renault-clio-4-guncel-fiyat-listesi.43352/",
+        "https://www.otomobil.com.tr/yeni-2013-clio-4-iv-turkiye-fiyat-motor-donanim/",
+        "https://www.user-manual.renault.com/sites/renault/files/Clio_4_Ph1_-_955-7_TRK.pdf#page=236"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Clio",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/renault-clio-4-guncel-fiyat-listesi.43352/",
+        "https://www.otomobil.com.tr/yeni-2013-clio-4-iv-turkiye-fiyat-motor-donanim/",
+        "https://www.user-manual.renault.com/sites/renault/files/Clio_4_Ph1_-_955-7_TRK.pdf#page=236"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Clio Sport Tourer",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://aracbulten.com/renault-clio-sport-tourer-fiyat-listesi-2018/",
+        "https://forum.donanimhaber.com/2018-model-sifir-otomobil-fiyatlari-guncellendi--133363306",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/7_clio-201610.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Clio Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 75 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://aracbulten.com/renault-clio-sport-tourer-fiyat-listesi-2018/",
+        "https://forum.donanimhaber.com/2018-model-sifir-otomobil-fiyatlari-guncellendi--133363306",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/7_clio-201610.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Clio Sport Tourer",
+      "fuel": "Benzin",
+      "engine": "1.2 TCe 120 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1197,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://aracbulten.com/renault-clio-sport-tourer-fiyat-listesi-2018/",
+        "https://forum.donanimhaber.com/2018-model-sifir-otomobil-fiyatlari-guncellendi--133363306",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/7_clio-201610.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Clio Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://aracbulten.com/renault-clio-sport-tourer-fiyat-listesi-2018/",
+        "https://forum.donanimhaber.com/2018-model-sifir-otomobil-fiyatlari-guncellendi--133363306",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/7_clio-201610.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Clio Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://aracbulten.com/renault-clio-sport-tourer-fiyat-listesi-2018/",
+        "https://forum.donanimhaber.com/2018-model-sifir-otomobil-fiyatlari-guncellendi--133363306",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/7_clio-201610.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Clio Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://aracbulten.com/renault-clio-sport-tourer-fiyat-listesi-2018/",
+        "https://forum.donanimhaber.com/2018-model-sifir-otomobil-fiyatlari-guncellendi--133363306",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/7_clio-201610.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Megane E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV60 160 kW 220 HP 60 kWh",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 220,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.hedefoto.com/cdn/Delivery/Public/File/renault-binek-fiyat-listesi-aralik-2024_13p8grj154.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-bcb-ph1/Yeni-MEGANE-E-TECH-Teknik-092023.pdf.asset.pdf/9249774f9f.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2024",
+      "model": "Megane E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV60 160 kW 220 HP 60 kWh",
+      "trans": "Otomatik",
+      "pack": "Iconic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 220,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.hedefoto.com/cdn/Delivery/Public/File/renault-binek-fiyat-listesi-aralik-2024_13p8grj154.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-bcb-ph1/Yeni-MEGANE-E-TECH-Teknik-092023.pdf.asset.pdf/9249774f9f.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Koleos",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 160 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 160,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-1.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/koleos-hzg-ph2/koleos-brosur-112023.pdf.asset.pdf/fad8162507.pdf#page=22"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Koleos",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 160 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 160,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/koleos-hzg-ph2/koleos-brosur-112023.pdf.asset.pdf/fad8162507.pdf#page=22"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2022",
+      "model": "Koleos",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 160 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 160,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilcini.com/renault-2022-ocak-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/koleos-hzg-ph2/koleos-brosur-112023.pdf.asset.pdf/fad8162507.pdf#page=22"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Kadjar",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 160 HP",
+      "trans": "Otomatik",
+      "pack": "Touch Roof",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 160,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.aa.com.tr/tr/isdunyasi/otomotiv/renaultnun-kampanyalari-mayista-dijital-ortamda-da-suruyor/664744",
+        "https://www.uniqehorn.eu/carmanager/res/files/PL_Kadjar_07_19_03.pdf#page=8",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Talisman",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 160 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 160,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-1.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/talisman-lfd/talisman-lfd-ph2/Yeni-TALISMAN-05.2021.pdf.asset.pdf/01bf46ec35.pdf#page=23",
+        "https://www.epey.com/araba/2021-renault-talisman-1-3-tce-160-hp-edc-icon.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Zoe",
+      "fuel": "Elektrik",
+      "engine": "R110 80 kW 108 HP 52 kWh",
+      "trans": "Otomatik",
+      "pack": "Zen",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 108,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.aa.com.tr/tr/isdunyasi/otomotiv/renaultnun-kampanyalari-mayista-dijital-ortamda-da-suruyor/664744",
+        "https://cdn.group.renault.com/ren/tr/brochures/zoe-b10-ph2/Yeni-ZOE-092020-v3.pdf.asset.pdf/f2f8f425b8.pdf?modelAdminId=zoe-b10-ph2#page=19"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Zoe",
+      "fuel": "Elektrik",
+      "engine": "R110 80 kW 108 HP 52 kWh",
+      "trans": "Otomatik",
+      "pack": "Zen",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 108,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/zoe-b10-ph2/Yeni-ZOE-092020-v3.pdf.asset.pdf/f2f8f425b8.pdf?modelAdminId=zoe-b10-ph2#page=19"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2009",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.memurlar.net/haber/134698/otomotivde-vergi-indirimi-ve-model-model-oto-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8",
+        "https://tokkder.org/tokkder-dergi/ekim_2008.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2009",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.4 8V 75 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1390,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.memurlar.net/haber/134698/otomotivde-vergi-indirimi-ve-model-model-oto-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8",
+        "https://tokkder.org/tokkder-dergi/ekim_2008.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2009",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.memurlar.net/haber/134698/otomotivde-vergi-indirimi-ve-model-model-oto-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8",
+        "https://tokkder.org/tokkder-dergi/ekim_2008.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2009",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.4 8V 75 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1390,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.memurlar.net/haber/134698/otomotivde-vergi-indirimi-ve-model-model-oto-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8",
+        "https://tokkder.org/tokkder-dergi/ekim_2008.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.4 8V 75 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1390,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.4 8V 75 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1390,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Expression Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8",
+        "https://www.otoplus.com/renault/symbol/symbol-expression-plus-1.2-16v-75/bilgi"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.4 8V 75 HP",
+      "trans": "Manuel",
+      "pack": "Expression Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1390,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2009",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.memurlar.net/haber/134698/otomotivde-vergi-indirimi-ve-model-model-oto-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8",
+        "https://tokkder.org/tokkder-dergi/ekim_2008.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2009",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.memurlar.net/haber/134698/otomotivde-vergi-indirimi-ve-model-model-oto-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8",
+        "https://tokkder.org/tokkder-dergi/ekim_2008.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2009",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.memurlar.net/haber/134698/otomotivde-vergi-indirimi-ve-model-model-oto-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8",
+        "https://tokkder.org/tokkder-dergi/ekim_2008.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Expression",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://www.otoplus.com/renault/megane/megane-iii-hb-dynamique-1.6-16v-ov/bilgi",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://www.arabalar.com.tr/renault/megane/2010/hb-1-5-dci-expression-105-hp",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Sport Edition",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Sport Edition",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://www.arabalar.com.tr/renault/megane/2010/hb-1-5-dci-expression-105-hp",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamique",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://www.otoplus.com/renault/megane/megane-iii-hb-dynamique-1.6-16v-ov/bilgi",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://www.arabalar.com.tr/renault/megane/2010/hb-1-5-dci-expression-105-hp",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://www.otoplus.com/renault/megane/megane-iii-hb-dynamique-1.6-16v-ov/bilgi",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://www.arabalar.com.tr/renault/megane/2010/hb-1-5-dci-expression-105-hp",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 TCe 130 HP",
+      "trans": "Manuel",
+      "pack": "Impressor",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1397,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-megane-hb-fiyat-listesi.html",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/11/Renault-Megane-2010-UK.pdf#page=11",
+        "https://www.letgo.com/item/megane-3-14-t-130-bg-iid-1735410340"
+      ]
+    }
+  ]
+}
