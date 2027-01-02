@@ -191,3 +191,33 @@ Toplam 311 yeni kayıt, tüm katalog 2.828 kombinasyon (2.650 kaynaklı, 178 esk
 | Volvo | 1 | 1 | 0 | 1 |
 
 Bu tablo yalnızca sisteme girilmiş kayıtları sayar, eksiksiz kapsam yüzdesi değildir. Denetim modeli olmayan araçları kendi başına tespit etmez; model için kayıtlı iki yıl arasındaki boşluklar da yalnızca araştırma adaylarıdır. Bir sonraki araştırma: Fiat tarihsel açıkları, Renault Fluence 2009–2014, Symbol önceki/sonraki dönemler, Megane I–III ve diğer kasa/motor seçenekleri. Daha sonra Volkswagen ve listedeki diğer markalar. Ticari kategorilerin ayrı veri yapısı/kapsamı bu partide değiştirilmedi.
+
+
+## 02.01.2027 — Fiat parti 12 ve Renault parti 02
+
+Fiat parti 12 (`catalogue/batch-fiat-12.json`): 12 yeni kombinasyon; 500 1, 500C 1, Panda 7, Palio Weekend 3. Türkiye model yılına ait münferit ilanlar, dönem teknik belgeleri ve araç arşivleri birlikte değerlendirildi. Palio Weekend istasyon vagon olarak, 500C Cabrio olarak tutuldu. Panda 2008/2010 1.1 54 HP manuel, 2008–2010 1.2 60 HP Dynamic otomatik, 2012 Active/Pop 69 HP manuel ayrımı korundu. 2024 500C Dolcevita 70 HP hibrit eklendi. Mirafiori/Regata için yeni kayıt yok.
+
+Renault parti 02 (`catalogue/batch-renault-02.json`): 286 yeni kombinasyon; Fluence 91, Megane Hatchback 65, Megane Sport Tourer 21, Megane Coupe 10, Megane Cabriolet 2, Captur 27, Clio Sport Tourer 2, Kadjar 14, Koleos 2, Talisman 3, Symbol 25, Latitude 10, Scenic 10, Grand Scenic 4. Dönem fiyat listelerindeki ayrı model yılı sütunları, Renault teknik katalogları ve münferit araç kayıtları kullanıldı. Fluence BVA 105 HP ile CVT 115 HP, eski 85/105 HP ve sonraki 90/110 HP dizeller ayrıldı; çelişkili BVA 110 HP ifadesi yeni ayrı varyant yapılmadı. Captur 2020 1.3 TCe 130/155 için 2020 teknik kataloğundaki 1333 cc; sonraki mikro hibrit 140/155 için 1332 cc ve Hibrit sınıflandırması kullanıldı. Üretici belgelerindeki donanım/şanzıman ilişkileri esas alındı; yıl aralıkları otomatik çoğaltılmadı. Tarihsel Türkiye kapsamı ve mevcut eski pilot kayıtları için denetim sürüyor.
+
+Toplam 298 yeni kayıt; tüm katalog 3.126 kombinasyon (2.948 kaynaklı, 178 eski pilot) ve 226 marka-model çifti. 46 otomatik test başarılı; katalog veri bloğu dışındaki HTML birebir aynı.
+
+| Marka | Model | Kombinasyon | Kaynaklı | Eski pilot |
+|---|---:|---:|---:|---:|
+| Fiat | 44 | 1356 | 1353 | 3 |
+| Renault | 21 | 750 | 734 | 16 |
+| Volkswagen | 13 | 155 | 135 | 20 |
+| Mercedes-Benz | 25 | 47 | 46 | 1 |
+| BMW | 14 | 49 | 26 | 23 |
+| Honda | 2 | 79 | 53 | 26 |
+| Hyundai | 6 | 68 | 64 | 4 |
+| Audi | 9 | 39 | 17 | 22 |
+| Ford | 5 | 126 | 126 | 0 |
+| Toyota | 5 | 120 | 112 | 8 |
+| Opel | 5 | 21 | 17 | 4 |
+| Citroen | 1 | 4 | 0 | 4 |
+| Peugeot | 2 | 63 | 57 | 6 |
+| Seat | 4 | 18 | 15 | 3 |
+| Skoda | 12 | 80 | 77 | 3 |
+| Volvo | 1 | 1 | 0 | 1 |
+
+Bu tablo yalnızca mevcut kayıtları gösterir, tamamlanma yüzdesi değildir. Sıradaki araştırma: Fiat eski model ve aralıklı model yılı seçenekleri; Renault Clio I–III, Megane I–II, Symbol 2008–2010, Taliant 2021–2022, Koleos, Latitude, Scenic, Laguna, Modus, elektrikli modeller ve diğer eksik kombinasyonlar. Fiat ve Renault'nun kapsamı kesinleşmeden Volkswagen'e geçilmedi. Ticari araç kategorileri bu aşamada değiştirilmedi.
