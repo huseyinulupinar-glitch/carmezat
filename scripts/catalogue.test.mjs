@@ -510,3 +510,12 @@ test('Renault later SUVs and older Symbol, Scenic, Latitude selections are model
  assert(r('Latitude','2012').some(v=>v.pack==='Executive'&&v.cc===1995&&v.trans==='Otomatik'));
  assert(r('Grand Scenic','2013').every(v=>v.body==='MPV'));
 });
+test('Sahibinden listing evidence adds specific Grande Punto automatic and Megane Expression options',()=>{
+ const find=(brand,model,year,engine,pack)=>rows.find(v=>v.brand===brand&&v.model===model&&v.year===year&&v.engine===engine&&v.pack===pack&&v.trans==='Otomatik');
+ for(const [year,pack] of [['2007','Dynamic'],['2008','Active'],['2011','Active']]){
+  const v=find('Fiat','Grande Punto',year,'1.4 Fire 77 HP',pack);
+  assert(v&&v.cc===1368&&v.fuel==='Benzin'&&v.body==='HB'&&v.sources.some(s=>s.startsWith('https://www.sahibinden.com/')));
+ }
+ const v=find('Renault','Megane Hatchback','2012','1.5 dCi 110 HP','Expression');
+ assert(v&&v.cc===1461&&v.fuel==='Dizel'&&v.body==='HB');
+});
