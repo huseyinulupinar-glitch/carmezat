@@ -477,3 +477,36 @@ test('Renault historical models keep factory engine, fuel, drive and transmissio
  assert(r('Captur','2015').some(v=>v.pack==='Outdoor'&&v.trans==='Otomatik'));
  assert(!r('Captur','2015').some(v=>v.pack==='Outdoor'&&v.engine==='0.9 TCe 90 HP'));
 });
+test('Fiat historical gaps and 2024 Cabrio retain engine specifications',()=>{
+ const f=(model,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===model&&v.year===y);
+ assert(f('500','2013').some(v=>v.pack==='Lounge'&&v.hp===69&&v.trans==='Otomatik'));
+ for(const y of ['2008','2010']){
+  assert(f('Panda',y).some(v=>v.pack==='Active'&&v.cc===1108&&v.hp===54&&v.trans==='Manuel'));
+  assert(f('Panda',y).some(v=>v.pack==='Dynamic'&&v.cc===1242&&v.hp===60&&v.trans==='Otomatik'));
+ }
+ assert(f('Palio Weekend','1999').some(v=>v.pack==='HL'&&v.body==='Station Wagon'&&v.cc===1581));
+ assert(f('500C','2024').some(v=>v.fuel==='Hibrit'&&v.body==='Cabrio'&&v.trans==='Manuel'));
+});
+test('Fluence and Megane historical years distinguish BVA, CVT, EDC and body families',()=>{
+ const r=(model,y)=>rows.filter(v=>v.brand==='Renault'&&v.model===model&&v.year===y);
+ assert(r('Fluence','2011').some(v=>v.pack==='Extreme Edition'&&v.hp===105&&v.fuel==='Benzin'&&v.trans==='Otomatik'));
+ assert(r('Fluence','2012').some(v=>v.pack==='Bold Edition'&&v.hp===110&&v.trans==='Manuel'));
+ assert(!r('Fluence','2012').some(v=>v.pack==='Icon'));
+ assert(r('Fluence','2013').some(v=>v.pack==='Icon'&&v.hp===115&&v.trans==='Otomatik'));
+ assert(r('Fluence','2014').some(v=>v.pack==='Icon Bej'&&v.hp===110&&v.fuel==='Dizel'&&v.trans==='Otomatik'));
+ assert(r('Megane Hatchback','2014').some(v=>v.pack==='Play'&&v.hp===115&&v.trans==='Otomatik'));
+ assert(r('Megane Coupe','2012').every(v=>v.body==='Coupe'));
+ assert(r('Megane Cabriolet','2013').every(v=>v.body==='Cabrio'));
+ assert(r('Megane Sport Tourer','2014').every(v=>v.body==='Station Wagon'));
+});
+test('Renault later SUVs and older Symbol, Scenic, Latitude selections are model-year specific',()=>{
+ const r=(model,y)=>rows.filter(v=>v.brand==='Renault'&&v.model===model&&v.year===y);
+ assert(r('Captur','2020').some(v=>v.pack==='Icon'&&v.cc===1333&&v.hp===155&&v.fuel==='Benzin'));
+ assert(r('Captur','2022').some(v=>v.pack==='R.S. Line'&&v.hp===155&&v.fuel==='Hibrit'&&v.trans==='Otomatik'));
+ assert(r('Symbol','2011').some(v=>v.pack==='Collection Limited Edition'&&v.hp===65&&v.trans==='Manuel'));
+ assert(r('Symbol','2018').some(v=>v.pack==='Touch'&&v.trans==='Yarı otomatik'));
+ assert(r('Kadjar','2019').some(v=>v.pack==='Touch Roof'&&v.hp===160&&v.trans==='Otomatik'));
+ assert(r('Koleos','2018').some(v=>v.pack==='Icon'&&v.cc===1598&&v.trans==='Otomatik'));
+ assert(r('Latitude','2012').some(v=>v.pack==='Executive'&&v.cc===1995&&v.trans==='Otomatik'));
+ assert(r('Grand Scenic','2013').every(v=>v.body==='MPV'));
+});
