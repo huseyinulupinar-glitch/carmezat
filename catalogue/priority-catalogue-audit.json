@@ -5,8 +5,8 @@
     {
       "brand": "Fiat",
       "models": 44,
-      "records": 1356,
-      "sourced": 1353,
+      "records": 1359,
+      "sourced": 1356,
       "legacy": 3,
       "coverage": "incomplete-or-not-proven",
       "modelCoverage": [
@@ -355,14 +355,15 @@
         },
         {
           "model": "Grande Punto",
-          "combinations": 38,
-          "verified": 38,
+          "combinations": 41,
+          "verified": 41,
           "years": [
             2006,
             2007,
             2008,
             2009,
-            2010
+            2010,
+            2011
           ],
           "gapsInsideRecordedRange": []
         },
@@ -641,8 +642,8 @@
     {
       "brand": "Renault",
       "models": 21,
-      "records": 750,
-      "sourced": 734,
+      "records": 751,
+      "sourced": 735,
       "legacy": 16,
       "coverage": "incomplete-or-not-proven",
       "modelCoverage": [
@@ -820,8 +821,8 @@
         },
         {
           "model": "Megane Hatchback",
-          "combinations": 104,
-          "verified": 104,
+          "combinations": 105,
+          "verified": 105,
           "years": [
             2012,
             2013,
