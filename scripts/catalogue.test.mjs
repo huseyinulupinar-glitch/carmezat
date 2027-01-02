@@ -273,3 +273,28 @@ test('Older Focus, Civic, i20 and 3008 have exact fuel/body/trim filters',()=>{
  assert(c('Hyundai','i20','2023').some(v=>v.hp===84&&v.trans==='Manuel'));
  assert(c('Peugeot','3008','2025').some(v=>v.hp===195&&v.cc===1598&&v.fuel==='Hibrit'));
 });
+
+test('Fiat historical model-year selections retain exact engine, trim and transmission',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ assert(c('Albea','2005').some(v=>v.engine==='1.2 16V 80 HP'&&v.trans==='Otomatik'&&v.pack==='Dynamic'));
+ assert(c('Albea','2012').every(v=>v.trans==='Manuel'));
+ assert(c('Albea','2012').some(v=>v.pack==='Sole Dynamic Plus CD'&&v.hp===70));
+ assert(!c('Albea','2008').some(v=>v.pack.includes('Premio')));
+ assert(c('Palio','2012').every(v=>v.trans==='Manuel'));
+ assert(c('Linea','2008').some(v=>v.hp===90&&v.trans==='Otomatik'&&v.pack==='Emotion'));
+ assert(c('Linea','2007').every(v=>v.trans==='Manuel'));
+ assert(c('Linea','2012').some(v=>v.pack==='Via'&&v.hp===105));
+ assert(c('Punto','2013').some(v=>v.hp===77&&v.trans==='Otomatik'&&v.pack==='Easy'));
+ assert(c('Punto','2013').filter(v=>v.fuel==='Dizel').every(v=>v.trans==='Manuel'));
+});
+test('Fiat 500 family and Spider distinguish fuel, body, power and drive',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ assert(c('500X','2015').some(v=>v.hp===170&&v.drive==='4x4'&&v.trans==='Otomatik'));
+ assert(c('500X','2015').filter(v=>v.hp===140).every(v=>v.drive==='Önden Çekiş'));
+ assert(c('500X','2020').some(v=>v.engine==='1.3 FireFly 150 HP'&&v.cc===1332&&v.trans==='Otomatik'));
+ assert(c('500C','2015').every(v=>v.body==='Cabrio'&&v.trans==='Otomatik'));
+ assert(c('500L','2013').filter(v=>v.trans==='Otomatik').every(v=>v.hp===85&&v.fuel==='Dizel'));
+ assert(c('124 Spider','2017').every(v=>v.body==='Cabrio'&&v.drive==='Arkadan İtiş'));
+ assert(c('Panda','2020').some(v=>v.hp===85&&v.drive==='4x4'&&v.trans==='Manuel'));
+ for(const m of ['500e','500e 3+1','500e Cabrio'])assert(c(m,'2023').some(v=>v.cc===null&&v.hp===118&&v.fuel==='Elektrik'));
+});
