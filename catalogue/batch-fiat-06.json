@@ -1,0 +1,1842 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2015",
+        "https://www.otomobil.com.tr/fiat-egea-fiyat-listesi/",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaSedan.pdf#page=16"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2015",
+        "https://www.otomobil.com.tr/fiat-egea-fiyat-listesi/",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaSedan.pdf#page=16"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2015",
+        "https://www.otomobil.com.tr/fiat-egea-fiyat-listesi/",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaSedan.pdf#page=16"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2015",
+        "https://www.otomobil.com.tr/fiat-egea-fiyat-listesi/",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaSedan.pdf#page=16"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2015",
+        "https://www.otomobil.com.tr/fiat-egea-fiyat-listesi/",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaSedan.pdf#page=16"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2015",
+        "https://www.otomobil.com.tr/fiat-egea-fiyat-listesi/",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaSedan.pdf#page=16"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Comfort",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2016/1-6-multijet-comfort-dct",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-katalog.pdf#page=15",
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaSedan.pdf#page=16"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Easy Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Easy Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Easy Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://www.yenimodelarabalar.com/2016-fiat-egea-hatchback-hb-fiyat-listesi-mayis-2016-05-26-20427.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Station Wagon",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://e-motoring.com/egea-station-wagonda-dizel-otomatik-secenegi",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Station Wagon",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://e-motoring.com/egea-station-wagonda-dizel-otomatik-secenegi",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://e-motoring.com/egea-station-wagonda-dizel-otomatik-secenegi",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://e-motoring.com/egea-station-wagonda-dizel-otomatik-secenegi",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://e-motoring.com/egea-station-wagonda-dizel-otomatik-secenegi",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://e-motoring.com/egea-station-wagonda-dizel-otomatik-secenegi",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Egea Station Wagon",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2016",
+        "https://e-motoring.com/egea-station-wagonda-dizel-otomatik-secenegi",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Easy Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Mirror",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Easy Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Mirror",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Easy Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Mirror",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4424-fiat-egea-2018-kampanyalari.htm",
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Mirror",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4424-fiat-egea-2018-kampanyalari.htm",
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaHatchback.pdf#page=12"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Station Wagon",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Station Wagon",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/egea/2018",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Mirror",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Mirror",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-egea-fiyat-listesi-mayis-2019-05-16-37331.html",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaSedan.pdf#page=16"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Street",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Mirror",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Street",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Mirror",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Street",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Mirror",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "S-Design",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Mirror",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "S-Design",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Easy Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2019",
+        "https://dosya.epey.com/153867/2019-fiat-egea-1-3-multijet-95-hp-urban-plus-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Easy Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2019",
+        "https://dosya.epey.com/153867/2019-fiat-egea-1-3-multijet-95-hp-urban-plus-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Easy Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2019",
+        "https://dosya.epey.com/153867/2019-fiat-egea-1-3-multijet-95-hp-urban-plus-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2019",
+        "https://dosya.epey.com/153867/2019-fiat-egea-1-3-multijet-95-hp-urban-plus-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2019",
+        "https://dosya.epey.com/153867/2019-fiat-egea-1-3-multijet-95-hp-urban-plus-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Street",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2019",
+        "https://dosya.epey.com/153867/2019-fiat-egea-1-3-multijet-95-hp-urban-plus-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2019",
+        "https://dosya.epey.com/153867/2019-fiat-egea-1-3-multijet-95-hp-urban-plus-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "S-Design",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.epey.com/araba/2019-fiat-egea-hb-1-6-mjet-120-hp-s-design.html",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Station Wagon",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23",
+        "https://aracbulten.com/fiat-egea-station-wagon-fiyat-listesi-2019/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Station Wagon",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Mirror",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23",
+        "https://aracbulten.com/fiat-egea-station-wagon-fiyat-listesi-2019/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Station Wagon",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "S-Design",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23",
+        "https://aracbulten.com/fiat-egea-station-wagon-fiyat-listesi-2019/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Urban Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23",
+        "https://aracbulten.com/fiat-egea-station-wagon-fiyat-listesi-2019/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Mirror",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23",
+        "https://aracbulten.com/fiat-egea-station-wagon-fiyat-listesi-2019/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "S-Design",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilforumu.com/4873-fiat-egea-nisan-kampanyalari.htm",
+        "https://dosya.epey.com/154006/2019-fiat-egea-hb-1-6-mjet-120-hp-dct-urban-plus-urun-katalogu-701.pdf#page=23",
+        "https://aracbulten.com/fiat-egea-station-wagon-fiyat-listesi-2019/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Egea Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Urban Plus",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/egea/2019",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2016/12/egea-sw.pdf#page=9"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "Egea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Limited",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Limited",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "Egea",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "trans": "Otomatik",
+      "pack": "Limited",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1469,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "Egea Cross",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Limited",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "Egea Cross",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Limited",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "Egea Cross",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "trans": "Otomatik",
+      "pack": "Limited",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1469,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Street",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Limited",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Street",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Limited",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "trans": "Otomatik",
+      "pack": "Street",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1469,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1469,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1469,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "trans": "Otomatik",
+      "pack": "Limited",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1469,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2024",
+      "model": "Egea Cross Wagon",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1469,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.otomobilir.com/2024-fiat-egea/",
+        "https://autocatalogarchive.com/wp-content/uploads/2024/04/Fiat-Egea-2024-TR.pdf#page=27"
+      ]
+    }
+  ]
+}
