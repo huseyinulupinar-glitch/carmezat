@@ -249,3 +249,27 @@ Kullanıcının öncelik verdiği Sahibinden, Arabam.com, VavaCars, Otonet ve Sa
 [OtoSOR araç satış formu](https://www.otosor.com.tr/aracimi-satmak-istiyorum) herkese açık araç bilgisi adımında 2010–2025 model yılı, marka, model, kasa, vites, yakıt ve seri alanlarını birbirine bağlar. [Üyelik sözleşmesi](https://www.otosor.com.tr/kvkk/uyelik-sozlesmesi) incelendi; veri tabanının ticari toplu yeniden kullanımına açık bir lisans saptanmadı. Form yalnızca önceki partideki belirli 2011 Fiat 500 hatchback otomatik benzinli varyantların münferit kontrolü için kullanıldı; herhangi bir başvuru gönderilmedi ve katalog topluca çıkarılmadı. Türkiye 2011 fiyat listesi ve dönem üretici teknik belgesiyle desteklenen, daha önce eksik olan beş seçeneği kendi mevcut normalleştirilmiş teknik şemamızda ekledik. Cult için dönem Türkiye fiyat listesinde destek yok; eklenmedi. Formda 2010 öncesi ve 2025 sonrası bulunmadığından tüm tarihsel kapsamı temsil etmez.
 
 5 yeni kombinasyon: Fiat 44 model/1.375 kombinasyon, Renault değişmedi (25 model/790 kombinasyon). Toplam 3.185 (3.007 kaynaklı, 178 eski pilot); 51 test başarılı. Tasarım değişmedi.
+
+
+## 02.01.2027 — Kullanıcının ekran kaydındaki kaynak listesi ve Renault parti 05
+
+Kullanıcı tarafından paylaşılan 17 saniyelik ekran kaydından okunan 12 araştırma bağlantısı (reklam izleme parametreleri çıkarılmıştır):
+
+| Platform | Bağlantı |
+|---|---|
+| Tanoto2 | https://www.tanoto2.com.tr/ |
+| Otobid | https://www.otobid.com/ |
+| Carvak | https://carvak.com/tr/arac-degerle/arabani-sat-yil |
+| Otoplus | https://www.otoplus.com/ |
+| Ego Cars | https://www.egocars.com.tr/ |
+| Otokoç 2. El | https://www.otokocikinciel.com/aracimi-satmak-istiyorum |
+| VavaCars | https://tr.vava.cars/ |
+| Borusan Next | https://borusannext.com/teklif-al |
+| Trinkoto | https://www.trinkoto.com/ |
+| Autocom | https://autocom.com.tr/araciniza-fiyat-alin |
+| 2plan Banko | https://2plan.com.tr/banko/arac-degerleme-araba-sat |
+| Otofiyatla | https://www.otofiyatla.com/arac-degerle |
+
+Bunlar araştırma adaylarıdır; tüm katalogları incelenmiş veya ticari yeniden kullanım izni alınmış anlamına gelmez. Carvak, Ego Cars, Autocom ve Trinkoto koşullarında içerik/katalog yeniden kullanımına yönelik kısıtlar tespit edildi. 2plan Banko formunun arayüzü 2006–2026 yıl seçeneklerini gösterdi; formda marka/model/kasa/vites/yakıt/versiyon/donanım bağlı seçim adımları var. Katalog toplu çıkarılmadı ve değerleme/başvuru gönderilmedi. 2010 Renault Symbol dizel için münferit kombinasyonlar 2010 tarihli Türkiye fiyat listesi ve OSD yıllığındaki Oyak Renault teknik bilgileriyle desteklendi; 65 HP Authentique, Expression ve Expression Plus; 85 HP Expression ve Expression Plus eklendi. 80 HP ile 85 HP ayrı ilan/model adları konusunda dönem belgeleri tutarsız olabildiğinden 80 HP ve diğer yeterince desteklenmemiş versiyonlar bu partide eklenmedi. Fiyat listesindeki güç pazarlama adıdır.
+
+5 yeni kombinasyon. Renault 25 model/795 kombinasyon; Fiat değişmedi (44 model/1.375 kombinasyon). Toplam 3.190 kombinasyon (3.012 kaynaklı, 178 eski pilot). 52 otomatik test başarılı. Önceki kayıtlar ve veri bloğu dışındaki HTML aynı. Fiat/Renault tarihsel kapsamı hâlâ tamamlanmış kabul edilmedi.
