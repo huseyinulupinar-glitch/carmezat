@@ -561,3 +561,30 @@ test('Renault 2010 Symbol selected diesel variants retain the year-specific pack
  assert.deepEqual(list.filter(v=>v.hp===85).map(v=>v.pack),['Expression','Expression Plus']);
  assert(!list.some(v=>v.hp===80));
 });
+
+test('New Fiat 500 historical options preserve model year, body and gearbox',()=>{
+ const f=(model,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===model&&v.year===y&&v.sourceStatus==='verified');
+ for(const hp of [69,100]) for(const pack of ['Pop','Sport','Lounge'])
+  assert(f('500','2011').some(v=>v.hp===hp&&v.pack===pack&&v.trans==='Manuel'&&v.body==='HB'));
+ assert(f('500','2011').some(v=>v.pack==='Gucci'&&v.hp===69&&v.trans==='Manuel'));
+ assert(f('500C','2012').some(v=>v.pack==='Gucci'&&v.trans==='Otomatik'&&v.body==='Cabrio'));
+ assert(f('Panda','2009').some(v=>v.hp===54&&v.cc===1108&&v.trans==='Manuel'));
+});
+test('Added Renault selections retain body, trim, motor and actual model year relations',()=>{
+ const r=(model,y)=>rows.filter(v=>v.brand==='Renault'&&v.model===model&&v.year===y&&v.sourceStatus==='verified');
+ assert.equal(r('Clio','2012').filter(v=>['Joy','Touch','Icon'].includes(v.pack)).length,10);
+ assert(r('Clio','2012').filter(v=>['Joy','Touch','Icon'].includes(v.pack)).every(v=>v.trans==='Manuel'));
+ assert.equal(r('Clio Sport Tourer','2018').length,6);
+ assert(r('Clio Sport Tourer','2018').every(v=>v.body==='Station Wagon'));
+ assert(r('Clio Sport Tourer','2018').some(v=>v.pack==='Touch'&&v.hp===90&&v.trans==='Otomatik'));
+ assert.equal(r('Megane E-Tech','2024').length,2);
+ assert(r('Megane E-Tech','2024').every(v=>v.fuel==='Elektrik'&&v.cc===null));
+ for(const year of ['2020','2021','2022']) assert(r('Koleos',year).some(v=>v.hp===160&&v.pack==='Icon'&&v.trans==='Otomatik'));
+ assert(r('Kadjar','2020').some(v=>v.pack==='Touch Roof'&&v.hp===160&&v.trans==='Otomatik'));
+ assert(r('Talisman','2021').some(v=>v.pack==='Icon'&&v.hp===160&&v.cc===1332));
+ for(const year of ['2020','2021'])assert(r('Zoe',year).some(v=>v.pack==='Zen'&&v.hp===108&&v.cc===null&&v.fuel==='Elektrik'));
+ assert(r('Symbol','2009').some(v=>v.pack==='Expression'&&v.hp===85&&v.trans==='Manuel'));
+ assert(r('Symbol','2010').some(v=>v.pack==='Expression Plus'&&v.cc===1390&&v.fuel==='Benzin'));
+ assert(r('Megane Hatchback','2010').some(v=>v.pack==='Impressor'&&v.cc===1397&&v.hp===130&&v.trans==='Manuel'));
+ assert(r('Megane Hatchback','2010').some(v=>v.pack==='Dynamique'&&v.hp===105&&v.fuel==='Benzin'&&v.trans==='Otomatik'));
+});
