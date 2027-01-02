@@ -440,3 +440,40 @@ test('Fiat early Panda, Punto, Stilo, Marea, Palio and Idea combinations are ava
  assert(c('Palio','1999').some(v=>v.pack==='EL'&&v.cc===1372&&v.hp===71));
  assert(c('Idea','2006').some(v=>v.pack==='Active'&&v.fuel==='Dizel'&&v.trans==='Manuel'));
 });
+
+test('Early Fiat 500 configurations keep model, engine and cabrio body relationships',()=>{
+ const f=(model,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===model&&v.year===y);
+ assert(f('500','2009').filter(v=>v.fuel==='Dizel').length===3);
+ assert(f('500','2009').some(v=>v.pack==='Pop'&&v.hp===69&&v.trans==='Otomatik'));
+ assert(f('500','2010').some(v=>v.pack==='Sport'&&v.hp===100&&v.trans==='Otomatik'));
+ assert(f('500C','2010').every(v=>v.body==='Cabrio'));
+ assert(f('500C','2012').some(v=>v.cc===1242&&v.hp===69&&v.trans==='Otomatik'));
+ assert(f('500C','2013').some(v=>v.cc===1368&&v.hp===100&&v.trans==='Otomatik'));
+});
+test('Renault Clio and Sport Tourer years preserve exact model and gearbox relationships',()=>{
+ const r=(model,y)=>rows.filter(v=>v.brand==='Renault'&&v.model===model&&v.year===y);
+ for(const y of ['2013','2014']){
+  assert.equal(r('Clio',y).length,14);
+  assert(r('Clio',y).some(v=>v.pack==='Touch'&&v.hp===90&&v.fuel==='Dizel'&&v.trans==='Otomatik'));
+  assert(r('Clio',y).filter(v=>v.hp===75).every(v=>v.trans==='Manuel'));
+ }
+ assert(r('Clio','2015').some(v=>v.pack==='Connect'&&v.trans==='Otomatik'));
+ assert(r('Clio','2017').some(v=>v.pack==='GT Line'&&v.hp===120&&v.trans==='Manuel'));
+ assert(r('Clio Sport Tourer','2017').length===5);
+ assert(r('Clio Sport Tourer','2017').every(v=>v.body==='Station Wagon'));
+ assert(!r('Clio Sport Tourer','2017').some(v=>v.engine==='0.9 TCe 90 HP'));
+});
+test('Renault historical models keep factory engine, fuel, drive and transmission choices',()=>{
+ const r=(model,y)=>rows.filter(v=>v.brand==='Renault'&&v.model===model&&v.year===y);
+ for(const y of ['2016','2017']){
+  assert(r('Megane Sedan',y).some(v=>v.hp===130&&v.cc===1198&&v.trans==='Otomatik'&&v.pack==='Icon'));
+  assert(r('Megane Hatchback',y).some(v=>v.hp===130&&v.cc===1197&&v.trans==='Manuel'));
+  assert(r('Symbol',y).some(v=>v.pack==='Touch'&&v.hp===90&&v.trans==='Yarı otomatik'));
+  assert(r('Kadjar',y).filter(v=>v.drive==='4x4').every(v=>v.hp===130&&v.fuel==='Dizel'&&v.trans==='Manuel'));
+  assert(r('Talisman',y).some(v=>v.pack==='Icon'&&v.hp===160&&v.trans==='Otomatik'));
+  assert(r('Talisman',y).some(v=>v.pack==='Touch'&&v.hp===110&&v.trans==='Otomatik'));
+ }
+ assert(r('Fluence','2015').some(v=>v.pack==='Touch'&&v.hp===115&&v.trans==='Otomatik'));
+ assert(r('Captur','2015').some(v=>v.pack==='Outdoor'&&v.trans==='Otomatik'));
+ assert(!r('Captur','2015').some(v=>v.pack==='Outdoor'&&v.engine==='0.9 TCe 90 HP'));
+});
