@@ -385,3 +385,28 @@ test('Egea 2018–2024 audit verifies period and body combinations',()=>{
  assert(c('Egea','2024').some(v=>v.pack==='Easy'&&v.hp===130&&v.trans==='Manuel'));
  assert(!c('Egea','2024').some(v=>v.pack==='Urban Plus'));
 });
+
+test('Grande Punto and Punto Evo preserve verified generations and powertrain restrictions',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ assert(c('Grande Punto','2006').some(v=>v.hp===95&&v.pack==='Emotion'));
+ assert(c('Grande Punto','2007').some(v=>v.hp===90&&v.pack==='Emotion'&&v.trans==='Otomatik'));
+ assert(c('Grande Punto','2009').some(v=>v.hp===120&&v.pack==='Sport'&&v.trans==='Manuel'));
+ assert(c('Grande Punto','2009').some(v=>v.hp===75&&v.pack==='Fun'));
+ assert(c('Punto Evo','2011').some(v=>v.pack==='My Life'&&v.hp===77&&v.trans==='Otomatik'));
+ assert(c('Punto Evo','2011').some(v=>v.hp===105&&v.trans==='Manuel'));
+ assert(c('Punto Evo','2011').filter(v=>v.hp===105).every(v=>v.trans==='Manuel'));
+ assert(c('Punto','2012').some(v=>v.hp===95&&v.trans==='Otomatik'&&v.pack==='Lounge'));
+ assert(c('Punto','2012').some(v=>v.hp===77&&v.trans==='Manuel'&&v.pack==='Pop'));
+ assert(c('Punto','2014').some(v=>v.hp===75&&v.pack==='Urban'));
+ assert.equal(c('Punto','2016').length,1);
+});
+test('Fiat 500 and Panda intermediate model years preserve documented trim, fuel and drive',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ assert(c('500','2016').some(v=>v.pack==='Cult'&&v.trans==='Otomatik'));
+ assert(c('500C','2016').every(v=>v.body==='Cabrio'&&v.trans==='Otomatik'));
+ assert(c('500X','2016').some(v=>v.hp===170&&v.drive==='4x4'&&v.trans==='Otomatik'));
+ assert(c('500X','2019').some(v=>v.hp===120&&v.fuel==='Dizel'&&v.trans==='Otomatik'));
+ assert(c('Panda','2016').some(v=>v.pack==='Cross'&&v.drive==='4x4'&&v.hp===80));
+ assert(c('500L','2021').every(v=>v.hp===95&&v.trans==='Manuel'));
+ assert(c('500C','2023').every(v=>v.fuel==='Hibrit'&&v.body==='Cabrio'));
+});
