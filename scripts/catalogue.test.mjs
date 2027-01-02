@@ -101,3 +101,20 @@ test('New selectable brands and 2026 Jeep and Land Rover drivetrains',()=>{
  assert(lr.filter(v=>v.model==='Range Rover Evoque'&&v.hp===269).every(v=>v.drive==='4x4'));
  assert(lr.filter(v=>v.model!=='Range Rover Evoque').every(v=>v.drive==='4x4'));
 });
+
+test('2024 model year lists contain only document-specific combinations',()=>{
+ const cars=(brand,model)=>rows.filter(v=>v.brand===brand&&v.year==='2024'&&v.sourceStatus==='verified'&&(!model||v.model===model));
+ assert.equal(cars('Skoda').length,37);
+ assert.equal(cars('Seat').length,8);
+ assert.equal(cars('Volkswagen').length,40);
+ assert(cars('Skoda','Octavia').some(v=>v.hp===115&&v.pack==='Premium'));
+ assert(cars('Skoda','Kamiq').some(v=>v.hp===150&&v.pack==='Elite'));
+ assert(!cars('Skoda','Kodiaq').some(v=>v.pack==='RS'));
+ assert.equal(cars('Skoda','Elroq').length,0);
+ assert(!cars('Skoda','Superb').some(v=>v.hp===204));
+ assert(cars('Seat','Arona').some(v=>v.hp===150&&v.pack==='FR Plus'));
+ assert.equal(cars('Seat','Leon').length,1);
+ assert.equal(cars('Seat','Leon')[0].hp,150);
+ assert.equal(cars('Volkswagen','Tayron').length,0);
+ assert(cars('Volkswagen','Passat').every(v=>v.body==='Station Wagon'));
+});
