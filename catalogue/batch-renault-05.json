@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://2plan.com.tr/banko/arac-degerleme-araba-sat",
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://2plan.com.tr/banko/arac-degerleme-araba-sat",
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Expression Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://2plan.com.tr/banko/arac-degerleme-araba-sat",
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://2plan.com.tr/banko/arac-degerleme-araba-sat",
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Expression Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://2plan.com.tr/banko/arac-degerleme-araba-sat",
+        "https://otomobil-fiyatlari.blogspot.com/2010/11/renault-symbol-fiyat-listesi.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2010-2.pdf#page=8"
+      ]
+    }
+  ]
+}
