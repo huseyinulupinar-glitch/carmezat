@@ -5,8 +5,8 @@
     {
       "brand": "Fiat",
       "models": 44,
-      "records": 1359,
-      "sourced": 1356,
+      "records": 1370,
+      "sourced": 1367,
       "legacy": 3,
       "coverage": "incomplete-or-not-proven",
       "modelCoverage": [
@@ -31,8 +31,8 @@
         },
         {
           "model": "500",
-          "combinations": 51,
-          "verified": 51,
+          "combinations": 54,
+          "verified": 54,
           "years": [
             2009,
             2010,
@@ -54,10 +54,11 @@
         },
         {
           "model": "500C",
-          "combinations": 23,
-          "verified": 23,
+          "combinations": 31,
+          "verified": 31,
           "years": [
             2010,
+            2011,
             2012,
             2013,
             2014,
@@ -72,9 +73,7 @@
             2023,
             2024
           ],
-          "gapsInsideRecordedRange": [
-            2011
-          ]
+          "gapsInsideRecordedRange": []
         },
         {
           "model": "500e",
@@ -641,27 +640,37 @@
     },
     {
       "brand": "Renault",
-      "models": 21,
-      "records": 751,
-      "sourced": 735,
+      "models": 25,
+      "records": 790,
+      "sourced": 774,
       "legacy": 16,
       "coverage": "incomplete-or-not-proven",
       "modelCoverage": [
         {
           "model": "Austral",
-          "combinations": 7,
-          "verified": 7,
+          "combinations": 11,
+          "verified": 11,
           "years": [
             2023,
             2024,
-            2025
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Boreal",
+          "combinations": 6,
+          "verified": 6,
+          "years": [
+            2026
           ],
           "gapsInsideRecordedRange": []
         },
         {
           "model": "Captur",
-          "combinations": 85,
-          "verified": 85,
+          "combinations": 87,
+          "verified": 87,
           "years": [
             2013,
             2014,
@@ -675,14 +684,15 @@
             2022,
             2023,
             2024,
-            2025
+            2025,
+            2026
           ],
           "gapsInsideRecordedRange": []
         },
         {
           "model": "Clio",
-          "combinations": 141,
-          "verified": 125,
+          "combinations": 143,
+          "verified": 127,
           "years": [
             2013,
             2014,
@@ -719,11 +729,12 @@
         },
         {
           "model": "Duster",
-          "combinations": 10,
-          "verified": 10,
+          "combinations": 16,
+          "verified": 16,
           "years": [
             2024,
-            2025
+            2025,
+            2026
           ],
           "gapsInsideRecordedRange": []
         },
@@ -812,12 +823,16 @@
         },
         {
           "model": "Megane E-Tech",
-          "combinations": 2,
-          "verified": 2,
+          "combinations": 5,
+          "verified": 5,
           "years": [
-            2023
+            2023,
+            2025,
+            2026
           ],
-          "gapsInsideRecordedRange": []
+          "gapsInsideRecordedRange": [
+            2024
+          ]
         },
         {
           "model": "Megane Hatchback",
@@ -867,6 +882,26 @@
           "gapsInsideRecordedRange": []
         },
         {
+          "model": "R5 E-Tech",
+          "combinations": 3,
+          "verified": 3,
+          "years": [
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Rafale",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
           "model": "Scenic",
           "combinations": 10,
           "verified": 10,
@@ -874,6 +909,15 @@
             2012,
             2013,
             2014
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Scenic E-Tech",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
           ],
           "gapsInsideRecordedRange": []
         },
@@ -896,9 +940,11 @@
         },
         {
           "model": "Taliant",
-          "combinations": 4,
-          "verified": 4,
+          "combinations": 14,
+          "verified": 14,
           "years": [
+            2021,
+            2022,
             2023,
             2024
           ],
