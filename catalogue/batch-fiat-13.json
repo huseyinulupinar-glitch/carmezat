@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.sahibinden.com/fiat-punto-grande-1.4-fire-active"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.sahibinden.com/fiat-punto-grande-1.4-fire-active"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.sahibinden.com/otomobil"
+      ]
+    }
+  ]
+}
