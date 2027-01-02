@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Expression",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.sahibinden.com/renault/dizel/otomatik/yetkili-bayiden?a8=62068"
+      ]
+    }
+  ]
+}
