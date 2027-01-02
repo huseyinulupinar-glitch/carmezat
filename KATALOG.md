@@ -221,3 +221,14 @@ Toplam 298 yeni kayıt; tüm katalog 3.126 kombinasyon (2.948 kaynaklı, 178 esk
 | Volvo | 1 | 1 | 0 | 1 |
 
 Bu tablo yalnızca mevcut kayıtları gösterir, tamamlanma yüzdesi değildir. Sıradaki araştırma: Fiat eski model ve aralıklı model yılı seçenekleri; Renault Clio I–III, Megane I–II, Symbol 2008–2010, Taliant 2021–2022, Koleos, Latitude, Scenic, Laguna, Modus, elektrikli modeller ve diğer eksik kombinasyonlar. Fiat ve Renault'nun kapsamı kesinleşmeden Volkswagen'e geçilmedi. Ticari araç kategorileri bu aşamada değiştirilmedi.
+
+
+## 02.01.2027 — Fiat parti 13 ve Renault parti 03 (Sahibinden odaklı)
+
+Kullanıcı yeni araştırmanın sadece Sahibinden üzerinden yürütülmesini istedi. Canlı kategori sayfası tarayıcıda oturum açılmasını gerektirdi; arama motorunda indekslenmiş Temmuz 2026 tarihli münferit ilan bilgileri ve kullanıcının 02.01.2027 tarihli ekran kaydı referans alındı. İlanlar bağımsız üretici doğrulaması değildir. Mevcut katalogdaki aynı motor/kasa teknik bilgileri (hp, cc, çekiş) yeniden kullanıldı; ilan başlıkları, açıklamaları, görselleri, kişi bilgileri veya kategori ağacının toplu kopyası alınmadı.
+
+Fiat parti 13: Grande Punto 1.4 Fire 77 HP otomatik, 2008 ve 2011 Active (indekslenmiş kategori içindeki münferit ilanlar); 2007 Dynamic (kullanıcının ekran kaydındaki araç ilanı, yaklaşık 00:26; kaynak URL kategori girişidir). 2011 kaydı Sahibinden'deki Grande sınıflandırmasını izler; ayrıca üretici nesil doğrulaması yapılmadı. Mirafiori/Regata için yeni kayıt yok. Fire S&S kategori adı görüldü ancak model yılı/şanzıman ilişkisi net olmadığı için henüz eklenmedi.
+
+Renault parti 03: Megane Hatchback 2012 1.5 dCi 110 HP Expression otomatik (indekslenmiş bayi ilanı; motor teknik değeri aynı yıl/kasa/şanzımandaki mevcut kayıttan alındı). 2012 Clio 1.2 Touch, 2012 Clio 1.5 dCi Icon, 2020 Symbol 0.9 TCe Joy, 2005 Clio 1.5 dCi Dynamique ve 2012 Punto Evo 1.3 Multijet otomatik adaylarında eksik teknik/yıl/şanzıman ayrıntıları nedeniyle yeni kombinasyon oluşturulmadı. Giriş engeli yüzünden katalog kapsamı eksiksiz incelenemedi.
+
+Dört yeni kombinasyon. Toplam 3.130 kayıt (2.952 kaynaklı, 178 eski pilot); 40 marka, 226 marka-model çifti. Fiat 44 model / 1.359 kayıt, Renault 21 model / 751 kayıt. 47 otomatik test başarılı; katalog veri bloğu dışındaki HTML birebir aynı. Fiat ve Renault kapsamı tamamlanmış kabul edilmedi; Volkswagen henüz başlamadı.
