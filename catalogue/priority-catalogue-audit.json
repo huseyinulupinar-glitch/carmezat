@@ -1,0 +1,2052 @@
+{
+  "market": "TR",
+  "note": "Recorded model years only; gaps are review candidates, not confirmed production years. Models absent from the current catalogue are not enumerated by this audit.",
+  "priority": [
+    {
+      "brand": "Fiat",
+      "models": 44,
+      "records": 1344,
+      "sourced": 1341,
+      "legacy": 3,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "124 Spider",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2017,
+            2018
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "126 Bis",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            1991
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "500",
+          "combinations": 50,
+          "verified": 50,
+          "years": [
+            2009,
+            2010,
+            2011,
+            2012,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "gapsInsideRecordedRange": [
+            2013
+          ]
+        },
+        {
+          "model": "500C",
+          "combinations": 22,
+          "verified": 22,
+          "years": [
+            2010,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "gapsInsideRecordedRange": [
+            2011
+          ]
+        },
+        {
+          "model": "500e",
+          "combinations": 3,
+          "verified": 3,
+          "years": [
+            2023,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": [
+            2024
+          ]
+        },
+        {
+          "model": "500e 3+1",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2023,
+            2025
+          ],
+          "gapsInsideRecordedRange": [
+            2024
+          ]
+        },
+        {
+          "model": "500e Cabrio",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2023,
+            2025
+          ],
+          "gapsInsideRecordedRange": [
+            2024
+          ]
+        },
+        {
+          "model": "500L",
+          "combinations": 73,
+          "verified": 73,
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "500L Living",
+          "combinations": 15,
+          "verified": 15,
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "500L Wagon",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2017,
+            2018,
+            2020
+          ],
+          "gapsInsideRecordedRange": [
+            2019
+          ]
+        },
+        {
+          "model": "500X",
+          "combinations": 47,
+          "verified": 47,
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "600",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Albea",
+          "combinations": 113,
+          "verified": 113,
+          "years": [
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Brava",
+          "combinations": 6,
+          "verified": 6,
+          "years": [
+            2000,
+            2001,
+            2002
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Bravo",
+          "combinations": 115,
+          "verified": 115,
+          "years": [
+            2000,
+            2001,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014
+          ],
+          "gapsInsideRecordedRange": [
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007
+          ]
+        },
+        {
+          "model": "Coupe",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2001
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Egea",
+          "combinations": 175,
+          "verified": 172,
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Egea Cross",
+          "combinations": 60,
+          "verified": 60,
+          "years": [
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Egea Cross Wagon",
+          "combinations": 15,
+          "verified": 15,
+          "years": [
+            2022,
+            2023,
+            2024
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Egea Hatchback",
+          "combinations": 94,
+          "verified": 94,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Egea Station Wagon",
+          "combinations": 43,
+          "verified": 43,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Fastback",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Freemont",
+          "combinations": 8,
+          "verified": 8,
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Grande Panda",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Grande Punto",
+          "combinations": 38,
+          "verified": 38,
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Grizzly",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Idea",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2005,
+            2006
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Linea",
+          "combinations": 126,
+          "verified": 126,
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Marea",
+          "combinations": 13,
+          "verified": 13,
+          "years": [
+            1998,
+            2001,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007
+          ],
+          "gapsInsideRecordedRange": [
+            1999,
+            2000,
+            2002
+          ]
+        },
+        {
+          "model": "Palio",
+          "combinations": 88,
+          "verified": 88,
+          "years": [
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Palio Weekend",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2000
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Panda",
+          "combinations": 43,
+          "verified": 43,
+          "years": [
+            2004,
+            2005,
+            2006,
+            2007,
+            2011,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "gapsInsideRecordedRange": [
+            2008,
+            2009,
+            2010,
+            2012
+          ]
+        },
+        {
+          "model": "Punto",
+          "combinations": 45,
+          "verified": 45,
+          "years": [
+            2004,
+            2005,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+          ],
+          "gapsInsideRecordedRange": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011
+          ]
+        },
+        {
+          "model": "Punto Evo",
+          "combinations": 37,
+          "verified": 37,
+          "years": [
+            2010,
+            2011,
+            2012
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Regata",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            1987
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Sedici",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2007,
+            2008
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Siena",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2000,
+            2001,
+            2002
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Stilo",
+          "combinations": 7,
+          "verified": 7,
+          "years": [
+            2003,
+            2004,
+            2005,
+            2006
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Tempra",
+          "combinations": 10,
+          "verified": 10,
+          "years": [
+            1996,
+            1997,
+            1998,
+            2000
+          ],
+          "gapsInsideRecordedRange": [
+            1999
+          ]
+        },
+        {
+          "model": "Tempra SW",
+          "combinations": 9,
+          "verified": 9,
+          "years": [
+            1996,
+            1997,
+            1998
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Tipo",
+          "combinations": 17,
+          "verified": 17,
+          "years": [
+            1996,
+            1997,
+            1998,
+            2000
+          ],
+          "gapsInsideRecordedRange": [
+            1999
+          ]
+        },
+        {
+          "model": "Topolino",
+          "combinations": 7,
+          "verified": 7,
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Ulysse",
+          "combinations": 11,
+          "verified": 11,
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Uno",
+          "combinations": 11,
+          "verified": 11,
+          "years": [
+            1996,
+            1997,
+            1998,
+            1999,
+            2000
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Renault",
+      "models": 16,
+      "records": 464,
+      "sourced": 448,
+      "legacy": 16,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "Austral",
+          "combinations": 7,
+          "verified": 7,
+          "years": [
+            2023,
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Captur",
+          "combinations": 58,
+          "verified": 58,
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2023,
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        },
+        {
+          "model": "Clio",
+          "combinations": 141,
+          "verified": 125,
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Clio Sport Tourer",
+          "combinations": 29,
+          "verified": 29,
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Duster",
+          "combinations": 10,
+          "verified": 10,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Fluence",
+          "combinations": 12,
+          "verified": 12,
+          "years": [
+            2015,
+            2016
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Kadjar",
+          "combinations": 22,
+          "verified": 22,
+          "years": [
+            2015,
+            2016,
+            2017
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Koleos",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2023
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Megane E-Tech",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2023
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Megane Hatchback",
+          "combinations": 39,
+          "verified": 39,
+          "years": [
+            2015,
+            2016,
+            2017
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Megane Sedan",
+          "combinations": 93,
+          "verified": 93,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Megane Sport Tourer",
+          "combinations": 3,
+          "verified": 3,
+          "years": [
+            2015
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Symbol",
+          "combinations": 28,
+          "verified": 28,
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Taliant",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2023,
+            2024
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Talisman",
+          "combinations": 14,
+          "verified": 14,
+          "years": [
+            2016,
+            2017
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Zoe",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2023
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "models": 13,
+      "records": 155,
+      "sourced": 135,
+      "legacy": 20,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "Golf",
+          "combinations": 10,
+          "verified": 10,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Golf GTI",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Golf R",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "ID.4",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "ID.7",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Passat",
+          "combinations": 83,
+          "verified": 63,
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Polo",
+          "combinations": 8,
+          "verified": 8,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "T-Cross",
+          "combinations": 8,
+          "verified": 8,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "T-Roc",
+          "combinations": 6,
+          "verified": 6,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Taigo",
+          "combinations": 12,
+          "verified": 12,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Tayron",
+          "combinations": 6,
+          "verified": 6,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Tiguan",
+          "combinations": 10,
+          "verified": 10,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Touareg",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "models": 25,
+      "records": 47,
+      "sourced": 46,
+      "legacy": 1,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "A Serisi",
+          "combinations": 2,
+          "verified": 1,
+          "years": [
+            2022,
+            2026
+          ],
+          "gapsInsideRecordedRange": [
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "model": "AMG GT",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "AMG GT 4-Kapı Coupé",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "AMG SL",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "C Serisi",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "C Serisi All-Terrain",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "CLA",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "CLA Shooting Brake",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "CLE Cabriolet",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "CLE Coupé",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "E Serisi",
+          "combinations": 5,
+          "verified": 5,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "EQE",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "EQS",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "G Serisi",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "GLA",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "GLB",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "GLC",
+          "combinations": 5,
+          "verified": 5,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "GLC Coupé",
+          "combinations": 3,
+          "verified": 3,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "GLE",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "GLE Coupé",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "GLS",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Maybach GLS",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Maybach S Serisi",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Maybach SL",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "S Serisi",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "models": 14,
+      "records": 49,
+      "sourced": 26,
+      "legacy": 23,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "1 Serisi",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "2 Serisi Active Tourer",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "2 Serisi Gran Coupé",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "3 Serisi",
+          "combinations": 26,
+          "verified": 3,
+          "years": [
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "4 Serisi Cabrio",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "4 Serisi Gran Coupé",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "5 Serisi",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "7 Serisi",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "i5 Touring",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "i7",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "iX",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "iX2",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "X1",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "X2",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "models": 2,
+      "records": 79,
+      "sourced": 53,
+      "legacy": 26,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "City",
+          "combinations": 26,
+          "verified": 0,
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Civic",
+          "combinations": 53,
+          "verified": 53,
+          "years": [
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "models": 6,
+      "records": 68,
+      "sourced": 64,
+      "legacy": 4,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "Bayon",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "i10",
+          "combinations": 4,
+          "verified": 0,
+          "years": [
+            2022
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "i20",
+          "combinations": 52,
+          "verified": 52,
+          "years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "i30",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Kona",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Tucson",
+          "combinations": 5,
+          "verified": 5,
+          "years": [
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Audi",
+      "models": 9,
+      "records": 39,
+      "sourced": 17,
+      "legacy": 22,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "A3 Sedan",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "A3 Sportback",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "A4",
+          "combinations": 22,
+          "verified": 0,
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "A5 Sedan",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "A6 Sedan",
+          "combinations": 3,
+          "verified": 3,
+          "years": [
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "A8 L",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Q3",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Q5",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Q8",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Ford",
+      "models": 5,
+      "records": 126,
+      "sourced": 126,
+      "legacy": 0,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "Focus",
+          "combinations": 40,
+          "verified": 40,
+          "years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Focus Hatchback",
+          "combinations": 46,
+          "verified": 46,
+          "years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Focus Station Wagon",
+          "combinations": 27,
+          "verified": 27,
+          "years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Kuga",
+          "combinations": 7,
+          "verified": 7,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Puma",
+          "combinations": 6,
+          "verified": 6,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "models": 5,
+      "records": 120,
+      "sourced": 112,
+      "legacy": 8,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "C-HR",
+          "combinations": 3,
+          "verified": 3,
+          "years": [
+            2024
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Corolla",
+          "combinations": 106,
+          "verified": 98,
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Corolla Cross",
+          "combinations": 5,
+          "verified": 5,
+          "years": [
+            2024
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Yaris",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2024
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Yaris Cross",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2024
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Opel",
+      "models": 5,
+      "records": 21,
+      "sourced": 17,
+      "legacy": 4,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "Astra",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Corsa",
+          "combinations": 10,
+          "verified": 6,
+          "years": [
+            2022,
+            2025
+          ],
+          "gapsInsideRecordedRange": [
+            2023,
+            2024
+          ]
+        },
+        {
+          "model": "Frontera",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Grandland",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Mokka",
+          "combinations": 3,
+          "verified": 3,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Citroen",
+      "models": 1,
+      "records": 4,
+      "sourced": 0,
+      "legacy": 4,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "C3",
+          "combinations": 4,
+          "verified": 0,
+          "years": [
+            2022
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "models": 2,
+      "records": 63,
+      "sourced": 57,
+      "legacy": 6,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "208",
+          "combinations": 6,
+          "verified": 0,
+          "years": [
+            2022
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "3008",
+          "combinations": 57,
+          "verified": 57,
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Seat",
+      "models": 4,
+      "records": 18,
+      "sourced": 15,
+      "legacy": 3,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "Arona",
+          "combinations": 5,
+          "verified": 5,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Ateca",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Ibiza",
+          "combinations": 6,
+          "verified": 3,
+          "years": [
+            2022,
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": [
+            2023
+          ]
+        },
+        {
+          "model": "Leon",
+          "combinations": 3,
+          "verified": 3,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Skoda",
+      "models": 12,
+      "records": 80,
+      "sourced": 77,
+      "legacy": 3,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "Elroq",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Enyaq",
+          "combinations": 1,
+          "verified": 1,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Enyaq Coupé",
+          "combinations": 2,
+          "verified": 2,
+          "years": [
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Fabia",
+          "combinations": 7,
+          "verified": 4,
+          "years": [
+            2022,
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": [
+            2023
+          ]
+        },
+        {
+          "model": "Kamiq",
+          "combinations": 9,
+          "verified": 9,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Karoq",
+          "combinations": 6,
+          "verified": 6,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Kodiaq",
+          "combinations": 11,
+          "verified": 11,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Octavia",
+          "combinations": 11,
+          "verified": 11,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Octavia Combi",
+          "combinations": 4,
+          "verified": 4,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Scala",
+          "combinations": 8,
+          "verified": 8,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Superb",
+          "combinations": 12,
+          "verified": 12,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        },
+        {
+          "model": "Superb Combi",
+          "combinations": 8,
+          "verified": 8,
+          "years": [
+            2024,
+            2025
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "models": 1,
+      "records": 1,
+      "sourced": 0,
+      "legacy": 1,
+      "coverage": "incomplete-or-not-proven",
+      "modelCoverage": [
+        {
+          "model": "S60",
+          "combinations": 1,
+          "verified": 0,
+          "years": [
+            2022
+          ],
+          "gapsInsideRecordedRange": []
+        }
+      ]
+    }
+  ]
+}
