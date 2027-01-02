@@ -423,3 +423,20 @@ test('New Fiat historical rows preserve specific gear and trim relationships',()
  assert(c('Sedici','2007').some(v=>v.drive==='4x4'&&v.trans==='Manuel'&&v.hp===107));
  assert(c('Linea','2014').some(v=>v.pack==='Easy'&&v.hp===105&&v.trans==='Manuel'));
 });
+
+test('Fiat early Panda, Punto, Stilo, Marea, Palio and Idea combinations are available',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y);
+ for(const y of ['2004','2005','2006']){
+  for(const trans of ['Manuel','Otomatik'])assert(c('Panda',y).some(v=>v.pack==='Dynamic'&&v.hp===60&&v.cc===1242&&v.trans===trans));
+ }
+ assert(c('Panda','2005').some(v=>v.pack==='Climbing'&&v.drive==='4x4'&&v.trans==='Manuel'));
+ assert(c('Panda','2011').some(v=>v.pack==='Active'&&v.hp===69&&v.trans==='Manuel'));
+ assert(c('Panda','2011').some(v=>v.pack==='Dynamic'&&v.hp===69&&v.trans==='Manuel'));
+ for(const y of ['2004','2005'])assert(c('Punto',y).some(v=>v.pack==='Dynamic'&&v.fuel==='Dizel'&&v.cc===1248&&v.hp===70&&v.trans==='Manuel'));
+ assert(c('Stilo','2003').some(v=>v.pack==='Active'&&v.body==='Station Wagon'&&v.hp===103));
+ assert(c('Stilo','2006').some(v=>v.pack==='Active'&&v.cc===1368&&v.hp===95&&v.trans==='Manuel'));
+ assert(c('Marea','1998').some(v=>v.pack==='ELX'&&v.cc===1581&&v.trans==='Otomatik'));
+ assert(c('Marea','2001').some(v=>v.pack==='HLX'&&v.cc===1998&&v.hp===154));
+ assert(c('Palio','1999').some(v=>v.pack==='EL'&&v.cc===1372&&v.hp===71));
+ assert(c('Idea','2006').some(v=>v.pack==='Active'&&v.fuel==='Dizel'&&v.trans==='Manuel'));
+});
