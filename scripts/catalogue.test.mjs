@@ -322,3 +322,39 @@ test('Fiat Bravo generations preserve exact trim and Dualogic eligibility',()=>{
  assert(!c('2014').some(v=>v.pack==='Easy'&&v.hp===140));
  assert(!c('2014').some(v=>v.pack==='Pop'&&v.hp===120));
 });
+
+test('2026 Egea selects only documented diesel and trim combinations',()=>{
+ const c=m=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year==='2026');
+ assert.equal(c('Egea').length,6);
+ assert(c('Egea').every(v=>v.hp===130&&v.cc===1598&&v.fuel==='Dizel'&&v.body==='Sedan'));
+ assert.equal(c('Egea Cross').length,4);
+ assert(c('Egea Cross').every(v=>v.trans==='Otomatik'&&v.body==='SUV'));
+});
+test('Egea separate body variants constrain correct model-year, gear and trim',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y);
+ assert(c('Egea Hatchback','2017').some(v=>v.engine==='1.4 T-Jet 120 HP'&&v.trans==='Manuel'&&v.pack==='Lounge Plus'));
+ assert.equal(c('Egea Hatchback','2020').length,11);
+ assert(c('Egea Hatchback','2020').filter(v=>v.hp===120).every(v=>v.trans==='Otomatik'));
+ assert(c('Egea Station Wagon','2021').every(v=>v.body==='Station Wagon'&&v.trans==='Manuel'));
+ assert(c('Egea Cross Wagon','2023').some(v=>v.pack==='Lounge'&&v.fuel==='Hibrit'&&v.trans==='Otomatik'));
+ assert(!c('Egea Cross Wagon','2023').some(v=>v.engine==='1.4 Fire 95 HP'));
+});
+test('Topolino micro-vehicle body and electric selections are represented explicitly',()=>{
+ const c=rows.filter(v=>v.brand==='Fiat'&&v.model==='Topolino');
+ assert.equal(c.length,7);
+ assert(c.every(v=>v.body==='Mikro Araç (L6e)'&&v.fuel==='Elektrik'&&v.cc===null&&v.hp===8&&v.trans==='Otomatik'));
+ assert(c.some(v=>v.year==='2024'&&v.pack==='Dolcevita'));
+ assert(!c.some(v=>v.year==='2026'&&v.pack==='Dolcevita'));
+});
+test('New Fiat models and Ulysse match exact documented model years',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y);
+ for(const m of ['Fastback','Grizzly']){
+  assert.equal(c(m,'2026').length,4);
+  assert(c(m,'2026').every(v=>(v.fuel==='Benzin'&&v.hp===100&&v.trans==='Manuel')||(v.fuel==='Hibrit'&&v.hp===145&&v.trans==='Otomatik')));
+ }
+ assert(c('Ulysse','2025').every(v=>v.cc===1997&&v.hp===177&&v.body==='MPV'));
+ assert(c('Ulysse','2026').every(v=>v.cc===2184&&v.hp===180&&v.trans==='Otomatik'));
+ assert(c('Grande Panda','2025').some(v=>v.fuel==='Hibrit'&&v.hp===110&&v.pack==='Icon'));
+ assert(c('Grande Panda','2026').every(v=>v.fuel==='Elektrik'));
+ assert(c('600','2025').some(v=>v.fuel==='Hibrit'&&v.pack==='Urban'&&v.hp===136));
+});
