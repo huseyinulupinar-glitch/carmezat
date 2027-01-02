@@ -410,3 +410,16 @@ test('Fiat 500 and Panda intermediate model years preserve documented trim, fuel
  assert(c('500L','2021').every(v=>v.hp===95&&v.trans==='Manuel'));
  assert(c('500C','2023').every(v=>v.fuel==='Hibrit'&&v.body==='Cabrio'));
 });
+
+test('New Fiat historical rows preserve specific gear and trim relationships',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y);
+ assert(c('Freemont','2013').some(v=>v.pack==='Urban'&&v.trans==='Manuel'&&v.drive==='Önden Çekiş'));
+ assert(c('Freemont','2014').some(v=>v.pack==='Cross'&&v.trans==='Otomatik'&&v.drive==='4x4'));
+ assert(c('Freemont','2015').every(v=>v.trans==='Otomatik'&&v.drive==='4x4'));
+ assert(c('500L','2014').some(v=>v.pack==='Popstar'&&v.hp===85&&v.trans==='Otomatik'));
+ assert(!c('500L','2014').some(v=>v.hp===105&&v.trans==='Otomatik'));
+ assert(c('500L Living','2014').some(v=>v.pack==='Lounge Opening Edition'&&v.hp===120&&v.trans==='Manuel'));
+ assert(c('Panda','2014').some(v=>v.pack==='Lounge'&&v.hp===85&&v.trans==='Otomatik'));
+ assert(c('Sedici','2007').some(v=>v.drive==='4x4'&&v.trans==='Manuel'&&v.hp===107));
+ assert(c('Linea','2014').some(v=>v.pack==='Easy'&&v.hp===105&&v.trans==='Manuel'));
+});
