@@ -7,12 +7,12 @@ karşılık gelir. Otomatik yıl aralığı çoğaltma artık kullanılmaz.
 
 ## Kapsam (02.01.2027)
 
-- 1059 farklı seçilebilir kombinasyon; 40 marka, 172 marka/model çifti.
+- 1402 farklı seçilebilir kombinasyon; 40 marka, 172 marka/model çifti.
 - Otomobil marka menüsü 99 marka etiketi içerir; bunların yalnızca 40 tanesinde seçilebilir model-yıl kaydı vardır.
-- 269 eski pilot kayıt işlevsel alanları değişmeden korunuyor. `legacy` olarak
+- 201 eski pilot kayıt işlevsel alanları değişmeden korunuyor. `legacy` olarak
   işaretlendiler: her satırın model yılı ve teknik bilgisi yeniden doğrulanmamıştır.
   Önceki verinin geçmişi: commit 99c05477d5f20e9065cea93f7c1e4916208ebefd.
-- 790 kaynakla doğrulanan kayıt: önceki 550 doğrulanmış kayıt, 211 yeni popüler model kombinasyonu ve 29 aynı teknik değerli yeniden doğrulanan pilot kayıt. Önceki 550: 451 doğrulanmış kayıt, 97 yeni kombinasyon ve 2 yeniden doğrulanan Chery pilot kaydı. Önceki 451: önceki 329 doğrulanmış kombinasyon, 121 yeni kombinasyon ve 1 yeniden doğrulanan BMW pilot kaydı. Önceki 329, 244 doğrulanmış kombinasyon ve 85 yeni 2024 model yılı eklemesidir. Önceki 244, 142 doğrulanmış kombinasyon ve 102 üçüncü grup kaydıdır.
+- 1201 kaynakla doğrulanan kayıt: önceki 790 doğrulanmış kayıt, 343 yeni kombinasyon ve 68 aynı teknik değerli yeniden doğrulanan pilot kayıt. Önceki 790: 550 doğrulanmış kayıt, 211 yeni popüler model kombinasyonu ve 29 aynı teknik değerli yeniden doğrulanan pilot kayıt. Önceki 550: 451 doğrulanmış kayıt, 97 yeni kombinasyon ve 2 yeniden doğrulanan Chery pilot kaydı. Önceki 451: önceki 329 doğrulanmış kombinasyon, 121 yeni kombinasyon ve 1 yeniden doğrulanan BMW pilot kaydı. Önceki 329, 244 doğrulanmış kombinasyon ve 85 yeni 2024 model yılı eklemesidir. Önceki 244, 142 doğrulanmış kombinasyon ve 102 üçüncü grup kaydıdır.
   Önceki 142 kayıt: önceki 67 kayıt (37 ilk doğrulama ve 30 VW eklemesi) ile yeni 75 doğrulama; eski 37 kayıt ( 2024 Megane Sedan (7), 2025 Golf (5), 2024 C-HR (3), 2025 Polo (4), 2025 T-Cross (4), 2025 T-Roc (3), 2024 Corolla Cross (5), 2024 Yaris Cross (4), 2024 Yaris (2)) ve 30 Volkswagen 2025 model yılı kaydı (Taigo 6, Tiguan 5, Tayron 6, Passat 7, Golf GTI 1, Golf R 1, Touareg 2, ID.4 1, ID.7 1).
   Son 75 doğrulama: Fiat Egea / Egea Cross (29), Renault (30) ve Hyundai (16). Bunların 66'sı yeni, 9'u eski Fiat satırlarının teknik alanlarına dokunulmadan doğrulanmasıdır.
   Her kayıtta Türkiye'ye ait model yılı fiyat listesi ve teknik doküman adresleri
@@ -101,3 +101,5 @@ sonraki çalışma sırasına bırakıldı. Civic ve Peugeot 3008 ilk kez eklend
 Bazı eski pilot kayıtlar, doğrulanmış kayıtlarla aynı modelde alternatif eski
 etiket olarak görünmeye devam eder; ilan uyumluluğu için bu etiketler otomatik
 silinmedi. Katalog hâlâ tüm model yıllarını ve tüm donanımları kapsamıyor.
+
+02.01.2027 sekizinci ekleme: 423 kaynakla incelenen kombinasyon (343 yeni, 68 eski pilot kaydın aynı teknik alanları yeniden doğrulandı, 12 zaten doğrulanmış seçim); Fiat Egea 2016–2020/2022, Renault Clio IV 2018–19, Clio V 2020–21, Megane Sedan 2018–21, Toyota Corolla 2018–21, Volkswagen Passat 2018–21, Honda Civic 2019–21, Hyundai i20 2020–23, Ford Focus (sedan/HB/SW) 2020–21 ve Peugeot 3008 2018–21/2025. Kullanılan fiyat listeleri model yılını açıkça belirten dönem kaynakları, üretici/bayi teknik belgeleri ve dönem tarihli otomotiv yayınlarıdır; kaynaklar her JSON kaydında bulunur. Corolla 2018 M/M yarı otomatik, Clio EDC/X-Tronic, Peugeot EAT ve Ford otomatik şanzımanlar mevcut Otomatik etiketinde tutulur. Clio 2020 1.3 TCe üretici teknik dokümanındaki 1332 cc; Megane 2018/19 1.2 TCe üretici teknik dokümanındaki 1198 cc; 2023 i20 makyajlı 1.2 MPI 84 HP ayrı motor olarak kaydedilmiştir. Honda ve Renault ECO fabrika çıkış benzin/LPG, i20 48V MHEV Hibrit, 3008 2025 145/195 HP kombine sistem gücü olarak kaydedilmiştir. Kaynakların adı farklıysa eski pilot seçimleri otomatik silinmez veya üzerine yazılmaz. Bu ekleme tüm tarihsel seçeneklerin doğrulandığı anlamına gelmez. 2015 ve daha eski model yılları, bazı ara yılların üretim geçişleri ve opsiyonlar, eski pilot kayıtların tamamı, Egea Cross 2021 öncesi (model henüz yoktu) dışında kalan eksik kombinasyonlar ayrıca değerlendirilmelidir. 

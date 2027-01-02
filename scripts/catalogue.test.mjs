@@ -233,3 +233,43 @@ test('Previous Focus body distinctions stay separately selectable and Passat sed
  assert(c('Volkswagen','Passat','2022').every(v=>v.body==='Sedan'));
  assert(c('Volkswagen','Passat','2025').every(v=>v.body==='Station Wagon'));
 });
+
+test('Older Egea source years preserve manual Fire and exact trim distinctions',()=>{
+ const c=(y)=>rows.filter(v=>v.brand==='Fiat'&&v.model==='Egea'&&v.year===y&&v.sourceStatus==='verified');
+ assert(c('2016').some(v=>v.engine==='1.6 Multijet 120 HP'&&v.trans==='Otomatik'&&v.pack==='Urban'));
+ assert(c('2017').some(v=>v.engine==='1.6 Multijet 120 HP'&&v.trans==='Otomatik'&&v.pack==='Comfort'));
+ assert(c('2020').some(v=>v.pack==='Urban Plus'));assert(!c('2022').some(v=>v.pack==='Urban Plus'));
+ assert.equal(c('2022').length,15);
+ for(const y of ['2016','2017','2018','2019','2020','2022']) assert(c(y).filter(v=>v.engine==='1.4 Fire 95 HP').every(v=>v.trans==='Manuel'));
+ assert(!rows.some(v=>v.brand==='Fiat'&&v.model==='Egea Cross'&&Number(v.year)<2021&&v.sourceStatus==='verified'));
+});
+test('Clio and Megane generation-specific engine and power records',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Renault'&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ assert(c('Clio','2019').some(v=>v.engine==='1.2 16V 75 HP'&&v.cc===1149&&v.trans==='Manuel'));
+ assert(c('Clio','2020').some(v=>v.engine==='1.3 TCe 130 HP'&&v.cc===1332&&v.trans==='Otomatik'));
+ assert(c('Clio','2021').some(v=>v.fuel==='Benzin & LPG'&&v.trans==='Manuel'));
+ assert(c('Megane Sedan','2018').some(v=>v.engine==='1.2 TCe 130 HP'&&v.cc===1198&&v.trans==='Otomatik'));
+ assert(c('Megane Sedan','2020').some(v=>v.engine==='1.5 Blue dCi 115 HP'&&v.trans==='Manuel'&&v.pack==='Joy'));
+});
+test('Corolla and Passat historical generation distinctions are source-specific',()=>{
+ const c=(b,m,y)=>rows.filter(v=>v.brand===b&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ const t=(y)=>c('Toyota','Corolla',y),v=(y)=>c('Volkswagen','Passat',y);
+ assert(t('2018').some(v=>v.engine==='1.4 D-4D 90 HP'&&v.trans==='Yarı otomatik'));
+ assert(t('2019').filter(v=>v.fuel==='Hibrit').every(v=>v.hp===122&&v.trans==='Otomatik'));
+ assert(t('2020').some(v=>v.engine==='1.6 Valvematic 132 HP'&&v.trans==='Manuel'));
+ assert(t('2021').some(v=>v.engine==='1.5 125 HP'&&v.trans==='Manuel'));
+ assert(v('2019').some(v=>v.pack==='Highline'&&v.hp===240&&v.drive==='4x4'));
+ assert(v('2020').some(v=>v.pack==='Elegance'&&v.hp===240&&v.drive==='4x4'));
+ assert(v('2021').filter(v=>v.fuel==='Dizel').every(v=>v.cc===1968));
+});
+test('Older Focus, Civic, i20 and 3008 have exact fuel/body/trim filters',()=>{
+ const c=(b,m,y)=>rows.filter(v=>v.brand===b&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ for(const y of ['2020','2021'])for(const [m,body] of [['Focus','Sedan'],['Focus Hatchback','HB'],['Focus Station Wagon','Station Wagon']]){
+ const rs=c('Ford',m,y);assert(rs.length>0);assert(rs.every(v=>v.body===body));
+ assert(rs.some(v=>v.engine==='1.5 EcoBlue 120 HP'&&v.trans==='Manuel'));
+ }
+ assert(c('Honda','Civic','2019').some(v=>v.fuel==='Benzin & LPG'&&v.trans==='Manuel'));
+ assert(c('Hyundai','i20','2021').some(v=>v.fuel==='Hibrit'&&v.hp===100&&v.trans==='Otomatik'));
+ assert(c('Hyundai','i20','2023').some(v=>v.hp===84&&v.trans==='Manuel'));
+ assert(c('Peugeot','3008','2025').some(v=>v.hp===195&&v.cc===1598&&v.fuel==='Hibrit'));
+});
