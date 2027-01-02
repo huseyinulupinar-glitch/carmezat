@@ -61,7 +61,7 @@ test('2024/2025 Fiat verified variants maintain year, engine and transmission ex
  assert(s.filter(v=>v.hp===130).length===8);
  assert(c.filter(v=>v.hp===130).every(v=>v.trans==='Otomatik'&&v.fuel==='Dizel'));
  assert(!c.some(v=>v.pack==='Easy')); assert(!s.some(v=>v.pack==='Street'));
- assert.equal(list('Egea','2024').length,5); assert.equal(list('Egea Cross','2024').length,4);
+ assert.equal(list('Egea','2024').length,17); assert.equal(list('Egea Cross','2024').length,12);
 });
 test('Renault verified 2024 and 2025 configurations do not invent automatic LPG or 2WD mild hybrid Duster',()=>{
  const ren=(model,year)=>rows.filter(v=>v.brand==='Renault'&&v.model===model&&v.year===year&&v.sourceStatus==='verified');
@@ -357,4 +357,31 @@ test('New Fiat models and Ulysse match exact documented model years',()=>{
  assert(c('Grande Panda','2025').some(v=>v.fuel==='Hibrit'&&v.hp===110&&v.pack==='Icon'));
  assert(c('Grande Panda','2026').every(v=>v.fuel==='Elektrik'));
  assert(c('600','2025').some(v=>v.fuel==='Hibrit'&&v.pack==='Urban'&&v.hp===136));
+});
+
+test('2016 Egea sedan, hatchback and station wagon preserve exact trims and gearboxes',()=>{
+ const c=(m,y='2016')=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ const s=c('Egea'),h=c('Egea Hatchback'),w=c('Egea Station Wagon');
+ assert.equal(s.length,12);assert.equal(h.length,13);assert.equal(w.length,7);
+ assert(s.some(v=>v.pack==='Comfort'&&v.hp===120&&v.trans==='Otomatik'));
+ assert(s.some(v=>v.pack==='Lounge'&&v.engine==='1.4 Fire 95 HP'));
+ assert(!s.some(v=>v.pack==='Urban Plus'||v.pack==='Lounge Plus'));
+ assert(h.some(v=>v.pack==='Lounge Plus'&&v.engine==='1.4 T-Jet 120 HP'&&v.trans==='Manuel'));
+ assert(h.some(v=>v.pack==='Easy Plus'&&v.hp===120&&v.trans==='Otomatik'));
+ assert(w.some(v=>v.pack==='Urban Plus'&&v.hp===120&&v.trans==='Otomatik'));
+ assert(w.every(v=>v.body==='Station Wagon'));
+ assert.equal(c('Egea','2015').length,6);
+ assert(c('Egea','2015').every(v=>v.trans==='Manuel'));
+});
+test('Egea 2018–2024 audit verifies period and body combinations',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ assert(c('Egea Hatchback','2018').some(v=>v.pack==='Mirror'&&v.hp===120&&v.trans==='Otomatik'));
+ assert(c('Egea Station Wagon','2018').some(v=>v.pack==='Mirror'&&v.hp===95&&v.trans==='Manuel'));
+ assert(c('Egea','2019').some(v=>v.pack==='Urban Plus'&&v.hp===120&&v.trans==='Otomatik'));
+ assert(c('Egea Hatchback','2019').some(v=>v.pack==='Sport'&&v.hp===120&&v.trans==='Otomatik'));
+ assert(c('Egea','2023').some(v=>v.pack==='Limited'&&v.fuel==='Hibrit'));
+ assert.equal(c('Egea Cross Wagon','2024').length,5);
+ assert(c('Egea Cross','2024').some(v=>v.pack==='Limited'&&v.fuel==='Hibrit'));
+ assert(c('Egea','2024').some(v=>v.pack==='Easy'&&v.hp===130&&v.trans==='Manuel'));
+ assert(!c('Egea','2024').some(v=>v.pack==='Urban Plus'));
 });
