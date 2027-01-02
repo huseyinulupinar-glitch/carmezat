@@ -5,8 +5,8 @@
     {
       "brand": "Fiat",
       "models": 44,
-      "records": 1370,
-      "sourced": 1367,
+      "records": 1375,
+      "sourced": 1372,
       "legacy": 3,
       "coverage": "incomplete-or-not-proven",
       "modelCoverage": [
@@ -31,8 +31,8 @@
         },
         {
           "model": "500",
-          "combinations": 54,
-          "verified": 54,
+          "combinations": 59,
+          "verified": 59,
           "years": [
             2009,
             2010,
