@@ -1,0 +1,719 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Taliant",
+      "fuel": "Benzin",
+      "engine": "1.0 SCe 65 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renault.com.tr/renault-haberler/renault-haberler-urun-lansman/renault-haberler-urun-lansman-yeni-taliant.html",
+        "https://www.donanimhaber.com/2021-renault-taliant-fiyati-ve-ozellikleri--133751"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Taliant",
+      "fuel": "Benzin",
+      "engine": "1.0 Turbo 90 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renault.com.tr/renault-haberler/renault-haberler-urun-lansman/renault-haberler-urun-lansman-yeni-taliant.html",
+        "https://www.donanimhaber.com/2021-renault-taliant-fiyati-ve-ozellikleri--133751"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Taliant",
+      "fuel": "Benzin",
+      "engine": "1.0 Turbo 90 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renault.com.tr/renault-haberler/renault-haberler-urun-lansman/renault-haberler-urun-lansman-yeni-taliant.html",
+        "https://www.donanimhaber.com/2021-renault-taliant-fiyati-ve-ozellikleri--133751"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Taliant",
+      "fuel": "Benzin",
+      "engine": "1.0 Turbo 90 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renault.com.tr/renault-haberler/renault-haberler-urun-lansman/renault-haberler-urun-lansman-yeni-taliant.html",
+        "https://www.donanimhaber.com/2021-renault-taliant-fiyati-ve-ozellikleri--133751"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Taliant",
+      "fuel": "Benzin & LPG",
+      "engine": "1.0 Turbo ECO 100 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renault.com.tr/renault-haberler/renault-haberler-urun-lansman/renault-haberler-urun-lansman-yeni-taliant.html",
+        "https://www.donanimhaber.com/2021-renault-taliant-fiyati-ve-ozellikleri--133751",
+        "https://www.otomobil.com.tr/renault-taliant-fiyat-listesi/"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Taliant",
+      "fuel": "Benzin",
+      "engine": "1.0 Turbo 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renault.com.tr/renault-haberler/renault-haberler-urun-lansman/renault-haberler-urun-lansman-yeni-taliant.html",
+        "https://www.donanimhaber.com/2021-renault-taliant-fiyati-ve-ozellikleri--133751"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Taliant",
+      "fuel": "Benzin & LPG",
+      "engine": "1.0 Turbo ECO 100 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renault.com.tr/renault-haberler/renault-haberler-urun-lansman/renault-haberler-urun-lansman-yeni-taliant.html",
+        "https://www.donanimhaber.com/2021-renault-taliant-fiyati-ve-ozellikleri--133751",
+        "https://www.otomobil.com.tr/renault-taliant-fiyat-listesi/"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2022",
+      "model": "Taliant",
+      "fuel": "Benzin",
+      "engine": "1.0 SCe 65 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renault.com.tr/renault-haberler/renault-haberler-urun-lansman/renault-haberler-urun-lansman-yeni-taliant.html",
+        "https://www.log.com.tr/2022-renault-taliant-fiyatlari-son-zamlarla-400-bin-tl-baraji-gecildi/"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2022",
+      "model": "Taliant",
+      "fuel": "Benzin",
+      "engine": "1.0 Turbo 90 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renault.com.tr/renault-haberler/renault-haberler-urun-lansman/renault-haberler-urun-lansman-yeni-taliant.html",
+        "https://www.log.com.tr/2022-renault-taliant-fiyatlari-son-zamlarla-400-bin-tl-baraji-gecildi/"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2022",
+      "model": "Taliant",
+      "fuel": "Benzin",
+      "engine": "1.0 Turbo 90 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renault.com.tr/renault-haberler/renault-haberler-urun-lansman/renault-haberler-urun-lansman-yeni-taliant.html",
+        "https://www.log.com.tr/2022-renault-taliant-fiyatlari-son-zamlarla-400-bin-tl-baraji-gecildi/"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Clio",
+      "fuel": "Benzin",
+      "engine": "1.2 TCe 115 HP",
+      "trans": "Otomatik",
+      "pack": "Evolution Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1199,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.renault.com.tr/hybrid-araclar/yeni-clio/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Clio",
+      "fuel": "Benzin",
+      "engine": "1.2 TCe 115 HP",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1199,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.renault.com.tr/hybrid-araclar/yeni-clio/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "R5 E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV52 150 HP 52 kWh",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.renault.com.tr/elektrikli-araclar/r5-e-tech-elektrikli/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 140 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.renault.com.tr/hybrid-araclar/captur-e-tech/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Megane E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV60 160 kW 220 HP 60 kWh",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 220,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-yeni-binek-arac-fiyat-listesi.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-bcb-ph1/Yeni-MEGANE-E-TECH-Teknik-092023.pdf.asset.pdf/9249774f9f.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Rafale",
+      "fuel": "Hibrit",
+      "engine": "1.2 E-Tech Full Hybrid 200 HP",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1199,
+      "hp": 200,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.renault.com.tr/hybrid-araclar/rafale/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "Austral",
+      "fuel": "Hibrit",
+      "engine": "1.2 E-Tech Full Hybrid 200 HP",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1199,
+      "hp": 200,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.hedefoto.com/cdn/Delivery/Public/File/renault-2025-binek-arac-fiyat-listesi-yeni_gegio9p6uu.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/austral-hhn-ph1/AUSTRAL-HHN-PH1-TEKNIK-BROSUR-21102024.pdf.asset.pdf/82fcc730df.pdf#page=3",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "R5 E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV52 150 HP 52 kWh",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.renault.com.tr/elektrikli-araclar/r5-e-tech-elektrikli/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 140 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.renault.com.tr/hybrid-araclar/captur-e-tech/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Megane E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV60 160 kW 220 HP 60 kWh",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 220,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-yeni-binek-arac-fiyat-listesi.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-bcb-ph1/Yeni-MEGANE-E-TECH-Teknik-092023.pdf.asset.pdf/9249774f9f.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Rafale",
+      "fuel": "Hibrit",
+      "engine": "1.2 E-Tech Full Hybrid 200 HP",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1199,
+      "hp": 200,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://www.renault.com.tr/hybrid-araclar/rafale/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Austral",
+      "fuel": "Hibrit",
+      "engine": "1.2 E-Tech Full Hybrid 200 HP",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1199,
+      "hp": 200,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://www.hedefoto.com/cdn/Delivery/Public/File/renault-2025-binek-arac-fiyat-listesi-yeni_gegio9p6uu.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/austral-hhn-ph1/AUSTRAL-HHN-PH1-TEKNIK-BROSUR-21102024.pdf.asset.pdf/82fcc730df.pdf#page=3",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2025",
+      "model": "R5 E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV40 120 HP 40 kWh",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.renault.com.tr/elektrikli-araclar/r5-e-tech-elektrikli/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Megane E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV60 160 kW 220 HP 60 kWh",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 220,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-yeni-binek-arac-fiyat-listesi.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-bcb-ph1/Yeni-MEGANE-E-TECH-Teknik-092023.pdf.asset.pdf/9249774f9f.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Duster",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 145 HP",
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 145,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-P1311-PH1-TEKNIK-BROSUR-15102026.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 4x4 150 HP",
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "body": "SUV",
+      "drive": "4x4",
+      "cc": 1199,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-P1311-PH1-TEKNIK-BROSUR-15102026.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Duster",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 145 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 145,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-P1311-PH1-TEKNIK-BROSUR-15102026.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 4x4 150 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "SUV",
+      "drive": "4x4",
+      "cc": 1199,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-P1311-PH1-TEKNIK-BROSUR-15102026.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Duster",
+      "fuel": "Benzin & LPG",
+      "engine": "1.2 Eco-G 120 HP",
+      "trans": "Manuel",
+      "pack": "Evolution",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1199,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-P1311-PH1-TEKNIK-BROSUR-15102026.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Duster",
+      "fuel": "Hibrit",
+      "engine": "1.8 E-Tech Full Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1789,
+      "hp": 160,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/duster-p1311-ph1/RENAULT-DUSTER-P1311-PH1-TEKNIK-BROSUR-15102026.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Austral",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 150 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.renault.com.tr/hybrid-araclar/renault-austral-2025/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Austral",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 150 HP",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf",
+        "https://www.renault.com.tr/hybrid-araclar/renault-austral-2025/teknik-bilgiler.html"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Boreal",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 145 HP",
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 145,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/boreal-br1-ph1/RENAULT-BOREAL-BR1-PH1-TEKNIK-BROSUR-23112026.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Boreal",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 145 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 145,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/boreal-br1-ph1/RENAULT-BOREAL-BR1-PH1-TEKNIK-BROSUR-23112026.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Boreal",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 145 HP",
+      "trans": "Otomatik",
+      "pack": "Iconic",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 145,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/boreal-br1-ph1/RENAULT-BOREAL-BR1-PH1-TEKNIK-BROSUR-23112026.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Boreal",
+      "fuel": "Hibrit",
+      "engine": "1.8 E-Tech Full Hybrid 160 HP",
+      "trans": "Otomatik",
+      "pack": "Iconic",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1789,
+      "hp": 160,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://cdn.group.renault.com/ren/tr/brochures/boreal-br1-ph1/RENAULT-BOREAL-BR1-PH1-TEKNIK-BROSUR-23112026.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Boreal",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 4x4 150 HP",
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "body": "SUV",
+      "drive": "4x4",
+      "cc": 1199,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.webtekno.com/renault-aralik-2026-fiyat-listesi-h229720.html",
+        "https://cdn.group.renault.com/ren/tr/brochures/boreal-br1-ph1/RENAULT-BOREAL-BR1-PH1-TEKNIK-BROSUR-23112026.pdf",
+        "https://www.renault.com.tr/hybrid-araclar/boreal/modeller-versiyonlar.html?gradeCode=ENS_MDL2P1SERIELIM1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Boreal",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 4x4 150 HP",
+      "trans": "Otomatik",
+      "pack": "Techno",
+      "body": "SUV",
+      "drive": "4x4",
+      "cc": 1199,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.webtekno.com/renault-aralik-2026-fiyat-listesi-h229720.html",
+        "https://cdn.group.renault.com/ren/tr/brochures/boreal-br1-ph1/RENAULT-BOREAL-BR1-PH1-TEKNIK-BROSUR-23112026.pdf",
+        "https://www.renault.com.tr/hybrid-araclar/boreal/modeller-versiyonlar.html?gradeCode=ENS_MDL2P1SERIELIM2"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2026",
+      "model": "Scenic E-Tech",
+      "fuel": "Elektrik",
+      "engine": "EV87 160 kW 220 HP 87 kWh",
+      "trans": "Otomatik",
+      "pack": "Esprit Alpine",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 220,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaclira.com/tanitimlar/RenaultRenault_Binek_Araclar_Eylul_2026_Fiyat_Listesi_d35ec562fa8e4b95b1941277d0a2014a.pdf",
+        "https://www.renault.com.tr/elektrikli-araclar/scenic-e-tech-elektrikli/teknik-bilgiler.html"
+      ]
+    }
+  ]
+}
