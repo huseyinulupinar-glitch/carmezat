@@ -1,0 +1,4748 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10",
+        "https://forum.donanimhaber.com/fiat-linea-fiyatlari--14529281"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10",
+        "https://forum.donanimhaber.com/fiat-linea-fiyatlari--14529281"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10",
+        "https://forum.donanimhaber.com/fiat-linea-fiyatlari--14529281"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Actual",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Actual",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Actual",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Actual Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://poyrazoto.com.tr/uploads/files/02a137163b731a03de3c47225c49bc87_789.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Actual Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://poyrazoto.com.tr/uploads/files/02a137163b731a03de3c47225c49bc87_789.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://poyrazoto.com.tr/uploads/files/02a137163b731a03de3c47225c49bc87_789.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://poyrazoto.com.tr/uploads/files/02a137163b731a03de3c47225c49bc87_789.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Actual",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://poyrazoto.com.tr/uploads/files/02a137163b731a03de3c47225c49bc87_789.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Actual Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://poyrazoto.com.tr/uploads/files/02a137163b731a03de3c47225c49bc87_789.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://poyrazoto.com.tr/uploads/files/02a137163b731a03de3c47225c49bc87_789.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Emotion Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Linea-2009-TR.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Via",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.otomobil.com.tr/fiat-linea-via-satisa-sunuldu/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Via",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.otomobil.com.tr/fiat-linea-via-satisa-sunuldu/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Via",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2012",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.otomobil.com.tr/fiat-linea-via-satisa-sunuldu/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Via",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2013",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.otomobil.com.tr/fiat-linea-via-satisa-sunuldu/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Via",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2013",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.otomobil.com.tr/fiat-linea-via-satisa-sunuldu/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Actual Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2014",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.yenimodelarabalar.com/fiat-linea-2014-fiyatlari-2015-02-07-3243.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2014",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.yenimodelarabalar.com/fiat-linea-2014-fiyatlari-2015-02-07-3243.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Actual Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2014",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.yenimodelarabalar.com/fiat-linea-2014-fiyatlari-2015-02-07-3243.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2014",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.yenimodelarabalar.com/fiat-linea-2014-fiyatlari-2015-02-07-3243.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Actual Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2015",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.yenimodelarabalar.com/2015-fiat-linea-classic-fiyat-listesi-2015-05-11-6079.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Linea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2015",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.yenimodelarabalar.com/2015-fiat-linea-classic-fiyat-listesi-2015-05-11-6079.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Actual Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2015",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.yenimodelarabalar.com/2015-fiat-linea-classic-fiyat-listesi-2015-05-11-6079.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Linea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/linea/2015",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/linea/Linea_Kullanim_Kilavuzu_2012.pdf#page=189",
+        "https://www.yenimodelarabalar.com/2015-fiat-linea-classic-fiyat-listesi-2015-05-11-6079.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2002",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2002",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2002",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2002",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2002",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2002",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2002",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2002",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2003",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2003",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2003",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2003",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2006",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2006",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2006",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2006",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2006",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2006",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2006",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2006",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-albea-1-2-speedgear/",
+        "https://www.media.stellantis.com/it-it/fiat/press/in-polonia-e-turchia-arriva-la-nuova-fiat-albea"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic Plus CD",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2012",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2012",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic Plus CD",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2012",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2012",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Albea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2012",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2007",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2008",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2009",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2010",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic Plus CD",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2011",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2012",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2012",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic Plus CD",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2012",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2012",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio Plus",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2012",
+        "https://autocatalogarchive.com/wp-content/uploads/2025/08/Fiat-Albea-Sole-2007-TR.pdf#page=12",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.ensonhaber.com/albea-sole-premio-satista-169350-h10165092"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2004",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2004",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2005",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2005",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2005",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2005",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2006",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2006",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2006",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2006",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2007",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2007",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2007",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2007",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2006",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2006",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2007",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2007",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2007",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2007",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2008",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2008",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2008",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2008",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2008",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2009",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2009",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2010",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2010",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2010",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2011",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2011",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2011",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2009",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2009",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2010",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2010",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2010",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2011",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2011",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2011",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2012",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2012",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2012",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Palio",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Sole Premio",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2012",
+        "https://www.notice-facile.com/tr/manual/1231855/fiat%2Bpalio-sole-2007",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2008-1.pdf#page=11",
+        "https://www.takvim.com.tr/otomobil/fiat_palioya_yeni_donanim-1003571"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/558/fiat-punto-eylul-2013-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop (Konfor Paketi)",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "0.9 TwinAir 85 HP",
+      "trans": "Otomatik",
+      "pack": "Pop (Konfor Paketi)",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 875,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "0.9 TwinAir 85 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 875,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 90 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.digitalcarmagazine.com.tr/Web/fiat-bravoya-renk-geldi/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.digitalcarmagazine.com.tr/Web/fiat-bravoya-renk-geldi/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.digitalcarmagazine.com.tr/Web/fiat-bravoya-renk-geldi/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.digitalcarmagazine.com.tr/Web/fiat-bravoya-renk-geldi/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.digitalcarmagazine.com.tr/Web/fiat-bravoya-renk-geldi/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.digitalcarmagazine.com.tr/Web/fiat-bravoya-renk-geldi/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.digitalcarmagazine.com.tr/Web/fiat-bravoya-renk-geldi/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.digitalcarmagazine.com.tr/Web/fiat-bravoya-renk-geldi/",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-Bravo-UK.pdf#page=16"
+      ]
+    }
+  ]
+}
