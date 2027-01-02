@@ -298,3 +298,27 @@ test('Fiat 500 family and Spider distinguish fuel, body, power and drive',()=>{
  assert(c('Panda','2020').some(v=>v.hp===85&&v.drive==='4x4'&&v.trans==='Manuel'));
  for(const m of ['500e','500e 3+1','500e Cabrio'])assert(c(m,'2023').some(v=>v.cc===null&&v.hp===118&&v.fuel==='Elektrik'));
 });
+
+test('Fiat historical cars keep period-specific power ratings, body and gearbox',()=>{
+ const c=(m,y)=>rows.filter(v=>v.brand==='Fiat'&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ assert.equal(c('Tipo','1998').length,5);
+ assert(c('Tipo','1998').some(v=>v.engine==='1.4 i.e. 89 HP (SAE)'&&v.pack==='SX'&&v.cc===1372));
+ assert(c('Tempra','1998').every(v=>v.trans==='Manuel'&&v.body==='Sedan'));
+ assert(c('Tempra SW','1998').every(v=>v.body==='Station Wagon'));
+ assert(c('Palio','2006').some(v=>v.engine==='1.2 16V 80 HP'&&v.pack==='HL'&&v.trans==='Otomatik'));
+ assert(c('Palio','2006').filter(v=>v.engine==='1.2 8V 60 HP').every(v=>v.trans==='Manuel'));
+ assert(c('Palio Weekend','2000').every(v=>v.body==='Station Wagon'));
+ assert(c('126 Bis','1991').some(v=>v.cc===704&&v.hp===26&&v.drive==='Arkadan İtiş'));
+ assert(c('Marea','2006').some(v=>v.hp===103&&v.pack==='Liberty'&&v.trans==='Manuel'));
+});
+test('Fiat Bravo generations preserve exact trim and Dualogic eligibility',()=>{
+ const c=y=>rows.filter(v=>v.brand==='Fiat'&&v.model==='Bravo'&&v.year===y&&v.sourceStatus==='verified');
+ assert.equal(c('2009').length,14);
+ assert(c('2009').some(v=>v.engine==='1.4 T-Jet 150 HP'&&v.pack==='Sport'&&v.trans==='Manuel'));
+ assert(c('2009').filter(v=>v.trans==='Otomatik').every(v=>v.hp===120&&['Dynamic','Emotion'].includes(v.pack)));
+ assert(c('2010').some(v=>v.engine==='1.4 T-Jet 120 HP'&&v.pack==='Sports Style'&&v.trans==='Otomatik'));
+ assert(c('2011').some(v=>v.engine==='1.4 MultiAir 140 HP'&&v.trans==='Manuel'));
+ assert.equal(c('2014').length,8);
+ assert(!c('2014').some(v=>v.pack==='Easy'&&v.hp===140));
+ assert(!c('2014').some(v=>v.pack==='Pop'&&v.hp===120));
+});
