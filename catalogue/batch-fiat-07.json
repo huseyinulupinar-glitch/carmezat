@@ -1,0 +1,3172 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto",
+        "https://forum.donanimhaber.com/http-www-grandepunto-com-tr--5910431",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto",
+        "https://forum.donanimhaber.com/http-www-grandepunto-com-tr--5910431",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Starjet 95 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto",
+        "https://forum.donanimhaber.com/http-www-grandepunto-com-tr--5910431",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Starjet 95 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto",
+        "https://forum.donanimhaber.com/http-www-grandepunto-com-tr--5910431",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto",
+        "https://forum.donanimhaber.com/http-www-grandepunto-com-tr--5910431",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto",
+        "https://forum.donanimhaber.com/http-www-grandepunto-com-tr--5910431",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto",
+        "https://forum.donanimhaber.com/http-www-grandepunto-com-tr--5910431",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto",
+        "https://forum.donanimhaber.com/http-www-grandepunto-com-tr--5910431",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ilan/sahibinden-satilik-fiat-punto-grande-1-3-multijet-dynamic/sahibinden-fiat-punto-1-3-multijet-dynamic-dualogic-2006-model/45077121",
+        "https://forum.grandepuntotr.com/dokuman/Grande_Punto_2008_dualogic_el_kitabi.pdf#page=15",
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2007",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008",
+        "https://www.arabam.com/blog/otomobil-testleri/grande-punto-2/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2007",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008",
+        "https://www.arabam.com/blog/otomobil-testleri/grande-punto-2/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Starjet 95 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2007",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008",
+        "https://www.arabam.com/blog/otomobil-testleri/grande-punto-2/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2007",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008",
+        "https://www.arabam.com/blog/otomobil-testleri/grande-punto-2/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2007",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008",
+        "https://www.arabam.com/blog/otomobil-testleri/grande-punto-2/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2007",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008",
+        "https://www.arabam.com/blog/otomobil-testleri/grande-punto-2/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2007",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008",
+        "https://www.arabam.com/blog/otomobil-testleri/grande-punto-2/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-punto-grande-1-3-multijet?0=&ccid=1",
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2008",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008",
+        "https://forum.grandepuntotr.com/dokuman/Grande_Punto_2008_dualogic_el_kitabi.pdf#page=15",
+        "https://www.otoplus.com/fiat/g.punto/g.punto-3k-1.3-m.jet-%2890%29-dynamic-dualog/bilgi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2008",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008",
+        "https://forum.grandepuntotr.com/dokuman/Grande_Punto_2008_dualogic_el_kitabi.pdf#page=15",
+        "https://www.otoplus.com/fiat/g.punto/g.punto-3k-1.3-m.jet-%2890%29-dynamic-dualog/bilgi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2008",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008",
+        "https://forum.grandepuntotr.com/dokuman/Grande_Punto_2008_dualogic_el_kitabi.pdf#page=15",
+        "https://www.otoplus.com/fiat/g.punto/g.punto-3k-1.3-m.jet-%2890%29-dynamic-dualog/bilgi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-punto-grande-1-3-multijet?0=&ccid=1",
+        "https://www.ototeknikveri.com/haber/4/2006-fiat-grande-punto",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Fun",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Manuel",
+      "pack": "Fun",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Fun",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Starjet 95 HP",
+      "trans": "Manuel",
+      "pack": "Fun",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Starjet 95 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Starjet 95 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/46624/g%C3%B6vde-t%C4%91p%C4%91-kap%C4%B1-yak%C4%B1t-c%C4%91ns%C4%91-%C3%B6tv-%C4%91nd%C4%91r%C4%91m%C4%91nden-%C3%B6nce-%C3%B6tv",
+        "https://www.cumhuriyet.com.tr/haber/grande-punto-yenilendi-7028",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoplus.com/fiat/g.punto/g.punto-3k-1.3-m.jet-%2890%29-dynamic-dualog/bilgi",
+        "https://forum.grandepuntotr.com/dokuman/Grande_Punto_2008_dualogic_el_kitabi.pdf#page=15",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Grande Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 90 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoplus.com/fiat/g.punto/g.punto-3k-1.3-m.jet-%2890%29-dynamic-dualog/bilgi",
+        "https://forum.grandepuntotr.com/dokuman/Grande_Punto_2008_dualogic_el_kitabi.pdf#page=15",
+        "https://www.notice-facile.com/tr/manual/1231826/fiat%2Bgrande-punto-2008"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2010",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2010",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Active Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2010",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2010",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2010",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2010",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Active Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2010",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2010",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ilan/sahibinden-satilik-fiat-punto-evo-1-4-multiair-dynamic/sahibinden-fiat-punto-1-4-multiair-start-stop-dynamic-manuel-2010-model/44863054",
+        "https://cdn.sgpetch.co.uk/content/vehicle_media/Fiat/Punto_Evo_pdf_brochure.pdf#page=19",
+        "https://forum.donanimhaber.com/fiat-punto-evo-1-4-multiair-105-hp-dynamic-test-inceleme--37548731"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2010",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2010",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Active Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Active Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ilan/sahibinden-satilik-fiat-punto-evo-1-4-multiair-dynamic/sahibinden-fiat-punto-1-4-multiair-start-stop-dynamic-manuel-2011-model/46238634",
+        "https://cdn.sgpetch.co.uk/content/vehicle_media/Fiat/Punto_Evo_pdf_brochure.pdf#page=19",
+        "https://forum.donanimhaber.com/fiat-punto-evo-1-4-multiair-105-hp-dynamic-test-inceleme--37548731"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "My Life",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde",
+        "https://www.otohaber.com.tr/punto-evo-da-yeni-donanim-h"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "My Life",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde",
+        "https://www.otohaber.com.tr/punto-evo-da-yeni-donanim-h"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "My Life",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde",
+        "https://www.otohaber.com.tr/punto-evo-da-yeni-donanim-h"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2011",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Active Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Active Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Active Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Start&Stop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "My Life",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde",
+        "https://www.otohaber.com.tr/punto-evo-da-yeni-donanim-h"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "My Life",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde",
+        "https://www.otohaber.com.tr/punto-evo-da-yeni-donanim-h"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto Evo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "My Life",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.scribd.com/document/651506016/Punto-Evo-Kullanim-Kilavuzu-2011",
+        "https://www.aydinpost.com/punto-evo-bayilerde",
+        "https://www.otohaber.com.tr/punto-evo-da-yeni-donanim-h"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 105 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 105 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2012",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://e-motoring.com/en-ekonomik-punto-turkiyede"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/punto-6-lounge-1-3-mjet-95-hp-dualogic--67102069",
+        "https://forum.donanimhaber.com/yeni-fiat-punto-2012-toplulugu-19-uye--61111686-32",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1048/fiat-punto-subat-2014-fiyatlari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/punto/2016",
+        "https://otopark.com/2016/07/29/fiat-temmuz-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500-fiyat-listesi-aciklandi-2015-09-21-12357.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500-fiyat-listesi-aciklandi-2015-09-21-12357.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500-fiyat-listesi-aciklandi-2015-09-21-12357.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Cult",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500-fiyat-listesi-aciklandi-2015-09-21-12357.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500-fiyat-listesi-aciklandi-2015-09-21-12357.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Cult",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500-fiyat-listesi-aciklandi-2015-09-21-12357.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://otopark.com/2016/07/29/fiat-temmuz-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://otopark.com/2016/07/29/fiat-temmuz-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://otopark.com/2016/07/29/fiat-temmuz-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://otopark.com/2016/07/29/fiat-temmuz-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://otopark.com/2016/07/29/fiat-temmuz-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://otopark.com/2016/07/29/fiat-temmuz-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500L Living",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge (5 Koltuk)",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://otopark.com/2016/07/29/fiat-temmuz-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500L Living",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge (7 Koltuk)",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://otopark.com/2016/07/29/fiat-temmuz-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500L Living",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge (7 Koltuk)",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://otopark.com/2016/07/29/fiat-temmuz-2016-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.6 E-TorQ 110 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500x-fiyat-listesi-2016-05-24-20370.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500x-fiyat-listesi-2016-05-24-20370.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Popstar",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500x-fiyat-listesi-2016-05-24-20370.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500x-fiyat-listesi-2016-05-24-20370.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500x-fiyat-listesi-2016-05-24-20370.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2016-fiat-500x-fiyat-listesi-2016-05-24-20370.html",
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.6 E-TorQ 110 HP",
+      "trans": "Manuel",
+      "pack": "Pop Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/8261/dizel-otomatik-fiat-500x-fiyati-belli-oldu",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Pop Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/8261/dizel-otomatik-fiat-500x-fiyati-belli-oldu",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/8261/dizel-otomatik-fiat-500x-fiyati-belli-oldu",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/8261/dizel-otomatik-fiat-500x-fiyati-belli-oldu",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/8261/dizel-otomatik-fiat-500x-fiyati-belli-oldu",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/8261/dizel-otomatik-fiat-500x-fiyati-belli-oldu",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 170 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "4x4",
+      "cc": 1368,
+      "hp": 170,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/8261/dizel-otomatik-fiat-500x-fiyati-belli-oldu",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://www.yenimodelarabalar.com/2016-fiat-panda-4x4-ocak-fiyatlari-2016-01-27-17578.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "0.9 TwinAir 85 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 875,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://www.yenimodelarabalar.com/2016-fiat-panda-4x4-ocak-fiyatlari-2016-01-27-17578.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2016",
+      "model": "Panda",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 80 HP",
+      "trans": "Manuel",
+      "pack": "Cross",
+      "body": "HB",
+      "drive": "4x4",
+      "cc": 1248,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2016/01/22/fiat-ocak-2016-fiyat-listesi/",
+        "https://www.yenimodelarabalar.com/2016-fiat-panda-4x4-ocak-fiyatlari-2016-01-27-17578.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "0.9 TwinAir 85 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 875,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Panda",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "4x4",
+      "body": "HB",
+      "drive": "4x4",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Panda",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 80 HP",
+      "trans": "Manuel",
+      "pack": "Cross",
+      "body": "HB",
+      "drive": "4x4",
+      "cc": 1248,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Collezione Winter",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Collezione",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "124 Spider",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Classica",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-124-spider.pdf#page=8",
+        "https://forum.donanimhaber.com/2018-model-sifir-otomobil-fiyatlari-guncellendi--133363306"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "124 Spider",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Lusso",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-124-spider.pdf#page=8",
+        "https://forum.donanimhaber.com/2018-model-sifir-otomobil-fiyatlari-guncellendi--133363306"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Collezione",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2019-fiat-500-500x-500l-fiyat-listesi-subat-2019-02-08-36592.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2019",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yeniasir.com.tr/yasam/2019/01/19/2019-en-ucuz-sifir-arabalari",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-panda.pdf#page=44"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2021",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Cross",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=11",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2021",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Cross Plus",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=11",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "500",
+      "fuel": "Hibrit",
+      "engine": "1.0 Hybrid 70 HP",
+      "trans": "Manuel",
+      "pack": "Dolcevita",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.gursesoto.com.tr/brosur/Fiat-500-katalog.pdf#page=7"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "500C",
+      "fuel": "Hibrit",
+      "engine": "1.0 Hybrid 70 HP",
+      "trans": "Manuel",
+      "pack": "Dolcevita",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://blog.r10.net/otomobil/fiat-2024-fiyat-listesi",
+        "https://www.gursesoto.com.tr/brosur/Fiat-500-katalog.pdf#page=7"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "Egea Station Wagon",
+      "fuel": "Benzin",
+      "engine": "1.6 E-Torq 110 HP",
+      "trans": "Otomatik",
+      "pack": "Mirror",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-fiat-arac-fiyatlari/",
+        "https://aracimo.com/wp-content/uploads/2017/11/EgeaSedan.pdf#page=16"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://dod.com.tr/arac-detay/fiat-punto-pop-1.4-5k-14-fire-77hp-s%26s-pop-265500322",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://www.otomobil.com.tr/yeni-makyajli-fiat-punto-satis-fiyat-teknik-ozellik-donanim/"
+      ]
+    }
+  ]
+}
