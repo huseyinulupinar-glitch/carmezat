@@ -7,12 +7,12 @@ karşılık gelir. Otomatik yıl aralığı çoğaltma artık kullanılmaz.
 
 ## Kapsam (02.01.2027)
 
-- 848 farklı seçilebilir kombinasyon; 40 marka, 170 marka/model çifti.
+- 1059 farklı seçilebilir kombinasyon; 40 marka, 172 marka/model çifti.
 - Otomobil marka menüsü 99 marka etiketi içerir; bunların yalnızca 40 tanesinde seçilebilir model-yıl kaydı vardır.
-- 298 eski pilot kayıt işlevsel alanları değişmeden korunuyor. `legacy` olarak
+- 269 eski pilot kayıt işlevsel alanları değişmeden korunuyor. `legacy` olarak
   işaretlendiler: her satırın model yılı ve teknik bilgisi yeniden doğrulanmamıştır.
   Önceki verinin geçmişi: commit 99c05477d5f20e9065cea93f7c1e4916208ebefd.
-- 550 kaynakla doğrulanan kayıt: önceki 451 doğrulanmış kayıt, 97 yeni kombinasyon ve 2 yeniden doğrulanan Chery pilot kaydı. Önceki 451: önceki 329 doğrulanmış kombinasyon, 121 yeni kombinasyon ve 1 yeniden doğrulanan BMW pilot kaydı. Önceki 329, 244 doğrulanmış kombinasyon ve 85 yeni 2024 model yılı eklemesidir. Önceki 244, 142 doğrulanmış kombinasyon ve 102 üçüncü grup kaydıdır.
+- 790 kaynakla doğrulanan kayıt: önceki 550 doğrulanmış kayıt, 211 yeni popüler model kombinasyonu ve 29 aynı teknik değerli yeniden doğrulanan pilot kayıt. Önceki 550: 451 doğrulanmış kayıt, 97 yeni kombinasyon ve 2 yeniden doğrulanan Chery pilot kaydı. Önceki 451: önceki 329 doğrulanmış kombinasyon, 121 yeni kombinasyon ve 1 yeniden doğrulanan BMW pilot kaydı. Önceki 329, 244 doğrulanmış kombinasyon ve 85 yeni 2024 model yılı eklemesidir. Önceki 244, 142 doğrulanmış kombinasyon ve 102 üçüncü grup kaydıdır.
   Önceki 142 kayıt: önceki 67 kayıt (37 ilk doğrulama ve 30 VW eklemesi) ile yeni 75 doğrulama; eski 37 kayıt ( 2024 Megane Sedan (7), 2025 Golf (5), 2024 C-HR (3), 2025 Polo (4), 2025 T-Cross (4), 2025 T-Roc (3), 2024 Corolla Cross (5), 2024 Yaris Cross (4), 2024 Yaris (2)) ve 30 Volkswagen 2025 model yılı kaydı (Taigo 6, Tiguan 5, Tayron 6, Passat 7, Golf GTI 1, Golf R 1, Touareg 2, ID.4 1, ID.7 1).
   Son 75 doğrulama: Fiat Egea / Egea Cross (29), Renault (30) ve Hyundai (16). Bunların 66'sı yeni, 9'u eski Fiat satırlarının teknik alanlarına dokunulmadan doğrulanmasıdır.
   Her kayıtta Türkiye'ye ait model yılı fiyat listesi ve teknik doküman adresleri
@@ -70,3 +70,34 @@ tasarlanacak; bu dosya biçimi taşıma için başlangıç noktasıdır.
 02.01.2027 beşinci ekleme: Mercedes-Benz Türkiye 2026 model yılı fiyat listeleri ve model teknik dokümanları (46), Köprülü Oto BMW 2025 model yılı listesi ve BMW Türkiye teknik dokümanları (25 yeni, 1 eski kayıt doğrulandı), Porsche Türkiye 2027 elektrikli araç modeli listesi (33), Lexus Türkiye 01.12.2026 tarihli 2026 model yılı listesi ve üretici teknik belgeleri (10), KGM Türkiye 2025/2026 model yılı fiyat listesi ve teknik katalogları (7) kullanıldı. KGM marka menüsüne eklendi; SsangYong tarihsel adlandırması ayrıca ele alınacak. Porsche güç etiketinde üreticinin belirttiği Launch Control gücü ayrıca işaretlenir; sürekli/ruhsat gücü değildir. 2027 Porsche elektrikli model serileri fiyat listesindeki kasa/versiyon adlarıyla ayrıştırıldı. Benzin/dizel MHEV Mercedes modelleri Hibrit olarak, motor etiketinde içten yanmalı motor türü ve fiyat listesindeki beygir değeriyle kaydedildi. BMW hibrit güçleri üretici tarafından belirtilen kombine maksimum değerlerdir; Lexus NX için güncel Türkiye teknik sayfasında açıkça verilen 190 HP içten yanmalı motor gücü, motor etiketinde açıkça belirtilmiştir; kombine güç ile karıştırılmamalıdır. Donanım adı bulunmayan satırlar Standart olarak gösterilir. BMW 520i, X3 ve X5 satırlarındaki kaynak tutarsızlıkları nedeniyle bunlara yeni kayıt eklenmedi. Audi ve Chery için model yılı ve teknik eşleşme doğrulaması tamamlanmadığından bu grupta ekleme yapılmadı. Lexus fiyat sayfası dinamik olarak yenilendiğinden belirtilen 1 Aralık 2026 tarihli indekslenmiş listeye dayanılmıştır. Tüm eski yıllar, opsiyonlar ve diğer markalar hâlâ tamamlanmış değildir.
 
 02.01.2027 altıncı ekleme: Chery Türkiye 01.10.2024 fiyat listesi ve 2026 Tiggo 7 / Tiggo 8 resmi liste ve kampanya sayfaları (9 yeni, 2 eski Tiggo 7 Pro Max kaydı yeniden doğrulandı); MAİS 02.08.2023 listesi (23 Renault); Ford Gürbaşlar 2024/2025 listeleri ve Ford teknik föyleri (31); Audi Türkiye yıl bazlı 2025/2026 fiyat listeleri ve Audi MediaCenter teknik belgeleri (17); Opel 25.12.2025 ve 06.03.2026 listeleri ile üretici teknik belgeleri (17). Chery Tiggo 7 4x2 ve 4x4 motor etiketiyle ayrıldı, Pro Max ayrı model olarak tutuldu. Renault 2023 Joy Comfort Megane Sedan manuel, 2024 kaynaklı Joy Comfort otomatik kayıtlarından ayrı model yılına bağlıdır. Ford Kuga 2024/25 teknik föylerinde bildirilen 1497 cc kullanıldı, Focus kasa türleri ayrı model adı olarak saklandı; fiyat listelerindeki Yeni / Stil / X ibareleri korunur. Audi MHEV modelleri Hibrit sınıfına alındı ve motor gücü elektrik desteği hariç, PHEV için sistem gücü olarak etiketlendi. Fiyat listelerinde dahil paketler donanım etiketinde birleştirildi; A3 Advanced ve S line fiyat listesindeki temel donanım adlarıdır. 2026 Audi fiyat sayfaları dinamik yenilenmektedir; indekslenmiş, model yılı açık versiyon listesi referans alınmıştır. Belirsiz Audi benzinli ve elektrikli kombinasyonları, Opel Astra dizel hacim tutarsızlığı ve yılı belirsiz Frontera elektrikli satırları bu grupta eklenmedi. Opel hibrit motorunda sistem gücü, parantezde içten yanmalı güç kullanılır. Her marka/model yılı henüz kapsamlı değildir.
+
+
+## 02.01.2027 — popüler ikinci el modellerine öncelik
+
+Öncelik, [Carvalyo 2026 ikinci el otomobil raporunun](https://www.carvalyo.com/haberler/carvalyo-2026-ikinci-el-otomobil-raporu)
+örneklemindeki satış payına göre belirlendi; bu çalışma ülke çapında resmi tescil sayımı değildir.
+
+| Sıra | Model | Bu partide kaynak kontrolü | Yeni satır |
+|---:|---|---:|---:|
+| 1 | Fiat Egea | 26 | 2 |
+| 2 | Renault Clio | 15 | 15 |
+| 3 | Renault Megane Sedan | 14 | 14 |
+| 4 | Toyota Corolla | 40 | 40 |
+| 5 | Volkswagen Passat | 10 | 10 |
+| 6 | Honda Civic | 30 | 30 |
+| 7 | Fiat Egea Cross | 33 | 33 |
+| 8 | Hyundai i20 | 8 | 8 |
+| 9 | Ford Focus (Sedan, Hatchback, Station Wagon) | 47 | 42 |
+| 10 | Peugeot 3008 | 17 | 17 |
+| | Toplam | 240 | 211 |
+
+Kayıtların her birine model yılına ait fiyat listesi ve teknik belge adresleri eklendi
+(`batch-populer-modeller.json`). Geçmiş üretici listeleri bulunmadığında dönemin
+üretici listesini aktaran açık otomotiv yayınları ve model-yılı tablosu kullanıldı.
+Aynı anahtar ve teknik değerlerle eşleşen 29 Fiat/Ford pilot kaydı doğrulandı.
+Belirsiz veya eksik yıllar tahmin edilmedi; 2022 Corolla 122 HP ve 2023 sonrası
+140 HP hibritler ayrıldı. Opel, diğer yaygın modeller ve eski model yılları
+sonraki çalışma sırasına bırakıldı. Civic ve Peugeot 3008 ilk kez eklendi.
+Bazı eski pilot kayıtlar, doğrulanmış kayıtlarla aynı modelde alternatif eski
+etiket olarak görünmeye devam eder; ilan uyumluluğu için bu etiketler otomatik
+silinmedi. Katalog hâlâ tüm model yıllarını ve tüm donanımları kapsamıyor.

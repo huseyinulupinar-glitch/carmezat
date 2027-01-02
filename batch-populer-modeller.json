@@ -1,0 +1,4528 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Easy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Easy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Manuel",
+      "pack": "Easy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.0 Firefly 100 HP",
+      "cc": 999,
+      "hp": 100,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.0 Firefly 100 HP",
+      "cc": 999,
+      "hp": 100,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=1",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2021",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=4",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2021",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=4",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2021",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=4",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2021",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.0 Firefly 100 HP",
+      "cc": 999,
+      "hp": 100,
+      "trans": "Manuel",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=4",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2021",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.0 Firefly 100 HP",
+      "cc": 999,
+      "hp": 100,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=4",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2021",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.0 Firefly 100 HP",
+      "cc": 999,
+      "hp": 100,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=4",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2021",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=4",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2021",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=4",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2021",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=4",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2021",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.yonotomotiv.com.tr/cdn/MTYwY2EwOTRkMWIwMmQ.pdf#page=4",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.0 Firefly 100 HP",
+      "cc": 999,
+      "hp": 100,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "cc": 1469,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "cc": 1469,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "cc": 1469,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-fiat-egea-cross-fiyati/",
+        "https://www.arabahabercisi.com/0-km-fiat-egea-cross/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Easy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Easy Plus",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Easy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Easy Plus",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Easy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "cc": 1469,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Easy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "cc": 1469,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "cc": 1469,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-sedan-fiyat-listesi/",
+        "https://www.arabahabercisi.com/fiat-egea-sedan-fiyat-listesi-mart-2023/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/12/Fiat-Egea-Cross-2023-TR.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "cc": 1368,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "cc": 1248,
+      "hp": 95,
+      "trans": "Manuel",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 130 HP",
+      "cc": 1598,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "cc": 1469,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Street",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "cc": 1469,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Urban",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "model": "Egea Cross",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Hibrit",
+      "engine": "1.5 T4 Hibrit 130 HP",
+      "cc": 1469,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2023-fiat-egea-cross-fiyat-listesi/",
+        "https://www.bilenoto.com.tr/mp-include/uploads/2021/01/1610352971_yeni-egea-katalog-tr-7-ss-mopar-2.pdf#page=24",
+        "https://dosya.epey.com/849818/2023-fiat-egea-cross-1-5-t4-hibrit-130-hp-otomatik-urban-urun-katalogu.pdf#page=24"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Manuel",
+      "pack": "Vision",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Manuel",
+      "pack": "Dream",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Vision",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Dream",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Flame",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Flame X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Passion X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 122 HP",
+      "cc": 1798,
+      "hp": 122,
+      "trans": "Otomatik",
+      "pack": "Dream",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 122 HP",
+      "cc": 1798,
+      "hp": 122,
+      "trans": "Otomatik",
+      "pack": "Flame",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 122 HP",
+      "cc": 1798,
+      "hp": 122,
+      "trans": "Otomatik",
+      "pack": "Flame X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 122 HP",
+      "cc": 1798,
+      "hp": 122,
+      "trans": "Otomatik",
+      "pack": "Passion X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/toyota-corolla-2022-nisan-fiyat-listesi-aciklandi--146964",
+        "https://www.toyotaadria.com/ks/pdf/katalogjet/COROLLA_SEDAN_MY_2022.pdf#page=20",
+        "https://www.arabahabercisi.com/2022-corolla-sedan-fiyat-listesi/",
+        "https://www.toyota.com.tr/ikinci-el/arac-detay.toyota-corolla-2022-sedan-otomatik-hibrit-09461486-bb94-4364-832c-ad41646bb2b6"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Manuel",
+      "pack": "Vision",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/Toyota%20Fiyat%20Listesi%20-%20S%C4%B1f%C4%B1r%20Araba%20Fiyatlar%C4%B1%202023%20Model%20Ara%C3%A7%20Fiyatlar%C4%B1_io0p81kfj2.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Vision",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/Toyota%20Fiyat%20Listesi%20-%20S%C4%B1f%C4%B1r%20Araba%20Fiyatlar%C4%B1%202023%20Model%20Ara%C3%A7%20Fiyatlar%C4%B1_io0p81kfj2.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Dream",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/Toyota%20Fiyat%20Listesi%20-%20S%C4%B1f%C4%B1r%20Araba%20Fiyatlar%C4%B1%202023%20Model%20Ara%C3%A7%20Fiyatlar%C4%B1_io0p81kfj2.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Dream X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/Toyota%20Fiyat%20Listesi%20-%20S%C4%B1f%C4%B1r%20Araba%20Fiyatlar%C4%B1%202023%20Model%20Ara%C3%A7%20Fiyatlar%C4%B1_io0p81kfj2.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Flame X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/Toyota%20Fiyat%20Listesi%20-%20S%C4%B1f%C4%B1r%20Araba%20Fiyatlar%C4%B1%202023%20Model%20Ara%C3%A7%20Fiyatlar%C4%B1_io0p81kfj2.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Passion X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/Toyota%20Fiyat%20Listesi%20-%20S%C4%B1f%C4%B1r%20Araba%20Fiyatlar%C4%B1%202023%20Model%20Ara%C3%A7%20Fiyatlar%C4%B1_io0p81kfj2.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Dream",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/Toyota%20Fiyat%20Listesi%20-%20S%C4%B1f%C4%B1r%20Araba%20Fiyatlar%C4%B1%202023%20Model%20Ara%C3%A7%20Fiyatlar%C4%B1_io0p81kfj2.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Dream X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/Toyota%20Fiyat%20Listesi%20-%20S%C4%B1f%C4%B1r%20Araba%20Fiyatlar%C4%B1%202023%20Model%20Ara%C3%A7%20Fiyatlar%C4%B1_io0p81kfj2.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Flame X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/Toyota%20Fiyat%20Listesi%20-%20S%C4%B1f%C4%B1r%20Araba%20Fiyatlar%C4%B1%202023%20Model%20Ara%C3%A7%20Fiyatlar%C4%B1_io0p81kfj2.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Passion X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/Toyota%20Fiyat%20Listesi%20-%20S%C4%B1f%C4%B1r%20Araba%20Fiyatlar%C4%B1%202023%20Model%20Ara%C3%A7%20Fiyatlar%C4%B1_io0p81kfj2.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Vision",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-ocak-fiyat-listesi_71dywmharv.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-eyl%C3%BCl-fiyat-listesi_jk9677yi1d.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Vision Plus",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-ocak-fiyat-listesi_71dywmharv.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-eyl%C3%BCl-fiyat-listesi_jk9677yi1d.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Dream",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-ocak-fiyat-listesi_71dywmharv.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-eyl%C3%BCl-fiyat-listesi_jk9677yi1d.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Dream X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-ocak-fiyat-listesi_71dywmharv.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-eyl%C3%BCl-fiyat-listesi_jk9677yi1d.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Flame X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-ocak-fiyat-listesi_71dywmharv.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-eyl%C3%BCl-fiyat-listesi_jk9677yi1d.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Passion X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-ocak-fiyat-listesi_71dywmharv.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-eyl%C3%BCl-fiyat-listesi_jk9677yi1d.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Dream",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-ocak-fiyat-listesi_71dywmharv.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-eyl%C3%BCl-fiyat-listesi_jk9677yi1d.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Dream X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-ocak-fiyat-listesi_71dywmharv.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-eyl%C3%BCl-fiyat-listesi_jk9677yi1d.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Flame X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-ocak-fiyat-listesi_71dywmharv.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-eyl%C3%BCl-fiyat-listesi_jk9677yi1d.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Passion X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-ocak-fiyat-listesi_71dywmharv.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-2024-eyl%C3%BCl-fiyat-listesi_jk9677yi1d.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Vision Plus",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-20251-_vc68goz2ow.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Dream",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-20251-_vc68goz2ow.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Dream X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-20251-_vc68goz2ow.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Flame X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-20251-_vc68goz2ow.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 125 HP",
+      "cc": 1490,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Passion X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-20251-_vc68goz2ow.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Dream",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-20251-_vc68goz2ow.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Dream X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-20251-_vc68goz2ow.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Flame X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-20251-_vc68goz2ow.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Hibrit",
+      "engine": "1.8 Hybrid 140 HP",
+      "cc": 1798,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Passion X-Pack",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/toyota-20251-_vc68goz2ow.pdf#page=1",
+        "https://www.toyota.com.tr/content/dam/toyota/nmsc/turkey/cars/e-brosur/corolla/Corolla-Teknik-ve-Donanim-Ozellikleri.pdf#page=2",
+        "https://www.toyota.com.tr/haberler-ve-etkinlikler/toyota-5-nesil-hibrit-teknolojisine-sahip-yeni-corolla-yi-satisa-sundu"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2021",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 SCe 65 HP",
+      "cc": 999,
+      "hp": 65,
+      "trans": "Manuel",
+      "pack": "Joy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-clio-yeni-model-yili-baslangic-fiyati-50-bin-tlye-yaklasan-fiyat-farkiyla-geliyor/",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/YENI-CLIO-02-09-2021.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2021",
+      "body": "HB",
+      "fuel": "Benzin & LPG",
+      "engine": "1.0 TCe ECO 100 HP",
+      "cc": 999,
+      "hp": 100,
+      "trans": "Manuel",
+      "pack": "Joy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-clio-yeni-model-yili-baslangic-fiyati-50-bin-tlye-yaklasan-fiyat-farkiyla-geliyor/",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/YENI-CLIO-02-09-2021.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2021",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "cc": 999,
+      "hp": 90,
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-clio-yeni-model-yili-baslangic-fiyati-50-bin-tlye-yaklasan-fiyat-farkiyla-geliyor/",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/YENI-CLIO-02-09-2021.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2021",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "cc": 999,
+      "hp": 90,
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-clio-yeni-model-yili-baslangic-fiyati-50-bin-tlye-yaklasan-fiyat-farkiyla-geliyor/",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/YENI-CLIO-02-09-2021.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2021",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "cc": 999,
+      "hp": 90,
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-clio-yeni-model-yili-baslangic-fiyati-50-bin-tlye-yaklasan-fiyat-farkiyla-geliyor/",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/YENI-CLIO-02-09-2021.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 SCe 65 HP",
+      "cc": 999,
+      "hp": 65,
+      "trans": "Manuel",
+      "pack": "Joy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-clio-yeni-model-yili-baslangic-fiyati-50-bin-tlye-yaklasan-fiyat-farkiyla-geliyor/",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/YENI-CLIO-02-09-2021.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Benzin & LPG",
+      "engine": "1.0 TCe ECO 100 HP",
+      "cc": 999,
+      "hp": 100,
+      "trans": "Manuel",
+      "pack": "Joy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-clio-yeni-model-yili-baslangic-fiyati-50-bin-tlye-yaklasan-fiyat-farkiyla-geliyor/",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/YENI-CLIO-02-09-2021.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "cc": 999,
+      "hp": 90,
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-clio-yeni-model-yili-baslangic-fiyati-50-bin-tlye-yaklasan-fiyat-farkiyla-geliyor/",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/YENI-CLIO-02-09-2021.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "cc": 999,
+      "hp": 90,
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-clio-yeni-model-yili-baslangic-fiyati-50-bin-tlye-yaklasan-fiyat-farkiyla-geliyor/",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/YENI-CLIO-02-09-2021.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "cc": 999,
+      "hp": 90,
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-clio-yeni-model-yili-baslangic-fiyati-50-bin-tlye-yaklasan-fiyat-farkiyla-geliyor/",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/YENI-CLIO-02-09-2021.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2024",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "cc": 999,
+      "hp": 90,
+      "trans": "Manuel",
+      "pack": "Equilibre",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-aralik-2024_eerv1acouf.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/clio-brosur-022023.pdf#page=30",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja-ph2/CLIO-E-TECH-TEKNIK-BROSUR-24122024.pdf.asset.pdf/ce1b9e7e4e.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2024",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "cc": 999,
+      "hp": 90,
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-aralik-2024_eerv1acouf.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/clio-brosur-022023.pdf#page=30",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja-ph2/CLIO-E-TECH-TEKNIK-BROSUR-24122024.pdf.asset.pdf/ce1b9e7e4e.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2024",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "cc": 999,
+      "hp": 90,
+      "trans": "Otomatik",
+      "pack": "Techno Esprit Alpine",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-aralik-2024_eerv1acouf.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/clio-brosur-022023.pdf#page=30",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja-ph2/CLIO-E-TECH-TEKNIK-BROSUR-24122024.pdf.asset.pdf/ce1b9e7e4e.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2024",
+      "body": "HB",
+      "fuel": "Hibrit",
+      "engine": "1.6 E-Tech Full Hybrid 145 HP",
+      "cc": 1598,
+      "hp": 145,
+      "trans": "Otomatik",
+      "pack": "Techno Esprit Alpine",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renault-binek-fiyat-listesi-aralik-2024_eerv1acouf.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/clio-brosur-022023.pdf#page=30",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja-ph2/CLIO-E-TECH-TEKNIK-BROSUR-24122024.pdf.asset.pdf/ce1b9e7e4e.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": "2026",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "cc": 999,
+      "hp": 90,
+      "trans": "Otomatik",
+      "pack": "Evolution",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/clio-bja/clio-brosur-022023.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "cc": 1332,
+      "hp": 140,
+      "trans": "Manuel",
+      "pack": "Joy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-megane-fiyatlari-subat-ayi-zammiyla-birlikte-600-bin-tl-sinirini-geride-birakti/",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/Yeni-Megane-Sedan-112021.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "cc": 1332,
+      "hp": 140,
+      "trans": "Manuel",
+      "pack": "Joy Comfort",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-megane-fiyatlari-subat-ayi-zammiyla-birlikte-600-bin-tl-sinirini-geride-birakti/",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/Yeni-Megane-Sedan-112021.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "cc": 1332,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-megane-fiyatlari-subat-ayi-zammiyla-birlikte-600-bin-tl-sinirini-geride-birakti/",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/Yeni-Megane-Sedan-112021.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "cc": 1332,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Joy Comfort",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-megane-fiyatlari-subat-ayi-zammiyla-birlikte-600-bin-tl-sinirini-geride-birakti/",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/Yeni-Megane-Sedan-112021.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "cc": 1332,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-megane-fiyatlari-subat-ayi-zammiyla-birlikte-600-bin-tl-sinirini-geride-birakti/",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/Yeni-Megane-Sedan-112021.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "cc": 1332,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-megane-fiyatlari-subat-ayi-zammiyla-birlikte-600-bin-tl-sinirini-geride-birakti/",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/Yeni-Megane-Sedan-112021.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "cc": 1461,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-megane-fiyatlari-subat-ayi-zammiyla-birlikte-600-bin-tl-sinirini-geride-birakti/",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/Yeni-Megane-Sedan-112021.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "cc": 1461,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Joy Comfort",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-megane-fiyatlari-subat-ayi-zammiyla-birlikte-600-bin-tl-sinirini-geride-birakti/",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/Yeni-Megane-Sedan-112021.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "cc": 1461,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-megane-fiyatlari-subat-ayi-zammiyla-birlikte-600-bin-tl-sinirini-geride-birakti/",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/Yeni-Megane-Sedan-112021.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "cc": 1461,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-renault-megane-fiyatlari-subat-ayi-zammiyla-birlikte-600-bin-tl-sinirini-geride-birakti/",
+        "https://cdn.group.renault.com/ren/tr/brochures/megane-sedan/Yeni-Megane-Sedan-112021.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2026",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "cc": 1333,
+      "hp": 140,
+      "trans": "Manuel",
+      "pack": "Touch",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2026",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "cc": 1333,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2026",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "cc": 1333,
+      "hp": 140,
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Megane Sedan",
+      "year": "2026",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "cc": 1461,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/renaultbineknisanfiyatlistesi_7wnawrty1f.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/diger/tr-renault-diger-yakit-ekonomisi-ve-emisyon-bilgileri-122025.pdf.asset.pdf/1767018902060.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI ACT 150 HP",
+      "cc": 1498,
+      "hp": 150,
+      "trans": "Otomatik",
+      "pack": "Impression",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=744072",
+        "https://www.bayfilo.com/_files/ugd/15beab_84af991b19774bee9482e4abac549755.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI ACT 150 HP",
+      "cc": 1498,
+      "hp": 150,
+      "trans": "Otomatik",
+      "pack": "Business",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=744072",
+        "https://www.bayfilo.com/_files/ugd/15beab_84af991b19774bee9482e4abac549755.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI ACT 150 HP",
+      "cc": 1498,
+      "hp": 150,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=744072",
+        "https://www.bayfilo.com/_files/ugd/15beab_84af991b19774bee9482e4abac549755.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 150 HP",
+      "cc": 1968,
+      "hp": 150,
+      "trans": "Otomatik",
+      "pack": "Business",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=744072",
+        "https://www.bayfilo.com/_files/ugd/15beab_84af991b19774bee9482e4abac549755.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 150 HP",
+      "cc": 1968,
+      "hp": 150,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=744072",
+        "https://www.bayfilo.com/_files/ugd/15beab_84af991b19774bee9482e4abac549755.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI ACT 150 HP",
+      "cc": 1498,
+      "hp": 150,
+      "trans": "Otomatik",
+      "pack": "Impression",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=744072",
+        "https://www.bayfilo.com/_files/ugd/15beab_84af991b19774bee9482e4abac549755.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI ACT 150 HP",
+      "cc": 1498,
+      "hp": 150,
+      "trans": "Otomatik",
+      "pack": "Business",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=744072",
+        "https://www.bayfilo.com/_files/ugd/15beab_84af991b19774bee9482e4abac549755.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 TSI ACT 150 HP",
+      "cc": 1498,
+      "hp": 150,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=744072",
+        "https://www.bayfilo.com/_files/ugd/15beab_84af991b19774bee9482e4abac549755.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 150 HP",
+      "cc": 1968,
+      "hp": 150,
+      "trans": "Otomatik",
+      "pack": "Business",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=744072",
+        "https://www.bayfilo.com/_files/ugd/15beab_84af991b19774bee9482e4abac549755.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "2.0 TDI 150 HP",
+      "cc": 1968,
+      "hp": 150,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=744072",
+        "https://www.bayfilo.com/_files/ugd/15beab_84af991b19774bee9482e4abac549755.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2020",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.6 i-VTEC 125 HP",
+      "cc": 1597,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://itkv.tmgrup.com.tr/2020/09/09/b9e78803-d933-4051-b7fb-89e8c9e55731/1599639971754.pdf#page=1",
+        "https://dosya.epey.com/646470/2021-honda-civic-sedan-1-6-125-ps-otomatik-elegance-eco-urun-katalogu.pdf#page=14"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2020",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.6 i-VTEC ECO 125 HP",
+      "cc": 1597,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://itkv.tmgrup.com.tr/2020/09/09/b9e78803-d933-4051-b7fb-89e8c9e55731/1599639971754.pdf#page=1",
+        "https://dosya.epey.com/646470/2021-honda-civic-sedan-1-6-125-ps-otomatik-elegance-eco-urun-katalogu.pdf#page=14"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2020",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.6 i-VTEC ECO 125 HP",
+      "cc": 1597,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Executive",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://itkv.tmgrup.com.tr/2020/09/09/b9e78803-d933-4051-b7fb-89e8c9e55731/1599639971754.pdf#page=1",
+        "https://dosya.epey.com/646470/2021-honda-civic-sedan-1-6-125-ps-otomatik-elegance-eco-urun-katalogu.pdf#page=14"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2020",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://itkv.tmgrup.com.tr/2020/09/09/b9e78803-d933-4051-b7fb-89e8c9e55731/1599639971754.pdf#page=1",
+        "https://dosya.epey.com/646470/2021-honda-civic-sedan-1-6-125-ps-otomatik-elegance-eco-urun-katalogu.pdf#page=14"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2020",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://itkv.tmgrup.com.tr/2020/09/09/b9e78803-d933-4051-b7fb-89e8c9e55731/1599639971754.pdf#page=1",
+        "https://dosya.epey.com/646470/2021-honda-civic-sedan-1-6-125-ps-otomatik-elegance-eco-urun-katalogu.pdf#page=14"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-honda-civic-fiyat-listesi-2/",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-honda-civic-fiyat-listesi-2/",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-honda-civic-fiyat-listesi-2/",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-honda-civic-fiyat-listesi-2/",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2021",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-honda-civic-fiyat-listesi-2/",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-honda-civic-fiyat-listesi-2/",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-honda-civic-fiyat-listesi-2/",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-honda-civic-fiyat-listesi-2/",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-honda-civic-fiyat-listesi-2/",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/2022-honda-civic-fiyat-listesi-2/",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Premium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=809548",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=809548",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=809548",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=809548",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/?p=809548",
+        "https://cdn2.honda.com.tr/assets/files/yeni-civic-sedan-SVcS3.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.hondasandikci.com/assets/pdf/01.11.24_0tomobil_fiyat_listesi.pdf#page=1",
+        "https://www.hondahaldiz.com/assets/pdf/HONDA_CIVIC_BROSUR_2024.pdf#page=15",
+        "https://www.arabahabercisi.com/honda-civic-fiyat-listesi-ocak-2024/"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Elegance+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.hondasandikci.com/assets/pdf/01.11.24_0tomobil_fiyat_listesi.pdf#page=1",
+        "https://www.hondahaldiz.com/assets/pdf/HONDA_CIVIC_BROSUR_2024.pdf#page=15",
+        "https://www.arabahabercisi.com/honda-civic-fiyat-listesi-ocak-2024/"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.hondasandikci.com/assets/pdf/01.11.24_0tomobil_fiyat_listesi.pdf#page=1",
+        "https://www.hondahaldiz.com/assets/pdf/HONDA_CIVIC_BROSUR_2024.pdf#page=15",
+        "https://www.arabahabercisi.com/honda-civic-fiyat-listesi-ocak-2024/"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.hondasandikci.com/assets/pdf/01.11.24_0tomobil_fiyat_listesi.pdf#page=1",
+        "https://www.hondahaldiz.com/assets/pdf/HONDA_CIVIC_BROSUR_2024.pdf#page=15",
+        "https://www.arabahabercisi.com/honda-civic-fiyat-listesi-ocak-2024/"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Elegance+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.hondasandikci.com/assets/pdf/01.11.24_0tomobil_fiyat_listesi.pdf#page=1",
+        "https://www.hondahaldiz.com/assets/pdf/HONDA_CIVIC_BROSUR_2024.pdf#page=15",
+        "https://www.arabahabercisi.com/honda-civic-fiyat-listesi-ocak-2024/"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2024",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.hondasandikci.com/assets/pdf/01.11.24_0tomobil_fiyat_listesi.pdf#page=1",
+        "https://www.hondahaldiz.com/assets/pdf/HONDA_CIVIC_BROSUR_2024.pdf#page=15",
+        "https://www.arabahabercisi.com/honda-civic-fiyat-listesi-ocak-2024/"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://yeniarabafiyatlari.com/honda/civic-sedan/2025-fiyatlari",
+        "https://www.hondahaldiz.com/assets/pdf/HONDA_CIVIC_BROSUR_2024.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Benzin & LPG",
+      "engine": "1.5 VTEC Turbo ECO 129 HP",
+      "cc": 1498,
+      "hp": 129,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://yeniarabafiyatlari.com/honda/civic-sedan/2025-fiyatlari",
+        "https://www.hondahaldiz.com/assets/pdf/HONDA_CIVIC_BROSUR_2024.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://yeniarabafiyatlari.com/honda/civic-sedan/2025-fiyatlari",
+        "https://www.hondahaldiz.com/assets/pdf/HONDA_CIVIC_BROSUR_2024.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "year": "2025",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 VTEC Turbo 182 HP",
+      "cc": 1498,
+      "hp": 182,
+      "trans": "Otomatik",
+      "pack": "Executive+",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://yeniarabafiyatlari.com/honda/civic-sedan/2025-fiyatlari",
+        "https://www.hondahaldiz.com/assets/pdf/HONDA_CIVIC_BROSUR_2024.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "year": "2024",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.2 MPI 79 HP",
+      "cc": 1197,
+      "hp": 79,
+      "trans": "Manuel",
+      "pack": "Jump",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/hyundai-i20-ocak-2025/",
+        "https://dmassets.hyundai.com/is/content/hyundaiautoever/katalog-Hyundai-i20-MY25-2024-10pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "year": "2024",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 T-GDI 100 HP",
+      "cc": 998,
+      "hp": 100,
+      "trans": "Otomatik",
+      "pack": "Jump",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/hyundai-i20-ocak-2025/",
+        "https://dmassets.hyundai.com/is/content/hyundaiautoever/katalog-Hyundai-i20-MY25-2024-10pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "year": "2024",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 T-GDI 100 HP",
+      "cc": 998,
+      "hp": 100,
+      "trans": "Otomatik",
+      "pack": "Style",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/hyundai-i20-ocak-2025/",
+        "https://dmassets.hyundai.com/is/content/hyundaiautoever/katalog-Hyundai-i20-MY25-2024-10pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "year": "2024",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 T-GDI 100 HP",
+      "cc": 998,
+      "hp": 100,
+      "trans": "Otomatik",
+      "pack": "Elite",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/hyundai-i20-ocak-2025/",
+        "https://dmassets.hyundai.com/is/content/hyundaiautoever/katalog-Hyundai-i20-MY25-2024-10pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "year": "2025",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.2 MPI 79 HP",
+      "cc": 1197,
+      "hp": 79,
+      "trans": "Manuel",
+      "pack": "Jump",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/hyundai-i20-ocak-2025/",
+        "https://dmassets.hyundai.com/is/content/hyundaiautoever/katalog-Hyundai-i20-MY25-2024-10pdf#page=11",
+        "https://www.webtekno.com/hyundai-i20-ozellik-fiyat-h160158.html"
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "year": "2025",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 T-GDI 100 HP",
+      "cc": 998,
+      "hp": 100,
+      "trans": "Otomatik",
+      "pack": "Jump",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/hyundai-i20-ocak-2025/",
+        "https://dmassets.hyundai.com/is/content/hyundaiautoever/katalog-Hyundai-i20-MY25-2024-10pdf#page=11",
+        "https://www.webtekno.com/hyundai-i20-ozellik-fiyat-h160158.html"
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "year": "2025",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 T-GDI 100 HP",
+      "cc": 998,
+      "hp": 100,
+      "trans": "Otomatik",
+      "pack": "Style",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/hyundai-i20-ocak-2025/",
+        "https://dmassets.hyundai.com/is/content/hyundaiautoever/katalog-Hyundai-i20-MY25-2024-10pdf#page=11",
+        "https://www.webtekno.com/hyundai-i20-ozellik-fiyat-h160158.html"
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "i20",
+      "year": "2025",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 T-GDI 100 HP",
+      "cc": 998,
+      "hp": 100,
+      "trans": "Otomatik",
+      "pack": "Elite",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabahabercisi.com/hyundai-i20-ocak-2025/",
+        "https://dmassets.hyundai.com/is/content/hyundaiautoever/katalog-Hyundai-i20-MY25-2024-10pdf#page=11",
+        "https://www.webtekno.com/hyundai-i20-ozellik-fiyat-h160158.html"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 Ti-VCT 123 HP",
+      "cc": 1496,
+      "hp": 123,
+      "trans": "Manuel",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 Ti-VCT 123 HP",
+      "cc": 1496,
+      "hp": 123,
+      "trans": "Otomatik",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 Ti-VCT 123 HP",
+      "cc": 1496,
+      "hp": 123,
+      "trans": "Otomatik",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.5 Ti-VCT 123 HP",
+      "cc": 1496,
+      "hp": 123,
+      "trans": "Manuel",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.5 Ti-VCT 123 HP",
+      "cc": 1496,
+      "hp": 123,
+      "trans": "Otomatik",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 120 HP",
+      "cc": 1499,
+      "hp": 120,
+      "trans": "Otomatik",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2022",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 120 HP",
+      "cc": 1499,
+      "hp": 120,
+      "trans": "Otomatik",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 120 HP",
+      "cc": 1499,
+      "hp": 120,
+      "trans": "Otomatik",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 120 HP",
+      "cc": 1499,
+      "hp": 120,
+      "trans": "Otomatik",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 120 HP",
+      "cc": 1499,
+      "hp": 120,
+      "trans": "Otomatik",
+      "pack": "Active",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 120 HP",
+      "cc": 1499,
+      "hp": 120,
+      "trans": "Otomatik",
+      "pack": "ST-Line",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Station Wagon",
+      "year": "2022",
+      "body": "Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 120 HP",
+      "cc": 1499,
+      "hp": 120,
+      "trans": "Otomatik",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Station Wagon",
+      "year": "2022",
+      "body": "Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 120 HP",
+      "cc": 1499,
+      "hp": 120,
+      "trans": "Otomatik",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Station Wagon",
+      "year": "2022",
+      "body": "Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 120 HP",
+      "cc": 1499,
+      "hp": 120,
+      "trans": "Otomatik",
+      "pack": "Active",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Hibrit",
+      "engine": "1.0 EcoBoost MHEV 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Hibrit",
+      "engine": "1.0 EcoBoost MHEV 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Active",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2022",
+      "body": "HB",
+      "fuel": "Hibrit",
+      "engine": "1.0 EcoBoost MHEV 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "ST-Line",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Station Wagon",
+      "year": "2022",
+      "body": "Station Wagon",
+      "fuel": "Hibrit",
+      "engine": "1.0 EcoBoost MHEV 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Station Wagon",
+      "year": "2022",
+      "body": "Station Wagon",
+      "fuel": "Hibrit",
+      "engine": "1.0 EcoBoost MHEV 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Active",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.donanimhaber.com/yeni-2022-ford-focus-turkiye-de-iste-fiyati-ve-ozellikleri--149125",
+        "https://www.ford.com.tr/getmedia/77aaf75e-d2a9-4991-9807-d989d6fb1d37/focus-2020-ocak-teknik-foy.pdf.aspx?ext=.pdf#page=2",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 Ti-VCT 123 HP",
+      "cc": 1496,
+      "hp": 123,
+      "trans": "Manuel",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 Ti-VCT 123 HP",
+      "cc": 1496,
+      "hp": 123,
+      "trans": "Manuel",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 Ti-VCT 123 HP",
+      "cc": 1496,
+      "hp": 123,
+      "trans": "Otomatik",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.5 Ti-VCT 123 HP",
+      "cc": 1496,
+      "hp": 123,
+      "trans": "Otomatik",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoBoost 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Manuel",
+      "pack": "Titanium X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoBoost 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Manuel",
+      "pack": "Titanium Stil",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoBoost 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Manuel",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoBoost 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Manuel",
+      "pack": "Titanium Stil",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoBoost 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Manuel",
+      "pack": "Active X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoBoost 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Manuel",
+      "pack": "Active Stil",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Station Wagon",
+      "year": "2023",
+      "body": "Station Wagon",
+      "fuel": "Benzin",
+      "engine": "1.0 EcoBoost 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Manuel",
+      "pack": "Active X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Trend X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Titanium X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus",
+      "year": "2023",
+      "body": "Sedan",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Titanium Stil",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Active",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "ST-Line",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Active X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Titanium X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Station Wagon",
+      "year": "2023",
+      "body": "Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Titanium",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Station Wagon",
+      "year": "2023",
+      "body": "Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Active",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Station Wagon",
+      "year": "2023",
+      "body": "Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Active X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Station Wagon",
+      "year": "2023",
+      "body": "Station Wagon",
+      "fuel": "Dizel",
+      "engine": "1.5 EcoBlue 115 HP",
+      "cc": 1499,
+      "hp": 115,
+      "trans": "Otomatik",
+      "pack": "Titanium X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Hibrit",
+      "engine": "1.0 EcoBoost MHEV 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "ST-Line",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Hibrit",
+      "engine": "1.0 EcoBoost MHEV 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Active X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Hibrit",
+      "engine": "1.0 EcoBoost MHEV 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Titanium X",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Focus Hatchback",
+      "year": "2023",
+      "body": "HB",
+      "fuel": "Hibrit",
+      "engine": "1.0 EcoBoost MHEV 125 HP",
+      "cc": 999,
+      "hp": 125,
+      "trans": "Otomatik",
+      "pack": "Titanium Stil",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/FocusFiyatListesi_3b00b3zf6j.pdf#page=1",
+        "https://cdn.cetas.com.tr/Delivery/Public/File/ford-binek_9tbgnwryb4.pdf#page=1",
+        "https://www.ford.com.tr/getmedia/d5e457e7-b903-4f2b-8d39-8d51d67ec561/focus-teknikfoy-nisan-2023_1.pdf.aspx#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.6 PureTech 180 HP",
+      "cc": 1598,
+      "hp": 180,
+      "trans": "Otomatik",
+      "pack": "Allure",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-peugeot-3008-fiyatlari-zirve-900-bin-tlye-kosuyor/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2022/3008_TEKNIK_FOY_NISAN2022.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.6 PureTech 180 HP",
+      "cc": 1598,
+      "hp": 180,
+      "trans": "Otomatik",
+      "pack": "GT",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-peugeot-3008-fiyatlari-zirve-900-bin-tlye-kosuyor/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2022/3008_TEKNIK_FOY_NISAN2022.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.5 BlueHDi 130 HP",
+      "cc": 1499,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Active Prime",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-peugeot-3008-fiyatlari-zirve-900-bin-tlye-kosuyor/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2022/3008_TEKNIK_FOY_NISAN2022.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.5 BlueHDi 130 HP",
+      "cc": 1499,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Allure",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-peugeot-3008-fiyatlari-zirve-900-bin-tlye-kosuyor/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2022/3008_TEKNIK_FOY_NISAN2022.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2022",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.5 BlueHDi 130 HP",
+      "cc": 1499,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "GT",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.log.com.tr/2022-peugeot-3008-fiyatlari-zirve-900-bin-tlye-kosuyor/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2022/3008_TEKNIK_FOY_NISAN2022.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.2 PureTech 130 HP",
+      "cc": 1199,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Active Prime",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/peugeot-fiyatlar-16.10.2023_fdcrs4i31t.pdf#page=6",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2023/haziran/3008SUV_TeknikBrosuru.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.5 BlueHDi 130 HP",
+      "cc": 1499,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Active Prime",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/peugeot-fiyatlar-16.10.2023_fdcrs4i31t.pdf#page=6",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2023/haziran/3008SUV_TeknikBrosuru.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.5 BlueHDi 130 HP",
+      "cc": 1499,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Allure",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/peugeot-fiyatlar-16.10.2023_fdcrs4i31t.pdf#page=6",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2023/haziran/3008SUV_TeknikBrosuru.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2023",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.5 BlueHDi 130 HP",
+      "cc": 1499,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "GT",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://cdn.cetas.com.tr/Delivery/Public/File/peugeot-fiyatlar-16.10.2023_fdcrs4i31t.pdf#page=6",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2023/haziran/3008SUV_TeknikBrosuru.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2024",
+      "body": "SUV",
+      "fuel": "Benzin",
+      "engine": "1.2 PureTech 130 HP",
+      "cc": 1199,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Active Prime",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.oopscars.com/2024-peugeot-3008-nisan-fiyatlari-ne-oldu/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2024/0038_3008_TeknikBrosuru.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2024",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.5 BlueHDi 130 HP",
+      "cc": 1499,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Active Prime",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.oopscars.com/2024-peugeot-3008-nisan-fiyatlari-ne-oldu/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2024/0038_3008_TeknikBrosuru.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2024",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.5 BlueHDi 130 HP",
+      "cc": 1499,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "Allure",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.oopscars.com/2024-peugeot-3008-nisan-fiyatlari-ne-oldu/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2024/0038_3008_TeknikBrosuru.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2024",
+      "body": "SUV",
+      "fuel": "Dizel",
+      "engine": "1.5 BlueHDi 130 HP",
+      "cc": 1499,
+      "hp": 130,
+      "trans": "Otomatik",
+      "pack": "GT",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.oopscars.com/2024-peugeot-3008-nisan-fiyatlari-ne-oldu/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2024/0038_3008_TeknikBrosuru.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2024",
+      "body": "SUV",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 136 HP",
+      "cc": 1199,
+      "hp": 136,
+      "trans": "Otomatik",
+      "pack": "Allure",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.lastikbasinci.com/peugeot-3008-ve-2008-teknik-ozellikler-ve-fiyat-listesi/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2024/0038_3008_TeknikBrosuru.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2024",
+      "body": "SUV",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 136 HP",
+      "cc": 1199,
+      "hp": 136,
+      "trans": "Otomatik",
+      "pack": "GT",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.lastikbasinci.com/peugeot-3008-ve-2008-teknik-ozellikler-ve-fiyat-listesi/",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/bro%C5%9F%C3%BCrler/2024/0038_3008_TeknikBrosuru.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2026",
+      "body": "SUV",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "cc": 1199,
+      "hp": 145,
+      "trans": "Otomatik",
+      "pack": "Allure",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://kampanya.peugeot.com.tr/fiyat-listesi/fiyatlar_2.pdf#page=6",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/brosurler/2025/Agustos_Yeni_3008_Teknik_Brosur.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Peugeot",
+      "model": "3008",
+      "year": "2026",
+      "body": "SUV",
+      "fuel": "Hibrit",
+      "engine": "1.2 Hybrid 145 HP",
+      "cc": 1199,
+      "hp": 145,
+      "trans": "Otomatik",
+      "pack": "GT",
+      "drive": "Önden Çekiş",
+      "sourceStatus": "verified",
+      "sources": [
+        "https://kampanya.peugeot.com.tr/fiyat-listesi/fiyatlar_2.pdf#page=6",
+        "https://www.peugeot.com.tr/content/dam/peugeot/turkey/b2c/brosurler/2025/Agustos_Yeni_3008_Teknik_Brosur.pdf#page=2"
+      ]
+    }
+  ]
+}

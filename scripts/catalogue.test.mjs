@@ -192,3 +192,44 @@ test('Audi and Opel versions contain source-specific engine and trim combination
  assert.equal(a('Opel','Grandland','2025').length,4);
  assert(a('Opel','Grandland','2025').filter(v=>v.fuel==='Elektrik').every(v=>v.cc===null&&v.hp===213));
 });
+
+test('Highest-volume used models all have source-verified selectable rows',()=>{
+ const targets=[['Fiat','Egea'],['Renault','Clio'],['Renault','Megane Sedan'],['Toyota','Corolla'],['Volkswagen','Passat'],['Honda','Civic'],['Fiat','Egea Cross'],['Hyundai','i20'],['Ford','Focus'],['Peugeot','3008']];
+ for(const [brand,model] of targets)assert(rows.some(v=>v.brand===brand&&v.model===model&&v.sourceStatus==='verified'),brand+' '+model);
+});
+test('Popular Fiat and Corolla years preserve the exact engines and transmission',()=>{
+ const cars=(b,m,y)=>rows.filter(v=>v.brand===b&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ for(const y of ['2021','2022','2023']){
+  const cross=cars('Fiat','Egea Cross',y);
+  assert(cross.length>0);
+  assert(cross.filter(v=>v.engine==='1.4 Fire 95 HP').every(v=>v.trans==='Manuel'));
+  assert(!cross.some(v=>v.pack==='Easy'));
+  if(y==='2021')assert(cross.every(v=>v.trans==='Manuel'));
+  else assert(cross.filter(v=>v.fuel==='Hibrit').every(v=>v.trans==='Otomatik'));
+ }
+ assert(!cars('Fiat','Egea','2021').some(v=>v.pack==='Easy'&&v.engine==='1.0 Firefly 100 HP'));
+ assert(cars('Toyota','Corolla','2022').filter(v=>v.fuel==='Hibrit').every(v=>v.hp===122));
+ for(const y of ['2023','2024','2025'])assert(cars('Toyota','Corolla',y).filter(v=>v.fuel==='Hibrit').every(v=>v.hp===140));
+ assert.deepEqual(cars('Toyota','Corolla','2023').filter(v=>v.trans==='Manuel').map(v=>v.pack),['Vision']);
+ assert(cars('Toyota','Corolla','2024').every(v=>v.trans==='Otomatik'));
+});
+test('Civic ECO, 3008 and i20 variants preserve their fuel, power, and gearbox',()=>{
+ const cars=(b,m,y)=>rows.filter(v=>v.brand===b&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ const h=cars('Honda','Civic','2022');assert.equal(h.length,5);
+ assert(h.filter(v=>v.fuel==='Benzin & LPG').every(v=>v.hp===129&&v.trans==='Otomatik'));
+ assert(h.filter(v=>v.fuel==='Benzin').every(v=>v.hp===182&&v.trans==='Otomatik'));
+ assert(cars('Peugeot','3008','2023').every(v=>v.trans==='Otomatik'&&v.hp===130));
+ assert(cars('Peugeot','3008','2026').every(v=>v.hp===145&&v.fuel==='Hibrit'));
+ assert.equal(cars('Hyundai','i20','2025').length,4);
+ assert(cars('Hyundai','i20','2025').filter(v=>v.trans==='Manuel').every(v=>v.hp===79&&v.pack==='Jump'));
+});
+test('Previous Focus body distinctions stay separately selectable and Passat sedan precedes wagon',()=>{
+ const c=(brand,model,y)=>rows.filter(v=>v.brand===brand&&v.model===model&&v.year===y&&v.sourceStatus==='verified');
+ for(const year of ['2022','2023']) {
+   for(const [model,body] of [['Focus','Sedan'],['Focus Hatchback','HB'],['Focus Station Wagon','Station Wagon']]){
+     const r=c('Ford',model,year);assert(r.length>0);assert(r.every(v=>v.body===body));
+   }
+ }
+ assert(c('Volkswagen','Passat','2022').every(v=>v.body==='Sedan'));
+ assert(c('Volkswagen','Passat','2025').every(v=>v.body==='Station Wagon'));
+});
