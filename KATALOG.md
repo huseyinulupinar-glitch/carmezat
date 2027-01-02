@@ -242,3 +242,10 @@ Kullanıcının öncelik verdiği Sahibinden, Arabam.com, VavaCars, Otonet ve Sa
 - Renault parti 04: 2021/2022 Taliant; 2026 yeni Clio; 2025/2026 R5 E-Tech, Captur, Megane E-Tech, Austral ve Rafale; 2026 Duster, Boreal ve Scenic E-Tech. 2026 Duster ve Boreal motorlarında 4x4 hibrit, 1.8 full hibrit, 145 HP benzin ve mevcut donanım seçenekleri birbirinden ayrı kaydedildi. Teknik kaynaklar kayıtların bağlantılarında yer alır. Model yılları pazara özgü fiyat/duyuru belgeleriyle ilişkilendirildi; diğer yıllar otomatik çoğaltılmadı.
 
 50 yeni kombinasyon (Fiat 11, Renault 39). Katalog 3.180 kombinasyon (3.002 kaynaklı, 178 eski pilot); 40 marka, 230 marka-model çifti. Fiat 44 model/1.370 kombinasyon, Renault 25 model/790 kombinasyon. 50 otomatik test başarılı, önceki 3.130 kayıt ve katalog veri bloğu dışındaki HTML birebir aynı. Kaynaklı kayıt sayısı katalogdaki teknik kaynak bağlantılarını ifade eder; bütün tarihsel Türkiye pazar kapsamının tamamlandığı anlamına gelmez. Fiat ve Renault kapsamı henüz tamamlandı olarak işaretlenmedi.
+
+
+## 02.01.2027 — Fiat parti 15, OtoSOR ek kaynak denemesi
+
+[OtoSOR araç satış formu](https://www.otosor.com.tr/aracimi-satmak-istiyorum) herkese açık araç bilgisi adımında 2010–2025 model yılı, marka, model, kasa, vites, yakıt ve seri alanlarını birbirine bağlar. [Üyelik sözleşmesi](https://www.otosor.com.tr/kvkk/uyelik-sozlesmesi) incelendi; veri tabanının ticari toplu yeniden kullanımına açık bir lisans saptanmadı. Form yalnızca önceki partideki belirli 2011 Fiat 500 hatchback otomatik benzinli varyantların münferit kontrolü için kullanıldı; herhangi bir başvuru gönderilmedi ve katalog topluca çıkarılmadı. Türkiye 2011 fiyat listesi ve dönem üretici teknik belgesiyle desteklenen, daha önce eksik olan beş seçeneği kendi mevcut normalleştirilmiş teknik şemamızda ekledik. Cult için dönem Türkiye fiyat listesinde destek yok; eklenmedi. Formda 2010 öncesi ve 2025 sonrası bulunmadığından tüm tarihsel kapsamı temsil etmez.
+
+5 yeni kombinasyon: Fiat 44 model/1.375 kombinasyon, Renault değişmedi (25 model/790 kombinasyon). Toplam 3.185 (3.007 kaynaklı, 178 eski pilot); 51 test başarılı. Tasarım değişmedi.
