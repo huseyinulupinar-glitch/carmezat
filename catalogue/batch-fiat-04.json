@@ -1,0 +1,4556 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.4 88 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "S",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 88,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 89 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 89,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.6 86 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 86,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.6 i.e. 104 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SLX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 104,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tempra",
+      "fuel": "Benzin",
+      "engine": "1.6 86 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 86,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tempra",
+      "fuel": "Benzin",
+      "engine": "1.6 i.e. 104 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SLX",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 104,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tempra",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tempra SW",
+      "fuel": "Benzin",
+      "engine": "1.6 86 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 86,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tempra SW",
+      "fuel": "Benzin",
+      "engine": "1.6 i.e. 104 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SLX",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 104,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Tempra SW",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.4 88 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "S",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 88,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 89 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 89,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.6 86 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 86,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.6 i.e. 104 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SLX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 104,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tempra",
+      "fuel": "Benzin",
+      "engine": "1.6 86 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 86,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tempra",
+      "fuel": "Benzin",
+      "engine": "1.6 i.e. 104 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SLX",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 104,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tempra",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tempra SW",
+      "fuel": "Benzin",
+      "engine": "1.6 86 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 86,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tempra SW",
+      "fuel": "Benzin",
+      "engine": "1.6 i.e. 104 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SLX",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 104,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Tempra SW",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.4 88 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "S",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 88,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 89 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 89,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.6 86 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 86,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.6 i.e. 104 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SLX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 104,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tempra",
+      "fuel": "Benzin",
+      "engine": "1.6 86 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 86,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tempra",
+      "fuel": "Benzin",
+      "engine": "1.6 i.e. 104 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SLX",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 104,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tempra",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tempra SW",
+      "fuel": "Benzin",
+      "engine": "1.6 86 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 86,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tempra SW",
+      "fuel": "Benzin",
+      "engine": "1.6 i.e. 104 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "SLX",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 104,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Tempra SW",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "1.4 88 HP (SAE)",
+      "trans": "Manuel",
+      "pack": "S",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 88,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Tipo",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232032/fiat%2Btipo-1998",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Tempra",
+      "fuel": "Benzin",
+      "engine": "2.0 i.e. 16V 148 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "16V",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 148,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.notice-facile.com/tr/manual/1232035/fiat%2Btempra-1998",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 70 71 HP",
+      "trans": "Manuel",
+      "pack": "S",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otogurme.blogspot.com/2014/01/fiat-uno-14-ie-70-s-teknik-ozellikleri.html",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 70 71 HP",
+      "trans": "Manuel",
+      "pack": "S",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otogurme.blogspot.com/2014/01/fiat-uno-14-ie-70-s-teknik-ozellikleri.html",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 70 71 HP",
+      "trans": "Manuel",
+      "pack": "S",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otogurme.blogspot.com/2014/01/fiat-uno-14-ie-70-s-teknik-ozellikleri.html",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1999",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 70 71 HP",
+      "trans": "Manuel",
+      "pack": "S",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otogurme.blogspot.com/2014/01/fiat-uno-14-ie-70-s-teknik-ozellikleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1996",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/uno/1996/1-4-ie-sx",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://www.kaskohesaplama.net/1996-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/uno/1997/1-4-ie-sx",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ilan/sahibinden-satilik-fiat-uno-1-4-ie-sx/fiat-uno-1-4-ie-sx-1998-model/39797182",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1997",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 70 71 HP",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/uno/1997/1-4-70-sx",
+        "https://www.kaskohesaplama.net/1997-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/uno/2000",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 70 71 HP",
+      "trans": "Manuel",
+      "pack": "S",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/uno/2000",
+        "https://otogurme.blogspot.com/2014/01/fiat-uno-14-ie-70-s-teknik-ozellikleri.html",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Uno",
+      "fuel": "Benzin",
+      "engine": "1.4 70 71 HP",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/uno/2000",
+        "https://www.arabalar.com.tr/fiat/uno/1997/1-4-70-sx",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.egsan.com.tr/pdf/egsan-urun-listesi-turkce.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1998",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://www.kaskohesaplama.net/1998-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://aracpazari.com.tr/fiat/palio/palio-1998-2002"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.egsan.com.tr/pdf/egsan-urun-listesi-turkce.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://aracpazari.com.tr/fiat/palio/palio-1998-2002"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Palio Weekend",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.egsan.com.tr/pdf/egsan-urun-listesi-turkce.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Palio Weekend",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://aracpazari.com.tr/fiat/palio/palio-1998-2002"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2001",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://arabamyeni.com/sifir/fiat/palio/2001",
+        "https://www.egsan.com.tr/pdf/egsan-urun-listesi-turkce.pdf#page=23"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Siena",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11",
+        "https://arabamyeni.com/sifir/fiat/siena/2000/1-4-el"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2001",
+      "model": "Siena",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/siena/2001",
+        "https://turkatav.org/ansiklopedi/fiat-siena",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2002",
+      "model": "Siena",
+      "fuel": "Benzin",
+      "engine": "1.4 i.e. 71 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1372,
+      "hp": 71,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/siena/2002",
+        "https://turkatav.org/ansiklopedi/fiat-siena",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Siena",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://turkatav.org/ansiklopedi/fiat-siena",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/1998/6/13/11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2002",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2002",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://katalog.federalmogulpowertrain.com.tr/wp-content/uploads/toplu/FIAT.pdf#page=10",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2002",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2002",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://katalog.federalmogulpowertrain.com.tr/wp-content/uploads/toplu/FIAT.pdf#page=10",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2003",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://katalog.federalmogulpowertrain.com.tr/wp-content/uploads/toplu/FIAT.pdf#page=10",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2003",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://katalog.federalmogulpowertrain.com.tr/wp-content/uploads/toplu/FIAT.pdf#page=10",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "HL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2003",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://katalog.federalmogulpowertrain.com.tr/wp-content/uploads/toplu/FIAT.pdf#page=10",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2003",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://katalog.federalmogulpowertrain.com.tr/wp-content/uploads/toplu/FIAT.pdf#page=10",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2004",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://katalog.federalmogulpowertrain.com.tr/wp-content/uploads/toplu/FIAT.pdf#page=10",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2004",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://katalog.federalmogulpowertrain.com.tr/wp-content/uploads/toplu/FIAT.pdf#page=10",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "HL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2004",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://katalog.federalmogulpowertrain.com.tr/wp-content/uploads/toplu/FIAT.pdf#page=10",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2004",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://katalog.federalmogulpowertrain.com.tr/wp-content/uploads/toplu/FIAT.pdf#page=10",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2003",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2004",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/albea/2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2005",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2005",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2005",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2005",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/palio/2005",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Go",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Feel",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "HL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Sporting",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "Go",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "EL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "HL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Palio",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231856/fiat%2Bpalio-2005",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "EL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 80 HP",
+      "trans": "Otomatik",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 80,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.2 8V 60 HP",
+      "trans": "Manuel",
+      "pack": "SL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 60,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Albea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "HL",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Marea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Liberty",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ilan/sahibinden-satilik-fiat-marea-1-6-liberty/sahibinden-fiat-marea-1-6-16v-liberty-manuel-2003-model/46585974",
+        "https://tr.doczz.net/doc/261230/marea-brs-mart-2006",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Marea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Exclusive",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ilan/sahibinden-satilik-fiat-marea-1-6-exclusive/sahibinden-fiat-marea-1-6-16v-exclusive-manuel-2003-model/45199105",
+        "https://tr.doczz.net/doc/261230/marea-brs-mart-2006",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Marea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Liberty",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ilan/galeriden-satilik-fiat-marea-1-6-liberty/tertemiz-hatasiz-1-6-16-valf-marea-liberty-full-bakimli/46356893",
+        "https://tr.doczz.net/doc/261230/marea-brs-mart-2006",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Marea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Exclusive",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-marea-1-6-exclusive-sahibinden",
+        "https://tr.doczz.net/doc/261230/marea-brs-mart-2006",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Marea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Liberty",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/marea/2005/1-6-liberty",
+        "https://tr.doczz.net/doc/261230/marea-brs-mart-2006",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Marea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Exclusive",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/marea/2005/1-6-exclusive",
+        "https://tr.doczz.net/doc/261230/marea-brs-mart-2006",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Marea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Liberty",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://tr.doczz.net/doc/261230/marea-brs-mart-2006",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2006",
+      "model": "Marea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Exclusive",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2006-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://tr.doczz.net/doc/261230/marea-brs-mart-2006",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Marea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Liberty",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://tr.doczz.net/doc/261230/marea-brs-mart-2006",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2007",
+      "model": "Marea",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Exclusive",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2007-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://tr.doczz.net/doc/261230/marea-brs-mart-2006",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2006-1.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Brava",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "ELX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/brava/2000",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1232037/fiat%2Bbravo-2000"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Brava",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/brava/2000",
+        "https://www.kaskohesaplama.net/2000-model-tofas-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1232037/fiat%2Bbravo-2000"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Brava",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Otomatik",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/brava/2000",
+        "https://www.notice-facile.com/tr/manual/1232037/fiat%2Bbravo-2000"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2001",
+      "model": "Brava",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP (1596 cc)",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/brava/2001",
+        "https://www.notice-facile.com/tr/manual/1231828/fiat%2Bbrava-2001",
+        "https://www.fiat-bg.com/Downloads/Books/Bravo_Brava/Bravo_a_Service_Manual_Vol4.pdf#page=26"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2001",
+      "model": "Brava",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP (1581 cc)",
+      "trans": "Otomatik",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2001-model-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1231828/fiat%2Bbrava-2001",
+        "https://www.notice-facile.com/tr/manual/1232037/fiat%2Bbravo-2000"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2002",
+      "model": "Brava",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP (1581 cc)",
+      "trans": "Otomatik",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/brava/2002",
+        "https://www.notice-facile.com/tr/manual/1231828/fiat%2Bbrava-2001",
+        "https://www.notice-facile.com/tr/manual/1232037/fiat%2Bbravo-2000"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2000",
+        "https://www.notice-facile.com/tr/manual/1232037/fiat%2Bbravo-2000"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2000",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "2.0 20V 154 HP (EEC)",
+      "trans": "Manuel",
+      "pack": "HGT",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1998,
+      "hp": 154,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2000",
+        "https://www.notice-facile.com/tr/manual/1232037/fiat%2Bbravo-2000"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2001",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "2.0 20V 154 HP (EEC)",
+      "trans": "Manuel",
+      "pack": "HGT",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1998,
+      "hp": 154,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2001-model-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1232037/fiat%2Bbravo-2000"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2001",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP (1581 cc)",
+      "trans": "Otomatik",
+      "pack": "SX",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1581,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2001-model-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.notice-facile.com/tr/manual/1232037/fiat%2Bbravo-2000",
+        "https://www.notice-facile.com/tr/manual/1231828/fiat%2Bbrava-2001"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2001",
+      "model": "Coupe",
+      "fuel": "Benzin",
+      "engine": "2.0 20V Turbo 220 HP",
+      "trans": "Manuel",
+      "pack": "Turbo",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1998,
+      "hp": 220,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.kaskohesaplama.net/2001-model-fiat-marka-araclarin-kasko-degerleri.html",
+        "https://www.media.stellantis.com/it-it/fiat/press/69-deg-salone-di-ginevra-fiat-coup-eacute",
+        "https://www.aci.it/uploads/tx_edicolaaci/32-33_Classic.pdf#page=2"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "1991",
+      "model": "126 Bis",
+      "fuel": "Benzin",
+      "engine": "0.7 26 HP (DIN)",
+      "trans": "Manuel",
+      "pack": "Standart",
+      "body": "HB",
+      "drive": "Arkadan İtiş",
+      "cc": 704,
+      "hp": 26,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egazete.cumhuriyet.com.tr/katalog/192/1991/4/11/19",
+        "https://kalendarium.fiat.pl/pdf/163#page=1",
+        "https://www.arabam.com/ilan/sahibinden-satilik-fiat-126-bis/yeni-muayene-yeni-bakimli/44334682"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2003",
+      "model": "Stilo",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-stilo-1-6-3k/",
+        "https://www.arabam.com/ilan/sahibinden-satilik-fiat-stilo-1-6-dynamic/sahibinden-fiat-stilo-1-6-dynamic-2003-model/44659300",
+        "https://autocatalogarchive.com/wp-content/uploads/2021/09/Fiat-Stilo-2004-IT-.pdf#page=17"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Stilo",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Actual",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://m.otoalsat.com/haber/sektor/fiat-stilonun-yeni-versiyonlarini-satisa-sundu.html",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-stilo-1-6-3k/",
+        "https://autocatalogarchive.com/wp-content/uploads/2021/09/Fiat-Stilo-2004-IT-.pdf#page=17"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Stilo",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://m.otoalsat.com/haber/sektor/fiat-stilonun-yeni-versiyonlarini-satisa-sundu.html",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-stilo-1-6-3k/",
+        "https://autocatalogarchive.com/wp-content/uploads/2021/09/Fiat-Stilo-2004-IT-.pdf#page=17"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2004",
+      "model": "Stilo",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://m.otoalsat.com/haber/sektor/fiat-stilonun-yeni-versiyonlarini-satisa-sundu.html",
+        "https://www.arabam.com/blog/otomobil-testleri/fiat-stilo-1-6-3k/",
+        "https://autocatalogarchive.com/wp-content/uploads/2021/09/Fiat-Stilo-2004-IT-.pdf#page=17"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Stilo",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 103 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1596,
+      "hp": 103,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-stilo-1-6-ankara",
+        "https://m.otoalsat.com/haber/sektor/fiat-stilonun-yeni-versiyonlarini-satisa-sundu.html",
+        "https://coches.idae.es/storage/pdf/Guiasemestre12005.pdf#page=20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Idea",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 70 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 70,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://ekonomi.haber7.com/ekonomi/haber/22379-fiat-idea-turkiye-pazarinda",
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-idea?shr=31",
+        "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350/997222/",
+        "https://fcagroup.pl/wp-content/uploads/2015/04/FWN57.pdf#page=54"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2005",
+      "model": "Idea",
+      "fuel": "Benzin",
+      "engine": "1.4 8V 77 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://ekonomi.haber7.com/ekonomi/haber/22379-fiat-idea-turkiye-pazarinda",
+        "https://www.arabam.com/ikinci-el/otomobil/fiat-idea?shr=31",
+        "https://fcagroup.pl/wp-content/uploads/2015/04/FWN57.pdf#page=54"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 90 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 150 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25",
+        "https://www.cumhuriyet.com.tr/haber/dizel-otomatik-fiat-bravo-turkiyede-22580"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2008",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2008",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25",
+        "https://www.cumhuriyet.com.tr/haber/dizel-otomatik-fiat-bravo-turkiyede-22580"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 90 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 150 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25",
+        "https://www.cumhuriyet.com.tr/haber/dizel-otomatik-fiat-bravo-turkiyede-22580"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2009",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25",
+        "https://www.cumhuriyet.com.tr/haber/dizel-otomatik-fiat-bravo-turkiyede-22580"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 90 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 90 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 150 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Active",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Emotion",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2010",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 90 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.odmd.org.tr/folders/2837/categorial1docs/281/odddergi34.pdf#page=50",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.odmd.org.tr/folders/2837/categorial1docs/281/odddergi34.pdf#page=50",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2011",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 90 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.odmd.org.tr/folders/2837/categorial1docs/281/odddergi34.pdf#page=50",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.odmd.org.tr/folders/2837/categorial1docs/281/odddergi34.pdf#page=50",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Active Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Dynamic Plus",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Sports Style",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S1.pdf#page=20",
+        "https://www.cumhuriyet.com.tr/haber/yenilenen-fiat-bravo-turkiyede-135290"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 90 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2012",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 90 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2014",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2014",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Bravo",
+      "fuel": "Benzin",
+      "engine": "1.4 T-Jet 120 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2014",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2014",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Easy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2014",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2014",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2014",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2014",
+      "model": "Bravo",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/fiat/bravo/2014",
+        "https://siradisilarabravo.com/Bravo2S2.pdf#page=11",
+        "https://www.aa.com.tr/tr/arsiv/yenilenen-fiat-bravo-turkiyede/329578"
+      ]
+    }
+  ]
+}
