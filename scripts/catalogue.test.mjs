@@ -142,3 +142,53 @@ test('Premium brands model years, fuels, transmission and body variants remain d
  assert(brands.includes('KGM'));assert.equal(cars('KGM','2026').length,6);assert.equal(cars('KGM','2025').length,1);
  assert.equal(new Set(cars('KGM','2026','Torres').map(v=>v.drive)).size,2);
 });
+
+test('Chery MY24 Pro Max and MY26 Tiggo variants respect trim and drivetrain',()=>{
+ const c=(y,m)=>rows.filter(v=>v.brand==='Chery'&&v.year===y&&v.model===m&&v.sourceStatus==='verified');
+ assert.equal(c('2024','Tiggo 7 Pro Max').length,2);
+ assert.equal(c('2024','Tiggo 8 Pro Max').length,2);
+ assert.equal(c('2024','Omoda 5 Pro').length,3);
+ const t=c('2026','Tiggo 7');assert.equal(t.length,3);
+ assert.deepEqual(t.filter(v=>v.drive==='4x4').map(v=>v.pack),['Prestige']);
+ assert(t.every(v=>v.cc===1598&&v.hp===145&&v.trans==='Otomatik'));
+ assert.equal(c('2026','Tiggo 8').length,1);
+ assert.equal(c('2026','Tiggo 7 Pro Max').length,0);
+});
+
+test('Renault MY23 exact trims and MY24 manual/automatic distinctions',()=>{
+ const r=(m,y='2023')=>rows.filter(v=>v.brand==='Renault'&&v.year===y&&v.model===m&&v.sourceStatus==='verified');
+ assert.equal(r('Clio').length,5);
+ assert.deepEqual(r('Clio').filter(v=>v.trans==='Manuel'&&v.hp===90).map(v=>v.pack),['Touch']);
+ assert.equal(r('Taliant').length,3);
+ assert.equal(r('Megane Sedan').length,7);
+ assert.equal(r('Megane Sedan').find(v=>v.pack==='Joy Comfort').trans,'Manuel');
+ assert.equal(r('Megane Sedan','2024').find(v=>v.pack==='Joy Comfort').trans,'Otomatik');
+ assert(r('Captur').every(v=>v.fuel==='Hibrit'&&v.trans==='Otomatik'));
+ assert(r('Zoe').every(v=>v.cc===null&&v.hp===135));
+});
+
+test('Ford exact MY24/MY25 body, drivetrain, capacity and transmission',()=>{
+ const f=(m,y)=>rows.filter(v=>v.brand==='Ford'&&v.year===y&&v.model===m&&v.sourceStatus==='verified');
+ assert.equal(f('Kuga','2024').length,4);assert.equal(f('Kuga','2025').length,3);
+ assert(f('Kuga','2024').every(v=>v.cc===1497&&v.drive==='Önden Çekiş'));
+ assert.equal(f('Kuga','2025').filter(v=>v.pack==='Titanium ST').length,0);
+ assert.equal(f('Puma','2025').length,3);
+ assert.deepEqual(f('Puma','2024').filter(v=>v.trans==='Manuel').map(v=>v.pack),['Titanium']);
+ assert(f('Focus','2024').every(v=>v.body==='Sedan'));
+ assert(f('Focus Hatchback','2024').every(v=>v.body==='HB'));
+ assert(f('Focus Station Wagon','2024').every(v=>v.body==='Station Wagon'));
+ assert.equal(f('Focus','2025').length,2);
+});
+
+test('Audi and Opel versions contain source-specific engine and trim combinations',()=>{
+ const a=(b,m,y)=>rows.filter(v=>v.brand===b&&v.model===m&&v.year===y&&v.sourceStatus==='verified');
+ assert.equal(a('Audi','A3 Sportback','2026').length,2);
+ assert(a('Audi','A3 Sedan','2025').every(v=>v.cc===1498&&v.fuel==='Hibrit'));
+ assert(a('Audi','Q8','2026').every(v=>v.drive==='4x4'));
+ const c=a('Opel','Corsa','2025');assert.equal(c.length,6);
+ assert.deepEqual(c.filter(v=>v.trans==='Manuel').map(v=>v.pack),['Edition']);
+ assert(c.filter(v=>v.fuel==='Hibrit').every(v=>v.cc===1199&&v.trans==='Otomatik'));
+ assert.equal(a('Opel','Mokka','2025').length,3);
+ assert.equal(a('Opel','Grandland','2025').length,4);
+ assert(a('Opel','Grandland','2025').filter(v=>v.fuel==='Elektrik').every(v=>v.cc===null&&v.hp===213));
+});
