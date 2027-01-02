@@ -118,3 +118,27 @@ test('2024 model year lists contain only document-specific combinations',()=>{
  assert.equal(cars('Volkswagen','Tayron').length,0);
  assert(cars('Volkswagen','Passat').every(v=>v.body==='Station Wagon'));
 });
+
+test('Premium brands model years, fuels, transmission and body variants remain distinct',()=>{
+ const cars=(b,y,model)=>rows.filter(v=>v.brand===b&&v.year===y&&v.sourceStatus==='verified'&&(!model||v.model===model));
+ const m=cars('Mercedes-Benz','2026');assert.equal(m.length,46);
+ assert(m.every(v=>v.trans==='Otomatik'));
+ assert(m.filter(v=>v.fuel==='Elektrik').every(v=>v.cc===null));
+ assert.deepEqual(cars('Mercedes-Benz','2026','A Serisi').map(v=>v.pack),['AMG']);
+ assert(cars('Mercedes-Benz','2026','GLC').some(v=>v.fuel==='Elektrik'&&v.hp===489&&v.drive==='4x4'));
+ assert(cars('Mercedes-Benz','2026','GLC').some(v=>v.fuel==='Hibrit'&&v.hp===170&&v.drive==='Arkadan İtiş'));
+ const b=cars('BMW','2025');assert.equal(b.length,26);
+ assert.equal(cars('BMW','2025','3 Serisi').length,3);
+ assert(!b.some(v=>v.engine.startsWith('520i')));
+ assert.equal(cars('BMW','2025','X1').length,2);
+ assert(cars('BMW','2025','X1').every(v=>v.fuel==='Hibrit'&&v.drive==='4x4'));
+ const p=cars('Porsche','2027');assert.equal(p.length,33);
+ assert(p.every(v=>v.fuel==='Elektrik'&&v.cc===null&&v.trans==='Otomatik'));
+ assert(p.some(v=>v.model==='Macan Electric'&&v.drive==='Arkadan İtiş'));
+ assert(p.some(v=>v.engine.includes('Launch Control')));
+ assert.equal(cars('Porsche','2026').length,0);
+ const l=cars('Lexus','2026');assert.equal(l.length,10);
+ assert(cars('Lexus','2026','LBX').every(v=>v.drive==='Önden Çekiş'&&v.hp===136));
+ assert(brands.includes('KGM'));assert.equal(cars('KGM','2026').length,6);assert.equal(cars('KGM','2025').length,1);
+ assert.equal(new Set(cars('KGM','2026','Torres').map(v=>v.drive)).size,2);
+});
