@@ -552,3 +552,12 @@ test('Fiat 500 model-year 2011 petrol automatic combinations have period-specifi
  }
  assert(!list.some(v=>v.pack==='Cult'));
 });
+
+test('Renault 2010 Symbol selected diesel variants retain the year-specific package and manual gearbox',()=>{
+ const list=rows.filter(v=>v.brand==='Renault'&&v.model==='Symbol'&&v.year==='2010'&&v.fuel==='Dizel');
+ assert.equal(list.length,5);
+ assert(list.every(v=>v.cc===1461&&v.trans==='Manuel'&&v.body==='Sedan'&&v.drive==='Önden Çekiş'));
+ assert.deepEqual(list.filter(v=>v.hp===65).map(v=>v.pack),['Authentique','Expression','Expression Plus']);
+ assert.deepEqual(list.filter(v=>v.hp===85).map(v=>v.pack),['Expression','Expression Plus']);
+ assert(!list.some(v=>v.hp===80));
+});
