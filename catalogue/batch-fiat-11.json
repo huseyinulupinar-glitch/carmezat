@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://xr793.com/wp-content/uploads/2023/01/2010-Fiat-500-Family-UK.pdf#page=8",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Otomatik",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://xr793.com/wp-content/uploads/2023/01/2010-Fiat-500-Family-UK.pdf#page=8",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://xr793.com/wp-content/uploads/2023/01/2010-Fiat-500-Family-UK.pdf#page=8",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://xr793.com/wp-content/uploads/2023/01/2010-Fiat-500-Family-UK.pdf#page=8",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://xr793.com/wp-content/uploads/2023/01/2010-Fiat-500-Family-UK.pdf#page=8",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://www.haberturk.com/ekonomi/otomobil/haber/504773-500-bininci-fiat-500-banttan-indi",
+        "https://xr793.com/wp-content/uploads/2023/01/2010-Fiat-500-Family-UK.pdf#page=8",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://xr793.com/wp-content/uploads/2023/01/2010-Fiat-500-Family-UK.pdf#page=8",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://xr793.com/wp-content/uploads/2023/01/2010-Fiat-500-Family-UK.pdf#page=8",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://xr793.com/wp-content/uploads/2023/01/2010-Fiat-500-Family-UK.pdf#page=8",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2010",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://forum.donanimhaber.com/0-km-otomobil-fiyatlari--42882979",
+        "https://xr793.com/wp-content/uploads/2023/01/2010-Fiat-500-Family-UK.pdf#page=8",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "500",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.motobilim.com/2009/01/75-hplik-multijet-teknolojili-dizel.html",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/2009/1/5/7",
+        "https://www.fiat-forum.de/attachment/1212-fiat500-1-3-mj-55kw-09-07-pdf/#page=1"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "500",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.motobilim.com/2009/01/75-hplik-multijet-teknolojili-dizel.html",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/2009/1/5/7",
+        "https://www.fiat-forum.de/attachment/1212-fiat500-1-3-mj-55kw-09-07-pdf/#page=1"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "500",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.motobilim.com/2009/01/75-hplik-multijet-teknolojili-dizel.html",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/2009/1/5/7",
+        "https://www.fiat-forum.de/attachment/1212-fiat500-1-3-mj-55kw-09-07-pdf/#page=1"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/500-ailesi/fiat-500-ailesi-500-1-2?maxprice=750000",
+        "https://www.turkiyeturizm.com/efsane-fiat-500-turkiyede-14738h.htm",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2009",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/500-ailesi/fiat-500-ailesi-500-1-2?maxprice=750000",
+        "https://www.turkiyeturizm.com/efsane-fiat-500-turkiyede-14738h.htm",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/500-ailesi/fiat-500-ailesi-500-1-2-lounge-sahibinden?View=Detailed",
+        "https://poyrazoto.com.tr/uploads/files/c2f6d3dc058273fbfda3f090fb5d2443_919.pdf#page=56",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/500-ailesi/fiat-500-ailesi-500-1-2-lounge-sahibinden?View=Detailed",
+        "https://poyrazoto.com.tr/uploads/files/c2f6d3dc058273fbfda3f090fb5d2443_919.pdf#page=56",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/500-ailesi/fiat-500-ailesi-500-1-2?maxprice=750000",
+        "https://poyrazoto.com.tr/uploads/files/c2f6d3dc058273fbfda3f090fb5d2443_919.pdf#page=56",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/500-ailesi/fiat-500-ailesi-500-1-2-lounge-sahibinden?View=Detailed",
+        "https://poyrazoto.com.tr/uploads/files/c2f6d3dc058273fbfda3f090fb5d2443_919.pdf#page=56",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabam.com/ikinci-el/otomobil/500-ailesi/fiat-500-ailesi-500-1-2-benzin-yari-otomatik-sahibinden",
+        "https://www.aa.com.tr/tr/arsiv/fiat-satislari-800-bini-gecti/358663",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2012",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.sahibinden.com/fiat/galeriden?a8=240",
+        "https://www.arabam.com/ilan/galeriden-satilik-fiat-500-ailesi-500c-1-2-lounge/2o12-fiat-5oo-c-lounge-cabrio-hatasiz-boyasiz-sadece-3o-oookm/43204045",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.sahibinden.com/fiat/galeriden?a8=240",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf#page=6"
+      ]
+    }
+  ]
+}
