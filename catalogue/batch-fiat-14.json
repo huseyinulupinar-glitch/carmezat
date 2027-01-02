@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.yumpu.com/tr/document/view/32231234/temmuz-2010-tokkder/20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Pop",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.yumpu.com/tr/document/view/32231234/temmuz-2010-tokkder/20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.yumpu.com/tr/document/view/32231234/temmuz-2010-tokkder/20",
+        "https://www.media.stellantis.com/de-de/fiat/press/im-stenogramm-wichtige-fakten-zum-fiat-500c"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500C",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.cumhuriyet.com.tr/haber/dizel-motorlu-fiat-500c-turkiyede-159250",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.yumpu.com/tr/document/view/32231234/temmuz-2010-tokkder/20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.yumpu.com/tr/document/view/32231234/temmuz-2010-tokkder/20"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.4 16V 100 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.yumpu.com/tr/document/view/32231234/temmuz-2010-tokkder/20",
+        "https://www.media.stellantis.com/de-de/fiat/press/im-stenogramm-wichtige-fakten-zum-fiat-500c"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500C",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.cumhuriyet.com.tr/haber/dizel-motorlu-fiat-500c-turkiyede-159250",
+        "https://www.media.stellantis.com/uploads/fr/FR/2011/FIAT/INFOS_TECHNIQUES_EQUIPEMENTS/Fiche_technique_Fiat_500_janvier_2011.pdf"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.motobilim.com/2009/01/75-hplik-multijet-teknolojili-dizel.html",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/2009/1/5/7",
+        "https://www.fiat-forum.de/attachment/1212-fiat500-1-3-mj-55kw-09-07-pdf/#page=1"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.motobilim.com/2009/01/75-hplik-multijet-teknolojili-dizel.html",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/2009/1/5/7",
+        "https://www.fiat-forum.de/attachment/1212-fiat500-1-3-mj-55kw-09-07-pdf/#page=1"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2011",
+      "model": "500",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://autoshowturkey.wordpress.com/author/autoshowturkey/page/19/",
+        "https://www.motobilim.com/2009/01/75-hplik-multijet-teknolojili-dizel.html",
+        "https://egazete.cumhuriyet.com.tr/en/catalog/192/2009/1/5/7",
+        "https://www.fiat-forum.de/attachment/1212-fiat500-1-3-mj-55kw-09-07-pdf/#page=1"
+      ]
+    }
+  ]
+}
