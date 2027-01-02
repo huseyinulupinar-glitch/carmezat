@@ -12,7 +12,7 @@ const spec = ['cc','hp','body','drive'];
 const allowed = {
   fuel: ['Benzin','Dizel','Hibrit','Elektrik','LPG','Benzin & LPG'],
   trans: ['Manuel','Otomatik','Yarı otomatik'],
-  body: ['Sedan','HB','SUV','Station Wagon','Coupe','Cabrio','MPV','Pickup'],
+  body: ['Sedan','HB','SUV','Station Wagon','Coupe','Cabrio','MPV','Pickup','Mikro Araç (L6e)'],
   drive: ['Önden Çekiş','Arkadan İtiş','4x4'],
 };
 const same = (a,b,fields) => fields.every(k=>a[k]===b[k]);
