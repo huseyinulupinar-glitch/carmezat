@@ -72,7 +72,7 @@ test('Renault verified 2024 and 2025 configurations do not invent automatic LPG 
   assert(d.filter(v=>v.hp===145).every(v=>v.trans==='Otomatik'&&v.drive==='Önden Çekiş'));
  }
  const cl=ren('Clio','2025'); assert.equal(cl.length,3); assert(cl.every(v=>v.trans==='Otomatik'));
- assert.equal(ren('Captur','2024').length,4); assert.equal(ren('Captur','2025').length,2);
+ assert.equal(ren('Captur','2024').length,4); assert.equal(ren('Captur','2025').length,3);
  assert.equal(ren('Megane Sedan','2025').length,4); assert(ren('Megane Sedan','2025').every(v=>v.trans==='Otomatik'));
 });
 test('2026 Hyundai transmissions and drivetrain remain package-specific',()=>{
@@ -518,4 +518,29 @@ test('Sahibinden listing evidence adds specific Grande Punto automatic and Megan
  }
  const v=find('Renault','Megane Hatchback','2012','1.5 dCi 110 HP','Expression');
  assert(v&&v.cc===1461&&v.fuel==='Dizel'&&v.body==='HB');
+});
+
+test('Fiat 2011 selected 500 and 500C versions retain distinct diesel outputs and gearbox choices',()=>{
+ const f=model=>rows.filter(v=>v.brand==='Fiat'&&v.year==='2011'&&v.model===model&&v.sourceStatus==='verified');
+ assert(f('500').filter(v=>v.hp===75&&v.fuel==='Dizel').length===3);
+ assert(f('500').filter(v=>v.hp===75&&v.fuel==='Dizel').every(v=>v.trans==='Manuel'&&v.body==='HB'));
+ assert(f('500C').some(v=>v.pack==='Lounge'&&v.hp===69&&v.trans==='Otomatik'&&v.body==='Cabrio'));
+ assert(f('500C').some(v=>v.pack==='Pop'&&v.hp===95&&v.fuel==='Dizel'&&v.trans==='Manuel'));
+});
+test('Renault Taliant launch years distinguish LPG and CVT',()=>{
+ const t=year=>rows.filter(v=>v.brand==='Renault'&&v.model==='Taliant'&&v.year===year&&v.sourceStatus==='verified');
+ assert(t('2021').some(v=>v.pack==='Touch'&&v.hp===100&&v.fuel==='Benzin & LPG'&&v.trans==='Manuel'));
+ assert(t('2021').filter(v=>v.fuel==='Benzin & LPG').every(v=>v.trans==='Manuel'));
+ assert(t('2022').some(v=>v.pack==='Touch'&&v.hp===90&&v.trans==='Otomatik'));
+});
+test('Renault 2026 new models retain selected market-specific engine and transmission relationships',()=>{
+ const r=model=>rows.filter(v=>v.brand==='Renault'&&v.model===model&&v.year==='2026'&&v.sourceStatus==='verified');
+ assert(r('Clio').some(v=>v.pack==='Esprit Alpine'&&v.hp===115&&v.trans==='Otomatik'));
+ assert.equal(r('Boreal').length,6);
+ assert(r('Boreal').filter(v=>v.hp===150).every(v=>v.drive==='4x4'&&v.fuel==='Hibrit'));
+ assert(r('Duster').some(v=>v.hp===160&&v.cc===1789&&v.trans==='Otomatik'));
+ assert(r('Duster').filter(v=>v.hp===150).every(v=>v.drive==='4x4'&&v.trans==='Otomatik'));
+ assert(r('Duster').some(v=>v.hp===120&&v.fuel==='Benzin & LPG'&&v.trans==='Manuel'));
+ assert(r('R5 E-Tech').every(v=>v.fuel==='Elektrik'&&v.cc===null&&v.trans==='Otomatik'));
+ assert(r('Scenic E-Tech').some(v=>v.pack==='Esprit Alpine'&&v.hp===220&&v.body==='SUV'));
 });
