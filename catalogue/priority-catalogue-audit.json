@@ -5,8 +5,8 @@
     {
       "brand": "Fiat",
       "models": 44,
-      "records": 1375,
-      "sourced": 1372,
+      "records": 1388,
+      "sourced": 1385,
       "legacy": 3,
       "coverage": "incomplete-or-not-proven",
       "modelCoverage": [
@@ -31,8 +31,8 @@
         },
         {
           "model": "500",
-          "combinations": 59,
-          "verified": 59,
+          "combinations": 70,
+          "verified": 70,
           "years": [
             2009,
             2010,
@@ -54,8 +54,8 @@
         },
         {
           "model": "500C",
-          "combinations": 31,
-          "verified": 31,
+          "combinations": 32,
+          "verified": 32,
           "years": [
             2010,
             2011,
@@ -459,8 +459,8 @@
         },
         {
           "model": "Panda",
-          "combinations": 50,
-          "verified": 50,
+          "combinations": 51,
+          "verified": 51,
           "years": [
             2004,
             2005,
@@ -641,8 +641,8 @@
     {
       "brand": "Renault",
       "models": 25,
-      "records": 795,
-      "sourced": 779,
+      "records": 848,
+      "sourced": 832,
       "legacy": 16,
       "coverage": "incomplete-or-not-proven",
       "modelCoverage": [
@@ -691,9 +691,10 @@
         },
         {
           "model": "Clio",
-          "combinations": 143,
-          "verified": 127,
+          "combinations": 153,
+          "verified": 137,
           "years": [
+            2012,
             2013,
             2014,
             2015,
@@ -713,19 +714,18 @@
         },
         {
           "model": "Clio Sport Tourer",
-          "combinations": 31,
-          "verified": 31,
+          "combinations": 37,
+          "verified": 37,
           "years": [
             2013,
             2014,
             2015,
             2016,
             2017,
+            2018,
             2019
           ],
-          "gapsInsideRecordedRange": [
-            2018
-          ]
+          "gapsInsideRecordedRange": []
         },
         {
           "model": "Duster",
@@ -765,30 +765,31 @@
         },
         {
           "model": "Kadjar",
-          "combinations": 36,
-          "verified": 36,
+          "combinations": 37,
+          "verified": 37,
           "years": [
             2015,
             2016,
             2017,
             2018,
-            2019
+            2019,
+            2020
           ],
           "gapsInsideRecordedRange": []
         },
         {
           "model": "Koleos",
-          "combinations": 3,
-          "verified": 3,
+          "combinations": 6,
+          "verified": 6,
           "years": [
             2018,
+            2020,
+            2021,
+            2022,
             2023
           ],
           "gapsInsideRecordedRange": [
-            2019,
-            2020,
-            2021,
-            2022
+            2019
           ]
         },
         {
@@ -823,22 +824,22 @@
         },
         {
           "model": "Megane E-Tech",
-          "combinations": 5,
-          "verified": 5,
+          "combinations": 7,
+          "verified": 7,
           "years": [
             2023,
+            2024,
             2025,
             2026
           ],
-          "gapsInsideRecordedRange": [
-            2024
-          ]
+          "gapsInsideRecordedRange": []
         },
         {
           "model": "Megane Hatchback",
-          "combinations": 105,
-          "verified": 105,
+          "combinations": 120,
+          "verified": 120,
           "years": [
+            2010,
             2012,
             2013,
             2014,
@@ -848,7 +849,9 @@
             2018,
             2019
           ],
-          "gapsInsideRecordedRange": []
+          "gapsInsideRecordedRange": [
+            2011
+          ]
         },
         {
           "model": "Megane Sedan",
@@ -923,9 +926,10 @@
         },
         {
           "model": "Symbol",
-          "combinations": 58,
-          "verified": 58,
+          "combinations": 71,
+          "verified": 71,
           "years": [
+            2009,
             2010,
             2011,
             2012,
@@ -953,23 +957,31 @@
         },
         {
           "model": "Talisman",
-          "combinations": 17,
-          "verified": 17,
+          "combinations": 18,
+          "verified": 18,
           "years": [
             2016,
             2017,
-            2018
+            2018,
+            2021
           ],
-          "gapsInsideRecordedRange": []
+          "gapsInsideRecordedRange": [
+            2019,
+            2020
+          ]
         },
         {
           "model": "Zoe",
-          "combinations": 1,
-          "verified": 1,
+          "combinations": 3,
+          "verified": 3,
           "years": [
+            2020,
+            2021,
             2023
           ],
-          "gapsInsideRecordedRange": []
+          "gapsInsideRecordedRange": [
+            2022
+          ]
         }
       ]
     },
