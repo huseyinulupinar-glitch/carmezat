@@ -158,3 +158,36 @@ Tekrar kullanılabilir salt-okunur karşılaştırma: `node scripts/audit-arabav
 ## 02.01.2027 — Fiat parti 10, tarihsel model yılı eksikleri
 
 20 yeni kombinasyon (`catalogue/batch-fiat-10.json`): Panda 10, Marea 3, Punto 2, Stilo 2, Idea 2, Palio 1. Yıl ve paket ilişkileri münferit Türkiye ikinci el ilanları, Türkiye dönem haberleri ve teknik belgelerle desteklendi; ilan metinleri, fiyatları ve toplu site katalogları aktarılmadı. Panda 2004–2006 Dynamic manuel/otomatik, 2007 Dynamic otomatik, 2005 Climbing 4x4 manuel ve 2011 Active/Dynamic manuel eklendi. Dualogic mevcut adlandırmaya uygun Otomatik olarak kaydedildi. Stilo 2003 Active Station Wagon ile 2006 1.4 Active eklendi. Palio 1999 1.4 i.e. için ilanlarda bulunan 1368 cc/77 HP yerine dönem motor verisi 1372 cc/71 HP; Stilo 1.4 için 1370 yerine 1368 cc; Punto 1.3 Multijet için 1251 yerine 1248 cc kullanıldı. Marea 1998 ELX, 2001 HLX ve Idea 2005/2006 seçenekleri eklendi. Üretim dönemi model yılı sayılarak aradaki bütün yıllar otomatik doldurulmadı. Marea 2000–2002 1.6 motor hacmi ayrımı ve eski Punto otomatik şanzıman varyantları gibi çelişkili seçenekler açık kaldı. Fiat toplamı 1.317 (1.314 kaynaklı, 3 eski pilot), tüm katalog 2.517 (2.339 kaynaklı, 178 eski pilot). 40 otomatik test başarılı; katalog veri bloğu dışındaki HTML birebir aynı. Mirafiori ve Regata yeni araştırma kapsamı dışındadır. Fiat tarihsel kapsamı halen eksiksiz değildir.
+
+## 02.01.2027 — 16 öncelikli marka, Fiat parti 11 ve Renault parti 01
+
+Kullanıcı önceliği (sıralı): Fiat, Renault, Volkswagen, Mercedes-Benz, BMW, Honda, Hyundai, Audi, Ford, Toyota, Opel, Citroen, Peugeot, Seat, Skoda, Volvo. Türkiye binek araç kataloğu ve mevcut marka/model adlandırmaları korunacaktır. Mirafiori ve Regata yeni Fiat araştırmasına dahil edilmez; eski kayıtlar silinmez. Açık, ticari kullanımı uygun kaynaklar ve dönem fiyat listeleri/teknik belgeleri esas alınır; Sahibinden, Arabam, VavaCars, Satarız gibi sitelerde erişilebilen tekil ilan/araç bilgileri destekleyici referans olarak kullanılır. Toplu üçüncü taraf katalog kopyalanmaz; ilan fiyatı, kişi bilgisi, fotoğrafı ve açıklaması kaydedilmez. Tarihsel model yılları doğrulanmadan üretim aralığı doldurulmaz; belirsiz kombinasyonlar beklemede tutulur.
+
+Fiat parti 11 (`catalogue/batch-fiat-11.json`): 27 kombinasyon; 500 21, 500C 6. 2009 dizel Türkiye lansmanı, 2010 model yılı listesindeki açık manuel/Dualogic seçenekleri, 2011–2013 münferit ilan örnekleri ve dönem teknik belgeleri kullanıldı. 2009–2013 arası tüm olası seçeneklerin var olduğu varsayılmadı. Özellikle 2013 500C 1.4 Lounge otomatik ilanı, dönem fiyat listesi ve motor teknik belgesiyle eşleştirildi. Fiat toplamı 1.344 (1.341 kaynaklı, 3 eski pilot).
+
+Renault parti 01 (`catalogue/batch-renault-01.json`): 284 kombinasyon; Clio 68, Clio Sport Tourer 29, Captur 49, Symbol 28, Fluence 12, Megane Hatchback 39, Megane Sport Tourer 3, Megane Sedan 20, Kadjar 22, Talisman 14. Model yıllarını ayrı sütunlarda gösteren Mayıs 2014, Şubat 2016 ve Ocak 2017 dönem fiyat listeleri; Renault Türkiye teknik belgeleri; münferit Arabam ve Sahibinden örnekleri kullanıldı. 2016 model yılına ait makyaj öncesi ve sonrası araçlar birlikte yer alabilir; aynı kombinasyon tek kayıtta birleştirildi. EDC ve CVT Otomatik, Symbol Easy-R Yarı otomatik olarak temsil edildi. Megane Sedan 1.2 TCe motor hacmi 1198, HB 1197 cc olarak ilgili teknik belgelerdeki değer korundu. 2016–2017 Talisman 1.5 dCi EDC 110 HP için model yılına özgü teknik kayıtlar da bulundu. Opsiyon paketleri, ana donanım versiyonu olduğuna dair yeterli kanıt olmadan ayrı trim oluşturulmadı. Renault toplamı 464 (448 kaynaklı, 16 eski pilot); ülke tarihsel kapsamı tamamlanmadı.
+
+Toplam 311 yeni kayıt, tüm katalog 2.828 kombinasyon (2.650 kaynaklı, 178 eski pilot), 221 marka-model çifti. 43 otomatik test başarılı; katalog veri bloğu dışındaki HTML değişmedi.
+
+Öncelikli markaların mevcut kapsamı (`catalogue/priority-catalogue-audit.json`, yenilemek için `node scripts/audit-priority-catalogue.mjs`):
+
+| Marka | Model | Kombinasyon | Kaynaklı | Eski pilot |
+|---|---:|---:|---:|---:|
+| Fiat | 44 | 1344 | 1341 | 3 |
+| Renault | 16 | 464 | 448 | 16 |
+| Volkswagen | 13 | 155 | 135 | 20 |
+| Mercedes-Benz | 25 | 47 | 46 | 1 |
+| BMW | 14 | 49 | 26 | 23 |
+| Honda | 2 | 79 | 53 | 26 |
+| Hyundai | 6 | 68 | 64 | 4 |
+| Audi | 9 | 39 | 17 | 22 |
+| Ford | 5 | 126 | 126 | 0 |
+| Toyota | 5 | 120 | 112 | 8 |
+| Opel | 5 | 21 | 17 | 4 |
+| Citroen | 1 | 4 | 0 | 4 |
+| Peugeot | 2 | 63 | 57 | 6 |
+| Seat | 4 | 18 | 15 | 3 |
+| Skoda | 12 | 80 | 77 | 3 |
+| Volvo | 1 | 1 | 0 | 1 |
+
+Bu tablo yalnızca sisteme girilmiş kayıtları sayar, eksiksiz kapsam yüzdesi değildir. Denetim modeli olmayan araçları kendi başına tespit etmez; model için kayıtlı iki yıl arasındaki boşluklar da yalnızca araştırma adaylarıdır. Bir sonraki araştırma: Fiat tarihsel açıkları, Renault Fluence 2009–2014, Symbol önceki/sonraki dönemler, Megane I–III ve diğer kasa/motor seçenekleri. Daha sonra Volkswagen ve listedeki diğer markalar. Ticari kategorilerin ayrı veri yapısı/kapsamı bu partide değiştirilmedi.
