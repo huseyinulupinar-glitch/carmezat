@@ -1,0 +1,2069 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati",
+        "https://www.ototeknikveri.com/teknik-bilgi/612/fiat-500l-eylul-2013-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati",
+        "https://www.ototeknikveri.com/teknik-bilgi/612/fiat-500l-eylul-2013-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Otomatik",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Opening Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Manuel",
+      "pack": "Opening Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Opening Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Otomatik",
+      "pack": "Opening Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Panoramic Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/612/fiat-500l-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Manuel",
+      "pack": "Panoramic Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/612/fiat-500l-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Panoramic Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/612/fiat-500l-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Otomatik",
+      "pack": "Panoramic Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/612/fiat-500l-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Bi-Color",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33",
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Manuel",
+      "pack": "Bi-Color",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33",
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Bi-Color",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33",
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Otomatik",
+      "pack": "Bi-Color",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33",
+        "https://www.ototeknikveri.com/haber/262/yeni-fiat-500l-teknik-ozellikleri-donanimi-fiyati"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "0.9 TwinAir 105 HP",
+      "trans": "Manuel",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 875,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/613/fiat-500l-rockstar-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Manuel",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/613/fiat-500l-rockstar-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/613/fiat-500l-rockstar-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Otomatik",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/613/fiat-500l-rockstar-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "0.9 TwinAir 105 HP",
+      "trans": "Manuel",
+      "pack": "Beats Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 875,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/612/fiat-500l-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Manuel",
+      "pack": "Beats Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/612/fiat-500l-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Beats Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/612/fiat-500l-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2013",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Otomatik",
+      "pack": "Beats Edition",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/612/fiat-500l-eylul-2013-fiyat-listesi",
+        "https://tr.doczz.net/doc/3410/2013-model-y%C4%B1l%C4%B1-fiyat-listesi",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33",
+        "https://www.yenimodelarabalar.com/fiat-500l-fiyat-listesi-2015-08-05-10205.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33",
+        "https://www.yenimodelarabalar.com/fiat-500l-fiyat-listesi-2015-08-05-10205.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Manuel",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33",
+        "https://www.yenimodelarabalar.com/fiat-500l-fiyat-listesi-2015-08-05-10205.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Otomatik",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33",
+        "https://www.yenimodelarabalar.com/fiat-500l-fiyat-listesi-2015-08-05-10205.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Otomatik",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33",
+        "https://www.yenimodelarabalar.com/fiat-500l-fiyat-listesi-2015-08-05-10205.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 105 HP",
+      "trans": "Manuel",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://xr793.com/wp-content/uploads/2023/01/2013-Fiat-500L-UK.pdf#page=33",
+        "https://www.yenimodelarabalar.com/fiat-500l-fiyat-listesi-2015-08-05-10205.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Rockstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Cross Plus",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/500l/2017/yeni-1-3-multijet-cross-plus",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/500l/2018/1-4-popstar",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/500l/2018/1-3-multijet-popstar",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Popstar",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/500l/2018/1-3-multijet-popstar-dualogic",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Cross Plus",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/500l/2018/1-3-multijet-cross-plus",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/fiat/500l/2018/1-3-multijet-cross-plus-dualogic",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Mirror",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=8",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500L",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 95 HP",
+      "trans": "Manuel",
+      "pack": "Cross Plus",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=8",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Mirror",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=8",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500L",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=8",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500L Living",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge (5 Koltuk)",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://dosya.epey.com/2602/fiat-500l-living-13-mj-ii-85-hp-dualogic-pop-urun-katalogu-701.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500L Living",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 85 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge (7 Koltuk)",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://dosya.epey.com/2602/fiat-500l-living-13-mj-ii-85-hp-dualogic-pop-urun-katalogu-701.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500L Living",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge (7 Koltuk)",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://dosya.epey.com/2602/fiat-500l-living-13-mj-ii-85-hp-dualogic-pop-urun-katalogu-701.pdf#page=10"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L Living",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge (5 Koltuk)",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-mart-fiat-500-500s-500l-kampanyasi-fiyat-listesi-27326.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L Living",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge (7 Koltuk)",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-mart-fiat-500-500s-500l-kampanyasi-fiyat-listesi-27326.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L Living",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Lounge (7 Koltuk)",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-mart-fiat-500-500s-500l-kampanyasi-fiyat-listesi-27326.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L Wagon",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Wagon",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/fiyatlar/fiat-500l-living.pdf#page=1",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2018",
+      "model": "500L Wagon",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Wagon",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/fiyatlar/fiat-500l-living.pdf#page=1",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500L Wagon",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Wagon",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/fiyatlar/fiat-500l-living.pdf#page=1",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500L Wagon",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Otomatik",
+      "pack": "Wagon",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=8",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/yeni-fiat-500l.pdf#page=11"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/5625/2015-fiat-500-fiyati-belli-oldu",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/5625/2015-fiat-500-fiyati-belli-oldu",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/5625/2015-fiat-500-fiyati-belli-oldu",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Cult",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/5625/2015-fiat-500-fiyati-belli-oldu",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/5625/2015-fiat-500-fiyati-belli-oldu",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Cult",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/haber/5625/2015-fiat-500-fiyati-belli-oldu",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Vintage '57",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/fiat-500-fiyat-listesi-2015-07-31-10028.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "0.9 TwinAir 85 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 875,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://autocatalogarchive.com/wp-content/uploads/2018/09/Fiat-500-2017-UK.pdf#page=34"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "0.9 TwinAir 105 HP",
+      "trans": "Manuel",
+      "pack": "Sport",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 875,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Riva",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500-500l-fiyat-listesi-haziran-2017-06-22-29289.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=7",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=7",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Star",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=7",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Rockstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=7",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Lounge",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=7",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500C",
+      "fuel": "Benzin",
+      "engine": "1.2 Fire 69 HP",
+      "trans": "Otomatik",
+      "pack": "Star",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=7",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500-500c-500s.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.6 E-TorQ 110 HP",
+      "trans": "Manuel",
+      "pack": "Pop",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://www.ototeknikveri.com/haber/4404/otomatik-vitesli-fiat-500x-fiyati-aciklandi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://www.ototeknikveri.com/haber/4404/otomatik-vitesli-fiat-500x-fiyati-aciklandi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Popstar",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://www.ototeknikveri.com/haber/4404/otomatik-vitesli-fiat-500x-fiyati-aciklandi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://www.ototeknikveri.com/haber/4404/otomatik-vitesli-fiat-500x-fiyati-aciklandi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://www.ototeknikveri.com/haber/4404/otomatik-vitesli-fiat-500x-fiyati-aciklandi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://www.ototeknikveri.com/haber/4404/otomatik-vitesli-fiat-500x-fiyati-aciklandi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 170 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "4x4",
+      "cc": 1368,
+      "hp": 170,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://dosya.epey.com/26407/2015-fiat-500x-1-4-multiair-ii-170-hp-otomatik-cross-plus-4x4-urun-katalogu.pdf#page=62",
+        "https://www.ototeknikveri.com/haber/4404/otomatik-vitesli-fiat-500x-fiyati-aciklandi"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.6 E-TorQ 110 HP",
+      "trans": "Manuel",
+      "pack": "Pop Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500x-fiyat-listesi-haziran-2017-06-22-29287.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500x-fiyat-listesi-haziran-2017-06-22-29287.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500x-fiyat-listesi-haziran-2017-06-22-29287.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 95 HP",
+      "trans": "Manuel",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500x-fiyat-listesi-haziran-2017-06-22-29287.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500x-fiyat-listesi-haziran-2017-06-22-29287.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500x-fiyat-listesi-haziran-2017-06-22-29287.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Manuel",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500x-fiyat-listesi-haziran-2017-06-22-29287.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 170 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "4x4",
+      "cc": 1368,
+      "hp": 170,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2017-fiat-500x-fiyat-listesi-haziran-2017-06-22-29287.html",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-500x.pdf#page=27"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.0 FireFly 120 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=9",
+        "https://www.gursesoto.com.tr/brosur/fiat-500x.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.3 FireFly 150 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=9",
+        "https://www.gursesoto.com.tr/brosur/fiat-500x.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500X",
+      "fuel": "Benzin",
+      "engine": "1.3 FireFly 150 HP",
+      "trans": "Otomatik",
+      "pack": "Sport",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 150,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=9",
+        "https://www.gursesoto.com.tr/brosur/fiat-500x.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "City Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=9",
+        "https://www.gursesoto.com.tr/brosur/fiat-500x.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Cross",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=9",
+        "https://www.gursesoto.com.tr/brosur/fiat-500x.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "500X",
+      "fuel": "Dizel",
+      "engine": "1.6 Multijet 120 HP",
+      "trans": "Otomatik",
+      "pack": "Cross Plus",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=9",
+        "https://www.gursesoto.com.tr/brosur/fiat-500x.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=6",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/panda%E2%80%93yeni%CC%87/Panda_Kullanim_Kilavuzu_2020.pdf#page=166"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Cross",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=6",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/panda%E2%80%93yeni%CC%87/Panda_Kullanim_Kilavuzu_2020.pdf#page=166"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2020",
+      "model": "Panda",
+      "fuel": "Benzin",
+      "engine": "0.9 TwinAir 85 HP",
+      "trans": "Manuel",
+      "pack": "Cross",
+      "body": "HB",
+      "drive": "4x4",
+      "cc": 875,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://egehabercom.teimg.com/egehaber-com/wp/uploads/2020/11/OtomobilFiyatListesi.pdf#page=6",
+        "https://www.fiat.com.tr/content/dam/fiat2023/tr/kullanim-kilavuzlari/panda%E2%80%93yeni%CC%87/Panda_Kullanim_Kilavuzu_2020.pdf#page=166"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.2 69 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1242,
+      "hp": 69,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://www.arabalar.com.tr/fiat/punto/2015"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://www.arabalar.com.tr/fiat/punto/2015"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Punto",
+      "fuel": "Benzin",
+      "engine": "1.4 Fire 77 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1368,
+      "hp": 77,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://www.arabalar.com.tr/fiat/punto/2015"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Popstar",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://www.arabalar.com.tr/fiat/punto/2015"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2015",
+      "model": "Punto",
+      "fuel": "Dizel",
+      "engine": "1.3 Multijet 75 HP",
+      "trans": "Manuel",
+      "pack": "Urban",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1248,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://otopark.com/2015/12/13/fiat-aralik-2015-fiyat-listesi/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-punto.pdf#page=20",
+        "https://www.arabalar.com.tr/fiat/punto/2015"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "124 Spider",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Manuel",
+      "pack": "Lusso",
+      "body": "Cabrio",
+      "drive": "Arkadan İtiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.motor1.com/news/143098/fiat-124-spider-istanbul-autoshow/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-124-spider.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2017",
+      "model": "124 Spider",
+      "fuel": "Benzin",
+      "engine": "1.4 MultiAir 140 HP",
+      "trans": "Otomatik",
+      "pack": "Lusso",
+      "body": "Cabrio",
+      "drive": "Arkadan İtiş",
+      "cc": 1368,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://tr.motor1.com/news/143098/fiat-124-spider-istanbul-autoshow/",
+        "https://fiat.ankaraoto.com.tr/storage/catalogs/kataloglar/fiat-124-spider.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "500e",
+      "fuel": "Elektrik",
+      "engine": "87 kW / 118 HP - 42 kWh",
+      "trans": "Otomatik",
+      "pack": "La Prima by Bocelli",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 118,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/FIAT%20Otomobil%20Fiyat%20Listesi.pdf#page=4",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/03/Fiat-500-e-2022-TR.pdf#page=18",
+        "https://www.bursadabugun.com/galeri/haber/turkiye-de-satilan-elektrikli-otomobiller-ve-guncel-fiyatlari-101237/21.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "500e 3+1",
+      "fuel": "Elektrik",
+      "engine": "87 kW / 118 HP - 42 kWh",
+      "trans": "Otomatik",
+      "pack": "La Prima by Bocelli",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 118,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/FIAT%20Otomobil%20Fiyat%20Listesi.pdf#page=4",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/03/Fiat-500-e-2022-TR.pdf#page=18",
+        "https://www.bursadabugun.com/galeri/haber/turkiye-de-satilan-elektrikli-otomobiller-ve-guncel-fiyatlari-101237/21.html"
+      ]
+    },
+    {
+      "brand": "Fiat",
+      "year": "2023",
+      "model": "500e Cabrio",
+      "fuel": "Elektrik",
+      "engine": "87 kW / 118 HP - 42 kWh",
+      "trans": "Otomatik",
+      "pack": "La Prima by Bocelli",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": null,
+      "hp": 118,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://img1.wsimg.com/blobby/go/df6a6663-d727-420f-9635-8106989c43ea/FIAT%20Otomobil%20Fiyat%20Listesi.pdf#page=4",
+        "https://autocatalogarchive.com/wp-content/uploads/2023/03/Fiat-500-e-2022-TR.pdf#page=18",
+        "https://www.bursadabugun.com/galeri/haber/turkiye-de-satilan-elektrikli-otomobiller-ve-guncel-fiyatlari-101237/21.html"
+      ]
+    }
+  ]
+}
