@@ -1,0 +1,5407 @@
+{
+  "schemaVersion": 1,
+  "market": "TR",
+  "vehicles": [
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Extreme",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Business",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Bold Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://arabamyeni.com/sifir/renault/fluence/2010/1-6-extreme",
+        "https://forum.donanimhaber.com/renault-fluencenin-fiyat-listesi-aciklandi--35376483",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-authentique/sahibinden-renault-fluence-1-5-dci-authentique-manuel-2010-model/44981692"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Business",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Business",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Business",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2011/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Business",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Business",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Business",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/fluence/2012/1-6-extreme-bva"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Extreme Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Bold Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Elegance",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/fluence-guncel-fiyat-listesi-2012-ve-2013.48942/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.yenimodelarabalar.com/2014-renault-yeni-fluence-fiyat-listesi-09-11-2014-1226.html",
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43",
+        "https://arabamyeni.com/sifir/renault/fluence/2014"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Icon Bej",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/958/renault-fluence-ocak-2014-fiyat-listesi",
+        "https://www.arabam.com/ilan/sahibinden-satilik-renault-fluence-1-5-dci-icon/sahibinden-renault-fluence-1-5-dci-icon-bej-edc-2014-model/44642295",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Business",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Business",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Business",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Extreme",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 105 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "GT Line",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Play",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Play",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Play",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Play",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Play",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Play",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Play",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Play",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "GT Line",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Otomatik",
+      "pack": "GT Line",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "GT Line",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.ototeknikveri.com/teknik-bilgi/1136/renault-megane-hatchback-mart-2014-fiyatlari",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "GT Line",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "GT Line",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Extreme",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-sport-tourer-2014-ocak-fiyat-listesi.69394/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-sport-tourer-2014-ocak-fiyat-listesi.69394/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-sport-tourer-2014-ocak-fiyat-listesi.69394/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-sport-tourer-2014-ocak-fiyat-listesi.69394/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-sport-tourer-2014-ocak-fiyat-listesi.69394/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "GT Line",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-sport-tourer-2014-ocak-fiyat-listesi.69394/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Megane Sport Tourer",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-sport-tourer-2014-ocak-fiyat-listesi.69394/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Coupe",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Coupe",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamique",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Coupe",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Coupe",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "GT Line",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Coupe",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Coupe",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Dynamique",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Coupe",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Dynamique",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Coupe",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Coupe",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "GT Line",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Coupe",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "GT Line",
+      "body": "Coupe",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Megane Cabriolet",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Impressor",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Megane Cabriolet",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Impressor",
+      "body": "Cabrio",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/megane-3-guncel-fiyat-listesi-2012-2013.48943/",
+        "https://www.otomobil.com.tr/makyajli-yeni-renault-megane-turkiye-fiyatlari/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Captur",
+      "fuel": "Benzin",
+      "engine": "0.9 TCe 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 898,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://aracimo.com/wp-content/uploads/2017/10/Captur-Ph2-102017.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://aracimo.com/wp-content/uploads/2017/10/Captur-Ph2-102017.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Captur",
+      "fuel": "Benzin",
+      "engine": "1.2 TCe 120 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1197,
+      "hp": 120,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://aracimo.com/wp-content/uploads/2017/10/Captur-Ph2-102017.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://aracimo.com/wp-content/uploads/2017/10/Captur-Ph2-102017.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://aracimo.com/wp-content/uploads/2017/10/Captur-Ph2-102017.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Otomatik",
+      "pack": "Outdoor",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://aracimo.com/wp-content/uploads/2017/10/Captur-Ph2-102017.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://aracimo.com/wp-content/uploads/2017/10/Captur-Ph2-102017.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://aracimo.com/wp-content/uploads/2017/10/Captur-Ph2-102017.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://aracimo.com/wp-content/uploads/2017/10/Captur-Ph2-102017.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://aracimo.com/wp-content/uploads/2017/10/Captur-Ph2-102017.pdf#page=25"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 115 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/16_megane-hb-201610.pdf#page=41"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/16_megane-hb-201610.pdf#page=41"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/16_megane-hb-201610.pdf#page=41"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.2 TCe 130 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1197,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/16_megane-hb-201610.pdf#page=41"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.2 TCe 130 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1197,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/16_megane-hb-201610.pdf#page=41"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/16_megane-hb-201610.pdf#page=41"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/16_megane-hb-201610.pdf#page=41"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/16_megane-hb-201610.pdf#page=41"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Megane Hatchback",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/16_megane-hb-201610.pdf#page=41"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Megane Hatchback",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "HB",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Clio Sport Tourer",
+      "fuel": "Benzin",
+      "engine": "0.9 TCe 90 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 898,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://dosya.epey.com/150106/2019-renault-clio-1-5-dci-90-hp-edc-icon-urun-katalogu.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Clio Sport Tourer",
+      "fuel": "Benzin",
+      "engine": "0.9 TCe 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "Station Wagon",
+      "drive": "Önden Çekiş",
+      "cc": 898,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://dosya.epey.com/150106/2019-renault-clio-1-5-dci-90-hp-edc-icon-urun-katalogu.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Kadjar",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/1_kadjar-201701.pdf#page=37"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Kadjar",
+      "fuel": "Benzin",
+      "engine": "1.2 TCe 130 HP",
+      "trans": "Otomatik",
+      "pack": "Touch Roof",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1197,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/1_kadjar-201701.pdf#page=37"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Kadjar",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Touch Roof",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/1_kadjar-201701.pdf#page=37"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Kadjar",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Touch Roof",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/1_kadjar-201701.pdf#page=37"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Kadjar",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/1_kadjar-201701.pdf#page=37"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Kadjar",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "4x4",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/1_kadjar-201701.pdf#page=37"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Kadjar",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://www.uniqehorn.eu/carmanager/res/files/PL_Kadjar_07_19_03.pdf#page=8",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Kadjar",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://www.uniqehorn.eu/carmanager/res/files/PL_Kadjar_07_19_03.pdf#page=8",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Kadjar",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://www.uniqehorn.eu/carmanager/res/files/PL_Kadjar_07_19_03.pdf#page=8",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Kadjar",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 140 HP",
+      "trans": "Manuel",
+      "pack": "Touch Roof",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://www.uniqehorn.eu/carmanager/res/files/PL_Kadjar_07_19_03.pdf#page=8",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Kadjar",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 160 HP",
+      "trans": "Otomatik",
+      "pack": "Touch Roof",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 160,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://www.uniqehorn.eu/carmanager/res/files/PL_Kadjar_07_19_03.pdf#page=8",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Kadjar",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "trans": "Otomatik",
+      "pack": "Touch Roof",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://www.uniqehorn.eu/carmanager/res/files/PL_Kadjar_07_19_03.pdf#page=8",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Kadjar",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 160 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 160,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://www.uniqehorn.eu/carmanager/res/files/PL_Kadjar_07_19_03.pdf#page=8",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Kadjar",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://www.uniqehorn.eu/carmanager/res/files/PL_Kadjar_07_19_03.pdf#page=8",
+        "https://www.oyak-renault.com/wp-content/uploads/2020/06/OYAK-Otomobil-Kampanyasi-Arac-Ekipman-ve-Teknik-Ozellikleri-2020.pdf#page=15"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Koleos",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Koleos",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Talisman",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://gunerler.com.tr/assets/document/talisman.pdf#page=40"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Talisman",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 130 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://gunerler.com.tr/assets/document/talisman.pdf#page=40"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Talisman",
+      "fuel": "Dizel",
+      "engine": "1.6 dCi 160 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 160,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://gunerler.com.tr/assets/document/talisman.pdf#page=40"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.0 SCe 75 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/18_symbol-4.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/18_symbol-4.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.0 SCe 75 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/18_symbol-4.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/18_symbol-4.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2018",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 90 HP",
+      "trans": "Yarı otomatik",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://caraba.net/2019-yili-1-ceyrekte-renault-arac-fiyatlari/",
+        "https://www.akbak.com.tr/public/upload/modelBrosur/18_symbol-4.pdf#page=32"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.0 SCe 73 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 73,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://dosya.epey.com/391622/2019-renault-symbol-1-5-blue-dci-95-bg-touch-urun-katalogu-701.pdf#page=14",
+        "https://dosya.epey.com/150106/2019-renault-clio-1-5-dci-90-hp-edc-icon-urun-katalogu.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "0.9 TCe 90 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 898,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://dosya.epey.com/391622/2019-renault-symbol-1-5-blue-dci-95-bg-touch-urun-katalogu-701.pdf#page=14",
+        "https://dosya.epey.com/150106/2019-renault-clio-1-5-dci-90-hp-edc-icon-urun-katalogu.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 95 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://dosya.epey.com/391622/2019-renault-symbol-1-5-blue-dci-95-bg-touch-urun-katalogu-701.pdf#page=14",
+        "https://dosya.epey.com/150106/2019-renault-clio-1-5-dci-90-hp-edc-icon-urun-katalogu.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2019",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 95 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilir.com/renault-aralik-2019-fiyat-listesi/",
+        "https://dosya.epey.com/391622/2019-renault-symbol-1-5-blue-dci-95-bg-touch-urun-katalogu-701.pdf#page=14",
+        "https://dosya.epey.com/150106/2019-renault-clio-1-5-dci-90-hp-edc-icon-urun-katalogu.pdf#page=36"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Latitude",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/latitude-guncel-fiyat-listesi.48946/",
+        "https://tokkder.org/tokkder-dergi/mart_2011.pdf#page=24",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Latitude",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/latitude-guncel-fiyat-listesi.48946/",
+        "https://tokkder.org/tokkder-dergi/mart_2011.pdf#page=24",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Latitude",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Executive",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/latitude-guncel-fiyat-listesi.48946/",
+        "https://tokkder.org/tokkder-dergi/mart_2011.pdf#page=24",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Latitude",
+      "fuel": "Dizel",
+      "engine": "2.0 dCi 175 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 175,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/latitude-guncel-fiyat-listesi.48946/",
+        "https://tokkder.org/tokkder-dergi/mart_2011.pdf#page=24",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Latitude",
+      "fuel": "Dizel",
+      "engine": "2.0 dCi 175 HP",
+      "trans": "Otomatik",
+      "pack": "Executive",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 175,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/latitude-guncel-fiyat-listesi.48946/",
+        "https://tokkder.org/tokkder-dergi/mart_2011.pdf#page=24",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Latitude",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/latitude-guncel-fiyat-listesi.48946/",
+        "https://tokkder.org/tokkder-dergi/mart_2011.pdf#page=24",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Latitude",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/latitude-guncel-fiyat-listesi.48946/",
+        "https://tokkder.org/tokkder-dergi/mart_2011.pdf#page=24",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Latitude",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Executive",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/latitude-guncel-fiyat-listesi.48946/",
+        "https://tokkder.org/tokkder-dergi/mart_2011.pdf#page=24",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Latitude",
+      "fuel": "Dizel",
+      "engine": "2.0 dCi 175 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 175,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/latitude-guncel-fiyat-listesi.48946/",
+        "https://tokkder.org/tokkder-dergi/mart_2011.pdf#page=24",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Latitude",
+      "fuel": "Dizel",
+      "engine": "2.0 dCi 175 HP",
+      "trans": "Otomatik",
+      "pack": "Executive",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1995,
+      "hp": 175,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/latitude-guncel-fiyat-listesi.48946/",
+        "https://tokkder.org/tokkder-dergi/mart_2011.pdf#page=24",
+        "https://dosya.epey.com/84257/2017-renault-koleos-1-6-dci-130-hp-x-tronic-icon-4x2-urun-katalogu.pdf#page=35"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-3-guncel-fiyat-listesi.48944/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-3-guncel-fiyat-listesi.48944/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-3-guncel-fiyat-listesi.48944/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-3-guncel-fiyat-listesi.48944/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Grand Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-3-guncel-fiyat-listesi.48944/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Grand Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-3-guncel-fiyat-listesi.48944/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Grand Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Privilege",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-3-guncel-fiyat-listesi.48944/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Grand Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Privilege",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-3-guncel-fiyat-listesi.48944/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-aralik-2013-fiyat-listesi.68536/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-aralik-2013-fiyat-listesi.68536/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2013",
+      "model": "Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-aralik-2013-fiyat-listesi.68536/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-aralik-2013-fiyat-listesi.68536/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Manuel",
+      "pack": "Icon",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-aralik-2013-fiyat-listesi.68536/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2014",
+      "model": "Scenic",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 110 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "MPV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.renaultfanclub.com/threads/scenic-aralik-2013-fiyat-listesi.68536/",
+        "https://dosya.epey.com/38628/2016-renault-fluence-1-5-dci-110-hp-icon-urun-katalogu.pdf#page=43"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Captur",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 100 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 100,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobil.com.tr/yeni-renault-captur-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-CAPTUR-10.2020.pdf#page=38",
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Captur",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 130 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1333,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobil.com.tr/yeni-renault-captur-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-CAPTUR-10.2020.pdf#page=38",
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 95 HP",
+      "trans": "Manuel",
+      "pack": "Joy",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 95,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobil.com.tr/yeni-renault-captur-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-CAPTUR-10.2020.pdf#page=38",
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Captur",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 130 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1333,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobil.com.tr/yeni-renault-captur-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-CAPTUR-10.2020.pdf#page=38",
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobil.com.tr/yeni-renault-captur-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-CAPTUR-10.2020.pdf#page=38",
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Captur",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 130 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1333,
+      "hp": 130,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobil.com.tr/yeni-renault-captur-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-CAPTUR-10.2020.pdf#page=38",
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Captur",
+      "fuel": "Benzin",
+      "engine": "1.3 TCe 155 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1333,
+      "hp": 155,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobil.com.tr/yeni-renault-captur-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-CAPTUR-10.2020.pdf#page=38",
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Captur",
+      "fuel": "Dizel",
+      "engine": "1.5 Blue dCi 115 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 115,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobil.com.tr/yeni-renault-captur-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-CAPTUR-10.2020.pdf#page=38",
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Collection Limited Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Collection Limited Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2011",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Collection Limited Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Authentique",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Expression",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Symbol",
+      "fuel": "Benzin",
+      "engine": "1.2 16V 75 HP",
+      "trans": "Manuel",
+      "pack": "Collection Limited Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1149,
+      "hp": 75,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 65 HP",
+      "trans": "Manuel",
+      "pack": "Collection Limited Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 65,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Symbol",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 85 HP",
+      "trans": "Manuel",
+      "pack": "Collection Limited Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 85,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otometre.com/2011/12/0-km-2011-2012-fiyatlari.html",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2011-1.pdf#page=8",
+        "https://www.arabalar.com.tr/renault/symbol/2011/1-5-dci-sl-collection-65-hp"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2020",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 140 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-04.2021-v2.pdf#page=34"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Captur",
+      "fuel": "Benzin",
+      "engine": "1.0 TCe 90 HP",
+      "trans": "Manuel",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 999,
+      "hp": 90,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-04.2021-v2.pdf#page=34"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 140 HP",
+      "trans": "Otomatik",
+      "pack": "Joy",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-04.2021-v2.pdf#page=34"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 140 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-04.2021-v2.pdf#page=34",
+        "https://www.otomobilcini.com/renault-2022-ocak-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-Brosur-022022.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 140 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.akbak.com.tr/public/upload/fiyatListe/1_1_fiyat-listesi-8.pdf#page=1",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-04.2021-v2.pdf#page=34",
+        "https://www.otomobilcini.com/renault-2022-ocak-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-Brosur-022022.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2021",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 155 HP",
+      "trans": "Otomatik",
+      "pack": "R.S. Line",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 155,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilcini.com/renault-2022-ocak-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-Brosur-022022.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2022",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 140 HP",
+      "trans": "Otomatik",
+      "pack": "Touch",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilcini.com/renault-2022-ocak-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-Brosur-022022.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2022",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 140 HP",
+      "trans": "Otomatik",
+      "pack": "Icon",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 140,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilcini.com/renault-2022-ocak-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-Brosur-022022.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2022",
+      "model": "Captur",
+      "fuel": "Hibrit",
+      "engine": "1.3 Mild Hybrid 155 HP",
+      "trans": "Otomatik",
+      "pack": "R.S. Line",
+      "body": "SUV",
+      "drive": "Önden Çekiş",
+      "cc": 1332,
+      "hp": 155,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otomobilcini.com/renault-2022-ocak-fiyat-listesi/",
+        "https://cdn.group.renault.com/ren/tr/brochures/captur-hjb-ph1/Yeni-Renault-CAPTUR-Brosur-022022.pdf#page=30"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2012",
+      "model": "Fluence",
+      "fuel": "Benzin",
+      "engine": "1.6 16V 110 HP",
+      "trans": "Manuel",
+      "pack": "Bold Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1598,
+      "hp": 110,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.otoguncel.com/2011/09/21/renault-fluence-2011-ve-2012-model-otomobil-fiyat-listesi/",
+        "https://www.osd.org.tr/saved-files/PDF/2022/02/03/YILLIK_2012-1.pdf#page=8"
+      ]
+    },
+    {
+      "brand": "Renault",
+      "year": "2010",
+      "model": "Fluence",
+      "fuel": "Dizel",
+      "engine": "1.5 dCi 105 HP",
+      "trans": "Manuel",
+      "pack": "Bold Edition",
+      "body": "Sedan",
+      "drive": "Önden Çekiş",
+      "cc": 1461,
+      "hp": 105,
+      "sourceStatus": "verified",
+      "sources": [
+        "https://www.arabalar.com.tr/renault/fluence/2010/1-5-dci-bold-edition",
+        "https://autocatalogarchive.com/wp-content/uploads/2022/01/Renault-Fluence-2009-INT.pdf#page=10"
+      ]
+    }
+  ]
+}
