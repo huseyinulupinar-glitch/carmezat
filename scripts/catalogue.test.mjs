@@ -544,3 +544,11 @@ test('Renault 2026 new models retain selected market-specific engine and transmi
  assert(r('R5 E-Tech').every(v=>v.fuel==='Elektrik'&&v.cc===null&&v.trans==='Otomatik'));
  assert(r('Scenic E-Tech').some(v=>v.pack==='Esprit Alpine'&&v.hp===220&&v.body==='SUV'));
 });
+
+test('Fiat 500 model-year 2011 petrol automatic combinations have period-specific evidence',()=>{
+ const list=rows.filter(v=>v.brand==='Fiat'&&v.model==='500'&&v.year==='2011'&&v.trans==='Otomatik'&&v.fuel==='Benzin');
+ for(const hp of [69,100])for(const pack of ['Pop','Sport','Lounge']){
+  assert(list.some(v=>v.hp===hp&&v.pack===pack&&v.body==='HB'));
+ }
+ assert(!list.some(v=>v.pack==='Cult'));
+});
